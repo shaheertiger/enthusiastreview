@@ -1113,6 +1113,107 @@
     ]
   },
   {
+    "id": "rx-9070-gre",
+    "name": "AMD Radeon RX 9070 GRE",
+    "short": "RX 9070 GRE",
+    "brand": "amd",
+    "category": "graphics-cards",
+    "released": "2025",
+    "price": [
+      450,
+      530
+    ],
+    "amazon": "Radeon RX 9070 GRE 12GB graphics card",
+    "description": "The RX 9070 GRE is a 12 GB, 220 W RDNA 4 card: 48 compute units on a 192-bit bus with FSR 4, a cut-down RX 9070 for about $450 to $530 at street prices.",
+    "quick": "The RX 9070 GRE is the smallest RDNA 4 card built on the RX 9070 family, with 48 compute units (3,072 stream processors) and 12 GB of GDDR6 on a 192-bit bus. AMD rates it at 220 W, the same as the RX 9070.",
+    "bestFor": "1080p and entry 1440p gamers who want RDNA 4 and FSR 4 for less than an RX 9070",
+    "skipIf": "an RX 9070 with 16 GB is within about $70, or you plan to keep the card for many years of new AAA games",
+    "specs": [
+      [
+        "VRAM",
+        "12 GB GDDR6"
+      ],
+      [
+        "Board power",
+        "220 W"
+      ],
+      [
+        "Shader cores",
+        "3,072 stream processors (48 CUs)"
+      ],
+      [
+        "Memory bus",
+        "192-bit"
+      ],
+      [
+        "Architecture",
+        "RDNA 4"
+      ],
+      [
+        "Upscaling",
+        "FSR 4"
+      ]
+    ],
+    "score": {
+      "overall": 78,
+      "parts": [
+        [
+          "Gaming performance",
+          74
+        ],
+        [
+          "Value",
+          76
+        ],
+        [
+          "Efficiency",
+          82
+        ],
+        [
+          "Features",
+          84
+        ]
+      ]
+    },
+    "verdict": [
+      "The RX 9070 GRE is the cut-down member of AMD's RX 9070 family. It keeps RDNA 4, FSR 4 and the same ray tracing and encoding hardware as the [RX 9070](/gear/rx-9070/) and [RX 9070 XT](/gear/rx-9070-xt/), but drops to 48 compute units, 12 GB of GDDR6 and a 192-bit memory bus. The RX 9070 has 56 compute units and the XT has 64, both with 16 GB on a 256-bit bus.",
+      "That makes the GRE a step down in two ways at once: fewer shaders and less memory bandwidth. AMD still rates it at 220 W, the same as the RX 9070, so it is not the more efficient card of the pair, only the cheaper one. 12 GB is enough for 1080p and most 1440p games today, and it is the same amount as the [RTX 5070](/gear/rtx-5070/), but it leaves less room than 16 GB for future releases and high texture settings.",
+      "AMD launched the GRE first in China in 2025, and availability outside China has been limited, so street prices vary more than for the mainstream cards. The deciding question is the price gap. Around $100 above the [RX 9060 XT 16GB](/gear/rx-9060-xt-16gb/), the GRE is a reasonable step up in compute units, though not in memory. Within about $70 of an RX 9070, the 9070 is the better buy for its extra 8 compute units and 4 GB of memory. See [RX 9070 GRE vs RX 9070 XT](/compare/rx-9070-gre-vs-rx-9070-xt/) for the full spec gap."
+    ],
+    "pros": [
+      "RDNA 4 with FSR 4 support",
+      "48 compute units, more than the RX 9060 XT's 32",
+      "12 GB of GDDR6 on a 192-bit bus",
+      "Same ray tracing and encoding hardware as the RX 9070 XT"
+    ],
+    "cons": [
+      "12 GB is 4 GB less than the RX 9070 and RX 9070 XT",
+      "Same 220 W rating as the faster RX 9070",
+      "Limited availability outside China, so prices vary by seller"
+    ],
+    "extra": {
+      "heading": "Drivers and Updates",
+      "body": [
+        "The RX 9070 GRE uses the same AMD Software: Adrenalin Edition driver as the rest of the RX 9000 series, so FSR 4 game additions and fixes arrive at the same time as on the RX 9070 and XT. AMD's Recommended releases are the safer default; Optional drivers are worth installing when they fix a game you play.",
+        "Use DDU in Safe Mode only when moving from an NVIDIA or Intel card. Coming from another Radeon, the installer's Factory Reset option is enough for a clean install."
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is the RX 9070 GRE good for 1440p?",
+        "a": "Yes, at medium to high settings in most games, with FSR 4 for heavier titles. Its 12 GB of VRAM is enough for 1440p today, but the 16 GB RX 9070 leaves more headroom for high textures and future releases."
+      },
+      {
+        "q": "RX 9070 GRE or RX 9070?",
+        "a": "The RX 9070 if the gap is about $70 or less. It has 56 compute units instead of 48 and 16 GB on a 256-bit bus instead of 12 GB on 192-bit, at the same 220 W rating."
+      },
+      {
+        "q": "Does the RX 9070 GRE support FSR 4?",
+        "a": "Yes. It is an RDNA 4 card, so it supports FSR 4's machine-learning upscaling, like the RX 9070, RX 9070 XT and RX 9060 XT."
+      }
+    ]
+  },
+  {
     "id": "rx-9060-xt-16gb",
     "name": "AMD Radeon RX 9060 XT 16GB",
     "short": "RX 9060 XT 16GB",
