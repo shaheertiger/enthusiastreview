@@ -1,0 +1,194 @@
+{
+  "slug": "rx-7000-gpu-equivalents",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "RX 7000 NVIDIA Equivalent Chart: RX 7800 XT = RTX 4070",
+  "h1": "RX 7000 NVIDIA Equivalents",
+  "query": "rx 7000 nvidia equivalent",
+  "description": "The RX 7800 XT equals an RTX 4070, the RX 7900 XTX an RTX 4080 Super and the RX 7600 an RTX 4060. RTX 40, RTX 50 and RX 9000 match for all 7 RX 7000 cards.",
+  "dek": "Find the GeForce RTX 40 and RTX 50 card that matches every Radeon RX 7000 GPU, plus the RX 9000 card that replaces it.",
+  "quickAnswer": "In raster games, the RX 7900 XTX roughly equals an RTX 4080 Super and sits between an RTX 5070 Ti and RTX 5080. The RX 7900 XT matches an RTX 4070 Ti Super, the RX 7900 GRE sits a little below an RTX 4070 Super, the RX 7800 XT beats an RTX 4070 slightly, the RX 7700 XT lands between an RTX 4060 Ti and RTX 4070, and the RX 7600 XT and RX 7600 match an RTX 4060. With ray tracing on, each drops about two NVIDIA tiers.",
+  "intro": [
+    "This chart covers all seven desktop Radeon RX 7000 cards: the RX 7600, RX 7600 XT, RX 7700 XT, RX 7800 XT, RX 7900 GRE, RX 7900 XT and RX 7900 XTX. For each one it lists the GeForce RTX 40 card it competed with at launch, the RTX 50 card that performs most like it today, and the RX 9000 card AMD now sells in its place.",
+    "Equivalents follow the broad pattern of published independent reviews, rounded to the nearest card. We have not bench-tested these GPUs. Expect any single game to swing a few percent either way, and read the ray tracing column if you play RT-heavy games."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why Ray Tracing Changes It",
+      "body": [
+        "Each row shows the NVIDIA card with the closest average raster performance at the resolution the Radeon was built for: 1080p for the RX 7600 and RX 7600 XT, 1440p for the RX 7700 XT to RX 7900 GRE, and 1440p to 4K for the RX 7900 XT and XTX. Roughly means within about 5 to 10 percent on average. When a Radeon sits between two GeForce cards, both are named.",
+        "RX 7000 cards use AMD's RDNA 3 architecture. In raster games, the kind most people still play, they lined up well against NVIDIA's RTX 40 series, and the RX 7800 XT and RX 7900 XT often beat their GeForce price rival. Ray tracing is the weak spot. RDNA 3 improved on RX 6000, but with heavy RT effects an RX 7000 card usually performs like the NVIDIA card about two tiers below its raster match, and path-traced games widen the gap further.",
+        "Features matter too. RX 7000 cards use FSR 3.1 upscaling and frame generation. They do not officially support FSR 4, the machine-learning upscaler that RX 9000 cards get, and they have no access to [DLSS](/glossary/dlss/). In games where you lean on upscaling, an NVIDIA card at the same raster tier will look a little cleaner. On the other side, RX 7000 cards carry more VRAM than their GeForce match at almost every tier, which helps them age."
+      ]
+    },
+    {
+      "h": "RX 7000 to NVIDIA Equivalents Chart",
+      "body": [
+        "Start here. Find your Radeon in the first column, then read across for its GeForce RTX 40 match, its closest RTX 50 card and the current RX 9000 card that took its place in AMD's lineup. All matches are raster averages; the next table covers ray tracing."
+      ],
+      "table": {
+        "caption": "Radeon RX 7000 to GeForce RTX 40, RTX 50 and Radeon RX 9000, raster",
+        "head": ["RX 7000 card", "VRAM", "RTX 40 match", "RTX 50 match", "RX 9000 that replaces it"],
+        "rows": [
+          ["RX 7900 XTX", "24 GB", "RTX 4080 Super (roughly even)", "Between RTX 5070 Ti and RTX 5080", "None direct; RX 9070 XT is a little slower"],
+          ["RX 7900 XT", "20 GB", "RTX 4070 Ti Super (roughly)", "RTX 5070 (AMD a little faster)", "RX 9070 (roughly even); RX 9070 XT faster"],
+          ["RX 7900 GRE", "16 GB", "RTX 4070 Super (a little slower)", "RTX 5070 (a little slower)", "RX 9070 (clearly faster)"],
+          ["RX 7800 XT", "16 GB", "RTX 4070 (AMD slightly faster)", "Between RTX 5060 Ti 16GB and RTX 5070", "RX 9070 (clearly faster)"],
+          ["RX 7700 XT", "12 GB", "Between RTX 4060 Ti and RTX 4070", "RTX 5060 Ti 16GB (roughly)", "RX 9060 XT 16GB (roughly even, more VRAM)"],
+          ["RX 7600 XT", "16 GB", "RTX 4060 (roughly)", "Below RTX 5060", "RX 9060 XT 16GB (clearly faster)"],
+          ["RX 7600", "8 GB", "RTX 4060 (a little slower)", "RTX 5060 (NVIDIA clearly faster)", "RX 9060 XT 8GB (faster)"]
+        ]
+      }
+    },
+    {
+      "h": "RX 7000 Equivalents With Ray Tracing On",
+      "body": [
+        "Turn ray tracing on and the GeForce match moves down. This table shows the NVIDIA card each RX 7000 behaves more like with RT effects enabled, by the broad pattern of independent reviews. Light RT, such as shadows only, shows a smaller gap than this; full path tracing shows a larger one."
+      ],
+      "table": {
+        "caption": "Radeon RX 7000 with ray tracing, and the upscaler each can use",
+        "head": ["RX 7000 card", "Raster match", "With ray tracing, closer to", "Upscaling"],
+        "rows": [
+          ["RX 7900 XTX", "RTX 4080 Super", "RTX 4070 Ti", "FSR 3.1"],
+          ["RX 7900 XT", "RTX 4070 Ti Super", "RTX 4070", "FSR 3.1"],
+          ["RX 7900 GRE", "RTX 4070 Super (a little slower)", "Below RTX 4070", "FSR 3.1"],
+          ["RX 7800 XT", "RTX 4070", "RTX 4060 Ti", "FSR 3.1"],
+          ["RX 7700 XT", "RTX 4060 Ti to RTX 4070", "RTX 4060 Ti or below", "FSR 3.1"],
+          ["RX 7600 XT", "RTX 4060", "RTX 3060", "FSR 3.1"],
+          ["RX 7600", "RTX 4060 (a little slower)", "RTX 3060", "FSR 3.1"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the RX 7900 XTX NVIDIA Equivalent?",
+      "body": [
+        "The RX 7900 XTX's NVIDIA equivalent is the RTX 4080 Super. Independent reviews put the two roughly level in raster games at 1440p and 4K, and the plain RTX 4080 is close behind. The XTX has 24 GB of VRAM against 16 GB on both, which helps with 4K texture packs and local AI models.",
+        "In the RTX 50 series, the 7900 XTX sits between the [RTX 5070 Ti](/gear/rtx-5070-ti/) and the [RTX 5080](/gear/rtx-5080/) in raster: a little ahead of the first, a little behind the second. With ray tracing on, it behaves more like an RTX 4070 Ti, so both of those RTX 50 cards pull clearly ahead in RT-heavy games.",
+        "AMD has no direct RX 9000 replacement. Its fastest RDNA 4 card, the [RX 9070 XT](/gear/rx-9070-xt/), is a little slower than the XTX in raster and has 16 GB, but it is faster with ray tracing, supports FSR 4 and uses less power. For an XTX owner it is a sideways move, not an upgrade. The only clear upgrade is an RTX 5090."
+      ]
+    },
+    {
+      "h": "What Is the RX 7900 XT NVIDIA Equivalent?",
+      "body": [
+        "The RX 7900 XT's NVIDIA equivalent is the RTX 4070 Ti Super. The two are roughly even in raster games, and the 7900 XT is faster than the original 12 GB RTX 4070 Ti. Its 20 GB of VRAM is more than any RTX 40 card below the RTX 4090.",
+        "Against the current lineup, the 7900 XT lands close to an [RX 9070](/gear/rx-9070/) and a little ahead of an [RTX 5070](/gear/rtx-5070/) in raster. With ray tracing on it falls to about RTX 4070 level, so the RTX 5070 is the better RT card despite being slower in raster. The RTX 5070 Ti and RX 9070 XT are both a step faster than the 7900 XT in raster.",
+        "AMD's replacement at this tier is the RX 9070: roughly the same raster speed, better ray tracing, FSR 4 and lower power, but 16 GB instead of 20 GB. A 7900 XT owner gains a step from an RTX 5080, but the only card that feels like a new tier is an RTX 5090."
+      ]
+    },
+    {
+      "h": "What Is the RX 7900 GRE NVIDIA Equivalent?",
+      "body": [
+        "The RX 7900 GRE's NVIDIA equivalent is the RTX 4070 Super, which is a little faster on average in raster. The GRE launched in the US in early 2024 as a cut-down 7900 with 16 GB on a 256-bit bus, and it sits between the RX 7800 XT and RX 7900 XT. With ray tracing on, it falls below an RTX 4070.",
+        "In the RTX 50 series, the closest card is the RTX 5070, which is a little faster than the GRE in raster and clearly faster with RT. The RX 9070 replaced the GRE in AMD's lineup at a similar launch price and is clearly faster in both raster and ray tracing. For the NVIDIA side of that choice, see [RTX 5070 vs RX 9070](/compare/rtx-5070-vs-rx-9070/)."
+      ]
+    },
+    {
+      "h": "What Is the RX 7800 XT NVIDIA Equivalent?",
+      "body": [
+        "The RX 7800 XT's NVIDIA equivalent is the [RTX 4070](/gear/rtx-4070/). The Radeon is slightly faster on average in raster games and has 16 GB of VRAM against 12 GB. In raster it also lands close to an RTX 3080 and an RX 6800 XT. With ray tracing on, it drops to about RTX 4060 Ti level.",
+        "In the RTX 50 series, the 7800 XT sits between the [RTX 5060 Ti 16GB](/gear/rtx-5060-ti-16gb/) and the RTX 5070, closer to the RTX 5070. The 5070 is a little faster in raster and clearly faster with ray tracing, but it is not a worthwhile upgrade from a 7800 XT on its own, and it has less VRAM.",
+        "AMD's replacement is the RX 9070, which independent reviews put roughly 20 percent or more ahead in raster, with much better ray tracing and FSR 4. The [RX 9070 XT](/gear/rx-9070-xt/) is a bigger jump, roughly 1.4 to 1.5 times the 7800 XT's raster speed. For the choice between the two, see [RX 9070 vs RX 9070 XT](/compare/rx-9070-vs-rx-9070-xt/). If you are weighing the old NVIDIA rival against AMD's new card, [RTX 4070 vs RX 9070](/compare/rtx-4070-vs-rx-9070/) covers it."
+      ]
+    },
+    {
+      "h": "What Is the RX 7700 XT NVIDIA Equivalent?",
+      "body": [
+        "The RX 7700 XT's NVIDIA equivalent sits between the RTX 4060 Ti and RTX 4070: a little faster than the first, a clear step behind the second. It has 12 GB of VRAM on a 192-bit bus, against 8 GB or 16 GB on the RTX 4060 Ti and 12 GB on the RTX 4070. In raster it is close to an RTX 3070 Ti.",
+        "In the RTX 50 series, the closest match is the RTX 5060 Ti 16GB, roughly even in raster and faster with ray tracing, where the 7700 XT falls to RTX 4060 Ti level or below. The RTX 5060 Ti also has 16 GB.",
+        "AMD's replacement is the [RX 9060 XT 16GB](/gear/rx-9060-xt-16gb/): about the same raster speed, more VRAM, better ray tracing and FSR 4, at a lower street price of about $350 to $400. That makes the RX 9060 XT 16GB a successor, not an upgrade, for a 7700 XT owner. A clear upgrade starts at the RX 9070 or RTX 5070. The [RTX 5060 Ti 16GB vs RX 9060 XT 16GB](/compare/rtx-5060-ti-16gb-vs-rx-9060-xt-16gb/) comparison covers the 16 GB pair at this tier."
+      ]
+    },
+    {
+      "h": "What Is the RX 7600 and RX 7600 XT NVIDIA Equivalent?",
+      "body": [
+        "The RX 7600 and RX 7600 XT both match the [RTX 4060](/gear/rtx-4060/) in raster games. The RX 7600 is a little slower on average, and the RX 7600 XT, which uses the same GPU with slightly higher clocks and 16 GB instead of 8 GB, is roughly level. Both are faster than an RTX 3060 12GB in raster, and both fall to about RTX 3060 level with ray tracing on.",
+        "In the RTX 50 series, the [RTX 5060](/gear/rtx-5060/) is faster than both. Independent reviews put the 5060 roughly 20 percent ahead of the RTX 4060, and it sits between the RX 7600 XT and the RX 9060 XT 8GB. The 7600 XT's 16 GB still matters in games that overflow 8 GB at high textures, where the 5060 can stutter.",
+        "AMD's replacements are the [RX 9060 XT 8GB](/gear/rx-9060-xt-8gb/) for the RX 7600 and the RX 9060 XT 16GB for the RX 7600 XT. Both are clearly faster, with better ray tracing and FSR 4. The [RX 9060 XT 8GB vs RX 9060 XT 16GB](/compare/rx-9060-xt-8gb-vs-rx-9060-xt-16gb/) comparison explains when the extra memory is worth it. At this tier Intel's Arc B580 is also close; see [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/)."
+      ]
+    },
+    {
+      "h": "Which RX 9000 Card Replaces Your RX 7000 Card?",
+      "body": [
+        "AMD skipped a high-end RDNA 4 card, so the RX 9000 series tops out at the RX 9070 XT. That changes the upgrade answer depending on where your RX 7000 card sits. For the RX 7600 through RX 7800 XT, an RX 9000 card is a clear step up at a similar price. For the RX 7900 XT and XTX, it is a sideways move in raster, with gains only in ray tracing, FSR 4 and power draw.",
+        "A useful rule: an upgrade feels worth it when the new card is about 1.5 times as fast or more. Same-tier swaps, such as an RX 7700 XT to an RX 9060 XT 16GB, rarely clear that bar. Prices below are the usual US street bands and the Black Friday 2026 targets from our [Black Friday GPU deals](/black-friday-gpu-deals/) guide."
+      ],
+      "table": {
+        "caption": "Upgrade paths from RX 7000, with US street bands and Black Friday 2026 good-deal targets",
+        "head": ["If you own", "Same-tier RX 9000", "A real upgrade", "Street band", "Good Black Friday price"],
+        "rows": [
+          ["RX 7600 / RX 7600 XT", "RX 9060 XT 8GB / 16GB", "RX 9070 or RTX 5070", "$550 to $650", "$550 to $560 or less"],
+          ["RX 7700 XT", "RX 9060 XT 16GB", "RX 9070 XT or RTX 5070 Ti", "$600 to $900", "$620 to $780 or less"],
+          ["RX 7800 XT", "RX 9070", "RX 9070 XT or RTX 5070 Ti", "$600 to $900", "$620 to $780 or less"],
+          ["RX 7900 GRE", "RX 9070", "RTX 5080 (RX 9070 XT is a smaller step)", "$1,000 to $1,300", "$1,050 or less"],
+          ["RX 7900 XT", "RX 9070 or RX 9070 XT", "RTX 5090 (RTX 5080 is a smaller step)", "$2,000 to $2,700", "$2,100 or less"],
+          ["RX 7900 XTX", "None (RX 9070 XT is a little slower)", "RTX 5090", "$2,000 to $2,700", "$2,100 or less"]
+        ]
+      }
+    },
+    {
+      "h": "Is an RX 7000 Card Still Worth Buying in 2026?",
+      "body": [
+        "Only at a clearance or used price well below its RX 9000 replacement. New RX 7000 stock has mostly sold through, and the cards that remain often sit close to the price of a faster RX 9000 card. Since the RX 9060 XT 16GB, RX 9070 and RX 9070 XT match or beat most RX 7000 cards in raster, beat all of them in ray tracing and get FSR 4, a new RX 7000 card makes sense only when the discount is large.",
+        "Two exceptions. The RX 7900 XTX's 24 GB and the RX 7900 XT's 20 GB are more VRAM than any current AMD card, which matters for local AI work and some 4K modding; a used one at or below RX 9070 XT money can be a fair buy for that. And a used RX 7800 XT priced well under an RX 9070 is still a solid 1440p raster card with 16 GB.",
+        "Before buying used, check the power supply. AMD lists a 700 W recommended PSU for the RX 7800 XT and 800 W for the RX 7900 XTX, higher than the 650 W most RTX 5070 builds need. The [PSU calculator](/tools/psu-calculator/) will tell you whether your unit has the headroom."
+      ]
+    },
+    {
+      "h": "NVIDIA to RX 7000: Which Radeon Matches Your GeForce Card?",
+      "body": [
+        "Going the other way, this table starts from the GeForce or RX 9000 card you have, or are looking at, and lists the closest RX 7000 card in raster games. With ray tracing on, the NVIDIA card in each row pulls ahead of its RX 7000 match. For every other Radeon generation, use the full [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/) chart, and for RX 6000 and older cards, see [old AMD GPU equivalents](/old-amd-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "GeForce RTX 50, RTX 40 and Radeon RX 9000 to the closest RX 7000 card, raster",
+        "head": ["Card", "Closest RX 7000 (raster)", "Note"],
+        "rows": [
+          ["RTX 5090 / RTX 4090", "None", "Far ahead of the RX 7900 XTX"],
+          ["RTX 5080", "RX 7900 XTX (a little slower)", "RTX 5080 far ahead in RT"],
+          ["RTX 5070 Ti", "RX 7900 XTX (AMD a little faster)", "RTX 5070 Ti ahead in RT"],
+          ["RTX 5070", "RX 7900 XT (AMD a little faster)", "RX 7900 GRE a little slower"],
+          ["RTX 5060 Ti 16GB", "RX 7700 XT (roughly)", "RX 7800 XT a little faster"],
+          ["RTX 5060", "RX 7600 XT (NVIDIA a little faster)", ""],
+          ["RTX 4080 Super / RTX 4080", "RX 7900 XTX (roughly even)", ""],
+          ["RTX 4070 Ti Super", "RX 7900 XT (roughly)", ""],
+          ["RTX 4070 Ti", "RX 7900 XT (AMD faster)", "RX 7900 GRE a little slower"],
+          ["RTX 4070 Super", "RX 7900 GRE (NVIDIA a little faster)", ""],
+          ["RTX 4070", "RX 7800 XT (AMD slightly faster)", ""],
+          ["RTX 4060 Ti 8GB / 16GB", "RX 7700 XT (AMD a little faster)", ""],
+          ["RTX 4060", "RX 7600 (AMD a little slower)", "RX 7600 XT roughly even"],
+          ["RX 9070 XT", "RX 7900 XTX (XTX a little faster)", "RX 9070 XT ahead in RT"],
+          ["RX 9070", "RX 7900 XT (roughly even)", ""],
+          ["RX 9060 XT 16GB", "RX 7700 XT (roughly even)", ""],
+          ["RX 9060 XT 8GB", "Between RX 7600 XT and RX 7700 XT", ""]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Matching on the model number", "An RX 7700 XT is not an RTX 4070 rival because both have a 7 and a 70 in the name. It sits below the RTX 4070. Use the chart, not the number, and remember AMD's RX 9070 is newer than the RX 7900 cards, not slower."],
+    ["Using raster matches for RT games", "If Cyberpunk 2077, Alan Wake 2 or another heavy ray-tracing game is why you are shopping, use the ray tracing table. An RX 7900 XT that matches an RTX 4070 Ti Super in raster behaves like an RTX 4070 with RT on."],
+    ["Expecting FSR 4 on RX 7000", "AMD's machine-learning upscaler is officially for RX 9000 cards. RX 7000 owners get FSR 3.1, which looks softer at the same quality setting. If upscaling is how you hit your frame rate, factor that into the match."],
+    ["Swapping to the same tier", "Going from an RX 7800 XT to an RTX 5070, or an RX 7900 XTX to an RX 9070 XT, buys features and better RT, not much speed. Aim for a card about 1.5 times as fast or more before you spend Black Friday money."]
+  ],
+  "bottomLine": "For raster gaming, the quick matches are: RX 7900 XTX to RTX 4080 Super, between RTX 5070 Ti and RTX 5080; RX 7900 XT to RTX 4070 Ti Super and RX 9070; RX 7900 GRE just under RTX 4070 Super and RTX 5070; RX 7800 XT to RTX 4070; RX 7700 XT to RTX 5060 Ti 16GB and RX 9060 XT 16GB; and RX 7600 and 7600 XT to RTX 4060. With ray tracing on, drop each about two NVIDIA tiers. For a real upgrade, aim one full tier above the RX 9000 replacement.",
+  "faqs": [
+    {"q": "What is the RX 7800 XT equivalent to in NVIDIA?", "a": "The RTX 4070. The RX 7800 XT is slightly faster on average in raster games and has 16 GB of VRAM against 12 GB. In the RTX 50 series it sits a little below the RTX 5070. With ray tracing on, it performs closer to an RTX 4060 Ti."},
+    {"q": "What NVIDIA card is equal to the RX 7900 XTX?", "a": "The RTX 4080 Super, roughly even in raster games, with the RX 7900 XTX carrying 24 GB against 16 GB. In the RTX 50 series it lands between the RTX 5070 Ti and RTX 5080. With ray tracing on, it behaves more like an RTX 4070 Ti."},
+    {"q": "What is the RX 7900 XT equivalent to in NVIDIA?", "a": "The RTX 4070 Ti Super in raster games, and a little ahead of the RTX 5070. It has 20 GB of VRAM. With ray tracing on, it falls to about RTX 4070 level, behind the RTX 5070."},
+    {"q": "What is the RX 7600 equivalent to in NVIDIA?", "a": "The RTX 4060, with the RX 7600 a little slower on average in raster games. Both have 8 GB. The newer RTX 5060 is clearly faster than both, roughly 20 percent ahead of the RTX 4060 in independent reviews."},
+    {"q": "What is the RX 7700 XT equivalent to?", "a": "It sits between the RTX 4060 Ti and RTX 4070 in raster games, and roughly level with the RTX 5060 Ti 16GB and AMD's RX 9060 XT 16GB. It has 12 GB of VRAM. With ray tracing on, it falls to RTX 4060 Ti level or below."},
+    {"q": "What is the RX 7900 GRE equivalent to in NVIDIA?", "a": "The RTX 4070 Super, which is a little faster in raster games. The RTX 5070 is also a little faster. The GRE has 16 GB of VRAM against 12 GB on both. AMD's RX 9070 replaced it and is clearly faster."},
+    {"q": "Which RX 9000 card replaces the RX 7800 XT?", "a": "The RX 9070, which is roughly 20 percent or more faster in raster games, much better with ray tracing, and supports FSR 4, with the same 16 GB. The RX 9070 XT is a bigger jump, roughly 1.4 to 1.5 times the 7800 XT."},
+    {"q": "Is the RX 9070 XT faster than the RX 7900 XTX?", "a": "Not in raster. Independent reviews put the RX 7900 XTX a little ahead of the RX 9070 XT in raster games, with 24 GB against 16 GB. The RX 9070 XT is faster with ray tracing, supports FSR 4 and uses less power."}
+  ],
+  "sources": [
+    "AMD Radeon RX 7000 series specifications and launch announcements, 2022 to 2024",
+    "AMD Radeon RX 9000 series specifications",
+    "NVIDIA GeForce RTX 40 and RTX 50 series specifications",
+    "TechPowerUp GPU database relative performance listings",
+    "Independent GPU reviews from Hardware Unboxed, Gamers Nexus, TechPowerUp and Tom's Hardware GPU hierarchy",
+    "AMD FidelityFX Super Resolution 4 support documentation"
+  ],
+  "products": ["rx-9070-xt", "rx-9070", "rx-9060-xt-16gb", "rx-9060-xt-8gb", "rtx-4070", "rtx-5070", "rtx-5070-ti", "rtx-4060"],
+  "related": ["amd-vs-nvidia-gpu-equivalents", "old-amd-gpu-equivalents", "black-friday-gpu-deals"]
+}

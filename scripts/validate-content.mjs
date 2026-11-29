@@ -53,7 +53,7 @@ const termIds = new Set(terms.map((t) => t.id));
 
 // Every internal path the site will build.
 const ROUTES = new Set([
-  '/', '/best-of/', '/gear/', '/compare/', '/glossary/', '/brands/', '/tools/', '/tools/bottleneck-calculator/', '/tools/psu-calculator/',
+  '/', '/best-of/', '/gear/', '/compare/', '/glossary/', '/brands/', '/tools/', '/tools/bottleneck-calculator/', '/tools/psu-calculator/', '/equivalents/',
   '/about/', '/how-we-review/', '/disclosure/', '/privacy/', '/contact/',
   ...products.map((p) => `/gear/${p.id}/`),
   ...guides.map((g) => `/${g.slug}/`),

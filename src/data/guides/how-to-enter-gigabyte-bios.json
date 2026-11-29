@@ -1,0 +1,155 @@
+{
+  "slug": "how-to-enter-gigabyte-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter Gigabyte BIOS: Delete Key, F12 Boot Menu, Windows",
+  "h1": "How to Enter the BIOS on a Gigabyte Motherboard",
+  "query": "how to enter gigabyte bios",
+  "description": "Press Delete at the Gigabyte or Aorus logo to enter the BIOS, or F12 for the boot menu. If fast boot skips the key, restart into UEFI settings from Windows.",
+  "dek": "The key that opens the BIOS and boot menu on a Gigabyte or Aorus board, the Windows route that works when the key does not, and the fast boot settings that hide it.",
+  "quickAnswer": "Restart the PC and tap Delete repeatedly as soon as the Gigabyte or Aorus logo appears; it opens the BIOS setup. Press F12 instead for the one-time boot menu, or End to go straight to Q-Flash. If the PC boots too fast to catch the key, open Windows Settings, then System, Recovery, Advanced startup, Restart now, and choose Troubleshoot, Advanced options, UEFI Firmware Settings.",
+  "intro": [
+    "This guide covers every way into the BIOS (UEFI setup) on a Gigabyte motherboard: the Delete key, the F12 boot menu, Easy Mode and Advanced Mode, the Windows Advanced Startup route, and a command that restarts straight into firmware. It applies to AM5, AM4 and recent Intel boards, from budget Gigabyte models to Gaming X, Aorus Elite, Aorus Pro and Aorus Master boards.",
+    "It also covers why the key sometimes does nothing: Fast Boot and its Ultra Fast setting, Windows Fast Startup, wireless keyboards and a monitor plugged into the wrong port. Menu names shift a little between board generations, so where they vary we describe what to look for."
+  ],
+  "stepsHeading": "How to Enter the Gigabyte BIOS With the Keyboard, Step by Step",
+  "steps": [
+    {
+      "h": "Use a wired keyboard in a rear USB port",
+      "body": [
+        "Plug a wired USB keyboard into one of the motherboard's rear USB ports. Front-panel ports, hubs and some wireless receivers start too late in the boot to register a key press, especially with fast boot settings on."
+      ]
+    },
+    {
+      "h": "Restart, rather than shut down and power on",
+      "body": [
+        "Choose Restart from the Windows Start menu. A restart always goes through the board's firmware start-up. Shutting down and powering on can skip the window for the key if Windows Fast Startup is on, which is the default on many installs."
+      ]
+    },
+    {
+      "h": "Tap Delete repeatedly at the Gigabyte or Aorus logo",
+      "body": [
+        "As soon as the screen lights up, tap Delete about twice a second until the BIOS appears. Delete is the BIOS key on Gigabyte desktop motherboards, and the logo screen usually lists it along with the other start-up keys. Tapping works better than holding the key down."
+      ]
+    },
+    {
+      "h": "Press F2 to switch between Easy Mode and Advanced Mode",
+      "body": [
+        "Many Gigabyte boards open in Easy Mode, a one-page summary with the CPU, memory, the memory profile, fan settings and boot order. Press F2 to reach the full Advanced Mode menus, and F2 again to go back. On recent boards, Advanced Mode has tabs such as Favorites, Tweaker, Settings, System Info, Boot and Save and Exit; older boards use a different layout, so look for the same words if yours differs."
+      ]
+    },
+    {
+      "h": "Save and exit with F10",
+      "body": [
+        "After changing settings, press F10 and confirm to save and restart. To leave without saving, open Save and Exit and choose the discard option. If a change stops the PC from booting, Gigabyte boards usually fall back to defaults after a few failed starts; if not, clear the CMOS."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Gigabyte BIOS Key?",
+      "body": [
+        "Delete. It opens the BIOS setup on current Gigabyte and Aorus desktop motherboards. If the logo flashes by too fast to read the on-screen keys, start tapping Delete right after you click Restart.",
+        "Gigabyte and Aorus laptops and Gigabyte prebuilt systems can use different keys, so check the manual or Gigabyte's support page for your exact model if Delete does nothing. On a desktop board, if Delete fails every time, the cause is almost always a fast boot setting or the keyboard, covered below."
+      ],
+      "table": {
+        "caption": "Gigabyte motherboard keys at start-up and inside the BIOS",
+        "head": ["Key", "What it does", "When to use it"],
+        "rows": [
+          ["Delete", "Opens the BIOS setup", "Changing settings: EXPO or XMP, fans, boot order, Secure Boot"],
+          ["F12", "Opens the one-time boot menu", "Booting a USB installer or another drive once"],
+          ["End", "Opens Q-Flash directly", "Updating the BIOS from a USB drive"],
+          ["F2 (in the BIOS)", "Switches between Easy Mode and Advanced Mode", "Reaching the full menus"],
+          ["F7 (in the BIOS)", "Loads optimized defaults", "Undoing changes that cause problems"],
+          ["F10 (in the BIOS)", "Saves changes and restarts", "Leaving the BIOS with your changes"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Gigabyte Boot Menu Key?",
+      "body": [
+        "F12. Tap it at the logo to open a list of bootable drives, then pick one with the arrow keys and Enter. The choice applies to that one boot only, so it is the safe way to start a Windows or Linux installer from a USB drive without changing the saved boot order.",
+        "If your USB drive appears twice, once with a UEFI prefix and once without, choose the UEFI entry for a modern Windows install. The other entry boots in legacy mode, which only appears when CSM is on, and installs Windows in a way that blocks Secure Boot. Windows 11 expects UEFI mode with Secure Boot available, and some games' anti-cheat checks for it.",
+        "To change the boot order permanently instead, use the Boot Sequence list in Easy Mode, or Boot Option Priorities under the Boot tab in Advanced Mode."
+      ]
+    },
+    {
+      "h": "What Is the Difference Between Easy Mode and Advanced Mode?",
+      "body": [
+        "Easy Mode is a single screen for the settings most people need: the memory profile (labelled X.M.P. on Intel boards and EXPO on AM5), the fan setup, the boot order and a summary of temperatures, voltages and installed parts. It is enough for turning on a memory profile or picking a boot drive.",
+        "Advanced Mode, reached with F2, has every option. Tweaker holds memory and CPU tuning. Settings holds the platform, IO port and miscellaneous options, which is where Resizable BAR and the firmware TPM usually live on recent boards. Boot holds Fast Boot, CSM, Secure Boot and the boot order. Q-Flash, for BIOS updates, has its own button and the F8 key. Some boards open straight into Advanced Mode instead of Easy Mode, depending on the BIOS version and the last mode used."
+      ]
+    },
+    {
+      "h": "How Do You Enter the Gigabyte BIOS From Windows?",
+      "body": [
+        "Use Advanced Startup. In Windows 11, open Settings, then System, then Recovery, and click Restart now next to Advanced startup. In Windows 10, it is under Settings, Update and Security, Recovery. After the restart, choose Troubleshoot, then Advanced options, then UEFI Firmware Settings, and click Restart. The PC restarts directly into the Gigabyte BIOS.",
+        "A faster route: hold Shift while clicking Restart in the Start menu's power options, which opens the same blue menu. Or open Command Prompt or Terminal as administrator and run shutdown /r /fw /t 0, which restarts straight into the firmware setup.",
+        "If UEFI Firmware Settings is missing from the list, Windows was installed in legacy (CSM) mode. Use the Delete key instead, and consider converting the disk to GPT so Secure Boot can work. These Windows routes do not depend on the keyboard, which is why they are the way back in when Ultra Fast boot is on."
+      ]
+    },
+    {
+      "h": "Why Can't I Enter the Gigabyte BIOS? Fast Boot Gotchas",
+      "body": [
+        "The most common cause is a fast boot setting. Gigabyte boards have a Fast Boot option under the Boot tab, and on many boards it offers Disabled, Enabled and Ultra Fast. Enabled shortens the start-up checks. Ultra Fast goes further and skips much of the hardware initialization, including USB, so the keyboard does not work until Windows loads and Delete and F12 do nothing. With Fast Boot on, some boards also show sub-options for USB support at start-up; the manual explains what each setting does on your board.",
+        "With Ultra Fast on, get into the BIOS from Windows with Advanced Startup or shutdown /r /fw /t 0, then set Fast Boot back to Disabled. If Windows will not boot either, clear the CMOS, which resets Fast Boot along with every other setting.",
+        "Windows Fast Startup is a separate setting. It makes shutdown work like a hibernate, so the next power-on can skip the moment where the board reads keys. Use Restart instead of Shut down, or turn Fast Startup off in Control Panel under Power Options, Choose what the power buttons do."
+      ]
+    },
+    {
+      "h": "What If the Screen Stays Black When You Press Delete?",
+      "body": [
+        "Check where the monitor is plugged in. With a graphics card installed, the display must connect to the card, not the motherboard's video outputs, or you will see nothing until Windows loads. Some monitors also take a few seconds to wake and miss the logo entirely; let the PC sit at the logo, or tap the key from the moment you press power.",
+        "Many Gigabyte boards have status LEDs for the CPU, DRAM, VGA and boot stages, and some higher-end Aorus boards add a two-digit debug code display. If a light stays on, the board is stuck at that stage and the BIOS will not appear until it is fixed. The manual lists what each light or code means.",
+        "On AM5 boards, the first boot after a BIOS update, a memory change or a CMOS clear can show a black screen for a minute or more while the memory trains. Wait at least three minutes before assuming something is wrong. Pressing reset during training just starts it again."
+      ]
+    },
+    {
+      "h": "How Do You Clear the CMOS on a Gigabyte Board?",
+      "body": [
+        "Clearing the CMOS resets every BIOS setting to its default, including Fast Boot, which is why it is the fallback when you cannot get into the BIOS any other way. It does not change the BIOS version.",
+        "Shut down, switch off the PSU and unplug it. Some Gigabyte boards have a Clear CMOS button on the rear I/O; press it. Most have a two-pin CLR_CMOS jumper near the battery: short the two pins with a screwdriver or jumper cap for about 10 seconds. If you cannot find it, remove the coin battery for a few minutes. Reconnect power, boot, and tap Delete at the logo. Every method, for every brand, is in the [clear CMOS guide](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "What Should You Change Once You Are in the Gigabyte BIOS?",
+      "body": [
+        "Most people visit for a handful of settings. Turn on the memory profile in Easy Mode, or set Extreme Memory Profile (X.M.P.) or EXPO under Tweaker in Advanced Mode, so memory runs at its rated speed; [how to enable XMP or EXPO](/how-to-enable-xmp-expo/) has the details. Set the boot order under Boot. Turn on Resizable BAR and check that Secure Boot and the firmware TPM (AMD fTPM or Intel PTT) are on if Windows 11 or a game needs them; menu locations vary by board generation, so check the manual for the exact path on your board; on recent boards, look under the Settings tab first.",
+        "Updating the BIOS also starts here: press F8 or click Q-Flash, or press End at the logo to skip the BIOS entirely. See [how to update Gigabyte BIOS](/how-to-update-gigabyte-bios/) for the full steps, including Q-Flash Plus for a CPU the board does not yet support. For lighting, the [Gigabyte RGB Fusion guide](/gigabyte-rgb-fusion-software/) covers the Windows side. To browse boards, see [Gigabyte products we track](/brands/gigabyte/)."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced Startup route works the same way on every brand. The keys and menu names differ. MSI uses Delete and F11 for the boot menu, with F7 for Advanced Mode: see [how to enter MSI BIOS](/how-to-enter-msi-bios/). ASUS uses Delete or F2 and F8 for the boot menu, also with F7 for Advanced Mode: see [how to enter ASUS BIOS](/how-to-enter-asus-bios/). ASRock accepts F2 or Delete and uses F11 for the boot menu: see [how to enter ASRock BIOS](/how-to-enter-asrock-bios/). Note that F2 enters the BIOS on ASUS and ASRock, but on Gigabyte it only switches modes once you are inside."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Turning on Ultra Fast boot", "Ultra Fast skips USB initialization, so the keyboard does nothing until Windows loads. Leave Fast Boot on Disabled unless you are comfortable getting back in through Windows Advanced Startup or a CMOS clear."],
+    ["Pressing F2 at the logo", "F2 is the BIOS key on some other brands, but on a Gigabyte desktop board it switches between Easy and Advanced Mode once you are inside. Tap Delete at the logo instead."],
+    ["Pressing the key after a shutdown with Fast Startup on", "Windows Fast Startup can skip the window where the board reads the Delete key. Use Restart instead of Shut down, or use Advanced Startup from Windows."],
+    ["Plugging the monitor into the motherboard", "With a graphics card installed, the motherboard's video outputs usually show nothing. Connect the display to the graphics card to see the logo and the BIOS."],
+    ["Booting the non-UEFI USB entry from F12", "Picking the legacy entry installs Windows in a mode that blocks Secure Boot. Choose the UEFI-labelled entry for the USB drive."]
+  ],
+  "bottomLine": "On a Gigabyte motherboard, tap Delete at the Gigabyte or Aorus logo to enter the BIOS, F12 for the one-time boot menu, and End for Q-Flash. Use Restart, not Shut down, and a wired keyboard in a rear USB port. Press F2 to switch from Easy Mode to Advanced Mode and F10 to save. If the key does nothing, the usual cause is Ultra Fast boot or Windows Fast Startup: get in from Windows through Settings, Recovery, Advanced startup, UEFI Firmware Settings, or run shutdown /r /fw /t 0 as administrator. If Windows will not boot, clear the CMOS.",
+  "faqs": [
+    {"q": "What key do you press to enter the Gigabyte BIOS?", "a": "Delete. Tap it repeatedly as soon as the Gigabyte or Aorus logo appears after a restart. It opens the BIOS setup on current Gigabyte desktop motherboards."},
+    {"q": "What is the Gigabyte boot menu key?", "a": "F12. Tap it at the logo to choose a drive to boot from once, such as a USB installer, without changing the saved boot order."},
+    {"q": "How do I get into the Gigabyte BIOS from Windows 11?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 as administrator does the same."},
+    {"q": "How do I switch the Gigabyte BIOS to Advanced Mode?", "a": "Press F2 inside the BIOS, or click the Advanced Mode button on the Easy Mode screen. Press F2 again to return to Easy Mode."},
+    {"q": "Why is the Delete key not working on my Gigabyte motherboard?", "a": "Usually Ultra Fast boot is on, Windows Fast Startup skipped the key window, the keyboard is wireless or in a front port, or the monitor is on the motherboard output. Enter from Windows instead, or clear the CMOS."},
+    {"q": "How do I turn off fast boot on a Gigabyte board?", "a": "Enter the BIOS, switch to Advanced Mode with F2, open the Boot tab and set Fast Boot to Disabled. If Ultra Fast blocks the keyboard, enter through Windows Advanced Startup first."},
+    {"q": "What does the End key do on a Gigabyte board?", "a": "Pressed at the logo, End opens Q-Flash directly, the tool for updating the BIOS from a USB drive. Inside the BIOS, F8 or the Q-Flash button does the same."},
+    {"q": "Does clearing the CMOS let me into the Gigabyte BIOS?", "a": "Yes, when Ultra Fast boot or another setting blocks the keyboard. Clearing the CMOS resets every setting to defaults, so the Delete key works again at the next start."}
+  ],
+  "sources": [
+    "Gigabyte motherboard user manuals: BIOS setup, Easy Mode and Advanced Mode, boot menu, Q-Flash and Fast Boot sections",
+    "Gigabyte support FAQ: entering the BIOS and the boot menu",
+    "Microsoft support: Advanced startup options and UEFI Firmware Settings in Windows 11 and Windows 10",
+    "Microsoft documentation: shutdown command /fw option"
+  ],
+  "products": ["gigabyte-b650-aorus-elite-ax", "gigabyte-x570s-aorus-elite-ax"],
+  "related": ["how-to-update-gigabyte-bios", "how-to-enter-msi-bios", "how-to-enter-asus-bios", "how-to-enter-asrock-bios", "gigabyte-rgb-fusion-software", "how-to-clear-cmos", "how-to-enable-xmp-expo"]
+}

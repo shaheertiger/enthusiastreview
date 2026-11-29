@@ -413,6 +413,55 @@
     ]
   },
   {
+    "a": "rx-9070-gre",
+    "b": "rx-9070-xt",
+    "title": "RX 9070 GRE vs RX 9070 XT: 48 vs 64 CUs, 12 GB vs 16 GB",
+    "description": "The RX 9070 XT is the much faster card: 64 compute units and 16 GB vs 48 and 12 GB on the GRE. The GRE draws 220 W vs 304 W and costs about $150 less.",
+    "quick": "Pick the RX 9070 GRE if your budget tops out around $500, you play at 1080p or entry 1440p and you want a 220 W card on a 650 W power supply. Pick the RX 9070 XT if you can stretch: it has 64 compute units versus 48, 16 GB on a 256-bit bus versus 12 GB on 192-bit, and it holds up far better at 1440p high settings and 4K. The RX 9070 sits in between.",
+    "differ": [
+      [
+        "What is actually different between them?",
+        "Both are RDNA 4 cards from the same family with FSR 4, AV1 encoding and the same ray tracing hardware. The RX 9070 XT enables 64 compute units, or 4,096 stream processors, with 16 GB of GDDR6 on a 256-bit bus. The RX 9070 GRE has 48 compute units, or 3,072 stream processors, with 12 GB on a 192-bit bus. So the XT has a third more shaders, a third more memory and a wider bus, plus higher clocks."
+      ],
+      [
+        "How big is the performance gap?",
+        "Larger than the gap between the RX 9070 and the XT. On paper the GRE gives up 16 compute units and a quarter of the memory bus, so expect a clear step down at 1440p and a bigger one at 4K, where memory bandwidth and capacity matter more. Independent review figures for the GRE are thinner than for the mainstream cards, so check a recent review for the games you play before deciding on the price gap alone."
+      ],
+      [
+        "Is 12 GB enough, or do you need 16 GB?",
+        "12 GB is enough for 1080p and most 1440p games today, and it matches the RTX 5070. It leaves less room for high texture settings, ray tracing and future releases. If you keep cards for four years or more, or you play at 1440p high and above, the 16 GB on the XT, or on the RX 9070, is the safer choice."
+      ],
+      [
+        "Where does the RX 9070 fit?",
+        "Right between them. The RX 9070 has 56 compute units and the full 16 GB on a 256-bit bus at the same 220 W rating as the GRE, and independent reviews put the XT about 10 to 15 percent ahead of it. If the GRE and the RX 9070 are within about $70, the RX 9070 is the better buy. See [RX 9070 vs RX 9070 XT](/compare/rx-9070-vs-rx-9070-xt/) for that step."
+      ]
+    ],
+    "buyA": [
+      "Your budget tops out around $500",
+      "You play at 1080p or entry 1440p",
+      "You want 220 W on a 650 W PSU"
+    ],
+    "buyB": [
+      "You want 16 GB for 1440p high settings or 4K",
+      "You keep cards for several years",
+      "You have a 750 W PSU and a case with good airflow"
+    ],
+    "faqs": [
+      {
+        "q": "Is the RX 9070 GRE the same chip as the RX 9070 XT?",
+        "a": "It is a cut-down version from the same RDNA 4 family, with 48 of the XT's 64 compute units enabled and a 192-bit memory bus instead of 256-bit, which is why it has 12 GB instead of 16 GB."
+      },
+      {
+        "q": "Do both cards support FSR 4?",
+        "a": "Yes. The RX 9070 GRE and RX 9070 XT are both RDNA 4, so both support FSR 4 upscaling along with the same ray tracing and AV1 encoding hardware."
+      },
+      {
+        "q": "Which power supply does each card need?",
+        "a": "AMD recommends 750 W for the 304 W RX 9070 XT. The RX 9070 GRE is rated at 220 W like the RX 9070, for which AMD lists 650 W, so a quality 650 W unit is a sensible target for the GRE."
+      }
+    ]
+  },
+  {
     "a": "arc-b580",
     "b": "rx-9060-xt-16gb",
     "title": "Arc B580 vs RX 9060 XT 16GB (2026): Best Budget GPU Pick?",

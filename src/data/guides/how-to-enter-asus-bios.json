@@ -1,0 +1,154 @@
+{
+  "slug": "how-to-enter-asus-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter ASUS BIOS: Delete or F2, F8 Boot Menu and Windows",
+  "h1": "How to Enter the BIOS on an ASUS Motherboard",
+  "query": "how to enter asus bios",
+  "description": "Press Delete or F2 at the ASUS logo to enter the BIOS, or F8 for the boot menu. If fast boot skips the key, restart into UEFI settings from Windows instead.",
+  "dek": "The keys that open the UEFI and boot menu on an ASUS desktop board, how ASUS laptops differ, the Windows route that works when the keys do not, and the fast boot settings that hide them.",
+  "quickAnswer": "Restart the PC and tap Delete or F2 repeatedly as soon as the ASUS or ROG logo appears; either key opens the UEFI setup on ASUS desktop boards. Press F8 instead for the one-time boot menu. If the PC boots too fast to catch the key, open Windows Settings, then System, Recovery, Advanced startup, Restart now, and choose Troubleshoot, Advanced options, UEFI Firmware Settings.",
+  "intro": [
+    "This guide covers every way into the BIOS (UEFI setup) on an ASUS motherboard: the Delete and F2 keys, the F8 boot menu, EZ Mode and Advanced Mode, the Windows Advanced Startup route, and a command that restarts straight into firmware. It applies to AM5, AM4 and recent Intel boards across Prime, TUF Gaming, ROG Strix, ROG and ProArt models.",
+    "It also covers why the keys sometimes do nothing: Fast Boot, Windows Fast Startup, wireless keyboards and a monitor plugged into the wrong port. A short section covers ASUS laptops, which use a different routine. Menu names shift a little between board generations, so where they vary we describe what to look for."
+  ],
+  "stepsHeading": "How to Enter the ASUS BIOS With the Keyboard, Step by Step",
+  "steps": [
+    {
+      "h": "Use a wired keyboard in a rear USB port",
+      "body": [
+        "Plug a wired USB keyboard into one of the motherboard's rear USB ports. Front-panel ports, hubs and some wireless receivers start too late in the boot to register a key press, especially with fast boot settings on."
+      ]
+    },
+    {
+      "h": "Restart, rather than shut down and power on",
+      "body": [
+        "Choose Restart from the Windows Start menu. A restart always goes through the board's firmware start-up. Shutting down and powering on can skip the window for the key if Windows Fast Startup is on, which is the default on many installs."
+      ]
+    },
+    {
+      "h": "Tap Delete or F2 repeatedly at the ASUS logo",
+      "body": [
+        "As soon as the screen lights up, tap Delete or F2 about twice a second until the UEFI appears. Both keys work on current ASUS desktop boards, and the logo screen usually says so at the bottom. Tapping works better than holding the key down."
+      ]
+    },
+    {
+      "h": "Press F7 to switch between EZ Mode and Advanced Mode",
+      "body": [
+        "Most ASUS boards open in EZ Mode, a one-page summary with the CPU, memory, fans, boot priority and the memory profile setting. Press F7, or click Advanced Mode at the bottom of the screen, to reach the full menus. Advanced Mode has tabs such as My Favorites, Main, Ai Tweaker (Extreme Tweaker on some ROG boards), Advanced, Monitor, Boot, Tool and Exit. Press F7 again to go back."
+      ]
+    },
+    {
+      "h": "Save and exit with F10",
+      "body": [
+        "After changing settings, press F10 and confirm to save and restart. ASUS shows a list of the changes you made before it saves, which is a useful check. To leave without saving, use the Exit menu and choose the discard option. If a change stops the PC from booting, ASUS boards usually fall back to safe settings after a few failed starts; if not, clear the CMOS."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the ASUS BIOS Key?",
+      "body": [
+        "On ASUS desktop motherboards, Delete or F2. Both open the UEFI setup, and the logo screen usually lists them while it is up. If the logo flashes by too fast to read, tap both keys alternately from the moment you click Restart.",
+        "ASUS laptops are different: hold F2, then press the power button, and let go of F2 when the BIOS screen appears. ASUS prebuilt desktops and mini PCs usually follow the desktop board pattern, but check the manual or ASUS's support page for your model if neither key works."
+      ],
+      "table": {
+        "caption": "ASUS motherboard keys at start-up and inside the UEFI",
+        "head": ["Key", "What it does", "When to use it"],
+        "rows": [
+          ["Delete or F2", "Opens the UEFI setup (BIOS)", "Changing settings: EXPO or XMP, fans, boot order, Secure Boot"],
+          ["F8", "Opens the one-time boot menu", "Booting a USB installer or another drive once"],
+          ["F7 (in the UEFI)", "Switches between EZ Mode and Advanced Mode", "Reaching the full menus"],
+          ["F5 (in the UEFI)", "Loads optimized defaults", "Undoing changes that cause problems"],
+          ["F10 (in the UEFI)", "Saves changes and restarts", "Leaving the BIOS with your changes"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the ASUS Boot Menu Key?",
+      "body": [
+        "On ASUS desktop boards, F8. Tap it at the logo to open a list of bootable drives, then pick one with the arrow keys and Enter. The choice applies to that one boot only, so it is the safe way to start a Windows or Linux installer from a USB drive without changing the saved boot order. Inside the UEFI, the Boot Menu button in EZ Mode, also mapped to F8, opens the same list.",
+        "If your USB drive appears twice, once with a UEFI prefix and once without, choose the UEFI entry for a modern Windows install. The other entry boots in legacy mode, which only appears when CSM is on, and installs Windows in a way that blocks Secure Boot. On most ASUS laptops the boot menu key is Esc rather than F8; check the manual if it is not.",
+        "To change the boot order permanently instead, drag the drives in the Boot Priority list in EZ Mode, or set Boot Option Priorities under the Boot tab in Advanced Mode."
+      ]
+    },
+    {
+      "h": "What Is the Difference Between EZ Mode and Advanced Mode?",
+      "body": [
+        "EZ Mode is a single screen for the settings most people need: the memory profile (labelled X.M.P., EXPO or D.O.C.P. depending on the board), fan profiles, boot priority, and a summary of temperatures, voltages and installed memory. It is enough for turning on a memory profile or picking a boot drive.",
+        "Advanced Mode, reached with F7, has every option. Ai Tweaker holds memory and CPU tuning. Advanced holds the CPU, PCI and onboard device settings, including Resizable BAR and the firmware TPM on most boards. Boot holds Fast Boot, CSM, Secure Boot and the boot order. Tool holds ASUS EZ Flash 3 for BIOS updates and the Armoury Crate install option. The UEFI remembers which mode you used last on many boards, and the default mode can be set in the Boot tab, so a board may open straight into Advanced Mode."
+      ]
+    },
+    {
+      "h": "How Do You Enter the ASUS BIOS From Windows?",
+      "body": [
+        "Use Advanced Startup. In Windows 11, open Settings, then System, then Recovery, and click Restart now next to Advanced startup. In Windows 10, it is under Settings, Update and Security, Recovery. After the restart, choose Troubleshoot, then Advanced options, then UEFI Firmware Settings, and click Restart. The PC restarts directly into the ASUS UEFI. This works on ASUS laptops too.",
+        "A faster route: hold Shift while clicking Restart in the Start menu's power options, which opens the same blue menu. Or open Command Prompt or Terminal as administrator and run shutdown /r /fw /t 0, which restarts straight into the firmware setup.",
+        "If UEFI Firmware Settings is missing from the list, Windows was installed in legacy (CSM) mode. Use the Delete or F2 key instead, and consider converting the disk to GPT so Secure Boot can work."
+      ]
+    },
+    {
+      "h": "Why Can't I Enter the ASUS BIOS? Fast Boot Gotchas",
+      "body": [
+        "The most common cause is a fast boot setting. ASUS boards have a Fast Boot option under the Boot tab, and on many boards it is enabled by default. It shortens the start-up checks, which makes the window for the key very short. Depending on the board and BIOS version, related options can also limit how much USB is set up at start-up, which can stop a keyboard from working until Windows loads.",
+        "If the keys do nothing, get into the BIOS from Windows with Advanced Startup or shutdown /r /fw /t 0, then set Fast Boot to Disabled under the Boot tab. If Windows will not boot either, clear the CMOS, which resets Fast Boot along with every other setting.",
+        "Windows Fast Startup is a separate setting. It makes shutdown work like a hibernate, so the next power-on can skip the moment where the board reads keys. Use Restart instead of Shut down, or turn Fast Startup off in Control Panel under Power Options, Choose what the power buttons do."
+      ]
+    },
+    {
+      "h": "What If the Screen Stays Black When You Press Delete?",
+      "body": [
+        "Check where the monitor is plugged in. With a graphics card installed, the display must connect to the card, not the motherboard's video outputs, or you will see nothing until Windows loads. Some monitors also take a few seconds to wake and miss the logo entirely; let the PC sit at the logo, or tap the key from the moment you press power.",
+        "Most ASUS boards have Q-LEDs near the memory slots or the 24-pin connector, labelled CPU, DRAM, VGA and BOOT. If one stays lit, the board is stuck at that stage and the UEFI will not appear until it is fixed. A lit DRAM light usually means memory training or a memory problem.",
+        "On AM5 boards, the first boot after a BIOS update, a memory change or a CMOS clear can show a black screen for a minute or more while the memory trains. Wait at least three minutes before assuming something is wrong. Pressing reset during training just starts it again."
+      ]
+    },
+    {
+      "h": "How Do You Clear the CMOS on an ASUS Board?",
+      "body": [
+        "Clearing the CMOS resets every BIOS setting to its default, including Fast Boot, which is why it is the fallback when you cannot get into the BIOS any other way. It does not change the BIOS version.",
+        "Shut down, switch off the PSU and unplug it. Higher-end ASUS boards have a Clear CMOS button on the rear I/O; press it. Most others have a two-pin header labelled CLRTC near the battery or the bottom edge of the board: touch both pins with a screwdriver for about 10 seconds. If you cannot find it, remove the coin battery for a few minutes. Reconnect power, boot, and tap Delete at the logo. Every method, for every brand, is in the [clear CMOS guide](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "What Should You Change Once You Are in the ASUS BIOS?",
+      "body": [
+        "Most people visit for a handful of settings. Turn on the memory profile in EZ Mode, or set Ai Overclock Tuner in Ai Tweaker, so memory runs at its rated speed; [how to enable XMP or EXPO](/how-to-enable-xmp-expo/) explains the XMP I, XMP II, EXPO I and EXPO II choices. Set the boot order under Boot. Turn on Resizable BAR, usually under Advanced, PCI Subsystem Settings. Check that Secure Boot and the firmware TPM (AMD fTPM or Intel PTT) are on if Windows 11 or a game needs them.",
+        "Updating the BIOS also starts here: ASUS EZ Flash 3 is under the Tool tab. See [how to update ASUS BIOS](/how-to-update-asus-bios/) for the full steps, including USB BIOS FlashBack for a CPU the board does not yet support. If you would rather not have Armoury Crate offered at the first Windows boot, turn that option off in the Tool tab before installing Windows. For lighting, the [ASUS Aura Sync guide](/asus-aura-sync-rgb-software/) covers the Windows side. To browse boards, see [ASUS products we track](/brands/asus/)."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced Startup route works the same way on every brand. The keys and menu names differ. MSI uses Delete and F11 for the boot menu, with F7 for Advanced Mode like ASUS: see [how to enter MSI BIOS](/how-to-enter-msi-bios/). Gigabyte uses Delete and F12, with F2 for Advanced Mode: see [how to enter Gigabyte BIOS](/how-to-enter-gigabyte-bios/). ASRock accepts F2 or Delete and uses F11 for the boot menu: see [how to enter ASRock BIOS](/how-to-enter-asrock-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing the key after a shutdown with Fast Startup on", "Windows Fast Startup can skip the window where the board reads the BIOS key. Use Restart instead of Shut down, or use Advanced Startup from Windows."],
+    ["Using desktop keys on an ASUS laptop", "ASUS laptops expect you to hold F2 before pressing power, not tap Delete after. Use the laptop routine, or the Windows Advanced Startup route, which works on both."],
+    ["Plugging the monitor into the motherboard", "With a graphics card installed, the motherboard's video outputs usually show nothing. Connect the display to the graphics card to see the ASUS logo and the UEFI."],
+    ["Using a wireless keyboard or a front port", "Some wireless receivers and front-panel ports start too late to catch the key press. Use a wired keyboard in a rear USB port when entering the BIOS."],
+    ["Booting the non-UEFI USB entry from F8", "Picking the legacy entry installs Windows in a mode that blocks Secure Boot. Choose the UEFI-labelled entry for the USB drive."]
+  ],
+  "bottomLine": "On an ASUS motherboard, tap Delete or F2 at the logo to enter the UEFI, and F8 for the one-time boot menu. Use Restart, not Shut down, and a wired keyboard in a rear USB port. Press F7 to switch from EZ Mode to Advanced Mode and F10 to save. If the keys do nothing, the usual cause is Fast Boot or Windows Fast Startup: get in from Windows through Settings, Recovery, Advanced startup, UEFI Firmware Settings, or run shutdown /r /fw /t 0 as administrator. On an ASUS laptop, hold F2 and press power.",
+  "faqs": [
+    {"q": "What key do you press to enter the ASUS BIOS?", "a": "Delete or F2 on ASUS desktop motherboards. Tap either one repeatedly as soon as the ASUS or ROG logo appears after a restart. On ASUS laptops, hold F2 and then press the power button."},
+    {"q": "What is the ASUS boot menu key?", "a": "F8 on ASUS desktop motherboards. Tap it at the logo to choose a drive to boot from once, such as a USB installer. Most ASUS laptops use Esc instead."},
+    {"q": "How do I get into the ASUS BIOS from Windows 11?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 as administrator does the same."},
+    {"q": "How do I switch the ASUS BIOS to Advanced Mode?", "a": "Press F7, or click Advanced Mode at the bottom of the EZ Mode screen. Press F7 again to return to EZ Mode."},
+    {"q": "Why are Delete and F2 not working on my ASUS motherboard?", "a": "Usually Fast Boot is on, Windows Fast Startup skipped the key window, the keyboard is wireless or in a front port, or the monitor is on the motherboard output. Enter from Windows instead, or clear the CMOS."},
+    {"q": "How do I turn off fast boot on an ASUS board?", "a": "Enter the UEFI, press F7 for Advanced Mode, open the Boot tab and set Fast Boot to Disabled. If the keys do not work, enter through Windows Advanced Startup first."},
+    {"q": "How do I enter the BIOS on an ASUS laptop?", "a": "With the laptop off, hold F2, press the power button, and release F2 when the BIOS screen appears. Windows Advanced Startup, UEFI Firmware Settings, also works."},
+    {"q": "Does clearing the CMOS let me into the ASUS BIOS?", "a": "Yes, when a setting blocks the keyboard or the board will not post. Clearing the CMOS resets every setting to defaults, so Delete and F2 work again at the next start."}
+  ],
+  "sources": [
+    "ASUS motherboard user manuals: UEFI BIOS, EZ Mode and Advanced Mode, boot menu and Fast Boot sections",
+    "ASUS support FAQ: how to enter the BIOS configuration on desktops and laptops",
+    "Microsoft support: Advanced startup options and UEFI Firmware Settings in Windows 11 and Windows 10",
+    "Microsoft documentation: shutdown command /fw option"
+  ],
+  "products": ["asus-tuf-gaming-b650-plus-wifi", "asus-rog-strix-x570-e-gaming", "asus-tuf-gaming-x570-plus-wifi"],
+  "related": ["how-to-update-asus-bios", "how-to-enter-msi-bios", "how-to-enter-gigabyte-bios", "how-to-enter-asrock-bios", "asus-aura-sync-rgb-software", "how-to-clear-cmos", "how-to-enable-xmp-expo"]
+}
