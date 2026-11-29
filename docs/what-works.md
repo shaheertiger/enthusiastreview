@@ -25,6 +25,24 @@ Top landing pages: `/amd-vs-nvidia-gpu-equivalents` 46, `/laptop-gpu-equivalents
 Bing trend: impressions went from ~60/day (mid Nov) to ~3,200/day (23-25 Nov), but clicks only to ~25/day.
 **Site CTR is ~0.8%.** The traffic is now limited by clicks per impression, not by page count.
 
+## Update 29 Nov 2026: the Black Friday jump (buying-decision pages win in sales periods)
+
+Bing clicks went from 22 (26 Nov) to **43 on 27 Nov** (Black Friday), the best day so far. Impressions only rose
+31% (2,425 to 3,187), so CTR rose from 0.91% to 1.35%. Vercel non-Google search visitors went from ~50/day
+(22-26 Nov) to ~85/day; bing.com alone sent 46 on 28 Nov (usual ~25). The rise started before the 27 Nov
+20:36 UTC deploy (CTR rewrites + 8 pages), and untouched pages rose as much as rewritten ones, so the cause is
+seasonal shopping demand, not the rewrites.
+
+Per day, 22-26 Nov average → 28 Nov: `/amd-vs-nvidia-gpu-equivalents` 6.6 → 15, `/laptop-gpu-equivalents`
+3.8 → 10, `/equivalents` hub 0.2 → 4, `/compare/rtx-5060-ti-8gb-vs-rtx-5060-ti-16gb` 0.4 → 4,
+`/compare/rx-9070-xt-vs-rtx-5080` 1 → 3. Flat or down: Polychrome RGB, BIOS how-tos, console chart, budget PC.
+
+**Rule R8. In a sales window (Black Friday through Cyber Monday, Prime Day, Boxing Day, back-to-school), the
+top format is "which card should I buy": equivalents charts, laptop GPU equivalents, same-card variant
+comparisons (8 GB vs 16 GB, GRE vs XT) when Bing shows the pair, and the deals page.** Fix-it and software
+how-tos keep their slots outside those windows. Recheck the per-page numbers after Cyber Monday (30 Nov) to see
+how much of the gain holds.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
