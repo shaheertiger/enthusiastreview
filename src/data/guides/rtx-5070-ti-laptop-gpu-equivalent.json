@@ -1,0 +1,151 @@
+{
+  "slug": "rtx-5070-ti-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "RTX 5070 Ti Laptop GPU Equivalent: Desktop Match by TGP",
+  "h1": "RTX 5070 Ti Laptop GPU Equivalent",
+  "query": "rtx 5070 ti laptop gpu equivalent",
+  "description": "The RTX 5070 Ti Laptop roughly equals a desktop card between the RTX 4060 Ti and RTX 4070 at high TGP, and nearer an RTX 4060 in thin, low-power laptops.",
+  "dek": "The desktop graphics card that performs most like the RTX 5070 Ti Laptop, at high and low power, against the RTX 40 laptops it replaces, and what to check before you buy one on sale.",
+  "quickAnswer": "At high wattage (about 115 W plus Dynamic Boost), the RTX 5070 Ti Laptop performs roughly like a desktop card between the RTX 4060 Ti and RTX 4070, about an RX 7700 XT on the AMD side. In thin laptops at low wattage it drops toward a desktop RTX 4060. It is well short of a desktop RTX 5070 Ti, and close to, usually a little behind, the RTX 4080 Laptop.",
+  "intro": [
+    "The RTX 5070 Ti Laptop is the cheapest RTX 50 laptop GPU with 12 GB of VRAM, which makes it the one most shoppers land on in a sale. Its name suggests a desktop RTX 5070 Ti. Its performance does not. This page gives the closest desktop NVIDIA and AMD card at high and low power, compares it with the RTX 4070, 4080 and 4090 Laptop, and lists what to check on a listing.",
+    "Matches are estimates from NVIDIA's published specs and the broad pattern of independent laptop reviews, rounded to the nearest desktop card. We have not bench-tested these laptops. The same GPU can differ by 20 percent or more between two laptops, mostly because of the power limit the maker sets."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why TGP Matters",
+      "body": [
+        "TGP (total graphics power) is the GPU power limit the laptop maker chooses. NVIDIA allows a wide range for each laptop GPU, and Dynamic Boost can add up to about 25 W more when the processor is not using its share. Large gaming laptops usually run the RTX 5070 Ti Laptop at about 115 W plus boost, often listed as 140 W. Thin laptops run it far lower to fit their cooling.",
+        "That choice moves the desktop match by about a tier. As a rough guide from independent laptop reviews, a laptop GPU near the top of its power range is 15 to 30 percent faster than the same GPU near the bottom, so the chart below gives a match for each power band rather than one number. The broader rule from our [laptop GPU equivalents chart](/laptop-gpu-equivalents/) still holds: a high-wattage laptop GPU usually performs like the desktop card one tier below its name, and a low-wattage one like the card two tiers below.",
+        "All matches are for raster games at 1080p to 1440p with the laptop plugged in and set to its performance mode. On battery, most gaming laptops cut GPU power hard, and none of these matches apply."
+      ]
+    },
+    {
+      "h": "RTX 5070 Ti Laptop Desktop Equivalent by TGP",
+      "body": [
+        "Find the laptop's GPU power in its spec sheet or a review, then read across. To convert any desktop NVIDIA card here to its Radeon match, use the [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "RTX 5070 Ti Laptop to desktop graphics cards by power level, raster, estimated",
+        "head": ["Laptop GPU power", "Typical laptop", "Closest desktop NVIDIA", "Closest desktop AMD"],
+        "rows": [
+          ["About 115 W plus Dynamic Boost (often listed as 140 W)", "Thick 16 to 18-inch gaming laptop", "Between RTX 4060 Ti and RTX 4070 (roughly)", "RX 7700 XT (roughly)"],
+          ["About 90 to 105 W", "Mid-thickness 16-inch gaming laptop", "RTX 4060 Ti (roughly)", "Between RX 7600 XT and RX 7700 XT"],
+          ["Under about 85 W", "Thin 14 to 16-inch laptop", "RTX 4060, a little ahead in some games", "RX 7600 XT (roughly)"],
+          ["Any power, on battery", "Any", "Well below these matches", "Well below these matches"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the RTX 5070 Ti Laptop Desktop Equivalent?",
+      "body": [
+        "At high wattage, the RTX 5070 Ti Laptop's desktop equivalent is a card between the RTX 4060 Ti and the [RTX 4070](/gear/rtx-4070/) in raster games, roughly an RX 7700 XT on the AMD side. That puts it in the same broad class as a desktop [RTX 5060 Ti 16GB](/gear/rtx-5060-ti-16gb/), though the desktop card has more VRAM and a more consistent power budget.",
+        "The spec sheet explains why it lands there. NVIDIA lists the RTX 5070 Ti Laptop with 5,888 CUDA cores and 12 GB of GDDR7 on a 192-bit bus. That is the same core count and bus width as the desktop RTX 4070, but the laptop chip runs at a fraction of the desktop card's 200 W board power, so it clocks lower and finishes a little behind. The desktop [RTX 5070 Ti](/gear/rtx-5070-ti/) is a different class entirely: 8,960 CUDA cores, 16 GB on a 256-bit bus and 300 W.",
+        "So the name is a position in NVIDIA's laptop lineup, not a desktop match. A thick laptop with the RTX 5070 Ti Laptop at full power is a strong 1440p machine at high settings in most games, with DLSS upscaling covering the heaviest ones. It is not a desktop RTX 5070 Ti, and it is not a desktop [RTX 5070](/gear/rtx-5070/) either, which has 6,144 CUDA cores at 250 W and lands around an RTX 4070 Super."
+      ]
+    },
+    {
+      "h": "What Is the RTX 5070 Ti Laptop Equivalent at Low TGP?",
+      "body": [
+        "In a thin laptop running well under 100 W, the RTX 5070 Ti Laptop drops to roughly a desktop [RTX 4060](/gear/rtx-4060/), a little ahead in some games because of its 12 GB of VRAM and wider memory bus. On the AMD side that is about an RX 7600 XT in raster.",
+        "That is a full tier below the same GPU name in a thick laptop. It is also close to what a high-wattage RTX 5070 Laptop delivers, which is why a thin RTX 5070 Ti machine can review about the same as a thicker, cheaper RTX 5070 one. The 12 GB still helps in newer games at high texture settings, so the low-power version is not a waste, but you are paying for the name more than the frame rate.",
+        "Cooling matters as much as the rated limit. A thin laptop can list a decent TGP and still pull back after a few minutes of gaming once the chassis heats up. Reviews that log sustained GPU power over a long session tell you more than the spec sheet."
+      ]
+    },
+    {
+      "h": "RTX 5070 Ti Laptop vs RTX 4070, 4080 and 4090 Laptop",
+      "body": [
+        "Against the last generation, the RTX 5070 Ti Laptop slots between the RTX 4070 Laptop and the RTX 4080 Laptop, closer to the 4080. At the same high wattage, independent reviews show it clearly ahead of the RTX 4070 Laptop, which our laptop chart puts near a desktop RTX 4060, and close to, usually a little behind, the RTX 4080 Laptop, which lands near a desktop RTX 4070. The RTX 4090 Laptop, near a desktop RTX 4070 Ti, stays a full step ahead.",
+        "The bigger practical change over the RTX 4070 Laptop is memory: 12 GB of GDDR7 instead of 8 GB. That is the main reason the RTX 5070 Ti Laptop ages better at 1440p. It also gets DLSS 4 with multi frame generation, which raises frame rates in supported games but adds latency, so treat it as a smoothing feature, not as extra raw performance."
+      ],
+      "table": {
+        "caption": "RTX 5070 Ti Laptop vs RTX 40 laptop GPUs, published specs and estimated desktop match",
+        "head": ["Laptop GPU", "CUDA cores", "VRAM", "Closest desktop card at high TGP"],
+        "rows": [
+          ["RTX 5070 Ti Laptop", "5,888", "12 GB GDDR7, 192-bit", "Between RTX 4060 Ti and RTX 4070"],
+          ["RTX 4070 Laptop", "4,608", "8 GB GDDR6, 128-bit", "RTX 4060 (roughly)"],
+          ["RTX 4080 Laptop", "7,424", "12 GB GDDR6, 192-bit", "RTX 4070 (roughly)"],
+          ["RTX 4090 Laptop", "9,728", "16 GB GDDR6, 256-bit", "RTX 4070 Ti (roughly)"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 5070 Ti Laptop vs RTX 5070 and RTX 5080 Laptop",
+      "body": [
+        "Within the RTX 50 laptop lineup, the RTX 5070 Ti Laptop is the middle step. The RTX 5070 Laptop below it has 8 GB and lands between a desktop RTX 4060 and RTX 4060 Ti at typical wattage; see the [RTX 5070 Laptop GPU equivalent](/rtx-5070-laptop-gpu-equivalent/) page. The RTX 5070 Ti Laptop is a clear step faster at the same power, and the VRAM gap, 12 GB against 8 GB, is the bigger reason to step up.",
+        "The [RTX 5080 Laptop](/rtx-5080-laptop-gpu-equivalent/) above it is a larger chip: 7,680 CUDA cores and 16 GB of GDDR7 on a 256-bit bus. At high wattage it lands roughly at a desktop RTX 4070 Super, a clear step over the RTX 5070 Ti Laptop. It also costs a lot more, and it needs a thick laptop with strong cooling to reach that level.",
+        "Below the RTX 5070 Laptop sits the RTX 5060 Laptop, roughly a desktop RTX 4060; the [RTX 5060 Laptop GPU equivalent](/rtx-5060-laptop-gpu-equivalent/) page covers it."
+      ]
+    },
+    {
+      "h": "Is 12 GB of VRAM Enough on the RTX 5070 Ti Laptop?",
+      "body": [
+        "For 1080p and 1440p, yes. Twelve gigabytes of [VRAM](/glossary/vram/) handles high texture settings in nearly every current game at those resolutions, which 8 GB laptop GPUs increasingly do not. A few of the heaviest new games with ray tracing and frame generation on can push past 12 GB at 1440p ultra, where dropping textures one step fixes it.",
+        "Most RTX 5070 Ti laptops have 1440p or 1600p screens, often at 240 Hz. That is a good fit: the GPU has enough memory for the resolution, and DLSS upscaling from a lower internal resolution keeps frame rates up in demanding games. Driving a 4K external monitor at native resolution is where it starts to struggle."
+      ]
+    },
+    {
+      "h": "What to Check on a Black Friday or Cyber Monday RTX 5070 Ti Laptop Listing",
+      "body": [
+        "Sale listings lead with the GPU name and the discount. The details that decide which desktop card you are actually buying are further down, or missing. Check these before you buy, and compare the price against the [Black Friday GPU deals](/black-friday-gpu-deals/) page if you are weighing a desktop build instead.",
+        "As a rough guide, most RTX 5070 Ti laptops list somewhere around $1,500 to $2,400, with holiday sales pushing some models lower. DRAM prices have risen hard since late 2025, so configurations with 32 GB of system memory carry a bigger premium than they used to."
+      ],
+      "list": [
+        "GPU power (TGP): look for the maximum graphics power in the spec sheet or a review. About 115 W plus boost (often listed as 140 W) gets the high-TGP match; well under 100 W gets the low one.",
+        "MUX switch or Advanced Optimus: a MUX switch sends the NVIDIA GPU straight to the built-in screen instead of through the processor's integrated graphics. Independent reviews commonly show gains from a few percent to over 10 percent in high-frame-rate games. Advanced Optimus does the same switch automatically without a reboot.",
+        "Cooling and thickness: a thin chassis may throttle below its rated power in long sessions. Look for a review that reports sustained GPU power or clocks, not just a short benchmark.",
+        "VRAM: the RTX 5070 Ti Laptop should always have 12 GB. If a listing shows 8 GB, it is probably an RTX 5070 Laptop.",
+        "System memory and storage: 16 GB is the minimum for gaming; 32 GB is better for heavy multitasking. Check whether the RAM is soldered or in slots you can upgrade later.",
+        "Screen: a 1440p or 1600p panel suits this GPU. A 4K panel looks sharp but pushes it into upscaling in most new games.",
+        "The exact model year and processor: older stock can carry a last-generation GPU under a similar product name. Check that the listing says RTX 5070 Ti Laptop, not RTX 4070 Laptop."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Which RTX 50 Laptop GPU Matches Your Card?",
+      "body": [
+        "The reverse lookup: find a desktop card you know and see which RTX 50 laptop GPU lands near it at high wattage. Thin, low-power versions of each laptop GPU land about a row lower. For every other laptop GPU, including RTX 40 and RTX 30, see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/). Every other chart, from consoles to handhelds, is on the [equivalents hub](/equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to the nearest RTX 50 laptop GPU, high TGP, raster, estimated",
+        "head": ["Desktop card", "RTX 50 laptop GPU near it"],
+        "rows": [
+          ["RTX 5070 or RTX 4070 Ti Super", "RTX 5090 Laptop"],
+          ["RTX 4070 Super", "RTX 5080 Laptop"],
+          ["RTX 4070, RTX 4060 Ti, RX 7700 XT", "RTX 5070 Ti Laptop (between the two NVIDIA cards)"],
+          ["RTX 4060 to RTX 4060 Ti", "RTX 5070 Laptop; low-TGP RTX 5070 Ti Laptop"],
+          ["RTX 4060", "RTX 5060 Laptop"],
+          ["RTX 5070 Ti, RTX 5080, RX 9070 XT", "No laptop GPU; all are faster than every RTX 50 laptop chip"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Assuming it matches a desktop RTX 5070 Ti", "The desktop RTX 5070 Ti has 8,960 CUDA cores, 16 GB and 300 W. The laptop version has 5,888 cores and 12 GB at a fraction of that power, and lands between a desktop RTX 4060 Ti and RTX 4070 at best."],
+    ["Ignoring the TGP", "A thin RTX 5070 Ti laptop at low power can perform about like a thick RTX 5070 laptop at full power. Check the maximum graphics power in a review or spec sheet before paying more for the higher GPU name."],
+    ["Skipping the MUX check", "Without a MUX switch or Advanced Optimus, frames pass through the integrated graphics, which costs performance in high-frame-rate games. Most large gaming laptops have one; some thin and budget models do not."],
+    ["Judging it on battery", "Gaming laptops cut GPU power sharply on battery. Reviews and these matches assume the laptop is plugged in with the performance mode on, so a slow result on battery is normal, not a fault."]
+  ],
+  "bottomLine": "The RTX 5070 Ti Laptop's desktop equivalent is a card between the RTX 4060 Ti and RTX 4070 at high wattage, about an RX 7700 XT on the AMD side, falling toward a desktop RTX 4060 in thin, low-power laptops. It is close to the RTX 4080 Laptop, clearly ahead of the RTX 4070 Laptop, and its 12 GB of VRAM is the main reason to choose it over the RTX 5070 Laptop. Check the TGP, MUX switch and cooling on any sale listing before you compare prices.",
+  "faqs": [
+    {"q": "What desktop GPU is the RTX 5070 Ti Laptop equivalent to?", "a": "At high wattage, roughly a desktop card between the RTX 4060 Ti and RTX 4070, or an RX 7700 XT on the AMD side. In thin laptops at low power it drops toward a desktop RTX 4060. It is far below a desktop RTX 5070 Ti."},
+    {"q": "Is the RTX 5070 Ti Laptop as fast as a desktop RTX 4070?", "a": "Close, but usually a little behind. It has the same 5,888 CUDA core count and 192-bit bus as the desktop RTX 4070, but runs at much lower power and clocks. At high TGP it lands just short of the desktop card in most independent reviews."},
+    {"q": "Is the RTX 5070 Ti Laptop better than the RTX 4080 Laptop?", "a": "They are close. Independent reviews put the RTX 5070 Ti Laptop near, usually a little behind, the RTX 4080 Laptop in raster at the same wattage. The RTX 5070 Ti Laptop adds DLSS 4 multi frame generation; both have 12 GB of VRAM."},
+    {"q": "How much faster is the RTX 5070 Ti Laptop than the RTX 4070 Laptop?", "a": "Clearly faster at the same high wattage, roughly a desktop RTX 4060 Ti to RTX 4070 against the RTX 4070 Laptop's desktop RTX 4060. It also has 12 GB of GDDR7 instead of 8 GB, which matters more at 1440p."},
+    {"q": "What TGP should an RTX 5070 Ti laptop have?", "a": "For the full desktop match, about 115 W plus Dynamic Boost, often listed as 140 W. Laptops well under 100 W perform closer to a desktop RTX 4060. Check the maximum graphics power in the spec sheet or a review."},
+    {"q": "Is the RTX 5070 Ti Laptop good for 1440p?", "a": "Yes, at high wattage. Its 12 GB of VRAM and roughly RTX 4060 Ti to RTX 4070 level performance suit 1440p high settings in most games, with DLSS upscaling for the heaviest ones. Low-power versions need lower settings."},
+    {"q": "Is the RTX 5070 Ti Laptop worth it over the RTX 5070 Laptop?", "a": "Usually yes. At the same power it is a clear step faster and has 12 GB of VRAM against 8 GB. A thin, low-power RTX 5070 Ti laptop can perform about like a thick RTX 5070 one, so compare TGP before price."},
+    {"q": "Does the RTX 5070 Ti Laptop need a MUX switch?", "a": "It does not need one to work, but it benefits. A MUX switch or Advanced Optimus lets the NVIDIA GPU drive the screen directly, which independent reviews show helps most in high-frame-rate games."}
+  ],
+  "sources": [
+    "NVIDIA GeForce RTX 50 series laptop GPU specifications",
+    "NVIDIA GeForce RTX 40 series laptop GPU specifications",
+    "NVIDIA desktop GeForce RTX 50 and RTX 40 series specifications",
+    "NVIDIA Dynamic Boost, Advanced Optimus and DLSS 4 documentation",
+    "Independent laptop GPU reviews from Jarrod'sTech, Hardware Unboxed, Notebookcheck and TechPowerUp",
+    "Notebookcheck mobile graphics benchmark listings"
+  ],
+  "products": ["rtx-5070-ti", "rtx-5070", "rtx-5060-ti-16gb", "rtx-4070", "rtx-4060"],
+  "related": ["rtx-5080-laptop-gpu-equivalent", "rtx-5070-laptop-gpu-equivalent", "rtx-5060-laptop-gpu-equivalent", "laptop-gpu-equivalents", "amd-vs-nvidia-gpu-equivalents"]
+}

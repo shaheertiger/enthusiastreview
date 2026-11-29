@@ -1,0 +1,147 @@
+{
+  "slug": "how-to-enter-msi-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter MSI BIOS: Delete Key, F11 Boot Menu and Windows",
+  "h1": "How to Enter the BIOS on an MSI Motherboard",
+  "query": "how to enter msi bios",
+  "description": "Press Delete at the MSI logo to enter the BIOS, or F11 for the boot menu. If MSI Fast Boot or fast startup skips the key, restart into UEFI from Windows.",
+  "dek": "The key that opens Click BIOS 5 and the boot menu on an MSI board, the Windows route that works when the key does not, and the fast boot settings that hide it.",
+  "quickAnswer": "Restart the PC and tap Delete repeatedly as soon as the MSI logo appears; it opens the Click BIOS 5 setup. Press F11 instead for the one-time boot menu. If the PC boots too fast to catch the key, open Windows Settings, then System, Recovery, Advanced startup, Restart now, and choose Troubleshoot, Advanced options, UEFI Firmware Settings.",
+  "intro": [
+    "This guide covers every way into the BIOS (UEFI setup) on an MSI motherboard: the Delete key, the F11 boot menu, the Windows Advanced Startup route, and a command that restarts straight into firmware. It applies to AM5, AM4 and recent Intel boards, from PRO models to MAG Tomahawk, MPG and MEG boards, all of which use MSI's Click BIOS 5 interface.",
+    "It also covers why the key sometimes does nothing: MSI Fast Boot, the regular Fast Boot option, Windows Fast Startup, wireless keyboards and a monitor plugged into the wrong port. Menu names shift a little between board generations, so where they vary we describe what to look for."
+  ],
+  "stepsHeading": "How to Enter the MSI BIOS With the Keyboard, Step by Step",
+  "steps": [
+    {
+      "h": "Use a wired keyboard in a rear USB port",
+      "body": [
+        "Plug a wired USB keyboard into one of the motherboard's rear USB ports. Front-panel ports, hubs and some wireless receivers start too late in the boot to register a key press, especially with fast boot settings on."
+      ]
+    },
+    {
+      "h": "Restart, rather than shut down and power on",
+      "body": [
+        "Choose Restart from the Windows Start menu. A restart always goes through the board's firmware start-up. Shutting down and powering on can skip the window for the key if Windows Fast Startup is on, which is the default on many installs."
+      ]
+    },
+    {
+      "h": "Tap Delete repeatedly at the MSI logo",
+      "body": [
+        "As soon as the screen lights up, tap Delete about twice a second until Click BIOS 5 appears. Delete is the BIOS key on MSI desktop motherboards. Tapping works better than holding the key down. If you see Windows loading, you missed the window: restart and start tapping earlier, from the moment you click Restart."
+      ]
+    },
+    {
+      "h": "Switch from EZ Mode to Advanced Mode with F7",
+      "body": [
+        "Most MSI boards open in EZ Mode, a one-page summary with the CPU, memory, boot priority and a few switches such as the XMP or EXPO button. Press F7, or click the Advanced button at the top of the screen, to reach the full menus. In Advanced Mode, the main areas are Settings, OC, M-FLASH, OC Profile, Hardware Monitor and Board Explorer, though the exact set differs by board."
+      ]
+    },
+    {
+      "h": "Save and exit with F10",
+      "body": [
+        "After changing settings, press F10 and confirm to save and restart. To leave without saving, open Settings, then Save and Exit, and choose the discard option. If a change stops the PC from booting, MSI boards usually fall back to defaults after a few failed starts; if not, clear the CMOS."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the MSI BIOS Key?",
+      "body": [
+        "Delete. It opens the Click BIOS 5 setup on current MSI desktop motherboards, and the boot screen usually shows the key while the MSI logo is up. If the logo flashes by too fast to read, start tapping Delete right after you click Restart.",
+        "MSI laptops and MSI prebuilt desktops usually use Delete as well, but some models differ, so check the manual or MSI's support page for your exact model if Delete does nothing. On a desktop board, if Delete fails every time, the cause is almost always a fast boot setting or the keyboard, covered below, not a different key."
+      ],
+      "table": {
+        "caption": "MSI motherboard keys at start-up and inside Click BIOS 5",
+        "head": ["Key", "What it does", "When to use it"],
+        "rows": [
+          ["Delete", "Opens the BIOS (Click BIOS 5)", "Changing settings: XMP or EXPO, fans, boot order, Secure Boot"],
+          ["F11", "Opens the one-time boot menu", "Booting a USB installer or another drive once"],
+          ["F7 (in the BIOS)", "Switches between EZ Mode and Advanced Mode", "Reaching the full menus"],
+          ["F6 (in the BIOS)", "Loads optimized defaults", "Undoing changes that cause problems"],
+          ["F10 (in the BIOS)", "Saves changes and restarts", "Leaving the BIOS with your changes"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the MSI Boot Menu Key?",
+      "body": [
+        "F11. Tap it at the MSI logo to open a list of bootable drives, then pick one with the arrow keys and Enter. The choice applies to that one boot only, so it is the safe way to start a Windows or Linux installer from a USB drive without changing the saved boot order.",
+        "If your USB drive appears twice, once with a UEFI prefix and once without, choose the UEFI entry for a modern Windows install. The other entry boots in legacy mode, which only appears when CSM is on, and installs Windows in a way that blocks Secure Boot. Windows 11 expects UEFI mode with Secure Boot available, and some games' anti-cheat checks for it.",
+        "To change the boot order permanently instead, use the boot priority bar along the top of the EZ Mode and Advanced Mode screens: drag the drive you want to the left. The full list is under Settings, then Boot."
+      ]
+    },
+    {
+      "h": "How Do You Enter the MSI BIOS From Windows?",
+      "body": [
+        "Use Advanced Startup. In Windows 11, open Settings, then System, then Recovery, and click Restart now next to Advanced startup. In Windows 10, it is under Settings, Update and Security, Recovery. After the restart, choose Troubleshoot, then Advanced options, then UEFI Firmware Settings, and click Restart. The PC restarts directly into the MSI BIOS.",
+        "A faster route: hold Shift while clicking Restart in the Start menu's power options, which opens the same blue menu. Or open Command Prompt or Terminal as administrator and run shutdown /r /fw /t 0, which restarts straight into the firmware setup.",
+        "If UEFI Firmware Settings is missing from the list, Windows was installed in legacy (CSM) mode. Use the Delete key instead, and consider converting the disk to GPT so Secure Boot can work. These Windows routes do not depend on the keyboard at all, which is why they are the way back in when MSI Fast Boot is on."
+      ]
+    },
+    {
+      "h": "Why Can't I Enter the MSI BIOS? MSI Fast Boot and Fast Boot",
+      "body": [
+        "The most common cause is a fast boot setting, and MSI boards can have two of them. The regular Fast Boot option shortens the start-up checks. MSI Fast Boot goes further: it skips much of the hardware initialization, including USB devices, so the keyboard does not work at all until Windows loads and Delete and F11 do nothing. On many boards both options sit under Settings, then Advanced, then Windows OS Configuration, but the location varies, so check the manual for yours.",
+        "With MSI Fast Boot on, get into the BIOS from Windows with Advanced Startup or shutdown /r /fw /t 0, then turn MSI Fast Boot off. MSI's Windows software has also offered a restart-to-BIOS option for boards with MSI Fast Boot; the name and location depend on the MSI Center version, so the Windows Advanced Startup route is the more reliable one. If Windows will not boot either, clear the CMOS, which resets MSI Fast Boot along with every other setting.",
+        "Windows Fast Startup is a third, separate setting. It makes shutdown work like a hibernate, so the next power-on can skip the moment where the board reads keys. Use Restart instead of Shut down, or turn Fast Startup off in Control Panel under Power Options, Choose what the power buttons do."
+      ]
+    },
+    {
+      "h": "What If the Screen Stays Black When You Press Delete?",
+      "body": [
+        "Check where the monitor is plugged in. With a graphics card installed, the display must connect to the card, not the motherboard's video outputs, or you will see nothing until Windows loads, and sometimes not even then. Some monitors also take a few seconds to wake and miss the MSI logo entirely; let the PC sit at the logo, or tap the key from the moment you press power.",
+        "Many MSI boards have EZ Debug LEDs near the memory slots, labelled CPU, DRAM, VGA and BOOT. If one stays lit, the board is stuck at that stage and the BIOS will not appear until it is fixed. A lit DRAM LED usually means memory training or a memory problem, a lit VGA LED points at the graphics card or its cable.",
+        "On AM5 boards, the first boot after a BIOS update, a memory change or a CMOS clear can show a black screen for a minute or more while the memory trains, with the DRAM LED lit. Wait at least three minutes before assuming something is wrong. Pressing reset during training just starts it again."
+      ]
+    },
+    {
+      "h": "How Do You Clear the CMOS on an MSI Board?",
+      "body": [
+        "Clearing the CMOS resets every BIOS setting to its default, including MSI Fast Boot, which is why it is the fallback when you cannot get into the BIOS any other way. It does not change the BIOS version.",
+        "Shut down, switch off the PSU and unplug it. Many MSI boards have a Clear CMOS button on the rear I/O; press it for a few seconds. Others have a two-pin JBAT1 jumper near the battery: short the two pins for about 10 seconds. If neither is there, remove the coin battery for a few minutes. Reconnect power, boot, and tap Delete at the logo. Every method, for every brand, is in the [clear CMOS guide](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "What Should You Change Once You Are in the MSI BIOS?",
+      "body": [
+        "Most people visit for a handful of settings. Turn on XMP or EXPO with the button at the top left of EZ Mode, or on the OC tab in Advanced Mode, so memory runs at its rated speed; [how to enable XMP or EXPO](/how-to-enable-xmp-expo/) has the details. Set the boot order with the boot priority bar or under Settings, Boot. Turn on Resizable BAR, which MSI usually places under Settings, Advanced, PCI Subsystem Settings. Check that Secure Boot and the firmware TPM (AMD fTPM or Intel PTT) are on if Windows 11 or a game needs them; both are usually under Settings, Security.",
+        "Leave Game Boost off unless you want MSI's automatic CPU overclock, and set memory first so problems are easier to trace. Updating the BIOS also starts here: the M-FLASH button flashes a new version from a USB drive. See [how to update MSI BIOS](/how-to-update-msi-bios/) for the full steps, including the Flash BIOS Button for a CPU the board does not yet support. Lighting has a basic switch in many MSI BIOS versions, and [MSI Mystic Light](/msi-mystic-light-rgb-software/) handles colors and effects in Windows. If you are still choosing a board, read our [MSI review](/msi-review/) or browse [MSI products we track](/brands/msi/)."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced Startup route works the same way on every brand. The keys and menu names differ. ASUS uses Delete or F2 and F8 for the boot menu, and its EZ Mode also switches with F7: see [how to enter ASUS BIOS](/how-to-enter-asus-bios/). Gigabyte uses Delete and F12, with F2 for Advanced Mode: see [how to enter Gigabyte BIOS](/how-to-enter-gigabyte-bios/). ASRock accepts F2 or Delete and uses F11 for the boot menu like MSI: see [how to enter ASRock BIOS](/how-to-enter-asrock-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Turning on MSI Fast Boot", "MSI Fast Boot skips USB initialization, so the keyboard does nothing until Windows loads. Only turn it on if you are comfortable getting back in through Windows Advanced Startup or a CMOS clear."],
+    ["Pressing the key after a shutdown with Fast Startup on", "Windows Fast Startup can skip the window where the board reads the Delete key. Use Restart instead of Shut down, or use Advanced Startup from Windows."],
+    ["Plugging the monitor into the motherboard", "With a graphics card installed, the motherboard's video outputs usually show nothing. Connect the display to the graphics card to see the MSI logo and the BIOS."],
+    ["Using a wireless keyboard or a front port", "Some wireless receivers and front-panel ports start too late to catch the key press. Use a wired keyboard in a rear USB port when entering the BIOS."],
+    ["Resetting during AM5 memory training", "A black screen with the DRAM EZ Debug LED lit after a memory or BIOS change is often normal training. Wait a few minutes; pressing reset only restarts the process."]
+  ],
+  "bottomLine": "On an MSI motherboard, tap Delete at the logo to enter Click BIOS 5, and F11 for the one-time boot menu. Use Restart, not Shut down, and a wired keyboard in a rear USB port. Press F7 to switch from EZ Mode to the full menus and F10 to save. If the key does nothing, the usual cause is MSI Fast Boot or Windows Fast Startup: get in from Windows through Settings, Recovery, Advanced startup, UEFI Firmware Settings, or run shutdown /r /fw /t 0 as administrator. If Windows will not boot, clear the CMOS.",
+  "faqs": [
+    {"q": "What key do you press to enter the MSI BIOS?", "a": "Delete. Tap it repeatedly as soon as the MSI logo appears after a restart. It opens Click BIOS 5 on current MSI desktop motherboards."},
+    {"q": "What is the MSI boot menu key?", "a": "F11. Tap it at the logo to choose a drive to boot from once, such as a USB installer, without changing the saved boot order."},
+    {"q": "How do I get into the MSI BIOS from Windows 11?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 as administrator does the same."},
+    {"q": "Why is the Delete key not working on my MSI motherboard?", "a": "Usually MSI Fast Boot is on, Windows Fast Startup skipped the key window, the keyboard is wireless or in a front port, or the monitor is on the motherboard output. Enter from Windows instead, or clear the CMOS."},
+    {"q": "How do I turn off MSI Fast Boot?", "a": "Enter the BIOS through Windows Advanced Startup, then set MSI Fast Boot to Disabled. On many boards it is under Settings, Advanced, Windows OS Configuration; check the manual if yours differs. A CMOS clear also turns it off."},
+    {"q": "How do I switch the MSI BIOS to Advanced Mode?", "a": "Press F7, or click the Advanced button at the top of the EZ Mode screen. Press F7 again to go back to EZ Mode."},
+    {"q": "What is Click BIOS 5?", "a": "It is the name of the BIOS interface on MSI motherboards. It has a simple EZ Mode and a full Advanced Mode, with M-FLASH for BIOS updates and the boot priority bar along the top."},
+    {"q": "Does clearing the CMOS let me into the MSI BIOS?", "a": "Yes, when MSI Fast Boot or another setting blocks the keyboard. Clearing the CMOS resets every setting to defaults, so the Delete key works again at the next start."}
+  ],
+  "sources": [
+    "MSI motherboard user manuals: BIOS setup, EZ Mode and Advanced Mode, boot menu and Fast Boot sections",
+    "MSI support FAQ: entering the BIOS and MSI Fast Boot",
+    "Microsoft support: Advanced startup options and UEFI Firmware Settings in Windows 11 and Windows 10",
+    "Microsoft documentation: shutdown command /fw option"
+  ],
+  "products": ["msi-mag-b650-tomahawk-wifi", "msi-mag-b850-tomahawk-max-wifi", "msi-pro-b650m-a-wifi"],
+  "related": ["how-to-update-msi-bios", "how-to-enter-asus-bios", "how-to-enter-gigabyte-bios", "how-to-enter-asrock-bios", "msi-mystic-light-rgb-software", "how-to-clear-cmos", "how-to-enable-xmp-expo"]
+}
