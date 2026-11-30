@@ -86,6 +86,37 @@ an Intel Iris Xe equivalent page, Arc laptop/iGPU rows on the Intel Arc chart, a
 (Corsair iCUE, Lian Li L-Connect). FAQs answering real Bing queries were added to the Polychrome, RGB Fusion and
 Zotac pages.
 
+## Bing keyword research, 30 Nov 2026 (where the bigger demand is)
+
+Bing Webmaster keyword API (`GetRelatedKeywords` and `GetKeyword`, `country=us`, `language=en-US`, 3 months to
+29 Nov), seeded with the winning clusters. The numbers are Bing US impressions over 3 months; the site's own
+winners sit far below them ("asrock polychrome rgb" 2,932, "asrock rgb software" 3,439). So **brand software
+navigational queries are the biggest lever left**: same format as Polychrome/RGB Fusion, 10-30x the demand.
+
+| Query | 3-mo Bing searches | Page |
+|---|---:|---|
+| msi afterburner | 107,358 | `/msi-afterburner/` (30 Nov) |
+| armoury crate (+ "armory crate se" 8,435, uninstall tool 4,664) | 50,209 | `/armoury-crate/` (30 Nov) |
+| signal rgb / signalrgb (+ openrgb 10,298) | 49,012 + 11,614 | `/signalrgb/` (30 Nov) |
+| gigabyte control center (+ "gcc" 15,367) | 34,673 | `/gigabyte-control-center/` (30 Nov) |
+| msi center | 34,554 | `/msi-center/` (30 Nov) |
+| corsair icue | 32,915 | `/corsair-icue-rgb-software/` (30 Nov) |
+| ddu / display driver uninstaller (+ amd cleanup utility 20,452) | 22,308 + 18,315 | `/how-to-use-ddu/` (30 Nov) |
+| amd chipset drivers | 15,130 | `/how-to-update-amd-chipset-drivers/` (30 Nov) |
+| nzxt cam software / nzxt cam | 8,484 + 3,668 | `/nzxt-cam/` (30 Nov) |
+
+**Next targets from the same pull (not written yet):** nvidia profile inspector 21,402; intel driver and
+support assistant 15,273 (fold into the Intel driver page first); nvidia control panel download 12,896 (the
+not-opening page exists); dell / hp / lenovo bios update 5,245 / 4,672 / 3,580 (the BIOS how-to format for
+laptop and OEM brands); how to enable secure boot 3,904 (generalise `asrock-secure-boot` across brands);
+tpm 2.0 enable 1,956 + how to enable tpm 2.0 1,856; asus / msi boot menu key ~270 each.
+
+**Equivalents demand in Bing is small per query** ("ps5 gpu equivalent" 224, "ps5 pro gpu equivalent" 208,
+"9070 xt nvidia equivalent" 95, "rx 7600 nvidia equivalent" 66, "intel arc b390 gpu equivalent" 29) but the
+pages convert best, so keep answering each such query with an H2 on the existing chart (added RX 9070 and
+RX 7600 H2s to `/amd-vs-nvidia-gpu-equivalents/` on 30 Nov) rather than splitting single-card pages off the
+site's #1 page.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
