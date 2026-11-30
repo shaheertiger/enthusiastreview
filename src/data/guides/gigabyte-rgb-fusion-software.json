@@ -3,10 +3,10 @@
   "type": "article",
   "kind": "howto",
   "category": "motherboards",
-  "title": "Gigabyte RGB Software: RGB Fusion and Control Center Setup",
-  "h1": "Gigabyte RGB Software",
-  "query": "gigabyte rgb software",
-  "description": "Gigabyte's RGB software is RGB Fusion 2.0 on older boards and a module in Gigabyte Control Center on newer ones. How to install it, sync lights and fix it.",
+  "title": "RGB Fusion 2.0: Gigabyte RGB Software Download and Fixes",
+  "h1": "Gigabyte RGB Fusion 2.0 Software",
+  "query": "rgb fusion 2.0",
+  "description": "RGB Fusion 2.0 is Gigabyte's RGB app for older boards; newer ones run RGB Fusion inside Gigabyte Control Center. Which one you need, 4 setup steps and fixes.",
   "dek": "Which Gigabyte lighting app your board uses, where to download it, how to wire RGB and ARGB safely, and what to do when RGB Fusion does not see your lights.",
   "quickAnswer": "Gigabyte's RGB software is RGB Fusion. Older Aorus and Gaming boards use the standalone RGB Fusion 2.0 app; newer boards run RGB Fusion as a module inside Gigabyte Control Center (GCC). Download whichever your motherboard's support page on gigabyte.com lists under Utility, install it, restart, and it controls the board's LEDs and any strip on its LED_C (12 V RGB) and D_LED (5 V ARGB) headers. Never plug a 5 V ARGB strip into a 12 V header.",
   "intro": [
@@ -113,10 +113,10 @@
     {"q": "Where can I download Gigabyte RGB Fusion?", "a": "From gigabyte.com: search for your motherboard, select its revision, open Support, choose your Windows version and look under Utility for RGB Fusion 2.0 or Gigabyte Control Center. Both are free."},
     {"q": "Is RGB Fusion part of Gigabyte Control Center?", "a": "On newer boards, yes. GCC installs features as modules, and RGB Fusion is the lighting module. If it is missing, add it from GCC's module or update list."},
     {"q": "Why is RGB Fusion not detecting my fans?", "a": "Usually another RGB app is running, the fans are on the wrong header type, the hub is not connected to a D_LED header or powered, or the app version does not match the board. Fix those first, then update the BIOS."},
-    {"q": "What is the difference between LED_C and D_LED on Gigabyte boards?", "a": "LED_C is a 12 V, four-pin RGB header for strips that show one color at a time. D_LED is a 5 V, three-pin addressable header for strips where each LED is controlled separately. They are not interchangeable."},
+    {"q": "Can I use RGB Fusion 2.0 without Gigabyte Control Center?", "a": "Yes, if your motherboard's support page on gigabyte.com still lists RGB Fusion 2.0 as a standalone utility, which is mostly the case for older chipsets. Newer boards list only Gigabyte Control Center, and there RGB Fusion is a module you install inside GCC; you can leave the other GCC modules uninstalled. Do not run the standalone app and the GCC module together, because they fight over the same lights."},
     {"q": "Can I sync Corsair or NZXT RGB with Gigabyte?", "a": "Devices on the board's headers sync through RGB Fusion. Devices on their own controllers usually need their own software, or a tool like SignalRGB or OpenRGB that controls several brands at once."},
     {"q": "Can I turn off Gigabyte RGB without software?", "a": "On most boards, yes. The BIOS has lighting options to turn board LEDs off, including in sleep and soft-off states, and the setting stays without any app."},
-    {"q": "Is Gigabyte Control Center safe?", "a": "Yes, when downloaded from Gigabyte's own site. Keep it updated, install only the modules you use, and avoid third-party mirrors."}
+    {"q": "Why won't my prebuilt PC's case fans sync with Gigabyte RGB Fusion?", "a": "In many prebuilt PCs (iBuyPower, CyberPowerPC and others) the case fans plug into a separate RGB controller hub, not the motherboard, so RGB Fusion cannot see them. Check where the hub's cable goes: if the hub has a 3-pin ARGB input, connect it to the board's D_LED header and set the hub to motherboard sync mode; otherwise use the hub's own remote or software."}
   ],
   "sources": [
     "Gigabyte motherboard support and download pages (Utility: RGB Fusion 2.0, Gigabyte Control Center)",

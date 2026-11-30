@@ -43,6 +43,49 @@ comparisons (8 GB vs 16 GB, GRE vs XT) when Bing shows the pair, and the deals p
 how-tos keep their slots outside those windows. Recheck the per-page numbers after Cyber Monday (30 Nov) to see
 how much of the gain holds.
 
+## Update 30 Nov 2026: what rose, what dropped, and why
+
+Vercel non-Google search visitors per day, 20-25 Nov vs 26-30 Nov (Black Friday to Cyber Monday). Bing figures
+are the API's page stats for the latest week (about 21-28 Nov).
+
+| Page | 20-25 Nov /day | 26-30 Nov /day | Bing week impr / clicks / pos |
+|---|---:|---:|---|
+| `/amd-vs-nvidia-gpu-equivalents` | 5.8 | **9.8** | 825 / 10 / 6 |
+| `/asrock-polychrome-rgb-software` | 2.8 | **5.2** | 1,734 / 11 / 8 |
+| `/laptop-gpu-equivalents` | 3.2 | **4.8** | 274 / 13 / **4 (4.7% CTR, best on the site)** |
+| `/intel-arc-gpu-equivalents` | 2.2 | **4.0** | 495 / 7 / 5 |
+| `/gigabyte-rgb-fusion-software` | 0.5 | **3.0** | 523 / 8 / 7 |
+| `/equivalents` hub | 0 | 2.8 | 81 / 1 / 5 |
+| `/how-to-turn-off-nvidia-overlay` | 1.5 | 2.8 | 722 / 3 / 7 |
+| `/how-to-update-gigabyte-bios` | 1.7 | 2.6 | 578 / 4 / 6 |
+| `/console-gpu-equivalents` | **3.7** | **1.4** | 1,297 / 4 / 6 |
+| `/compare/rx-9070-xt-vs-rtx-5080` | 2.0 | 1.4 | 397 / 7 / 6 |
+| `/best-budget-gaming-pc` | 1.8 | 1.2 | 104 / 1 / 6 |
+
+Total Bing clicks hold at 35-43/day (27-28 Nov) on ~3,100 impressions. CTR is still the limit: the pages above
+with 500+ impressions convert at 0.3-1.5%.
+
+**What dropped and why.** `/console-gpu-equivalents` lost ~60% of its search visits in the week every other
+equivalents chart grew. The only change was the 26 Nov restructure (PS5 material moved to `/ps5-gpu-equivalent/`,
+the PS5 "RTX 3060/4060 vs PS5" FAQs and "What PC matches a PS5?" section cut). The PS5 page picked up none of it
+(0 search visits). Fixed 30 Nov: restored the 24 Nov version that earned the traffic (keeps the new device
+pages in Related). The 9070 XT vs 5080 and budget PC dips are smaller and likely the end of pre-sale research;
+recheck on 7 Dec.
+
+**Rule R9. Never restructure a page that earns search visits.** Add to it (rows, H2s, FAQs) and rewrite titles and
+descriptions under R5, but do not cut or move sections out. If a page drops 40%+ week over week after an edit
+while its siblings rise, restore the pre-edit version from git.
+
+**Rule R10. Lead the title with the single query that has the most Bing impressions for that page.** RGB Fusion's
+top query is "rgb fusion 2.0" (275 impressions, 0 clicks, pos 6.8) while the title led with "Gigabyte RGB
+Software". Retitled 30 Nov. Zotac FireStorm now names the card generations people search ("zotac firestorm 30
+series", "firestorm for 50 series").
+
+**Doubled down 30 Nov.** Per-card laptop GPU pages for RTX 40 and RTX 30 (the laptop chart has the site's best CTR),
+an Intel Iris Xe equivalent page, Arc laptop/iGPU rows on the Intel Arc chart, and two more RGB software brands
+(Corsair iCUE, Lian Li L-Connect). FAQs answering real Bing queries were added to the Polychrome, RGB Fusion and
+Zotac pages.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
