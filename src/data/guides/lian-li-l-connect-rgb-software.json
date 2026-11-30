@@ -1,0 +1,183 @@
+{
+  "slug": "lian-li-l-connect-rgb-software",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "pc-cases",
+  "title": "Lian Li L-Connect 3: Download, Setup, RGB Sync, Fixes",
+  "h1": "Lian Li L-Connect 3: Download, Setup and Fixes",
+  "query": "lian li l-connect 3",
+  "description": "Lian Li L-Connect 3 sets up in 5 steps from lian-li.com. Supported UNI FAN and Strimer parts, motherboard RGB sync, and fixes for fans it cannot detect.",
+  "dek": "Where to download L-Connect 3, which Lian Li fans and controllers it runs, how to hand lighting to your motherboard instead, and what to do when fans go missing.",
+  "quickAnswer": "Download L-Connect 3 from the software section of lian-li.com, connect your UNI FAN controller or Strimer controller to a motherboard USB 2.0 header and to SATA power, then install and restart. L-Connect 3 controls lighting and fan speed for supported UNI FAN, Strimer and Galahad parts. To sync with motherboard RGB instead, connect the controller's ARGB input to a board header and turn on motherboard sync in L-Connect 3.",
+  "intro": [
+    "L-Connect 3 is Lian Li's software for its UNI FAN series, Strimer cables, Galahad AIO coolers and other parts that run on a Lian Li controller. It sets lighting effects, fan curves and, on supported products, LCD screens, and it replaced L-Connect 2 for current hardware.",
+    "This guide covers the download, which fans and controllers L-Connect 3 supports, setup, syncing with motherboard RGB through the controller's ARGB pass-through, and fixes for fans that do not appear, controller firmware updates and conflicts with other RGB apps. Lian Li changes menu wording between releases, so where a label varies we describe what to look for."
+  ],
+  "stepsHeading": "How to Install Lian Li L-Connect 3, Step by Step",
+  "steps": [
+    {
+      "h": "Identify your fans and controller",
+      "body": [
+        "Check the box or the label on the controller: UNI FAN SL, SL V2, SL-INF, AL, AL V2 or TL, Strimer Plus or Strimer Plus V2, or a Galahad cooler. Each fan series has its own controller, and you cannot mix series on one controller. Note the model so you can confirm L-Connect 3 supports it."
+      ]
+    },
+    {
+      "h": "Connect the controller to USB and power",
+      "body": [
+        "With the PC off, connect the controller's cable to an internal USB 2.0 header on the motherboard and its power cable to a SATA connector from the power supply. Without the USB link, L-Connect 3 cannot see the controller. Connect each fan chain to a port on the controller and make sure the fans are fully clicked together."
+      ]
+    },
+    {
+      "h": "Download L-Connect 3 from lian-li.com",
+      "body": [
+        "Open Lian Li's website, go to the software or downloads section and download L-Connect 3 for Windows. It is free. Product pages also link to the software each product needs. Use Lian Li's own site rather than a mirror."
+      ]
+    },
+    {
+      "h": "Remove other lighting software, install and restart",
+      "body": [
+        "If iCUE, Armoury Crate, MSI Center, Gigabyte's RGB tools, ASRock Polychrome, SignalRGB, OpenRGB or an older L-Connect version is installed, remove it or stop it starting with Windows. Then run the L-Connect 3 installer and restart Windows."
+      ]
+    },
+    {
+      "h": "Set fan counts, update firmware and choose effects",
+      "body": [
+        "Open L-Connect 3. For each controller port, set the number of fans connected so effects line up across the chain. If L-Connect 3 offers a controller firmware update, install it and do not shut down until it finishes. Then set lighting effects and fan speed curves, or switch ports to motherboard sync."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Lian Li Fans and Controllers Does L-Connect 3 Support?",
+      "body": [
+        "L-Connect 3 covers Lian Li's current UNI FAN lines, including the SL, AL, TL and SL-INF (Infinity) families and their V2 and LCD versions, Strimer Plus and Strimer Plus V2 cables on their own controllers, and Galahad II AIO coolers. Lian Li's wireless UNI FAN models are also set up through L-Connect 3, with a USB receiver in place of the wired hub link.",
+        "Some first-generation controllers, especially early UNI FAN SL, AL and SL-INF hubs, launched with L-Connect 2. Lian Li's download page and each product page list which software version a product needs, so check before installing. Do not run L-Connect 2 and L-Connect 3 at the same time.",
+        "UNI FANs connect in chains, and each series uses its own controller and connectors. An SL fan will not work on an AL controller, and the number of fans each port can drive is limited; your controller's manual gives the figure."
+      ]
+    },
+    {
+      "h": "Where Do You Download Lian Li L-Connect 3?",
+      "body": [
+        "From lian-li.com. Open the software or downloads section and pick L-Connect 3. The product page for your fans or cooler also links to it.",
+        "Avoid download sites that repackage it. Lian Li's own page carries the current release, and an old copy may lack support for newer fans or controller firmware."
+      ]
+    },
+    {
+      "h": "How Do You Sync L-Connect 3 With Motherboard RGB?",
+      "body": [
+        "Use the controller's ARGB pass-through. Most UNI FAN and Strimer controllers have a 3-pin 5 V ARGB input cable. Plug it into an ARGB header on the motherboard, not a 12 V 4-pin RGB header. Then, in L-Connect 3, turn on the motherboard sync option for the ports or devices you want to hand over. The fans then follow the effect the board's own software sends, such as [ASUS Aura Sync](/asus-aura-sync-rgb-software/), [MSI Mystic Light](/msi-mystic-light-rgb-software/), [Gigabyte RGB Fusion](/gigabyte-rgb-fusion-software/) or [ASRock Polychrome](/asrock-polychrome-rgb-software/).",
+        "With motherboard sync on, the fans no longer get Lian Li's own effects and the controller only passes on the ARGB signal. Lighting may be simpler than in L-Connect 3, since the board treats a fan chain as one strip of LEDs. Many controllers also take a 4-pin PWM input from the board so fan speed can follow the BIOS fan curve instead of L-Connect 3.",
+        "If you want one app for Lian Li and Corsair parts, iCUE cannot drive Lian Li controllers. SignalRGB and OpenRGB support some Lian Li controllers; check their device lists. If you move to one of them, stop L-Connect 3 from starting with Windows. For Corsair parts, see our [Corsair iCUE guide](/corsair-icue-rgb-software/)."
+      ]
+    },
+    {
+      "h": "Why Is L-Connect 3 Not Detecting My Fans?",
+      "body": [
+        "Start with the USB link. If L-Connect 3 shows no controller at all, the controller's USB cable is loose, on a dead header or sharing a header through a splitter. Try another internal USB 2.0 header. Then check the SATA power cable, since a controller with no power shows nothing.",
+        "If the controller appears but some fans are missing or dark, the chain is the usual cause. UNI FANs pass power and signal through the contacts where they lock together, so one fan that is not fully seated cuts off everything after it. Separate the fans and click them back together firmly, and check that the end cable is fully in the controller port. Also check the fan count you set for that port in L-Connect 3; a wrong count leaves fans unlit or effects out of line.",
+        "Mixing series on one controller does not work, and mixing old and new versions of a series can cause trouble; check that every fan in the chain matches the controller."
+      ]
+    },
+    {
+      "h": "How Do You Update Lian Li Controller Firmware?",
+      "body": [
+        "L-Connect 3 checks controller firmware and offers updates when Lian Li releases them. Firmware updates can add features and fix detection or lighting problems, so install them when offered.",
+        "During the update, leave the PC running and do not close L-Connect 3, unplug the controller or put the PC to sleep. If an update fails, restart and run L-Connect 3 again; it usually offers the update again. If the controller stops responding after a failed update, contact Lian Li support rather than trying third-party firmware tools."
+      ]
+    },
+    {
+      "h": "Why Do Lian Li Fans Flicker or Change Color on Their Own?",
+      "body": [
+        "Two programs controlling lighting at once is the most common cause. iCUE, Armoury Crate, MSI Center, Gigabyte's RGB tools, Polychrome, SignalRGB and OpenRGB can all send lighting commands. Keep one in charge, close the others and restart. Windows 11's Dynamic Lighting can also take over compatible devices; turn it off under Settings, Personalization, Dynamic Lighting if you want L-Connect 3 in charge.",
+        "The second cause is motherboard sync set on a port while the board's software is also running an effect. Decide whether L-Connect 3 or the motherboard owns each port, and set the sync option to match.",
+        "If you have Lian Li fans in a [Lian Li O11 Dynamic EVO](/gear/lian-li-o11-dynamic-evo/) or a Lancool case with its own front-panel lighting, note that the case's lighting may run from a separate case controller or a motherboard header, not from L-Connect 3."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall L-Connect 3?",
+      "body": [
+        "Open Settings, Apps, Installed apps in Windows, find L-Connect 3 and uninstall it, then restart. Fan chains keep running on the controller, and many controllers fall back to a default effect or to the motherboard signal if ARGB sync is wired.",
+        "For a clean reinstall after a problem, uninstall, restart, download the current version from lian-li.com and install it again. You will need to set fan counts and effects again."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Skipping the USB header",
+      "UNI FAN and Strimer controllers need an internal USB 2.0 header connection for L-Connect 3 to see them. SATA power alone lights the fans but gives the software nothing to talk to."
+    ],
+    [
+      "Fans not fully clicked together",
+      "UNI FANs pass power and signal through their joints. One loose joint cuts off every fan after it in the chain. Press each pair together firmly."
+    ],
+    [
+      "Wrong fan count per port",
+      "L-Connect 3 needs the number of fans on each port. A wrong count leaves fans dark or makes effects jump. Set it to match what is connected."
+    ],
+    [
+      "ARGB cable on a 12 V RGB header",
+      "The controller's motherboard sync cable is 5 V ARGB. Plugging it into a 12 V 4-pin RGB header can damage it. Use a 3-pin ARGB header."
+    ],
+    [
+      "Running two RGB apps",
+      "L-Connect 3 and SignalRGB, OpenRGB or a motherboard lighting app fighting over the same fans cause flicker and lost settings. Keep one in charge."
+    ]
+  ],
+  "bottomLine": "Download L-Connect 3 from lian-li.com, connect your UNI FAN, Strimer or Galahad controller to a USB 2.0 header and SATA power, remove other lighting tools and restart after installing. Set the fan count for each port and install any firmware update it offers. To let the motherboard run lighting, plug the controller's ARGB input into a 5 V ARGB header and turn on motherboard sync. If fans are missing, check the USB link, power, and that each fan in the chain is fully seated.",
+  "faqs": [
+    {
+      "q": "Where do I download Lian Li L-Connect 3?",
+      "a": "From the software or downloads section of lian-li.com. Product pages for UNI FANs, Strimer cables and Galahad coolers also link to it. Avoid mirror sites."
+    },
+    {
+      "q": "Does L-Connect 3 support UNI FAN SL, AL, TL and SL-INF?",
+      "a": "Current versions of those series run on L-Connect 3. Some first-generation controllers launched with L-Connect 2, so check the download page or the product page to confirm which version your controller needs."
+    },
+    {
+      "q": "Can I sync Lian Li fans with my motherboard RGB?",
+      "a": "Yes. Plug the controller's 3-pin ARGB cable into a 5 V ARGB header on the motherboard and turn on motherboard sync in L-Connect 3. The board's software then controls the effect."
+    },
+    {
+      "q": "Why is L-Connect 3 not detecting my controller?",
+      "a": "The controller's USB cable is usually loose, on a non-working header or on a splitter. Connect it directly to an internal USB 2.0 header, check SATA power and restart."
+    },
+    {
+      "q": "Why are some of my UNI FANs not lighting up?",
+      "a": "One fan in the chain is not fully seated, or the fan count for that port is set wrong in L-Connect 3. Click the fans together firmly and set the correct count."
+    },
+    {
+      "q": "Can iCUE control Lian Li fans?",
+      "a": "No. iCUE controls Corsair devices and some supported motherboards. To run Lian Li fans from another app, use motherboard sync or check whether SignalRGB or OpenRGB supports your controller."
+    },
+    {
+      "q": "Can L-Connect 3 control fan speed?",
+      "a": "Yes. L-Connect 3 sets fan speed curves for supported controllers. Many controllers can instead follow the motherboard's PWM signal if you connect their PWM input to a fan header."
+    },
+    {
+      "q": "Is it safe to update Lian Li controller firmware?",
+      "a": "Yes, when done through L-Connect 3 from lian-li.com. Keep the PC running and the controller connected until the update finishes. If it fails, restart and run the update again."
+    }
+  ],
+  "sources": [
+    "Lian Li software downloads page (L-Connect 3)",
+    "Lian Li UNI FAN SL, AL, TL and SL-INF product pages and controller manuals",
+    "Lian Li Strimer Plus and Galahad product pages and manuals",
+    "Motherboard user manuals: 5 V ARGB header specifications",
+    "Microsoft support: Dynamic Lighting in Windows 11",
+    "SignalRGB and OpenRGB supported device lists"
+  ],
+  "products": [
+    "lian-li-o11-dynamic-evo",
+    "lian-li-lancool-217",
+    "lian-li-lancool-207"
+  ],
+  "related": [
+    "corsair-icue-rgb-software",
+    "asus-aura-sync-rgb-software",
+    "msi-mystic-light-rgb-software",
+    "gigabyte-rgb-fusion-software",
+    "asrock-polychrome-rgb-software",
+    "best-pc-case"
+  ]
+}
