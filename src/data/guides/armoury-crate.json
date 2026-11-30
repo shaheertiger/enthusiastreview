@@ -1,0 +1,207 @@
+{
+  "slug": "armoury-crate",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Armoury Crate: Download, Setup, Uninstall Tool and Fixes",
+  "h1": "Armoury Crate: Download, Setup and Uninstall",
+  "query": "armoury crate",
+  "description": "Armoury Crate installs in 5 steps from your ASUS board's support page. Setup, Aura Sync, the BIOS auto-install switch, the Uninstall Tool and 4 common fixes.",
+  "dek": "What ASUS Armoury Crate does, where to get it, how to stop the BIOS from installing it, how to remove it cleanly, and what to do when it will not see your parts.",
+  "quickAnswer": "Armoury Crate is ASUS's free Windows hub for Aura Sync lighting, fan control, driver and utility updates on ROG, TUF, Prime and ProArt boards. Download it from your motherboard's support page or ASUS's Armoury Crate page, close other RGB apps, install, restart, and let it update its own components. To remove it completely, use the Armoury Crate Uninstall Tool from ASUS, not just Windows Settings.",
+  "intro": [
+    "Armoury Crate is the control app ASUS ships for its motherboards, graphics cards, laptops and many peripherals. On a desktop board it is where you set Aura Sync lighting, adjust fans on supported boards, and check for driver and utility updates. Many ASUS boards also offer to install it automatically the first time Windows boots.",
+    "This guide covers the download, the BIOS auto-install option and how to turn it off, setup, Aura Sync, a clean uninstall with the Armoury Crate Uninstall Tool, fixes for the common problems, Armoury Crate SE on the ROG Ally, and the alternatives. Menu wording changes between versions, so where a label varies we describe what to look for instead of quoting it."
+  ],
+  "stepsHeading": "How to Install Armoury Crate, Step by Step",
+  "steps": [
+    {
+      "h": "Decide whether you need it",
+      "body": [
+        "You need Armoury Crate for custom Aura Sync lighting, synced effects across fans, strips and an ASUS graphics card, and some ASUS device settings. You do not need it to run the PC, to set fan curves (the BIOS does that), to turn the board's LEDs off (the BIOS does that too) or to update the BIOS, which is safer from inside the UEFI."
+      ]
+    },
+    {
+      "h": "Remove other RGB software first",
+      "body": [
+        "If iCUE, SignalRGB, OpenRGB, an older standalone Aura app or a previous Armoury Crate install is on the PC, uninstall it and restart. Two lighting tools fighting over one controller is the most common cause of missing devices and flicker. For an old Armoury Crate install, use the Uninstall Tool described below rather than Windows Settings alone."
+      ]
+    },
+    {
+      "h": "Download from ASUS",
+      "body": [
+        "Open your motherboard's page on asus.com (or rog.asus.com for ROG boards), go to Support, then Driver and Utility, choose your Windows version and look under software and utilities for Armoury Crate. ASUS also hosts the installer on its dedicated Armoury Crate page. It arrives as a small installer package that downloads the rest of the app during setup, so keep the PC online."
+      ]
+    },
+    {
+      "h": "Install and restart",
+      "body": [
+        "Unzip the package if needed, run the setup file as administrator and follow the prompts. Setup installs the main app plus background services for lighting and device detection. Restart Windows when it finishes, even if it does not ask, so the services start cleanly."
+      ]
+    },
+    {
+      "h": "Update its components and set lighting",
+      "body": [
+        "Open Armoury Crate and let it scan for devices. Check the update section in its settings for newer components and install them, then restart again if asked. Open Aura Sync, confirm your board, headers and any compatible devices are listed, and pick an effect. Turn off the optional extras you will not use so fewer modules run in the background."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Armoury Crate?",
+      "body": [
+        "Armoury Crate is ASUS's all-in-one Windows app. On desktop motherboards it brings together Aura Sync lighting, the Aura Creator effect editor, fan control on supported boards, a hardware overview, and an update center that checks for ASUS drivers and utilities. On ROG and TUF laptops it also handles performance modes and other system settings, and it controls many ROG keyboards, mice and headsets.",
+        "It replaced several separate ASUS tools over time, including the standalone Aura app and parts of AI Suite on older boards. That is why the right download depends on the board: recent boards list Armoury Crate, while some older boards still list standalone utilities. Our [ASUS Aura Sync guide](/asus-aura-sync-rgb-software/) covers lighting on both.",
+        "Armoury Crate is free. It is also one of the most criticized parts of the ASUS ecosystem in owner reports, mostly for its size, its background services and installs that stall. Most of those complaints have a fix, covered below, and you can skip the app entirely if you only want the lights off."
+      ]
+    },
+    {
+      "h": "Where Do You Download Armoury Crate?",
+      "body": [
+        "From ASUS only. The two official sources are your motherboard's support page (Driver and Utility section) and the Armoury Crate page on asus.com. Both give you the same free installer. Avoid driver-update sites and mirrors, which may host old or bundled copies.",
+        "If your board's page lists both Armoury Crate and an older standalone Aura or AI Suite package, use Armoury Crate unless the board predates it. Laptop owners should download from the laptop model's own support page, or let MyASUS or the preinstalled app update itself, because laptop builds include features desktop boards do not have.",
+        "The same support page lists BIOS files and chipset drivers. If a lighting or detection problem started after a hardware change, a BIOS update from that page is worth checking first; see [how to update ASUS BIOS](/how-to-update-asus-bios/)."
+      ]
+    },
+    {
+      "h": "Why Does Armoury Crate Install Itself, and How Do You Stop It?",
+      "body": [
+        "Many recent ASUS boards have a BIOS option to download and install the Armoury Crate app, and it is enabled by default. When it is on, the firmware passes a small installer to Windows, and the first time Windows boots you see a prompt offering to install Armoury Crate. This is why it appears on fresh Windows installs you never downloaded it for.",
+        "To turn it off, [enter the ASUS BIOS](/how-to-enter-asus-bios/) by pressing Del or F2 at startup, switch to Advanced Mode with F7, open the Tool tab and find the Armoury Crate entry. Set the download and install option to Disabled, then save and exit with F10. Do this before reinstalling Windows so the prompt never appears.",
+        "Turning the option off does not remove an existing install. If Armoury Crate is already on the PC, remove it with the Uninstall Tool as well. A BIOS update can reset settings to defaults, so check the option again after flashing."
+      ]
+    },
+    {
+      "h": "How Do You Set Up Aura Sync in Armoury Crate?",
+      "body": [
+        "Open Armoury Crate and go to the Aura Sync section. It lists the motherboard's own lighting, each RGB and addressable header, and any compatible ASUS graphics card, memory, cooler or peripheral it found. Pick an effect and color, and use the sync option to apply it across every listed device, or turn sync off to set each device separately.",
+        "Anything plugged into the board's headers works regardless of brand, as long as the connector matches: four-pin 12 V strips on the Aura RGB header, three-pin 5 V addressable strips on the addressable header, often labeled ADD_GEN2. Never put a 5 V strip on a 12 V header, which can burn out the LEDs. Our [Aura Sync guide](/asus-aura-sync-rgb-software/) covers header ratings and wiring.",
+        "For layered, timeline-based effects, Aura Creator is a separate, more advanced editor that installs as an Armoury Crate component. Most people never need it. Once an effect is set, many boards keep it in the lighting controller, so it shows even before Windows loads."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall Armoury Crate Completely?",
+      "body": [
+        "Use the Armoury Crate Uninstall Tool, a free download from ASUS's support site and the Armoury Crate page. Removing the app from Windows Settings alone can leave services, drivers and components behind, which can block a clean reinstall or keep a lighting service running that interferes with another RGB program.",
+        "Close Armoury Crate and any other ASUS app, download the Uninstall Tool, unzip it and run it as administrator. Let it finish, then restart. If you plan to reinstall, download a fresh installer afterwards rather than reusing an old one.",
+        "If you are leaving Armoury Crate for good, also turn off the download and install option in the BIOS Tool tab so it is not offered again. After the uninstall, the board's lights usually keep their last effect or fall back to a default rainbow; set them off in the BIOS if you want them dark."
+      ]
+    },
+    {
+      "h": "Why Is Armoury Crate Not Detecting My Devices?",
+      "body": [
+        "The usual causes, in order: another RGB program holds the same controller; Armoury Crate has not finished updating its components; the device is on the wrong header or not connected to the board at all; or the board needs a BIOS update. Close or uninstall iCUE, SignalRGB, OpenRGB and similar tools, restart, then check the update section in Armoury Crate's settings and install every pending component.",
+        "Windows 11's Dynamic Lighting setting can also take control of compatible devices. If you want Armoury Crate in charge, turn off the option that lets Windows control your lighting devices in Settings, Personalization, Dynamic Lighting.",
+        "Fans on a case hub need the hub's addressable cable plugged into a board header, and some hubs need SATA power, before Aura Sync can see them. Devices with their own controller, such as many Corsair, NZXT and Lian Li parts, will not show up at all; they need their own software. If nothing works after a clean reinstall with the Uninstall Tool, update the BIOS."
+      ]
+    },
+    {
+      "h": "What If Armoury Crate Is Stuck Installing or Updating?",
+      "body": [
+        "The installer downloads most of the app as it runs, so a slow or blocked connection, a VPN, or a security tool that blocks the download can leave it stuck at a percentage or on a loading screen. Check the PC is online without a VPN, give it time on a slow connection, then try again.",
+        "If it stays stuck or fails, run the Armoury Crate Uninstall Tool, restart, download a fresh installer from ASUS and run it as administrator. Make sure Windows itself is fully updated first, since some components rely on current Windows libraries. A half-finished install is the usual reason for repeat failures, which is why the Uninstall Tool comes before the retry."
+      ]
+    },
+    {
+      "h": "How Do You Fix Armoury Crate High CPU Usage?",
+      "body": [
+        "Owner reports regularly describe Armoury Crate and its services using noticeable CPU or memory in the background, often during scans, updates or animated lighting effects. Start by letting any pending update finish and restarting, since a stuck update can keep a service busy.",
+        "Next, cut what runs. Uninstall components you do not use, such as Aura Creator or Aura Wallpaper, and keep lighting effects simple; music and temperature-reactive effects need software running constantly. Check Task Manager to see which ASUS process is busy, then update or remove that component.",
+        "If you only use it to set lighting once, set the effect, confirm it holds after a restart, then remove Armoury Crate with the Uninstall Tool. Many boards keep the last effect in the controller."
+      ]
+    },
+    {
+      "h": "What Is Armoury Crate SE on the ROG Ally?",
+      "body": [
+        "Armoury Crate SE is the handheld version of the app, built for the ROG Ally family of Windows handhelds. It is not the desktop motherboard app. It works as a controller-friendly game launcher and settings hub, with the handheld's operating modes, controller mapping, display and system settings, and updates for the device's own firmware and drivers.",
+        "It comes preinstalled and updates itself. If it breaks, use the reinstall and update steps on your exact handheld model's ASUS support page rather than the desktop installer. Desktop fixes such as the BIOS Tool tab option do not apply to the Ally. For how the Ally's graphics compare with desktop cards, see our [ROG Ally GPU equivalent](/rog-ally-gpu-equivalent/) guide."
+      ]
+    },
+    {
+      "h": "What Are the Alternatives to Armoury Crate?",
+      "body": [
+        "For lighting off or a single default effect, the BIOS is enough: most recent ASUS boards have onboard LED options under the Advanced settings. For fan curves, the BIOS Q-Fan control does the job without any Windows app.",
+        "For mixed-brand RGB from one program, SignalRGB and OpenRGB both support many ASUS boards. Remove Armoury Crate with the Uninstall Tool before switching so its lighting service does not hold the controller. Older boards may still list a standalone Aura app, covered in our [Aura Sync guide](/asus-aura-sync-rgb-software/).",
+        "If you are comparing brands, MSI's equivalent is [MSI Center](/msi-center/), with lighting in its [Mystic Light](/msi-mystic-light-rgb-software/) module, and Gigabyte uses Gigabyte Control Center."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Uninstalling from Windows Settings only",
+      "Removing Armoury Crate the normal way can leave services and components behind that break a reinstall or fight another RGB app. Use ASUS's Armoury Crate Uninstall Tool, then restart."
+    ],
+    [
+      "Leaving the BIOS install option on",
+      "If you do not want Armoury Crate, disable the download and install option in the BIOS Tool tab before reinstalling Windows, or the prompt comes back on the next fresh install."
+    ],
+    [
+      "Running two RGB programs at once",
+      "Armoury Crate, iCUE, SignalRGB, OpenRGB and Windows Dynamic Lighting can all try to control the same lights. Keep one in charge, or devices vanish and effects flicker."
+    ],
+    [
+      "Flashing the BIOS from Windows",
+      "Armoury Crate can check for BIOS updates, but flashing inside the UEFI with EZ Flash 3 or with BIOS FlashBack is safer. A Windows crash mid-flash can corrupt the firmware."
+    ],
+    [
+      "Downloading from a mirror site",
+      "Third-party copies may be outdated or bundled with other software. Download Armoury Crate and the Uninstall Tool from asus.com or your board's support page."
+    ]
+  ],
+  "bottomLine": "Armoury Crate is ASUS's free hub for Aura Sync lighting, fan control and driver updates. Download it from your board's support page, remove other RGB apps, install, restart and update its components before setting lighting. If you do not want it, turn off the download and install option in the BIOS Tool tab and remove any existing copy with the Armoury Crate Uninstall Tool. Most problems come from a conflicting RGB app or a half-finished install, and a clean reinstall fixes most of them.",
+  "faqs": [
+    {
+      "q": "Is Armoury Crate safe?",
+      "a": "Yes, when downloaded from asus.com or your board's support page. It is ASUS's official software. Owner complaints are about its size and background services, not safety. If you do not want it running, remove it with the Armoury Crate Uninstall Tool."
+    },
+    {
+      "q": "Do I need Armoury Crate?",
+      "a": "No. Your PC runs without it. You need it for custom Aura Sync lighting and synced effects, and some ASUS device settings. Fan curves and turning LEDs off can be done in the BIOS, and BIOS updates are safer from inside the UEFI."
+    },
+    {
+      "q": "How do I stop Armoury Crate from installing automatically?",
+      "a": "Enter the BIOS, switch to Advanced Mode with F7, open the Tool tab and disable the Armoury Crate download and install option, then save with F10. This stops the prompt on the next Windows install but does not remove an existing copy."
+    },
+    {
+      "q": "Where do I get the Armoury Crate Uninstall Tool?",
+      "a": "From ASUS: it is offered on the Armoury Crate page on asus.com and on many motherboard support pages next to the installer. Unzip it, run it as administrator, and restart when it finishes."
+    },
+    {
+      "q": "Why is Armoury Crate stuck on loading or installing?",
+      "a": "Usually the installer cannot finish downloading its components, or an earlier install was left half-done. Turn off any VPN, run the Uninstall Tool, restart, download a fresh installer from ASUS and run it as administrator."
+    },
+    {
+      "q": "What is the difference between Armoury Crate and Armoury Crate SE?",
+      "a": "Armoury Crate is the app for ASUS desktops, motherboards, laptops and peripherals. Armoury Crate SE is the handheld version for the ROG Ally family, with a game launcher, operating modes and controller settings. Get help for SE from your handheld's support page."
+    },
+    {
+      "q": "Is Aura Sync part of Armoury Crate?",
+      "a": "Yes, on current boards. Aura Sync is the lighting section inside Armoury Crate. Some older boards list a standalone Aura app instead; use whichever your board's support page offers."
+    },
+    {
+      "q": "Can I update the BIOS with Armoury Crate?",
+      "a": "It can check for and download BIOS updates on supported boards, but flashing from inside the UEFI with EZ Flash 3, or with BIOS FlashBack, is safer. Our ASUS BIOS update guide walks through both."
+    }
+  ],
+  "sources": [
+    "ASUS Armoury Crate product and download page, including the Armoury Crate Uninstall Tool",
+    "ASUS support FAQs on installing, updating and uninstalling Armoury Crate",
+    "ASUS motherboard support pages (Driver and Utility) and UEFI BIOS manuals: Tool menu, Armoury Crate option",
+    "ASUS ROG Ally support pages: Armoury Crate SE",
+    "Microsoft support: Dynamic Lighting in Windows 11",
+    "SignalRGB and OpenRGB supported device lists"
+  ],
+  "products": [
+    "asus-tuf-gaming-b650-plus-wifi",
+    "asus-rog-strix-x570-e-gaming"
+  ],
+  "related": [
+    "asus-aura-sync-rgb-software",
+    "msi-center",
+    "gigabyte-control-center",
+    "signalrgb",
+    "how-to-update-asus-bios",
+    "msi-mystic-light-rgb-software"
+  ]
+}

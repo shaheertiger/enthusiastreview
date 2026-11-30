@@ -1,0 +1,142 @@
+{
+  "slug": "signalrgb",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "SignalRGB: Download, Setup, Mixed-Brand Sync and Fixes",
+  "h1": "SignalRGB: Download, Setup and Fixes",
+  "query": "signalrgb",
+  "description": "SignalRGB syncs RGB from many brands in one app, set up in 5 steps. Free vs paid, the OpenRGB alternative, and fixes for missing devices and flicker.",
+  "dek": "What SignalRGB is, where to get it, how to set it up without fighting your brand apps, how it compares with OpenRGB, and what to do when devices go missing or flicker.",
+  "quickAnswer": "SignalRGB is a third-party Windows app that controls lighting from many brands in one place: motherboards, memory, coolers, fans, graphics cards and peripherals. Download it from signalrgb.com, close or uninstall brand RGB apps, install and restart, then let it detect your devices. A free tier covers basic control; a paid tier adds extra features. OpenRGB is the free, open-source alternative.",
+  "intro": [
+    "A PC built from mixed parts usually ends up with three or four lighting apps: one for the motherboard, one for the memory, one for the cooler and one for the keyboard. SignalRGB replaces them with a single app that drives devices from many brands and runs one effect across all of them.",
+    "This guide covers what SignalRGB is, free versus paid in general terms, the download source, setup, motherboard ARGB headers, syncing mixed brands, OpenRGB as the free open-source option, fixes for the common problems, and when the brand's own app is the better choice. Menu wording changes between releases, so where a label varies we describe what to look for instead of quoting it."
+  ],
+  "stepsHeading": "How to Set Up SignalRGB, Step by Step",
+  "steps": [
+    {
+      "h": "Check that your devices are supported",
+      "body": [
+        "SignalRGB publishes a supported device list on its website. Search it for your motherboard, memory, cooler, fan controller, graphics card and peripherals. Support varies by exact model and controller, so a brand being listed does not guarantee every product from it is."
+      ]
+    },
+    {
+      "h": "Close or uninstall brand RGB apps",
+      "body": [
+        "Uninstall or fully exit RGB Fusion or Gigabyte Control Center, Armoury Crate, Mystic Light or MSI Center, Polychrome, iCUE, NZXT CAM, L-Connect and similar tools, including their tray icons and background services. Two apps writing to the same controller is the main cause of flicker and missing devices. If you need a brand app for fan or pump control, keep it but turn off its lighting control."
+      ]
+    },
+    {
+      "h": "Download and install SignalRGB",
+      "body": [
+        "Download the installer from SignalRGB's official site, signalrgb.com, not a mirror. Run it, sign in or create an account when it asks, and restart Windows so it starts with a clean set of controllers."
+      ]
+    },
+    {
+      "h": "Let it detect devices, then set up headers",
+      "body": [
+        "Open SignalRGB and check its device list. USB devices and supported motherboards, memory and graphics cards usually appear on their own; some need a plugin or an extra permission prompt. For motherboard ARGB headers, open the board's device page and tell SignalRGB what is plugged into each header, such as a fan model or a strip with a set LED count, so effects map correctly."
+      ]
+    },
+    {
+      "h": "Arrange your layout and pick an effect",
+      "body": [
+        "Place each device on SignalRGB's layout canvas where it sits in your case or on your desk. Effects are drawn across the canvas, so a wave or gradient moves through the PC in the order you set. Pick an effect from the library, adjust colors and brightness, and save."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is SignalRGB?",
+      "body": [
+        "SignalRGB is a Windows lighting app from WhirlwindFX that controls RGB devices from many brands through one interface. Instead of each maker's app controlling its own parts, SignalRGB talks to the motherboard's lighting controller, the memory, the cooler, the graphics card, fan hubs, keyboards, mice and headsets directly, and plays one effect across all of them.",
+        "It works by supporting each device's controller itself, through built-in support and community plugins. That is why support is listed per model: a new motherboard or fan hub may need an update before SignalRGB sees it."
+      ]
+    },
+    {
+      "h": "Is SignalRGB Free?",
+      "body": [
+        "Partly. SignalRGB has a free tier that covers device detection and basic lighting control, and a paid subscription tier that unlocks extra features, such as additional effects and integrations. What each tier includes and what the paid tier costs change over time, so check the pricing page on signalrgb.com before you decide.",
+        "For syncing lights across brands with a simple effect, start on the free tier and upgrade only if you want a feature it lacks."
+      ]
+    },
+    {
+      "h": "Where Do You Download SignalRGB?",
+      "body": [
+        "From signalrgb.com. The official installer is Windows only. Avoid third-party download sites, which may host old or repackaged copies; SignalRGB updates itself and its device support from inside the app.",
+        "Searches for 'signal rgb download' and 'rgb controller' often lead to the same place. If you are looking for a hardware RGB controller rather than software, that is a powered ARGB hub, and SignalRGB can usually drive it through the motherboard header it plugs into."
+      ]
+    },
+    {
+      "h": "How Do You Use SignalRGB With Motherboard ARGB Headers?",
+      "body": [
+        "Anything plugged into the board's ARGB or RGB headers is controlled through the motherboard's lighting controller, so the board itself must be supported. Once it is, SignalRGB lists each header. It cannot tell what is connected to a header, so you set the device or LED count per header; get it wrong and effects will look cut off or stretched.",
+        "Wiring rules do not change with the software: 5 V addressable strips go on 5 V ARGB headers and 12 V RGB strips go on 12 V RGB headers. Plugging a 5 V strip into a 12 V header can burn out its LEDs. Brand pages cover the header names: Gigabyte's [RGB Fusion](/gigabyte-rgb-fusion-software/), [ASRock Polychrome](/asrock-polychrome-rgb-software/), [ASUS Aura Sync](/asus-aura-sync-rgb-software/) and [MSI Mystic Light](/msi-mystic-light-rgb-software/)."
+      ]
+    },
+    {
+      "h": "How Do You Sync Mixed RGB Brands in SignalRGB?",
+      "body": [
+        "Get every device into SignalRGB's device list, place each one on the layout canvas, then apply one effect. Because effects are drawn across the canvas, a Corsair memory kit, an NZXT cooler, ARGB fans on a Gigabyte board and a Razer keyboard follow the same wave or color in the order you arranged them.",
+        "Two things make or break it. First, every brand app must be out of the way, or it will overwrite SignalRGB's colors. Second, some devices are controlled through another device: fans on a hub plugged into a motherboard header show up under the motherboard, not as their own device. Corsair users can read our [iCUE guide](/corsair-icue-rgb-software/) for what iCUE controls if you keep it for cooling."
+      ]
+    },
+    {
+      "h": "What Is OpenRGB, and Is It Better Than SignalRGB?",
+      "body": [
+        "OpenRGB is a free, open-source RGB control app, available for Windows and Linux among other systems. Like SignalRGB, it drives lighting from many brands without their own apps. It is maintained by volunteers, has no paid tier and no account, and its supported device list is on openrgb.org.",
+        "The trade-off is polish. SignalRGB has a larger effects library, a visual layout canvas and a more guided setup; OpenRGB is lighter and more manual, with a simpler effects engine and plugins for more. On Windows, some OpenRGB features need it to run as administrator, and it uses a low-level driver for motherboard and memory access; some security tools have flagged older versions of that driver, so use the current release from openrgb.org.",
+        "Choose SignalRGB if you want rich effects with little setup. Choose OpenRGB if you want free and open source, use Linux, or want a small app that sets static colors and exits. Do not run both at once."
+      ]
+    },
+    {
+      "h": "Why Is SignalRGB Not Detecting My Devices?",
+      "body": [
+        "The usual causes, in order: the device is not on SignalRGB's supported list; a brand app is still holding the controller; the device needs a plugin or a SignalRGB update; or the hardware is wired to something SignalRGB cannot see.",
+        "Check the supported list for your exact model, then make sure brand apps and their background services are fully closed or uninstalled, and restart. Update SignalRGB. For fans and strips, check they are on the motherboard's ARGB header or a supported hub, and that any hub has its power cable connected. If board lighting is missing entirely, check it is not turned off in the BIOS and that the BIOS is current; Gigabyte owners can follow our [Gigabyte BIOS update guide](/how-to-update-gigabyte-bios/)."
+      ]
+    },
+    {
+      "h": "Why Does My RGB Flicker With SignalRGB?",
+      "body": [
+        "Almost always because two programs are sending lighting commands to the same device. Flicker, colors jumping between two effects, or lights that reset after a reboot point to a brand app, a second third-party tool such as OpenRGB, or Windows 11's Dynamic Lighting.",
+        "Turn off Dynamic Lighting under Settings, Personalization, Dynamic Lighting, by switching off its option to use Dynamic Lighting on your devices. Then check the tray and Task Manager for lighting services from Gigabyte Control Center, Armoury Crate, MSI Center, iCUE and others, and uninstall or disable them. If one device still flickers, disable it in SignalRGB to confirm which app is fighting over it."
+      ]
+    },
+    {
+      "h": "When Should You Use the Brand App Instead?",
+      "body": [
+        "Use the maker's own app when your PC is mostly one brand, when a device is not on SignalRGB's list, or when you need features SignalRGB does not cover, such as firmware updates, pump and fan curves on some AIOs, keyboard macros, or mouse settings. Brand apps also set lighting that is saved to the device, so you can uninstall them afterward.",
+        "Many people mix the two: the brand app for firmware and cooling with its lighting control off, and SignalRGB for lighting. For Gigabyte boards, our [Gigabyte Control Center guide](/gigabyte-control-center/) covers trimming GCC to the modules you need."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Running brand apps alongside SignalRGB", "RGB Fusion, Armoury Crate, Mystic Light, iCUE and others fight SignalRGB for the same controllers and cause flicker or missing devices. Uninstall them, or turn their lighting control off if you keep them for cooling."],
+    ["Forgetting Windows Dynamic Lighting", "Windows 11's Dynamic Lighting can take over compatible devices and override SignalRGB. Turn it off in Settings, Personalization, Dynamic Lighting if SignalRGB is in charge."],
+    ["Not setting what is on each ARGB header", "SignalRGB cannot see what is plugged into a motherboard header. Set the fan model or LED count per header, or effects will look cut off or misaligned."],
+    ["Assuming every product from a brand works", "Support is per model and per controller. Check SignalRGB's supported device list for the exact part before you buy it for a SignalRGB build."],
+    ["Running SignalRGB and OpenRGB together", "Both control the same hardware. Pick one, uninstall the other, and restart before setting effects."]
+  ],
+  "bottomLine": "SignalRGB is the easiest way to sync lighting across mixed brands from one Windows app: download it from signalrgb.com, remove or quiet brand RGB apps, install, let it detect devices, set what is on each motherboard header and arrange your layout. The free tier covers basic sync; check the official site for what the paid tier adds. OpenRGB is the free, open-source alternative. If devices go missing or flicker, look for a competing app or Windows Dynamic Lighting first.",
+  "faqs": [
+    {"q": "What is SignalRGB?", "a": "SignalRGB is a third-party Windows app that controls RGB lighting from many brands in one place, including motherboards, memory, coolers, fans, graphics cards and peripherals, and runs one effect across all of them."},
+    {"q": "Is SignalRGB free?", "a": "It has a free tier for device detection and basic lighting control, and a paid subscription tier with extra features such as additional effects. Tier contents and pricing change, so check signalrgb.com for current details."},
+    {"q": "Is SignalRGB safe to download?", "a": "Download it only from the official site, signalrgb.com. Like other RGB apps, it needs low-level access to talk to motherboard and memory controllers, so security tools sometimes flag RGB software; avoid copies from mirror sites."},
+    {"q": "Is OpenRGB better than SignalRGB?", "a": "It depends on what you want. OpenRGB is free, open source, needs no account and runs on Linux as well as Windows, but it is more manual. SignalRGB has more effects, a visual layout and an easier setup. Both support many brands; check each project's device list."},
+    {"q": "Do I need to uninstall iCUE or Armoury Crate for SignalRGB?", "a": "You need them out of the lighting. Uninstalling is cleanest. If you keep a brand app for fan curves, pump control or firmware updates, turn off its lighting control and close its lighting service so it does not fight SignalRGB."},
+    {"q": "Why does SignalRGB not see my RAM or motherboard?", "a": "The model may not be supported, a brand app may still hold the controller, or SignalRGB needs an update. Check the supported list, uninstall brand apps, restart, update SignalRGB, and check board lighting is enabled in the BIOS."},
+    {"q": "Does SignalRGB work with Windows Dynamic Lighting?", "a": "They conflict when both try to control the same device. If SignalRGB is in charge, turn off Dynamic Lighting in Settings, Personalization, Dynamic Lighting, then restart SignalRGB."},
+    {"q": "Does SignalRGB keep my lighting when it is closed?", "a": "Generally not. SignalRGB drives effects live, so most devices fall back to their saved or default lighting when it is closed. Leave it running in the background, or set a saved effect with the brand app if you want lights without software running."}
+  ],
+  "sources": [
+    "SignalRGB official site: download, supported devices and pricing pages",
+    "OpenRGB official site and project documentation: supported devices and setup notes",
+    "Microsoft support: Dynamic Lighting in Windows 11",
+    "Gigabyte, ASUS, MSI and ASRock motherboard manuals: RGB and ARGB header specifications",
+    "Corsair support: iCUE and third-party lighting software"
+  ],
+  "related": ["gigabyte-control-center", "gigabyte-rgb-fusion-software", "corsair-icue-rgb-software", "asrock-polychrome-rgb-software", "armoury-crate", "msi-center"]
+}

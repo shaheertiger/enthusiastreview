@@ -1,0 +1,172 @@
+{
+  "slug": "intel-iris-xe-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "Intel Iris Xe GPU Equivalent: NVIDIA and AMD Match by Chip",
+  "h1": "Intel Iris Xe GPU Equivalent",
+  "query": "intel iris xe gpu equivalent",
+  "description": "Intel Iris Xe with 96 EUs plays games roughly like a GT 1030 or MX350, and the 80 EU version like an MX250. See the match for 11th, 12th and 13th gen chips.",
+  "dek": "The closest NVIDIA and AMD graphics to Intel Iris Xe in 11th, 12th and 13th gen Core laptops, by version, with the memory catch that changes the answer.",
+  "quickAnswer": "Intel Iris Xe with 96 execution units, in Core i7 laptop chips from 11th to 13th gen, performs roughly like a desktop GT 1030 or a laptop MX350 in games. The 80 EU version in Core i5 chips is about 15 to 20 percent slower, around an MX250. Both need dual-channel memory. An MX450, Radeon 680M, Meteor Lake Arc or GTX 1050 is clearly faster.",
+  "intro": [
+    "Intel Iris Xe is the integrated graphics in most Core i5 and Core i7 laptops sold from late 2020 to 2023: 11th gen Tiger Lake, 12th gen Alder Lake and 13th gen Raptor Lake. This page matches each version to the desktop graphics card and laptop GPU that perform most like it in games, and to the newer integrated graphics that replaced it.",
+    "Matches are estimates from Intel's published specs and the broad pattern of independent laptop reviews, rounded to the nearest card. We have not tested these laptops. Iris Xe results depend heavily on the laptop's memory and power limit, so read the first section before comparing two machines."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why Two Iris Xe Laptops Differ",
+      "body": [
+        "Iris Xe comes in two sizes. The full version has 96 execution units (EUs), or 768 shading units, and ships in Core i7 chips. The cut-down version has 80 EUs and ships in most Core i5 chips. Core i3 chips use a smaller 48 to 64 EU version that Intel brands as UHD Graphics, not Iris Xe.",
+        "Memory is the biggest factor after EU count. Iris Xe borrows system RAM as video memory and needs two memory channels. If a laptop has a single RAM stick, or soldered single-channel memory, Intel's driver reports the GPU as Intel UHD Graphics instead of Iris Xe, and games run noticeably slower. Faster memory, such as LPDDR4X-4266 or LPDDR5 against plain DDR4-3200, also helps.",
+        "Power is the other factor. The same Core i7-1165G7 runs at 12 to 28 W depending on the laptop maker's settings, and a thin fanless or quiet laptop can land well below a thicker one. The matches below are for a well-configured laptop with dual-channel memory. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ]
+    },
+    {
+      "h": "Intel Iris Xe GPU Equivalents: Desktop and Laptop",
+      "body": [
+        "The closest desktop card, laptop GPU and AMD integrated GPU for each Iris Xe version, in games, estimated, with dual-channel memory. Read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/) to compare with laptops that have a dedicated GPU."
+      ],
+      "table": {
+        "caption": "Intel Iris Xe to desktop, laptop and AMD integrated graphics, gaming, estimated",
+        "head": ["Iris Xe version", "Found in", "Closest desktop card", "Closest laptop GPU", "Closest AMD iGPU"],
+        "rows": [
+          ["Iris Xe 96 EU", "Core i7-1165G7, i7-1185G7, i7-1255U, i7-1260P, i7-1355U, i7-1360P", "GT 1030 (roughly)", "MX350 (roughly)", "Vega 8"],
+          ["Iris Xe 80 EU", "Core i5-1135G7, i5-1235U, i5-1240P, i5-1335U, i5-1340P", "A step below GT 1030", "MX250 (roughly)", "Vega 7 in thin laptops, a little below"],
+          ["Iris Xe in single-channel mode", "Any of the above with one memory channel", "Below GT 1030", "Below MX250", "Below Vega 8"],
+          ["UHD Graphics (48 to 64 EU)", "Core i3-1115G4, i3-1215U, i3-1315U", "Around GT 730", "Below MX250", "Radeon 610M class"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Iris Xe 96 EU Equivalent?",
+      "body": [
+        "Iris Xe with 96 EUs plays games roughly like a desktop GT 1030 or a laptop MX350. That is the version in Core i7 U and P-series chips such as the i7-1165G7, i7-1255U and i7-1355U, and in 12th and 13th gen H-series chips such as the i7-12700H, where it is usually paired with a dedicated GPU anyway.",
+        "In practice, that means esports titles such as Valorant, League of Legends, Counter-Strike 2 and Fortnite at 1080p low to 720p, and older games from the early to mid 2010s at modest settings. Demanding new games mostly run well under 30 fps even at 720p low, or need upscaling such as XeSS or FSR to be playable.",
+        "Outside games it does well. Iris Xe has a capable media engine with hardware decoding for AV1, HEVC and VP9, and handles 4K video, photo editing and multiple displays without trouble."
+      ]
+    },
+    {
+      "h": "What Is the Intel Iris Xe 80 EU Equivalent?",
+      "body": [
+        "The 80 EU Iris Xe in most Core i5 chips, such as the i5-1135G7, i5-1235U and i5-1335U, is about 15 to 20 percent slower than the 96 EU version. That puts it a step below a desktop GT 1030, around a laptop MX250.",
+        "The gap between i5 and i7 is often smaller than the gap between two laptops. A Core i5 laptop with fast dual-channel LPDDR5 and a 28 W power limit can match or beat a Core i7 laptop with single-channel DDR4 at 15 W. Check the memory configuration before paying more for a Core i7 for graphics alone."
+      ]
+    },
+    {
+      "h": "What Is the Iris Xe Equivalent in 11th, 12th and 13th Gen?",
+      "body": [
+        "All three generations use the same Xe-LP graphics design, so the EU count matters far more than the generation. An 11th gen Core i7-1165G7, a 12th gen i7-1255U and a 13th gen i7-1355U all land in the GT 1030 to MX350 range with dual-channel memory.",
+        "The differences come from memory and clocks. 11th gen Tiger Lake supports DDR4-3200 and LPDDR4X-4266. 12th and 13th gen add DDR5 and LPDDR5 support, which gives the GPU more bandwidth when the laptop maker uses it, and 13th gen chips run slightly higher graphics clocks. Neither change moves Iris Xe into a new tier.",
+        "The 12th and 13th gen P-series chips, such as the i7-1260P and i7-1360P, sit at a higher default power level than the U-series and usually hold the top of the range. The 11th gen desktop Core chips do not use Iris Xe: they have UHD 750 graphics with 32 EUs."
+      ],
+      "table": {
+        "caption": "Iris Xe by generation, gaming tier with dual-channel memory, estimated",
+        "head": ["Generation", "Example chips (96 EU / 80 EU)", "Memory support", "Gaming tier"],
+        "rows": [
+          ["11th gen (Tiger Lake)", "i7-1165G7 / i5-1135G7", "DDR4-3200, LPDDR4X-4266", "GT 1030 to MX350 / around MX250"],
+          ["12th gen (Alder Lake)", "i7-1255U, i7-1260P / i5-1235U, i5-1240P", "DDR4, DDR5, LPDDR4X, LPDDR5", "Same tier; a little higher with LPDDR5"],
+          ["13th gen (Raptor Lake)", "i7-1355U, i7-1360P / i5-1335U, i5-1340P", "DDR4, DDR5, LPDDR4X, LPDDR5", "Same tier; slightly higher clocks"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Iris Xe Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the 96 EU Iris Xe is roughly a desktop GT 1030 or a laptop MX350, and the 80 EU version roughly an MX250. Both are a long way from any GeForce GTX card.",
+        "The MX450, common in 11th gen laptops, is a step faster than Iris Xe, by a clear margin in its higher-power versions. The GTX 1050 and GTX 1650 laptop and desktop cards are much faster again. Some 11th gen laptops shipped with Intel's Iris Xe MAX, a small dedicated GPU with the same 96 EU design and its own 4 GB of memory; it lands around an MX350 to MX450, not far above the integrated version."
+      ]
+    },
+    {
+      "h": "Intel Iris Xe vs Intel Arc Graphics (Meteor Lake): How Much Faster?",
+      "body": [
+        "Intel's Arc graphics in Core Ultra 100H laptops (Meteor Lake), such as the Core Ultra 7 155H, are a large step up from Iris Xe. With eight Xe cores and dual-channel memory, they land between a GTX 1050 Ti and a GTX 1650, roughly double the gaming tier of the 96 EU Iris Xe by the broad pattern of independent reviews.",
+        "The Arc 140V in Core Ultra 200V (Lunar Lake) laptops goes further, to roughly GTX 1650 class. If you are replacing an Iris Xe laptop and want light gaming, either is a real upgrade. Core Ultra U-series chips, such as the Core Ultra 7 155U, carry smaller Intel Graphics with four Xe cores and are a much smaller step over Iris Xe. For the full Intel Arc lineup, see the [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel Iris Xe against newer Intel integrated graphics, gaming tier, estimated",
+        "head": ["Intel iGPU", "Typical laptop chip", "Closest desktop card", "Versus Iris Xe 96 EU"],
+        "rows": [
+          ["Arc 140V", "Core Ultra 7 258V", "GTX 1650 class", "Much faster"],
+          ["Arc 130V", "Core Ultra 5 226V", "Between GTX 1050 Ti and GTX 1650", "Much faster"],
+          ["Arc (8 Xe cores, Meteor Lake)", "Core Ultra 7 155H", "Between GTX 1050 Ti and GTX 1650", "Much faster"],
+          ["Intel Graphics (4 Xe cores)", "Core Ultra 7 155U", "A little above GT 1030", "A little faster"],
+          ["Iris Xe 96 EU", "Core i7-1255U", "GT 1030 (roughly)", "Baseline"],
+          ["Iris Xe 80 EU", "Core i5-1235U", "A step below GT 1030", "About 15 to 20 percent slower"]
+        ]
+      }
+    },
+    {
+      "h": "Intel Iris Xe vs Radeon 680M and 780M: Which Is Faster?",
+      "body": [
+        "AMD's Radeon 680M and 780M are clearly faster than Iris Xe in games. The Radeon 680M in Ryzen 6000 laptops lands around a GTX 1050 Ti, and the 780M in Ryzen 7040 and 8040 laptops between a GTX 1050 Ti and a GTX 1650. Both play many recent games at 1080p low that Iris Xe cannot run smoothly.",
+        "The fair AMD match for Iris Xe is the older Vega graphics. Vega 8 in Ryzen 5000 laptops and the desktop Ryzen 7 5700G lands at the same GT 1030 to MX350 level as 96 EU Iris Xe. The Radeon 660M in Ryzen 5 6600U and 7535U laptops is a step faster, around an MX450 to GTX 1050."
+      ],
+      "table": {
+        "caption": "Intel Iris Xe against AMD integrated graphics, gaming tier, estimated",
+        "head": ["AMD iGPU", "Typical laptop chip", "Closest desktop card", "Versus Iris Xe 96 EU"],
+        "rows": [
+          ["Radeon 780M", "Ryzen 7 7840U, 8840U", "Between GTX 1050 Ti and GTX 1650", "Much faster"],
+          ["Radeon 680M", "Ryzen 7 6800U, 7735U", "GTX 1050 Ti (roughly)", "Much faster"],
+          ["Radeon 660M", "Ryzen 5 6600U, 7535U", "MX450 to GTX 1050", "Faster"],
+          ["Vega 8", "Ryzen 7 5700U, Ryzen 5 5500U", "GT 1030 to MX350", "About level"],
+          ["Vega 7", "Ryzen 5 5600U, 5600H", "GT 1030 (roughly)", "About level"]
+        ]
+      }
+    },
+    {
+      "h": "Is Intel Iris Xe Good for Gaming?",
+      "body": [
+        "For light gaming, yes; for new games, no. Iris Xe is fine for esports titles, indie games, older games and cloud gaming services such as GeForce Now and Xbox Cloud Gaming, which run on any laptop with a good connection.",
+        "Three settings help the most. Make sure the laptop runs dual-channel memory, which Windows shows by naming the GPU Iris Xe rather than UHD Graphics in Device Manager. Plug the laptop in and pick the best performance power mode. And keep the Intel graphics driver current; our guide on [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) covers the steps.",
+        "If you are buying a laptop for gaming, Iris Xe is the wrong place to start. A laptop with a Radeon 780M, Arc 140V or a dedicated GPU is several tiers faster."
+      ]
+    },
+    {
+      "h": "Graphics Card to Iris Xe: What Beats Intel Iris Xe?",
+      "body": [
+        "The reverse lookup. Nearly every desktop graphics card from the last ten years at GTX 1050 level or above beats Iris Xe clearly, and current entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are many times faster. Among laptop graphics, the table shows where Iris Xe lands."
+      ],
+      "table": {
+        "caption": "Where Intel Iris Xe 96 EU lands against other graphics, games",
+        "head": ["Option", "Versus Iris Xe 96 EU"],
+        "rows": [
+          ["UHD 620, Iris Xe in single-channel mode", "Slower"],
+          ["GT 1030, MX350, Vega 8, Adreno X1-45", "About level"],
+          ["MX450, Radeon 660M", "Faster"],
+          ["GTX 1050, Radeon 680M", "Much faster"],
+          ["Radeon 780M, Meteor Lake Arc, Arc 140V, GTX 1650", "Much faster, about double or more"],
+          ["Laptop RTX 3050, RTX 4050 or RTX 5050", "Several times faster"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "Many times faster"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Ignoring single-channel memory", "A laptop with one RAM stick runs Iris Xe as Intel UHD Graphics, noticeably slower. If Device Manager shows UHD Graphics on a Core i5 or i7 from 11th to 13th gen, adding a matching second stick, where the laptop has a free slot, restores Iris Xe."],
+    ["Paying extra for a Core i7 for graphics", "The 96 EU Core i7 is only about 15 to 20 percent faster than the 80 EU Core i5. Memory speed, dual-channel setup and power limit change results as much, so a well-configured Core i5 laptop can match a poorly configured Core i7."],
+    ["Treating 13th gen as a big upgrade on 11th gen", "All three generations use the same Xe-LP graphics. For gaming, a 13th gen Iris Xe laptop is in the same tier as an 11th gen one. Core Ultra H-series Arc or a Ryzen with Radeon 780M is the real step."],
+    ["Confusing Iris Xe with Intel Arc", "Iris Xe and Arc both use Intel's Xe architecture, but Arc graphics in Core Ultra H and 200V chips are roughly twice as fast or more. A Core Ultra U-series chip carries smaller Intel Graphics, not Arc, and is close to Iris Xe."]
+  ],
+  "bottomLine": "Intel Iris Xe with 96 EUs, in 11th to 13th gen Core i7 laptops, plays games roughly like a desktop GT 1030 or laptop MX350, and the 80 EU Core i5 version about 15 to 20 percent slower, around an MX250. The generation barely changes that; dual-channel memory and the power limit do. An MX450 or Radeon 660M is a step faster, and a Radeon 680M, 780M, Meteor Lake Arc or Arc 140V is roughly double or more. For new games, plan on a dedicated GPU.",
+  "faqs": [
+    {"q": "What GPU is Intel Iris Xe equivalent to?", "a": "The 96 EU version in Core i7 chips roughly matches a desktop GT 1030 or a laptop MX350 in games. The 80 EU version in Core i5 chips is a step slower, around an MX250. Both need dual-channel memory to reach those levels."},
+    {"q": "Is Intel Iris Xe equivalent to a GTX 1050?", "a": "No. A GTX 1050 is much faster than Iris Xe in games, by a wide margin. The closer matches are a GT 1030 for desktop cards and an MX350 for laptop GPUs."},
+    {"q": "Is Intel Iris Xe better than an MX450?", "a": "No, the MX450 is a step faster, clearly so in its higher-power versions. The MX350 and MX250 are the closer matches: the 96 EU Iris Xe roughly equals an MX350, and the 80 EU version an MX250."},
+    {"q": "Is Iris Xe better than Radeon Vega 8?", "a": "They are about level. The 96 EU Iris Xe and Vega 8 both land around a GT 1030 or MX350 with dual-channel memory. Results swing more with the laptop's memory and power limit than between the two GPUs."},
+    {"q": "Is Intel Arc Graphics better than Iris Xe?", "a": "Yes, much better. The Arc graphics in Core Ultra H-series and 200V laptops land between a GTX 1050 Ti and a GTX 1650, roughly double the 96 EU Iris Xe or more. The smaller Intel Graphics in Core Ultra U-series chips is only a little faster than Iris Xe."},
+    {"q": "Is the Radeon 680M better than Iris Xe?", "a": "Yes, clearly. The Radeon 680M in Ryzen 6000 and Ryzen 7035 laptops lands around a GTX 1050 Ti, well above the GT 1030 level of the 96 EU Iris Xe. The Radeon 780M is faster again."},
+    {"q": "Why does my laptop say Intel UHD Graphics instead of Iris Xe?", "a": "Because the memory is running in single-channel mode. Intel reports Iris Xe as UHD Graphics when only one memory channel is populated, and it runs slower that way. Adding a matching second stick, where the laptop has a free slot, fixes it."},
+    {"q": "Can Intel Iris Xe run GTA 5 or Fortnite?", "a": "Yes, at low settings. Esports and older games such as GTA 5, Fortnite, Valorant and Counter-Strike 2 run at 720p to 1080p low on the 96 EU Iris Xe with dual-channel memory. Demanding new games mostly do not run smoothly."}
+  ],
+  "sources": [
+    "Intel ARK specifications for 11th, 12th and 13th gen Core mobile processors",
+    "Intel Iris Xe graphics and Iris Xe MAX product information",
+    "Intel Core Ultra 100 and 200V series graphics specifications",
+    "AMD Radeon 660M, 680M and 780M and Ryzen 5000 Vega graphics specifications",
+    "NVIDIA GeForce MX and GT 1030 specifications",
+    "Independent laptop reviews from Notebookcheck, PCWorld, Tom's Hardware and Hardware Canucks"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": ["integrated-graphics-equivalents", "intel-arc-gpu-equivalents", "laptop-gpu-equivalents", "snapdragon-x-gpu-equivalent", "apple-m-series-gpu-equivalents"]
+}

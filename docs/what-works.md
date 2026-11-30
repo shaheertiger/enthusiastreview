@@ -43,6 +43,80 @@ comparisons (8 GB vs 16 GB, GRE vs XT) when Bing shows the pair, and the deals p
 how-tos keep their slots outside those windows. Recheck the per-page numbers after Cyber Monday (30 Nov) to see
 how much of the gain holds.
 
+## Update 30 Nov 2026: what rose, what dropped, and why
+
+Vercel non-Google search visitors per day, 20-25 Nov vs 26-30 Nov (Black Friday to Cyber Monday). Bing figures
+are the API's page stats for the latest week (about 21-28 Nov).
+
+| Page | 20-25 Nov /day | 26-30 Nov /day | Bing week impr / clicks / pos |
+|---|---:|---:|---|
+| `/amd-vs-nvidia-gpu-equivalents` | 5.8 | **9.8** | 825 / 10 / 6 |
+| `/asrock-polychrome-rgb-software` | 2.8 | **5.2** | 1,734 / 11 / 8 |
+| `/laptop-gpu-equivalents` | 3.2 | **4.8** | 274 / 13 / **4 (4.7% CTR, best on the site)** |
+| `/intel-arc-gpu-equivalents` | 2.2 | **4.0** | 495 / 7 / 5 |
+| `/gigabyte-rgb-fusion-software` | 0.5 | **3.0** | 523 / 8 / 7 |
+| `/equivalents` hub | 0 | 2.8 | 81 / 1 / 5 |
+| `/how-to-turn-off-nvidia-overlay` | 1.5 | 2.8 | 722 / 3 / 7 |
+| `/how-to-update-gigabyte-bios` | 1.7 | 2.6 | 578 / 4 / 6 |
+| `/console-gpu-equivalents` | **3.7** | **1.4** | 1,297 / 4 / 6 |
+| `/compare/rx-9070-xt-vs-rtx-5080` | 2.0 | 1.4 | 397 / 7 / 6 |
+| `/best-budget-gaming-pc` | 1.8 | 1.2 | 104 / 1 / 6 |
+
+Total Bing clicks hold at 35-43/day (27-28 Nov) on ~3,100 impressions. CTR is still the limit: the pages above
+with 500+ impressions convert at 0.3-1.5%.
+
+**What dropped and why.** `/console-gpu-equivalents` lost ~60% of its search visits in the week every other
+equivalents chart grew. The only change was the 26 Nov restructure (PS5 material moved to `/ps5-gpu-equivalent/`,
+the PS5 "RTX 3060/4060 vs PS5" FAQs and "What PC matches a PS5?" section cut). The PS5 page picked up none of it
+(0 search visits). Fixed 30 Nov: restored the 24 Nov version that earned the traffic (keeps the new device
+pages in Related). The 9070 XT vs 5080 and budget PC dips are smaller and likely the end of pre-sale research;
+recheck on 7 Dec.
+
+**Rule R9. Never restructure a page that earns search visits.** Add to it (rows, H2s, FAQs) and rewrite titles and
+descriptions under R5, but do not cut or move sections out. If a page drops 40%+ week over week after an edit
+while its siblings rise, restore the pre-edit version from git.
+
+**Rule R10. Lead the title with the single query that has the most Bing impressions for that page.** RGB Fusion's
+top query is "rgb fusion 2.0" (275 impressions, 0 clicks, pos 6.8) while the title led with "Gigabyte RGB
+Software". Retitled 30 Nov. Zotac FireStorm now names the card generations people search ("zotac firestorm 30
+series", "firestorm for 50 series").
+
+**Doubled down 30 Nov.** Per-card laptop GPU pages for RTX 40 and RTX 30 (the laptop chart has the site's best CTR),
+an Intel Iris Xe equivalent page, Arc laptop/iGPU rows on the Intel Arc chart, and two more RGB software brands
+(Corsair iCUE, Lian Li L-Connect). FAQs answering real Bing queries were added to the Polychrome, RGB Fusion and
+Zotac pages.
+
+## Bing keyword research, 30 Nov 2026 (where the bigger demand is)
+
+Bing Webmaster keyword API (`GetRelatedKeywords` and `GetKeyword`, `country=us`, `language=en-US`, 3 months to
+29 Nov), seeded with the winning clusters. The numbers are Bing US impressions over 3 months; the site's own
+winners sit far below them ("asrock polychrome rgb" 2,932, "asrock rgb software" 3,439). So **brand software
+navigational queries are the biggest lever left**: same format as Polychrome/RGB Fusion, 10-30x the demand.
+
+| Query | 3-mo Bing searches | Page |
+|---|---:|---|
+| msi afterburner | 107,358 | `/msi-afterburner/` (30 Nov) |
+| armoury crate (+ "armory crate se" 8,435, uninstall tool 4,664) | 50,209 | `/armoury-crate/` (30 Nov) |
+| signal rgb / signalrgb (+ openrgb 10,298) | 49,012 + 11,614 | `/signalrgb/` (30 Nov) |
+| gigabyte control center (+ "gcc" 15,367) | 34,673 | `/gigabyte-control-center/` (30 Nov) |
+| msi center | 34,554 | `/msi-center/` (30 Nov) |
+| corsair icue | 32,915 | `/corsair-icue-rgb-software/` (30 Nov) |
+| ddu / display driver uninstaller (+ amd cleanup utility 20,452) | 22,308 + 18,315 | `/how-to-use-ddu/` (30 Nov) |
+| amd chipset drivers | 15,130 | `/how-to-update-amd-chipset-drivers/` (30 Nov) |
+| nzxt cam software / nzxt cam | 8,484 + 3,668 | `/nzxt-cam/` (30 Nov) |
+
+**Next targets from the same pull (not written yet):** nvidia profile inspector 21,402; intel driver and
+support assistant 15,273 (fold into the Intel driver page first); nvidia control panel download 12,896 (the
+not-opening page exists); dell / hp / lenovo bios update 5,245 / 4,672 / 3,580 (the BIOS how-to format for
+laptop and OEM brands); how to enable secure boot 3,904 (generalise `asrock-secure-boot` across brands);
+tpm 2.0 enable 1,956 + how to enable tpm 2.0 1,856; asus / msi boot menu key ~270 each.
+
+**Equivalents demand in Bing is small per query** ("ps5 gpu equivalent" 224, "ps5 pro gpu equivalent" 208,
+"9070 xt nvidia equivalent" 95, "rx 7600 nvidia equivalent" 66, "intel arc b390 gpu equivalent" 29) but the
+pages convert best, so keep answering each such query with an H2 on the existing chart (added RX 9070 and
+RX 7600 H2s to `/amd-vs-nvidia-gpu-equivalents/` on 30 Nov) rather than splitting single-card pages off the
+site's #1 page.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

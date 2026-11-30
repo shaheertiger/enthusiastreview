@@ -1,0 +1,185 @@
+{
+  "slug": "corsair-icue-rgb-software",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "memory",
+  "title": "Corsair iCUE: Download, Setup, RGB Sync and Fixes",
+  "h1": "Corsair iCUE: Download, Setup and Fixes",
+  "query": "corsair icue",
+  "description": "Corsair iCUE 5 installs in 5 steps from corsair.com/downloads. Setup, syncing with motherboard RGB, and fixes for missing devices, crashes and high CPU use.",
+  "dek": "Which iCUE to install, where to get it, how to bring your motherboard's lighting into it, and what to do when it will not open or cannot see your parts.",
+  "quickAnswer": "Download iCUE 5 from Corsair's official downloads page at corsair.com, close or uninstall other RGB software, run the installer and restart. iCUE then finds supported Corsair memory, coolers, fans, controllers and peripherals. To sync your motherboard's lighting, turn on motherboard integration in iCUE's settings. Most problems come from another RGB app holding the same controller, so keep one lighting program in charge.",
+  "intro": [
+    "iCUE is Corsair's software for lighting, fan speed and cooling control across its memory, AIO coolers, fans, cases, keyboards, mice and headsets. Version 5 is the current major release, and older versions such as iCUE 4 and the original CUE are no longer the ones to install on a new build.",
+    "This guide covers which version to get, the download source, setup, syncing Corsair lighting with your motherboard's RGB, the Murals lighting feature, fixes for the common problems and a clean uninstall. Menu wording changes between iCUE releases, so where a label varies we describe what to look for instead of quoting it."
+  ],
+  "stepsHeading": "How to Install Corsair iCUE, Step by Step",
+  "steps": [
+    {
+      "h": "Check what you need iCUE for",
+      "body": [
+        "List the Corsair parts in your PC and on your desk: RGB memory, an AIO cooler, fans on an iCUE controller or iCUE LINK hub, a keyboard, a mouse or a headset. Parts that plug into the motherboard's own RGB or ARGB headers are controlled by the board's software, not iCUE, unless you turn on motherboard integration later."
+      ]
+    },
+    {
+      "h": "Download iCUE 5 from corsair.com",
+      "body": [
+        "Go to Corsair's website and open the Downloads page under support, then download iCUE for Windows. It is free. Use Corsair's own site rather than a mirror or a driver-update tool: third-party copies may be outdated or bundled with other software."
+      ]
+    },
+    {
+      "h": "Remove other lighting software first",
+      "body": [
+        "If Armoury Crate, MSI Center's Mystic Light module, Gigabyte's RGB tools, ASRock Polychrome, SignalRGB or OpenRGB is installed, uninstall it or stop it starting with Windows, and restart. Two programs talking to the same lighting controller, especially on RGB memory, cause most flicker and detection problems."
+      ]
+    },
+    {
+      "h": "Install iCUE and restart",
+      "body": [
+        "Run the installer with an administrator account and accept the driver and service components it adds. iCUE runs a background service that talks to your hardware, so restart Windows when the installer finishes, even if it does not ask you to."
+      ]
+    },
+    {
+      "h": "Check devices, update firmware and set lighting",
+      "body": [
+        "Open iCUE. The home screen lists every Corsair device it detects. Open each one to set lighting effects, fan curves or button settings. If iCUE offers a firmware update for a device, install it with the PC plugged in and do not disconnect the device or shut down until it finishes."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Version of iCUE Should You Install?",
+      "body": [
+        "iCUE 5, the current major version for Windows. Corsair redesigned the interface with version 5 and continues to add device support in point releases, so the latest version on Corsair's downloads page is the right one for nearly everyone.",
+        "Older releases matter only in rare cases, such as a discontinued device that Corsair lists as supported in an earlier version. Corsair's download page and the product's own support page say which software a device needs. Do not install two iCUE versions side by side.",
+        "If you have only Corsair parts with no lighting or software link, such as standard RM-series power supplies or non-RGB memory, you may not need iCUE at all. Our [Corsair PSU and RAM review](/corsair-review/) covers those parts."
+      ]
+    },
+    {
+      "h": "Where Do You Download Corsair iCUE?",
+      "body": [
+        "From corsair.com. Open the Downloads page in Corsair's support section and choose iCUE. Individual product pages also link to the software a device uses.",
+        "Avoid download sites that repackage iCUE, and avoid driver-update utilities that claim to install it for you. Corsair signs its installer, and the official page always carries the current release."
+      ]
+    },
+    {
+      "h": "How Do You Sync Corsair iCUE With Motherboard RGB?",
+      "body": [
+        "Use iCUE's motherboard integration. In iCUE's settings, look for the option to enable motherboard or third-party device integration and turn it on, then restart iCUE. Supported ASUS, MSI, Gigabyte and ASRock boards then appear as devices in iCUE, along with anything on their RGB and ARGB headers, and you can set them from the same lighting effects as your Corsair parts.",
+        "Support depends on the board and its lighting controller, and Corsair keeps a list of compatible motherboards. Once iCUE controls the board, close or uninstall the board maker's own lighting app. Running both means two programs writing to one controller, which shows up as flicker or colors that snap back.",
+        "The other direction also works. You can leave iCUE out of the board's lighting and plug Corsair ARGB fans or strips into the motherboard header through an ARGB adapter, so the board's software controls them. Our guides cover [ASUS Aura Sync](/asus-aura-sync-rgb-software/), [MSI Mystic Light](/msi-mystic-light-rgb-software/), [Gigabyte RGB Fusion](/gigabyte-rgb-fusion-software/) and [ASRock Polychrome](/asrock-polychrome-rgb-software/). Pick one direction and stick with it."
+      ]
+    },
+    {
+      "h": "What Is iCUE Murals?",
+      "body": [
+        "Murals is the iCUE feature for lighting that spans several devices at once. Instead of setting each device, you place your devices on a canvas in iCUE and apply an effect across all of them, so a wave or a color gradient flows from one part to the next in the right order.",
+        "Murals also handles lighting that reacts to what is on screen, and it is where iCUE's game and app lighting integrations live. Murals works on Corsair devices and on third-party devices iCUE controls through integration, such as a supported motherboard. If you only want one static color, you do not need Murals; the per-device lighting settings are simpler."
+      ]
+    },
+    {
+      "h": "Why Is iCUE Not Detecting My Devices?",
+      "body": [
+        "Another lighting program is the most common cause. Armoury Crate, MSI Center, Gigabyte's RGB tools, Polychrome, SignalRGB and OpenRGB can lock a controller, even when running quietly in the tray. RGB memory is the usual victim because every program reaches it through the same system bus. Close or uninstall the others and restart. Windows 11's Dynamic Lighting setting can also take control of compatible devices; turn it off under Settings, Personalization, Dynamic Lighting if you want iCUE in charge.",
+        "Next, check the connections. Internal controllers such as iCUE LINK hubs and Commander units need both SATA or other power and a USB 2.0 header connection to the motherboard. A loose or shared USB header, or a cheap header splitter, is a common reason a hub vanishes. Try a different internal USB header, and make sure fans on an iCUE LINK chain are fully seated in each other.",
+        "If one device is still missing, open Windows Device Manager to see whether it appears there at all. If it does not, the problem is power or cabling. If it does, repair or reinstall iCUE, then update the device's firmware from iCUE once it appears. A BIOS update can also help with memory detection on new platforms."
+      ]
+    },
+    {
+      "h": "What If iCUE Will Not Open or Keeps Crashing?",
+      "body": [
+        "First, end every iCUE process in Task Manager and open iCUE again. If that fails, open the Services app and check that the Corsair service is running and set to start automatically; restart it if it is stopped.",
+        "If iCUE still will not start, run the installer again and choose repair, or uninstall it, restart, and install the current version fresh. A corrupted profile can also stop it loading. Export your profiles first if you can, then let iCUE rebuild its settings by removing the Corsair folder under %AppData% after uninstalling.",
+        "Some security tools block iCUE's driver or service. If the crash started after an antivirus update, check its quarantine and blocked-items list."
+      ]
+    },
+    {
+      "h": "How Do You Fix iCUE High CPU Usage?",
+      "body": [
+        "Owners most often report high CPU use with complex lighting, screen-reactive effects and many integrations running at once. Start by simplifying: switch heavy animated or screen-reactive effects to simple static or slow ones and see whether CPU use drops.",
+        "Next, turn off integrations you do not use, such as third-party device or game integrations, in iCUE's settings. Each one adds polling work.",
+        "If you just want fixed lighting, save it to the device's hardware memory. Many Corsair devices can store a lighting setup on the device itself, so it runs without iCUE active. Some owners then close iCUE or remove it from startup, though fan curves and other live features that rely on iCUE stop working. Finally, update iCUE; Corsair fixes performance issues in point releases."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall iCUE Completely?",
+      "body": [
+        "Export any profiles you want to keep. Then open Settings, Apps, Installed apps in Windows, find iCUE and uninstall it, and restart.",
+        "For a clean reinstall, remove the leftover Corsair folder under %AppData% after uninstalling, since old settings there can carry a problem into the new install. Lighting saved to device memory stays on the device after iCUE is gone, so fans and memory may keep their last hardware effect."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Running iCUE with another RGB app",
+      "Two lighting programs fighting over one controller cause flicker, frozen colors and missing memory or fans. Keep one program in charge and remove or disable the others, including the motherboard maker's lighting app once iCUE integration is on."
+    ],
+    [
+      "Leaving a controller off USB",
+      "iCUE LINK hubs and Commander controllers need a USB 2.0 header connection as well as power. Without the USB link, iCUE cannot see the fans and coolers behind them."
+    ],
+    [
+      "Pulling power during a firmware update",
+      "Firmware updates write to the device's controller. Disconnecting it or shutting down mid-update can leave the device unusable until it is recovered. Let the update finish."
+    ],
+    [
+      "Downloading from a mirror",
+      "Third-party copies of iCUE may be outdated or bundled with other software. Download from Corsair's own downloads page."
+    ],
+    [
+      "Expecting iCUE to drive header-connected parts",
+      "Fans and strips plugged into the motherboard's ARGB headers belong to the board's software unless you turn on motherboard integration in iCUE."
+    ]
+  ],
+  "bottomLine": "Install iCUE 5 from Corsair's downloads page, remove other lighting tools first and restart after setup. iCUE controls Corsair memory, coolers, fans on its controllers and peripherals; turn on motherboard integration to bring a supported board's lighting in, then remove the board's own app. Use Murals for effects that span devices. If devices are missing, close other RGB software, check USB header and power cables, then repair iCUE. For high CPU use, simplify effects, turn off unused integrations or save lighting to device memory.",
+  "faqs": [
+    {
+      "q": "Is iCUE 5 the latest version of Corsair iCUE?",
+      "a": "Yes, iCUE 5 is the current major version for Windows. Corsair updates it with point releases, so install whatever the latest version on its downloads page is."
+    },
+    {
+      "q": "Where do I download Corsair iCUE?",
+      "a": "From Corsair's official website. Open the Downloads page in the support section and choose iCUE. Avoid mirror sites and driver-update tools."
+    },
+    {
+      "q": "Can iCUE control my motherboard RGB?",
+      "a": "On supported ASUS, MSI, Gigabyte and ASRock boards, yes. Turn on motherboard integration in iCUE's settings, restart iCUE and close the board maker's own lighting app so the two do not conflict."
+    },
+    {
+      "q": "Why is iCUE not detecting my Corsair RAM?",
+      "a": "Usually another RGB program, such as Armoury Crate, MSI Center, SignalRGB or OpenRGB, is reaching the memory at the same time. Close or uninstall it and restart. If the memory is still missing, repair iCUE and check for a BIOS update."
+    },
+    {
+      "q": "Why does iCUE use so much CPU?",
+      "a": "Owners report it most with complex or screen-reactive effects and many integrations. Use simpler effects, turn off unused integrations, update iCUE, or save lighting to device memory so iCUE does not need to drive it constantly."
+    },
+    {
+      "q": "Can I use iCUE and Armoury Crate together?",
+      "a": "It is not recommended. Both can try to control the same lighting, which causes flicker and detection problems. Choose one program to control lighting and disable lighting control in the other, or uninstall it."
+    },
+    {
+      "q": "Do Corsair lights work without iCUE running?",
+      "a": "Many devices can store lighting in their own hardware memory, which keeps working without iCUE. Fan curves and effects that need live data, such as temperature or screen-reactive lighting, need iCUE running."
+    },
+    {
+      "q": "How do I fix iCUE not opening?",
+      "a": "End all iCUE processes in Task Manager, check that the Corsair service is running in the Services app, then reopen iCUE. If it still fails, repair or reinstall iCUE and remove old settings under %AppData% after uninstalling."
+    }
+  ],
+  "sources": [
+    "Corsair support: Downloads page (iCUE for Windows)",
+    "Corsair iCUE product and support pages, including iCUE Murals and motherboard integration",
+    "Corsair support knowledge base articles on iCUE device detection and reinstallation",
+    "Corsair iCUE LINK and Commander controller manuals: USB and power connections",
+    "Microsoft support: Dynamic Lighting in Windows 11"
+  ],
+  "related": [
+    "lian-li-l-connect-rgb-software",
+    "asus-aura-sync-rgb-software",
+    "msi-mystic-light-rgb-software",
+    "gigabyte-rgb-fusion-software",
+    "asrock-polychrome-rgb-software",
+    "corsair-review"
+  ]
+}

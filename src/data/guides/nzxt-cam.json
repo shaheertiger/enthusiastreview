@@ -1,0 +1,196 @@
+{
+  "slug": "nzxt-cam",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "pc-cases",
+  "title": "NZXT CAM Software: Download, Setup, Kraken LCD and Fixes",
+  "h1": "NZXT CAM: Download, Setup and Fixes",
+  "query": "nzxt cam",
+  "description": "NZXT CAM is NZXT's free app for Kraken coolers, fans and RGB. Set it up in 5 steps: download from nzxt.com, connect USB, then set fan, pump and lighting.",
+  "dek": "Where to get CAM, how to set fan and pump curves and the Kraken LCD, how its lighting fits with your motherboard's RGB, and what to do when it cannot see your devices.",
+  "quickAnswer": "NZXT CAM is NZXT's free Windows app for its Kraken AIO coolers, NZXT fan and RGB controllers, cases with built-in controllers and other NZXT hardware, plus system monitoring. Download it from NZXT's official software page, make sure each NZXT controller or Kraken is plugged into a motherboard USB 2.0 header and powered, install and restart, then set fan and pump curves, the Kraken LCD and lighting.",
+  "intro": [
+    "CAM is the software side of NZXT's hardware. It sets pump and fan speeds on Kraken liquid coolers, drives fans and lighting connected to NZXT controllers, shows what appears on a Kraken's LCD screen, and monitors CPU and GPU temperatures, load and clocks. You do not need it for an NZXT case on its own; you need it once an NZXT cooler, controller or RGB part is in the build.",
+    "This guide covers the download, setup, fan and pump curves, Kraken LCD basics, how CAM's lighting relates to motherboard RGB, fixes for the common problems and a clean uninstall. NZXT changes CAM's layout between releases, so where a menu name may differ we describe what to look for and point to NZXT's support pages."
+  ],
+  "stepsHeading": "How to Install and Set Up NZXT CAM",
+  "steps": [
+    {
+      "h": "Check which parts need CAM",
+      "body": [
+        "List the NZXT hardware in your PC: a Kraken AIO cooler, an NZXT RGB and fan controller or Control Hub, NZXT RGB fans or strips, a case with a built-in NZXT controller, an NZXT motherboard, or NZXT peripherals. Fans plugged into the motherboard's own fan headers are controlled by the BIOS or the board maker's software, not CAM.",
+        "A case such as the NZXT H5 Flow (2024) is a shell: if its fans connect to the motherboard, CAM has nothing to control. Check the case or controller manual to see whether it uses an NZXT controller."
+      ]
+    },
+    {
+      "h": "Connect each NZXT device's USB and power",
+      "body": [
+        "Kraken coolers and NZXT controllers talk to CAM over an internal USB 2.0 header on the motherboard, and they need power, usually from a SATA power cable or the cooler's own power lead. Connect both as the manual shows. A device with power but no USB link may still spin and light up but will not appear in CAM.",
+        "If you have more NZXT devices than free USB 2.0 headers, use a powered internal USB hub rather than a cheap passive splitter."
+      ]
+    },
+    {
+      "h": "Download CAM from nzxt.com",
+      "body": [
+        "Go to NZXT's website and open the software page for CAM, then download the Windows installer. CAM is free. Download it only from NZXT's own site, since third-party copies may be outdated or bundled with other software.",
+        "Before installing, close or remove other fan and lighting software that could control the same devices, then run the installer and restart Windows when it finishes."
+      ]
+    },
+    {
+      "h": "Sign in or continue without an account",
+      "body": [
+        "On first launch, CAM offers to sign in with an NZXT account. An account is optional for controlling your hardware; NZXT documents a guest or no-account mode for local use. Signing in is mainly useful for syncing settings and NZXT's online features."
+      ]
+    },
+    {
+      "h": "Update firmware, then set cooling and lighting",
+      "body": [
+        "CAM lists every NZXT device it detects. If it offers a firmware update for a Kraken or controller, install it, leave the PC on and do not disconnect anything until it finishes. Then open the cooling section to set fan and pump curves, the lighting section to set effects and colours, and, on Kraken models with a screen, the LCD settings."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Does NZXT CAM Do?",
+      "body": [
+        "CAM has four main jobs. Cooling: it sets fan and pump speeds on Kraken coolers and fan speeds on NZXT controllers, as fixed speeds, presets or custom curves. Lighting: it sets colours and effects on NZXT RGB fans, strips, Kraken pump heads and other NZXT lighting. Displays: it controls what Kraken coolers with an LCD screen show. Monitoring: it shows CPU and GPU temperature, load and clock speed, memory use and storage, with an optional in-game overlay.",
+        "CAM is made for NZXT hardware. It reads temperatures from any CPU and GPU, but it does not control other brands' fans, coolers or RGB controllers. If you also have Corsair or Lian Li parts, they need their own software; see our guides to [Corsair iCUE](/corsair-icue-rgb-software/) and [Lian Li L-Connect](/lian-li-l-connect-rgb-software/)."
+      ]
+    },
+    {
+      "h": "Where Do You Download NZXT CAM?",
+      "body": [
+        "From NZXT's official website, on the CAM software page. The download is free and the installer pulls the current release. Product support pages on nzxt.com also link to the software a device needs, and NZXT's support centre lists which devices the current CAM supports.",
+        "CAM is a Windows app. NZXT devices that need CAM for setup can generally keep running on the settings or default behaviour stored on the device when CAM is not running, but custom curves that react to CPU or GPU temperature depend on software reading those sensors, so check NZXT's support page for your model if you plan to close CAM."
+      ]
+    },
+    {
+      "h": "How Do You Set Fan and Pump Curves in CAM?",
+      "body": [
+        "Open the cooling section and pick the device, such as the Kraken pump, the radiator fans or fans on a controller. CAM offers presets, typically quiet and performance profiles plus a fixed speed, and a custom curve where you drag points to set speed against temperature.",
+        "Choose the temperature source with care. For radiator fans on a Kraken, NZXT supports basing the curve on liquid temperature, which changes slowly, so fans do not spin up and down with every short CPU spike. Case fans can follow CPU or GPU temperature, depending on what they cool. For the pump, the quiet or performance preset is the sensible choice for most people; a pump that runs too slowly loses cooling, and NZXT's support pages give guidance for your model.",
+        "Apply the settings, then run a demanding game for 15 to 20 minutes and watch the temperatures and fan speeds in CAM. If temperatures settle without fans hitting full speed, the curve is fine."
+      ]
+    },
+    {
+      "h": "How Do You Set Up the Kraken LCD Screen?",
+      "body": [
+        "On Kraken coolers with an LCD screen, CAM has a display section for the pump head. You can show a live reading, such as liquid, CPU or GPU temperature, choose an infographic style, or upload your own image or animated GIF. NZXT lists the supported file types and size limits on its support pages, so check there if an upload is rejected.",
+        "Set the screen orientation to match how the cooler is mounted, so text is not sideways, and adjust brightness to taste. Some owners report animated GIFs and frequently updating displays add to CAM's resource use; a static image or a simple temperature readout is lighter."
+      ]
+    },
+    {
+      "h": "Can NZXT CAM Sync With Motherboard RGB?",
+      "body": [
+        "Only within what NZXT documents for your devices. CAM controls lighting on NZXT RGB devices connected to NZXT controllers, Kraken pump heads and NZXT cases with built-in lighting control. Lighting plugged into the motherboard's own RGB or ARGB headers is controlled by the board maker's software, such as [ASUS Aura Sync](/asus-aura-sync-rgb-software/) or [MSI Mystic Light](/msi-mystic-light-rgb-software/), not CAM.",
+        "NZXT's own RGB devices have historically used NZXT's connector and controllers rather than standard motherboard ARGB headers, so check the product page and manual before assuming a part will plug into your board. NZXT's support centre lists current compatibility and any third-party integrations; if it does not list your board, the reliable way to match colours is to set the same colour and effect in CAM and in the board's software.",
+        "Some people use a third-party app that controls several brands at once. If you do, let that app or CAM control a device, never both, since two programs writing to one controller cause flicker and settings that snap back."
+      ]
+    },
+    {
+      "h": "NZXT CAM Not Detecting Devices? How to Fix It",
+      "body": [
+        "Check the USB connection first. Every Kraken and NZXT controller needs an internal USB 2.0 header connection to appear in CAM. A loose header, a header shared through a passive splitter, or a header disabled in the BIOS is the most common cause. Reseat the cable or try another USB 2.0 header.",
+        "Next, check power: controllers usually need SATA power. Then open Windows Device Manager to see whether the device appears at all. If it does not, the problem is cabling or power. If it does, restart CAM, run it as administrator, and close other fan or lighting software that might be holding the device.",
+        "If it is still missing, uninstall CAM, restart, and install the latest version from nzxt.com, then apply any firmware update CAM offers once the device appears. NZXT's support centre has device-specific troubleshooting articles for Kraken coolers and controllers."
+      ]
+    },
+    {
+      "h": "NZXT CAM Not Opening? How to Fix It",
+      "body": [
+        "End every CAM process in Task Manager and open it again. If it still does not open, restart Windows and check whether security software has quarantined part of CAM, which can happen after an antivirus update.",
+        "If that fails, uninstall CAM from Windows settings, restart, and install the current version fresh from NZXT's website. Owners also report that removing leftover NZXT CAM folders in your user AppData folders after uninstalling clears a corrupted configuration before the reinstall. Do this only after uninstalling, and note that it removes saved CAM settings."
+      ]
+    },
+    {
+      "h": "How Do You Fix NZXT CAM High CPU Usage?",
+      "body": [
+        "Owners have reported high CPU or memory use from CAM, most often with the in-game overlay on, animated LCD content and constant monitoring. Start by updating CAM, since NZXT addresses performance issues in releases.",
+        "Then trim what CAM is doing: turn off the in-game overlay if you use another FPS counter such as [MSI Afterburner](/msi-afterburner/), use a static image or a simple readout on the Kraken LCD instead of an animated GIF, and turn off monitoring and notification features you do not use. Check CAM's settings for options that reduce background activity, and confirm only one copy of CAM is running in Task Manager."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall NZXT CAM Completely?",
+      "body": [
+        "Open Settings, Apps, Installed apps in Windows, find NZXT CAM and uninstall it, then restart. For a clean reinstall, remove any leftover NZXT CAM folders in your user AppData folders after uninstalling.",
+        "After CAM is gone, NZXT devices fall back to the behaviour stored on the device or their defaults. Cooling keeps working, but custom curves and effects that depend on CAM reading your sensors stop. If you remove CAM because you replaced the NZXT hardware, also remove the unused USB header cable so nothing is left half-connected."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Leaving the USB header unplugged",
+      "A Kraken or NZXT controller with power but no internal USB 2.0 connection may spin and glow but never appears in CAM. Connect the USB cable to a motherboard header as the manual shows."
+    ],
+    [
+      "Running two programs on one device",
+      "CAM plus another fan or RGB app controlling the same NZXT controller causes flicker, fans that hunt, and settings that will not stick. Keep one program in charge of each device."
+    ],
+    [
+      "Setting the pump too low",
+      "A very slow pump curve trades cooling for silence. Use NZXT's quiet or performance preset unless the manual says otherwise for your Kraken."
+    ],
+    [
+      "Expecting CAM to control motherboard headers",
+      "Fans and RGB plugged into the motherboard's headers belong to the BIOS or the board's software, not CAM. Check where each part connects before setting curves."
+    ],
+    [
+      "Interrupting a firmware update",
+      "Shutting down or unplugging during a Kraken or controller firmware update can leave the device unusable until it is recovered. Let it finish."
+    ]
+  ],
+  "bottomLine": "NZXT CAM is the free app that sets up NZXT's Kraken coolers, controllers, RGB and LCD screens and monitors your system. Download it from NZXT's official software page, connect each device to an internal USB 2.0 header and power, install and restart. Use liquid temperature for radiator fan curves and a preset for the pump. CAM does not control motherboard-header lighting, so match colours in the board's software. For detection problems, check USB and power first; for high CPU use, turn off the overlay and animated LCD content.",
+  "faqs": [
+    {
+      "q": "What is NZXT CAM used for?",
+      "a": "NZXT CAM controls NZXT hardware: pump and fan speeds on Kraken coolers, fans and lighting on NZXT controllers, Kraken LCD screens and NZXT RGB. It also monitors CPU and GPU temperatures, load and clocks, with an optional in-game overlay."
+    },
+    {
+      "q": "Is NZXT CAM free?",
+      "a": "Yes. CAM is free to download from NZXT's official website. Signing in with an NZXT account is optional for controlling your hardware."
+    },
+    {
+      "q": "Do I need NZXT CAM for my NZXT case?",
+      "a": "Only if the case has a built-in NZXT controller, or you add a Kraken, NZXT controller or NZXT RGB parts. If the case fans plug into the motherboard, the BIOS or the board's software controls them and CAM is not needed."
+    },
+    {
+      "q": "Why is NZXT CAM not detecting my Kraken?",
+      "a": "Usually the Kraken's USB cable is not connected to an internal USB 2.0 header, or the header is shared or loose. Check the USB and power cables, look for the device in Device Manager, close other control software, and reinstall CAM if needed."
+    },
+    {
+      "q": "Can NZXT CAM control my motherboard RGB?",
+      "a": "Not as a rule. CAM controls lighting on NZXT devices. Lighting on motherboard RGB or ARGB headers is controlled by the board maker's software. Check NZXT's support centre for any integration listed for your board, or set matching colours in both apps."
+    },
+    {
+      "q": "Should I base Kraken fan curves on liquid or CPU temperature?",
+      "a": "Liquid temperature, for radiator fans. It rises and falls slowly, so fans stay steady instead of reacting to every brief CPU spike. NZXT supports liquid-temperature curves for Kraken radiator fans in CAM."
+    },
+    {
+      "q": "Does NZXT CAM need to run all the time?",
+      "a": "It needs to run for custom curves that react to CPU or GPU temperature, the in-game overlay and live LCD readouts. Devices fall back to stored or default behaviour without it. Check NZXT's support page for what your model keeps."
+    },
+    {
+      "q": "How do I fix NZXT CAM using too much CPU?",
+      "a": "Update CAM, turn off the in-game overlay, use a static image or simple readout on the Kraken LCD instead of an animated GIF, and switch off monitoring and notification features you do not use."
+    }
+  ],
+  "sources": [
+    "NZXT CAM official software and download page",
+    "NZXT support centre articles on CAM installation, device detection and troubleshooting",
+    "NZXT Kraken cooler manuals: USB 2.0 header and power connections",
+    "NZXT support articles on Kraken LCD display settings and supported files",
+    "NZXT RGB and fan controller manuals",
+    "Owner reports on NZXT support forums and enthusiast communities"
+  ],
+  "products": [
+    "nzxt-h5-flow-2024"
+  ],
+  "related": [
+    "corsair-icue-rgb-software",
+    "lian-li-l-connect-rgb-software",
+    "signalrgb",
+    "asus-aura-sync-rgb-software",
+    "msi-mystic-light-rgb-software"
+  ]
+}

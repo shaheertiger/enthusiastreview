@@ -1,0 +1,220 @@
+{
+  "slug": "how-to-use-ddu",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "DDU (Display Driver Uninstaller): How to Use It Safely",
+  "h1": "How to Use DDU (Display Driver Uninstaller)",
+  "query": "ddu",
+  "description": "Use DDU in 7 steps: download the new driver, go offline, boot Safe Mode, pick GPU and brand, Clean and restart, then install. Get it only from Wagnardsoft.",
+  "dek": "What Display Driver Uninstaller does, when you actually need it, where to download it safely, and how AMD's own Cleanup Utility compares.",
+  "quickAnswer": "DDU (Display Driver Uninstaller) is a free tool from Wagnardsoft that fully removes NVIDIA, AMD or Intel graphics drivers. Download your new driver first, disconnect from the internet, restart into Safe Mode, choose GPU and your card's brand in DDU, click Clean and restart, then install the new driver and reconnect. Use it for brand switches and broken installs, not for every routine update.",
+  "intro": [
+    "This page is for anyone switching between NVIDIA and AMD graphics cards, fixing a driver install that keeps failing, or wondering whether they need DDU at all. It covers what DDU removes, where the only safe downloads are, the full Safe Mode procedure, Intel graphics, AMD's own Cleanup Utility, how DDU compares with the clean install options built into NVIDIA and AMD installers, and what to do if the screen stays black afterward."
+  ],
+  "stepsHeading": "How to Use DDU, Step by Step",
+  "steps": [
+    {
+      "h": "Download the new graphics driver first",
+      "body": [
+        "Before you remove anything, download the full offline installer for the driver you plan to install next and save it somewhere easy to find, such as the desktop. After DDU runs you will be on Windows' basic display driver, and you will want to install without going back online. Get it from [NVIDIA](/how-to-update-nvidia-drivers/), [AMD](/how-to-update-amd-drivers/) or [Intel](/how-to-update-intel-graphics-drivers/) directly. Not sure which card you have? See [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Download and extract DDU",
+      "body": [
+        "Download the latest DDU release from Wagnardsoft's website or from its official Guru3D download page. It comes as a self-extracting archive: run it, pick a folder such as a new folder on the desktop, and let it extract. Open that folder and you will find the Display Driver Uninstaller program. There is nothing to install."
+      ]
+    },
+    {
+      "h": "Disconnect from the internet",
+      "body": [
+        "Unplug the Ethernet cable or turn off Wi-Fi. Windows Update searches for a driver as soon as it sees a graphics card without one, and it can install its own version in the minutes after DDU finishes. That undoes the clean slate and is the most common reason a DDU run seems not to work.",
+        "DDU's options also include a setting that stops Windows Update from downloading device drivers automatically. It changes a Windows setting, so remember it is on if you later want Windows to fetch drivers for other devices. Going offline is the simpler and more reliable step."
+      ]
+    },
+    {
+      "h": "Restart into Safe Mode",
+      "body": [
+        "Wagnardsoft recommends running DDU in Safe Mode, where Windows loads no graphics driver and nothing holds the driver files open. When you open DDU in normal Windows, it shows its launch options and offers to restart into Safe Mode for you. That is the easiest route.",
+        "To do it by hand on Windows 11, open Settings, System, Recovery and click Restart now next to Advanced startup. On Windows 10, the same option is under Update and Security, Recovery. Then choose Troubleshoot, Advanced options, Startup Settings, Restart, and press 4 for Safe Mode. If BitLocker device encryption is on, have your recovery key handy in case Windows asks for it."
+      ]
+    },
+    {
+      "h": "Select GPU and your card's brand",
+      "body": [
+        "In Safe Mode, open DDU from the folder you extracted. On the right side of the window, set the device type to GPU and the vendor to the brand whose driver you want to remove: NVIDIA, AMD or Intel. If you are switching brands, remove the old brand's driver. If both old and new brands have leftovers, you can run DDU once for each."
+      ]
+    },
+    {
+      "h": "Click Clean and restart",
+      "body": [
+        "Choose Clean and restart, which DDU marks as the recommended option. It removes the driver, the control software and the leftover files and registry entries, writes a log, then reboots into normal Windows. The process usually takes a minute or two.",
+        "If you are about to physically swap the graphics card, choose Clean and shutdown instead. The PC turns off, you fit the new card, and Windows starts fresh with it. Avoid the clean without restarting option unless you know why you need it; DDU itself warns that it can cause problems such as a black screen."
+      ]
+    },
+    {
+      "h": "Install the new driver, then reconnect",
+      "body": [
+        "Back in Windows the screen runs at a low resolution on Microsoft Basic Display Adapter. That is expected. Run the driver installer you downloaded in step 1, let it finish and restart when asked. Then reconnect to the internet and confirm in Device Manager, under Display adapters, that your card is listed by name with no warning icon."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is DDU and what does it do?",
+      "body": [
+        "Display Driver Uninstaller, almost always shortened to DDU, is a free Windows utility made by Wagnardsoft. It removes graphics drivers from NVIDIA, AMD and Intel far more completely than uninstalling them from Windows Settings. Along with the driver itself it removes the control software, leftover folders, registry entries and the copies of the driver Windows keeps in its driver store, so the next install starts from nothing.",
+        "DDU can also clean some audio drivers, but almost everyone uses it for graphics. It does not install drivers, update drivers or change any hardware settings. Think of it as a deep uninstaller you reach for when the normal uninstall is not enough."
+      ]
+    },
+    {
+      "h": "When do you need DDU, and when don't you?",
+      "body": [
+        "Most driver updates do not need DDU. NVIDIA and AMD both install cleanly over their own older drivers, and both installers have a built-in clean install option for when you want a fresh start. Wagnardsoft itself says DDU is meant for when you have a problem or are changing brands, not as a step in every update.",
+        "DDU earns its place in a few specific situations, listed in the table below. If none of them apply, skip it and use the normal update route in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) or [how to update AMD drivers](/how-to-update-amd-drivers/)."
+      ],
+      "table": {
+        "caption": "When DDU is worth using",
+        "head": ["Situation", "Use DDU?", "Better first step"],
+        "rows": [
+          ["Switching from NVIDIA to AMD or AMD to NVIDIA", "Yes", "DDU in Safe Mode, then install the new brand's driver"],
+          ["Driver install fails repeatedly with errors", "Yes", "Try the installer's clean install option once, then DDU"],
+          ["Control panel and driver report different versions", "Often", "AMD Factory Reset or NVIDIA clean installation first"],
+          ["Black screens, crashes or missing control panel after an update", "Sometimes", "Roll back or clean-install the previous driver first"],
+          ["Routine monthly driver update", "No", "Update in the NVIDIA App or AMD Software"],
+          ["Upgrading to a newer card of the same brand", "Rarely", "Install the latest driver; DDU only if problems appear"]
+        ]
+      }
+    },
+    {
+      "h": "Where do you download DDU safely?",
+      "body": [
+        "Only from Wagnardsoft's own website or the official DDU page on Guru3D, which has hosted the tool for years. Both link to the same releases. DDU is free, so any site asking for payment, a sign-up or a custom downloader is not the real thing.",
+        "Search results and ads for ddu download sometimes lead to repackaged copies with bundled software or worse. Check the address before you click, and avoid driver updater sites that offer their own version. Some security software flags new DDU releases because the tool deletes system files and registry entries by design; downloading from the official sources is what makes that warning safe to judge."
+      ]
+    },
+    {
+      "h": "Is DDU safe to use?",
+      "body": [
+        "Yes, when you download it from the official sources and follow the Safe Mode procedure. It removes graphics drivers only, and Windows falls back to its basic display driver until you install a new one. It does not touch your files, games or other hardware drivers, other than optional audio cleaning you have to choose yourself.",
+        "The real risks are practical rather than dangerous: being left without a working driver because you did not download one first, Windows Update slipping in an old driver, or running it on a laptop whose maker supplies customized graphics drivers. Creating a Windows restore point before you start costs a minute and gives you a way back if something goes wrong."
+      ]
+    },
+    {
+      "h": "How do you use DDU when switching from NVIDIA to AMD, or AMD to NVIDIA?",
+      "body": [
+        "Brand switches are the main reason DDU exists. Leftover NVIDIA components can confuse AMD's installer and the reverse, which shows up as failed installs, AMD Software or the NVIDIA App refusing to open, or poor performance."
+      ],
+      "list": [
+        "With the old card still installed, download the new brand's full driver installer.",
+        "Disconnect from the internet and run DDU in Safe Mode, selecting GPU and the old card's brand.",
+        "Choose Clean and shutdown so the PC turns off after cleaning.",
+        "Switch off the power supply, unplug the PC, and swap the cards. Connect the new card's power cables fully.",
+        "Start the PC, install the new brand's driver from the file you saved, and restart.",
+        "Reconnect to the internet and check for a newer driver in AMD Software or the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Can you use DDU with Intel graphics?",
+      "body": [
+        "Yes. DDU lists Intel as a vendor and can remove Intel Arc drivers and Intel integrated graphics drivers in the same way. The procedure is identical: download the new Intel driver first, go offline, use Safe Mode, choose GPU and Intel, then Clean and restart.",
+        "Be careful on PCs with two graphics devices, such as an Intel processor with integrated graphics and an NVIDIA or AMD card, or a laptop with hybrid graphics. Remove only the brand you mean to replace. On laptops, the maker often ships its own customized Intel or hybrid graphics driver, so download the replacement from the laptop maker's support page before running DDU. For normal Intel updates, see [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/)."
+      ]
+    },
+    {
+      "h": "AMD Cleanup Utility: AMD's own alternative to DDU",
+      "body": [
+        "The AMD Cleanup Utility is a free tool from AMD's support site that removes AMD display drivers, AMD audio drivers and AMD Software. When you run it, it offers to restart Windows into Safe Mode, cleans out the files, registry entries and driver store copies, and then asks you to restart. Afterward the PC runs on Windows' basic display driver until you install a fresh AMD package.",
+        "Because it comes from AMD, it is the natural first choice for problems that are purely on the AMD side, such as a Radeon driver that will not install, a mismatch between AMD Software and the installed driver, or the errors covered on our [AMD error 182 and 207](/amd-software-error-182-207/) page. It only removes AMD components, though. If you are moving from NVIDIA to AMD, use DDU for the NVIDIA driver.",
+        "The same precautions apply to both tools: download the driver you want to install next, disconnect from the internet, and keep the session short so Windows Update has no chance to install its own version."
+      ],
+      "table": {
+        "caption": "DDU vs AMD Cleanup Utility",
+        "head": ["", "DDU", "AMD Cleanup Utility"],
+        "rows": [
+          ["Made by", "Wagnardsoft (independent)", "AMD"],
+          ["Removes", "NVIDIA, AMD or Intel graphics drivers, optional audio", "AMD display and audio drivers, AMD Software"],
+          ["Safe Mode", "Recommended, offers to restart into it", "Offers to restart into it"],
+          ["Best for", "Brand switches, any badly broken install", "AMD-only problems"],
+          ["Download from", "Wagnardsoft or Guru3D", "AMD's support site"]
+        ]
+      }
+    },
+    {
+      "h": "DDU vs the clean install options in NVIDIA and AMD installers",
+      "body": [
+        "Both GPU makers include a lighter clean install in their own installers. NVIDIA's driver installer has a Custom installation path with an option to perform a clean installation, which removes previous NVIDIA settings and profiles before installing. AMD's installer has a Factory Reset checkbox under its additional options that removes the previous AMD driver and resets AMD Software settings.",
+        "These run in normal Windows, take no extra downloads, and fix most version mismatches and settings problems. Try them first for same-brand issues. Move to DDU, or the AMD Cleanup Utility for Radeon cards, when the built-in option fails, when the installer will not start at all, or when you are switching brands. The rollback steps in [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) use the NVIDIA clean install for exactly this reason."
+      ]
+    },
+    {
+      "h": "Fixes: what to do when things go wrong after DDU",
+      "body": [
+        "Most problems after a DDU run come from Windows Update or from the new driver install, not from DDU itself. Work through these in order."
+      ],
+      "list": [
+        "Low resolution and one display only: normal until the new driver is installed. Run the installer you downloaded in step 1.",
+        "Black screen after restarting: wait two or three minutes, since Windows may be installing a driver in the background. If it stays black, try the other display outputs on the graphics card, then boot into Safe Mode and run DDU again.",
+        "Windows installed an older driver anyway: you were online during or after the reboot. Repeat the steps fully offline, then install your driver before reconnecting.",
+        "The new driver installer fails: confirm it is the right package for your exact card and Windows version, run it again as administrator, and check Device Manager for the card's name. If the card is not detected at all, check that it is seated and its power cables are fully inserted with the PC off and unplugged.",
+        "DDU will not open or is blocked: check whether your security software quarantined it, and re-download from Wagnardsoft or Guru3D rather than restoring a copy from elsewhere.",
+        "Crashes come back with the new driver: reset any GPU overclock or undervolt in tuning tools such as [MSI Afterburner](/msi-afterburner/), AMD Software or the NVIDIA App to default before blaming the driver, since a fresh driver install does not undo a tuning tool that reapplies its profile at startup.",
+        "Stuck booting into Safe Mode: if Windows keeps restarting into Safe Mode, open System Configuration (msconfig), go to the Boot tab and clear the Safe boot option, then restart."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Running DDU before downloading a driver", "After DDU you are on Windows' basic display driver. If you have no installer saved, you have to go online to get one, and Windows Update may beat you to it with an older driver. Always save the full offline installer first."],
+    ["Staying connected to the internet", "Windows Update looks for a driver as soon as it sees an unconfigured graphics card. Leaving Wi-Fi or Ethernet on during the reboot is the most common reason a DDU clean-up gets undone within minutes."],
+    ["Using DDU for every update", "DDU is a repair tool. Routine updates install fine over the old driver, and the clean install options in NVIDIA's and AMD's installers handle most problems. Running DDU monthly adds Safe Mode reboots and risk without a benefit."],
+    ["Downloading from an unofficial site", "Copies of DDU on download portals and lookalike sites can be outdated or bundled with unwanted software. Wagnardsoft and the official Guru3D page are the only sources to use."],
+    ["Removing the wrong brand on a two-GPU system", "On a PC with integrated graphics plus a dedicated card, or a hybrid graphics laptop, selecting the wrong vendor removes the driver you meant to keep. Check the vendor box before clicking Clean."]
+  ],
+  "bottomLine": "DDU is the most thorough way to remove a graphics driver, and the right tool when you switch between NVIDIA and AMD or when installs keep failing. Download it only from Wagnardsoft or Guru3D, save your new driver first, disconnect from the internet, run it in Safe Mode, choose GPU and the brand, click Clean and restart, then install. For routine updates, skip it. For AMD-only problems, AMD's own Cleanup Utility does the same job, and both GPU makers' clean install options are worth trying first.",
+  "faqs": [
+    {
+      "q": "What does DDU stand for?",
+      "a": "DDU stands for Display Driver Uninstaller, a free tool from Wagnardsoft that completely removes NVIDIA, AMD and Intel graphics drivers, including leftover files, registry entries and driver store copies. People use it before switching GPU brands or when a driver install keeps failing."
+    },
+    {
+      "q": "Where is the official DDU download?",
+      "a": "The official DDU download is on Wagnardsoft's website, with an official mirror on Guru3D. Both are free and need no sign-up. Avoid other download sites and anything that wraps DDU in its own installer or asks for payment."
+    },
+    {
+      "q": "Do I need to use DDU in Safe Mode?",
+      "a": "Wagnardsoft recommends Safe Mode, because Windows loads no graphics driver there and nothing holds the files open. DDU can run in normal Windows, but Safe Mode is cleaner and more reliable. DDU offers to restart into Safe Mode for you when you open it."
+    },
+    {
+      "q": "Should I use DDU every time I update drivers?",
+      "a": "No. Routine updates install fine over the existing driver. Use the clean install option in NVIDIA's installer or AMD's Factory Reset when you want a fresh start, and save DDU for brand switches, repeated install failures and badly broken drivers."
+    },
+    {
+      "q": "Does DDU delete my games or files?",
+      "a": "No. DDU removes graphics driver software and related settings only. Your games, documents and other programs stay as they are. You will lose custom settings stored in NVIDIA Control Panel, the NVIDIA App or AMD Software, so note any you want to keep."
+    },
+    {
+      "q": "What is the AMD Cleanup Utility and is it better than DDU?",
+      "a": "The AMD Cleanup Utility is AMD's own free tool for removing AMD display drivers, AMD audio drivers and AMD Software, run with a Safe Mode restart. It is a good first choice for Radeon-only problems. It does not remove NVIDIA or Intel drivers, so DDU is still the tool for brand switches."
+    },
+    {
+      "q": "Can DDU remove Intel Arc drivers?",
+      "a": "Yes. Choose GPU and Intel in DDU to remove Intel Arc or Intel integrated graphics drivers. On a PC with both Intel graphics and an NVIDIA or AMD card, make sure you select only the brand you intend to remove."
+    },
+    {
+      "q": "Why did Windows reinstall a driver after I used DDU?",
+      "a": "Windows Update installs a driver automatically when it finds a graphics card without one. If you were online during or after the reboot, it may have installed its own version. Repeat the process offline and install your downloaded driver before reconnecting."
+    }
+  ],
+  "sources": [
+    "Wagnardsoft Display Driver Uninstaller page, release notes and usage guidance",
+    "Guru3D official DDU download page",
+    "AMD support article: AMD Cleanup Utility",
+    "NVIDIA driver installer documentation: custom and clean installation",
+    "AMD support article: Factory Reset in the AMD Software installer",
+    "Microsoft support: start your PC in Safe Mode in Windows",
+    "Microsoft documentation: Windows Update driver installation behavior"
+  ],
+  "products": ["rtx-5070", "rx-9070-xt", "arc-b580"],
+  "related": ["how-to-update-amd-chipset-drivers", "how-to-update-amd-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "how-to-update-intel-graphics-drivers", "msi-afterburner"]
+}
