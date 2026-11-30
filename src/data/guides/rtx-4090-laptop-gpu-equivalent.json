@@ -1,0 +1,181 @@
+{
+  "slug": "rtx-4090-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "RTX 4090 Laptop GPU Equivalent: Desktop Match and 4080 Laptop",
+  "h1": "RTX 4090 Laptop GPU Equivalent",
+  "query": "rtx 4090 laptop gpu equivalent",
+  "description": "The RTX 4090 Laptop roughly equals a desktop RTX 4070 Ti at 150 W plus boost, and an RTX 4070 at low power. The RTX 4080 Laptop lands near an RTX 4070.",
+  "dek": "The desktop graphics card that performs most like the RTX 4090 Laptop at high and low power, why it is nowhere near a desktop RTX 4090, and where the RTX 4080 Laptop lands.",
+  "quickAnswer": "At high wattage (about 150 W plus Dynamic Boost), the RTX 4090 Laptop's desktop equivalent is roughly an RTX 4070 Ti, close to an RTX 3090 and about an RX 7900 GRE to RX 7900 XT on the AMD side. In thin laptops at low power it drops toward a desktop RTX 4070. The RTX 4080 Laptop lands near a desktop RTX 4070, or an RTX 3080, at high wattage. Neither is close to the desktop card with the same name.",
+  "intro": [
+    "The RTX 4090 Laptop was NVIDIA's fastest laptop GPU of the RTX 40 generation, and it still shows up in used, refurbished and clearance listings at prices well below a new RTX 5090 laptop. The name suggests desktop RTX 4090 performance. It is not close. This page gives the closest desktop NVIDIA and AMD card for the RTX 4090 Laptop at high and low power, does the same for the RTX 4080 Laptop, and compares both with the RTX 5080 and RTX 5090 Laptop.",
+    "Matches are estimates from NVIDIA's published specs and the broad pattern of independent laptop reviews, rounded to the nearest desktop card. We have not bench-tested these laptops. Expect a spread of 20 percent or more between two laptops with the same GPU, mostly from the power limit and cooling."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why TGP Matters Most at the Top",
+      "body": [
+        "TGP (total graphics power) is the GPU power limit the laptop maker sets. NVIDIA lists the RTX 4090 Laptop and RTX 4080 Laptop with a range of roughly 60 to 150 W before Dynamic Boost, which can add up to about 25 W when the processor is not using its share. Thick gaming laptops usually run both chips at about 150 W plus boost, up to about 175 W in total. Thinner models run them well below that.",
+        "Power matters more on the big chips than on the small ones. A large GPU like the RTX 4090 Laptop has 9,728 CUDA cores to feed, so cutting its power costs more performance than the same cut on an RTX 4060 Laptop. As a rough guide from independent laptop reviews, the same laptop GPU near the top of its range is 15 to 30 percent faster than near the bottom, and the high-end chips sit at the large end of that spread.",
+        "All matches assume raster games, the laptop plugged in, and its performance mode on. The general rule from our [laptop GPU equivalents chart](/laptop-gpu-equivalents/) applies: a high-wattage laptop GPU usually performs like the desktop card one tier below its name, and a low-wattage one two tiers below. For the RTX 4090 Laptop the gap to its namesake is wider than that, because the desktop RTX 4090 uses a much bigger chip and draws up to 450 W."
+      ],
+      "table": {
+        "caption": "RTX 4090 Laptop against the desktop cards it is most often compared with, published specs",
+        "head": ["Spec", "RTX 4090 Laptop", "Desktop RTX 4090", "Desktop RTX 4080", "Desktop RTX 4070 Ti"],
+        "rows": [
+          ["Chip", "AD103", "AD102", "AD103", "AD104"],
+          ["CUDA cores", "9,728", "16,384", "9,728", "7,680"],
+          ["VRAM", "16 GB GDDR6", "24 GB GDDR6X", "16 GB GDDR6X", "12 GB GDDR6X"],
+          ["Memory bus", "256-bit", "384-bit", "256-bit", "192-bit"],
+          ["Power", "Set by laptop maker, about 150 W plus boost in thick models", "450 W", "320 W", "285 W"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 4090 and RTX 4080 Laptop Desktop Equivalents by TGP",
+      "body": [
+        "Find the laptop's GPU power in its spec sheet or a review, then read across. To convert any desktop NVIDIA card here to its Radeon match, use the [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "RTX 4090 Laptop and RTX 4080 Laptop to desktop graphics cards by power level, raster, estimated",
+        "head": ["Laptop GPU and power", "Typical laptop", "Closest desktop NVIDIA", "Closest desktop AMD"],
+        "rows": [
+          ["RTX 4090 Laptop, about 150 W plus boost", "Thick 16 to 18-inch gaming laptop", "RTX 4070 Ti (roughly), close to RTX 3090", "RX 7900 GRE to RX 7900 XT"],
+          ["RTX 4090 Laptop, about 110 to 130 W", "Mid-thickness 16-inch laptop", "RTX 4070 Super (roughly)", "RX 7900 GRE (roughly)"],
+          ["RTX 4090 Laptop, under about 100 W", "Thin 14 to 16-inch laptop", "RTX 4070 to RTX 4070 Super", "RX 7800 XT to RX 7900 GRE"],
+          ["RTX 4080 Laptop, about 150 W plus boost", "Thick 16 to 18-inch gaming laptop", "RTX 4070 (roughly), near RTX 3080", "RX 7800 XT (roughly)"],
+          ["RTX 4080 Laptop, under about 100 W", "Thin 14 to 16-inch laptop", "RTX 4060 Ti to RTX 4070", "RX 7700 XT (roughly)"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the RTX 4090 Laptop Desktop Equivalent?",
+      "body": [
+        "At high wattage, the RTX 4090 Laptop's desktop equivalent is roughly an RTX 4070 Ti. In last-generation terms that is close to a desktop RTX 3090, and on the AMD side it lands between an RX 7900 GRE and an RX 7900 XT. Against current cards it sits a little below a desktop [RTX 5070](/gear/rtx-5070/) in most games and well below an [RTX 5070 Ti](/gear/rtx-5070-ti/).",
+        "The spec sheets explain the match. The RTX 4090 Laptop uses the AD103 chip from the desktop RTX 4080, with the same 9,728 CUDA cores, but it pairs them with slower GDDR6 memory and runs at about 175 W at most with boost, against 320 W for the desktop RTX 4080. Cut the power by nearly half and the clocks fall with it, which drops the laptop chip about a tier below the desktop card that shares its silicon.",
+        "In practice that is a strong 1440p GPU at high to ultra settings, and a workable 4K one with DLSS upscaling. Its 16 GB of VRAM is more than the 12 GB on a desktop RTX 4070 Ti or RTX 5070, so it keeps headroom for high-resolution textures that its raw speed alone would not suggest. It also supports DLSS 3 frame generation, though not the multi frame generation that RTX 50 GPUs add."
+      ]
+    },
+    {
+      "h": "What Is the RTX 4090 Laptop Equivalent at Low TGP?",
+      "body": [
+        "In a thin laptop running under about 100 W, the RTX 4090 Laptop drops to roughly a desktop [RTX 4070](/gear/rtx-4070/), or a little above it in lighter games. On the AMD side that is about an RX 7800 XT. That is about a full tier below the same GPU in a thick laptop.",
+        "At that power, a thick RTX 4080 Laptop at full wattage can land close to it, and often costs less on the used market. The thin RTX 4090 machine still keeps its 16 GB of VRAM and is usually lighter and quieter, so it is not a bad buy, but it is not the laptop reviews mean when they say the RTX 4090 Laptop matches an RTX 4070 Ti.",
+        "Sustained power is the number to look for. A thin laptop may hold its rated TGP for a short benchmark run and then pull back as the chassis heats up. Reviews that log GPU power or clocks over a long gaming session are the ones that show which row of the chart you will actually get."
+      ]
+    },
+    {
+      "h": "Is the RTX 4090 Laptop the Same as a Desktop RTX 4090?",
+      "body": [
+        "No, and the gap is larger than for any other laptop GPU of its generation. The desktop RTX 4090 uses the AD102 chip with 16,384 CUDA cores, 24 GB of GDDR6X on a 384-bit bus and a 450 W board power. The RTX 4090 Laptop has 9,728 cores, 16 GB of GDDR6 on a 256-bit bus and about 175 W at most. That is roughly 40 percent fewer cores at well under half the power.",
+        "Independent reviews put the desktop RTX 4090 far ahead of a desktop RTX 4070 Ti, often by more than half again at 4K, so with the laptop chip landing near an RTX 4070 Ti at best, the desktop RTX 4090 is about two to three desktop tiers faster. No laptop GPU of any generation comes near it; even the newer RTX 5090 Laptop lands around a desktop RTX 5070 to RTX 4070 Ti Super.",
+        "This is the normal pattern taken to its extreme. NVIDIA names laptop GPUs by their place in the laptop lineup, not by the desktop card they match, so the top laptop chip borrows the top desktop name while using a smaller chip at a fraction of the power."
+      ]
+    },
+    {
+      "h": "What Is the RTX 4080 Laptop Desktop Equivalent?",
+      "body": [
+        "At high wattage, the RTX 4080 Laptop's desktop equivalent is roughly an [RTX 4070](/gear/rtx-4070/), near a desktop RTX 3080 in raster games and about an RX 7800 XT on the AMD side. In thin laptops under about 100 W it drops toward a desktop RTX 4060 Ti. It is far below a desktop RTX 4080.",
+        "NVIDIA lists the RTX 4080 Laptop with 7,424 CUDA cores and 12 GB of GDDR6 on a 192-bit bus. It uses the AD104 chip from the desktop RTX 4070 Ti, cut down slightly and run at laptop power, which is why it lands near the desktop RTX 4070 rather than the RTX 4080 its name points to. The desktop RTX 4080 has 9,728 cores, 16 GB and a 320 W board power.",
+        "Against the RTX 4090 Laptop, the RTX 4080 Laptop is about one desktop tier slower at the same high wattage and has 4 GB less VRAM. That gap is real but often smaller than the price gap, especially on used listings. For 1440p at high settings the RTX 4080 Laptop is enough in most games; the RTX 4090 Laptop earns its premium mainly on a 4K or high-refresh 1600p screen, or where the 16 GB matters.",
+        "Its 12 GB of VRAM is the same as a desktop RTX 4070 and comfortable at 1440p today. It is the cheaper way into high-end laptop performance, but only in a thick laptop that runs it near full power: a thin RTX 4080 laptop at low TGP lands closer to an RTX 4070 Laptop than to a full-power RTX 4080 one."
+      ],
+      "table": {
+        "caption": "RTX 4090 Laptop vs RTX 4080 Laptop, published specs and estimated desktop match",
+        "head": ["Spec", "RTX 4080 Laptop", "RTX 4090 Laptop"],
+        "rows": [
+          ["Chip", "AD104", "AD103"],
+          ["CUDA cores", "7,424", "9,728"],
+          ["VRAM", "12 GB GDDR6", "16 GB GDDR6"],
+          ["Memory bus", "192-bit", "256-bit"],
+          ["Closest desktop card at high TGP", "RTX 4070 (roughly)", "RTX 4070 Ti (roughly)"],
+          ["Closest desktop card at low TGP", "RTX 4060 Ti to RTX 4070", "RTX 4070 to RTX 4070 Super"],
+          ["Best reason to buy", "Most of the performance for less", "16 GB and the top RTX 40 speed"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 4090 Laptop vs RTX 5080 and RTX 5090 Laptop",
+      "body": [
+        "Against the newer generation, the RTX 4090 Laptop sits close to the RTX 5080 Laptop, which our [RTX 5080 Laptop GPU equivalent](/rtx-5080-laptop-gpu-equivalent/) page puts near a desktop RTX 4070 Super. Independent reviews show the two trading places by game in raster, with the RTX 4090 Laptop a little ahead in some titles. Both have 16 GB of VRAM.",
+        "What the RTX 5080 Laptop adds is DLSS 4 with multi frame generation and faster GDDR7 memory. Multi frame generation raises frame rates in supported games but adds latency, so it helps smooth single-player games more than it helps competitive ones. If a used or clearance RTX 4090 laptop costs well below a new RTX 5080 one with similar cooling and screen, the older laptop is a fair buy for raster performance.",
+        "The RTX 5090 Laptop is a modest step above both, roughly a desktop RTX 5070 to RTX 4070 Ti Super at high wattage, with 24 GB of VRAM. Its extra memory is its clearest advantage; for gaming alone at 1440p or 1600p, the RTX 4090 Laptop gets most of the way there. The RTX 4080 Laptop, near a desktop RTX 4070, is a little ahead of the newer RTX 5070 Ti Laptop at the same power, with the same 12 GB."
+      ],
+      "table": {
+        "caption": "High-end RTX 40 and RTX 50 laptop GPUs, published specs and estimated desktop match at high TGP",
+        "head": ["Laptop GPU", "CUDA cores", "VRAM", "Closest desktop card at high TGP"],
+        "rows": [
+          ["RTX 5090 Laptop", "10,496", "24 GB GDDR7, 256-bit", "RTX 5070 to RTX 4070 Ti Super"],
+          ["RTX 4090 Laptop", "9,728", "16 GB GDDR6, 256-bit", "RTX 4070 Ti (roughly)"],
+          ["RTX 5080 Laptop", "7,680", "16 GB GDDR7, 256-bit", "RTX 4070 Super (roughly)"],
+          ["RTX 4080 Laptop", "7,424", "12 GB GDDR6, 192-bit", "RTX 4070 (roughly)"],
+          ["RTX 5070 Ti Laptop", "5,888", "12 GB GDDR7, 192-bit", "Between RTX 4060 Ti and RTX 4070"]
+        ]
+      }
+    },
+    {
+      "h": "What to Check on a Used or Clearance RTX 4090 Laptop Listing",
+      "body": [
+        "Most RTX 4090 and RTX 4080 laptops now sell as used, refurbished or last-season clearance stock, so the details matter more than the discount. Two RTX 4090 laptops at the same price can be a full desktop tier apart. If you are open to a desktop build, compare against the [Black Friday GPU deals](/black-friday-gpu-deals/) page: a desktop RTX 5070 Ti or RX 9070 XT build is faster than any laptop here for a similar total cost.",
+        "Prices vary widely by condition and chassis. As a rough guide, used and refurbished RTX 4090 laptops often list somewhere around $1,700 to $3,000, and RTX 4080 laptops a few hundred dollars less. DRAM prices have risen hard since late 2025, which has pushed up 32 GB and 64 GB configurations, new and used."
+      ],
+      "list": [
+        "GPU power (TGP): look for about 150 W plus Dynamic Boost (up to about 175 W in total) for the high-TGP match. Under about 100 W drops it a full tier.",
+        "MUX switch or Advanced Optimus: a MUX switch lets the NVIDIA GPU drive the built-in screen directly instead of through the processor's integrated graphics. Independent reviews commonly show gains from a few percent to over 10 percent in high-frame-rate games; on a GPU this fast, insist on it.",
+        "Cooling and condition: on a used laptop, ask whether the fans and thermal paste have been serviced. A clogged cooler costs sustained power, which moves the laptop down the chart.",
+        "VRAM: the RTX 4090 Laptop should list 16 GB and the RTX 4080 Laptop 12 GB. A different number means a different GPU or a listing error.",
+        "Battery and charger: high-end gaming laptops ship with large power bricks. Make sure the original charger is included, since a lower-wattage one can cap GPU power.",
+        "Screen: a 1600p high-refresh or 4K panel suits this GPU. A 1080p panel wastes much of it.",
+        "Model and generation: chassis names carry across years. Confirm the GPU line says RTX 4090 Laptop, not RTX 4080 or RTX 3080 Ti Laptop, and check it in Task Manager on delivery."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Which High-End Laptop GPU Matches Your Card?",
+      "body": [
+        "The reverse lookup: find a desktop card you know and see which high-end laptop GPU lands near it at high wattage. Thin, low-power versions land about a row lower. For every other RTX and Radeon laptop chip, see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/). Every other chart, from consoles to handhelds, is on the [equivalents hub](/equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to the nearest high-end laptop GPU, high TGP, raster, estimated",
+        "head": ["Desktop card", "Laptop GPU near it"],
+        "rows": [
+          ["RTX 4090, RTX 4080, RTX 5080, RX 7900 XTX", "No laptop GPU; all are faster than every laptop chip"],
+          ["RTX 5070 Ti, RX 9070 XT", "No laptop GPU at full speed; RTX 5090 Laptop comes closest"],
+          ["RTX 4070 Ti Super, RX 7900 XT", "RTX 5090 Laptop (at full power)"],
+          ["RTX 4070 Ti, RTX 3090", "RTX 4090 Laptop (at full power); RTX 5080 Laptop a little below"],
+          ["RTX 4070 Super, RX 7900 GRE", "RTX 5080 Laptop; RTX 4090 Laptop at mid TGP"],
+          ["RTX 4070, RTX 3080, RX 7800 XT", "RTX 4080 Laptop (at full power); low-TGP RTX 4090 Laptop"],
+          ["RTX 4060 Ti", "Low-TGP RTX 4080 Laptop; RTX 5070 Ti Laptop at mid TGP"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Assuming it matches a desktop RTX 4090", "The desktop RTX 4090 has 16,384 CUDA cores and a 450 W board power. The laptop version uses a smaller chip with 9,728 cores at about 175 W at most, and lands near a desktop RTX 4070 Ti at best, two to three tiers lower."],
+    ["Ignoring the TGP", "A thin RTX 4090 laptop under 100 W performs about like a desktop RTX 4070, close to a thick RTX 4080 laptop. Check the maximum graphics power in the spec sheet or a review of that exact model before comparing prices."],
+    ["Paying a big premium over the RTX 4080 Laptop", "At the same wattage the RTX 4090 Laptop is about one desktop tier faster and adds 4 GB of VRAM. On a 1440p screen the RTX 4080 Laptop is enough for most games, so a large price gap is hard to justify."],
+    ["Skipping the condition check on a used laptop", "High-end laptops run hot, and a used one with dusty fans or dried thermal paste cannot hold full power. Ask about servicing, check for the original charger, and confirm the GPU in Task Manager on delivery."]
+  ],
+  "bottomLine": "The RTX 4090 Laptop's desktop equivalent is roughly an RTX 4070 Ti at high wattage, close to an RTX 3090 and between an RX 7900 GRE and RX 7900 XT, dropping toward an RTX 4070 in thin, low-power laptops. The RTX 4080 Laptop lands near a desktop RTX 4070 or RTX 3080. Neither is close to the desktop card with its name. The RTX 4090 Laptop is about level with the newer RTX 5080 Laptop, so a well-priced used one is a fair buy. Check TGP, MUX and cooling first.",
+  "faqs": [
+    {"q": "What desktop GPU is the RTX 4090 Laptop equivalent to?", "a": "At high wattage, roughly a desktop RTX 4070 Ti, close to an RTX 3090, or between an RX 7900 GRE and RX 7900 XT on the AMD side. In thin laptops at low power it drops toward a desktop RTX 4070. It is far below a desktop RTX 4090."},
+    {"q": "Is the RTX 4090 Laptop as fast as a desktop RTX 4090?", "a": "No, not close. The desktop RTX 4090 has 16,384 CUDA cores, 24 GB and a 450 W board power. The laptop chip has 9,728 cores, 16 GB and about 175 W at most with boost, and performs two to three desktop tiers lower."},
+    {"q": "Is the RTX 4090 Laptop the same as a desktop RTX 4080?", "a": "It uses the same AD103 chip with the same 9,728 CUDA cores, but not the same performance. It runs at about 175 W at most against 320 W for the desktop RTX 4080, with slower GDDR6 memory, so it lands about a tier lower, near an RTX 4070 Ti."},
+    {"q": "What desktop GPU is the RTX 4080 Laptop equivalent to?", "a": "At high wattage, roughly a desktop RTX 4070, near an RTX 3080 in raster, or about an RX 7800 XT on the AMD side. In thin laptops under about 100 W it drops toward a desktop RTX 4060 Ti. It has 12 GB of VRAM."},
+    {"q": "How much faster is the RTX 4090 Laptop than the RTX 4080 Laptop?", "a": "About one desktop tier at the same high wattage: roughly an RTX 4070 Ti against the RTX 4080 Laptop's RTX 4070. It also has 16 GB of VRAM instead of 12 GB, on a 256-bit bus instead of 192-bit."},
+    {"q": "Is the RTX 4090 Laptop better than the RTX 5080 Laptop?", "a": "They are close. Independent reviews show the two trading places by game in raster, with the RTX 4090 Laptop a little ahead in some. Both have 16 GB. The RTX 5080 Laptop adds DLSS 4 multi frame generation and GDDR7, so price decides it."},
+    {"q": "What TGP should an RTX 4090 laptop have?", "a": "About 150 W plus Dynamic Boost, up to about 175 W in total, for the full desktop RTX 4070 Ti match. Under about 100 W it performs closer to a desktop RTX 4070. Check the maximum graphics power in the spec sheet, a review, or the NVIDIA App's System Information panel."},
+    {"q": "Is an RTX 4090 laptop still worth buying in 2026?", "a": "Used or on clearance at a fair price, yes. It performs about like the newer RTX 5080 Laptop in raster and has 16 GB of VRAM. It lacks DLSS 4 multi frame generation, and a used unit needs a condition check, so pay noticeably less than a new RTX 5080 laptop."}
+  ],
+  "sources": [
+    "NVIDIA GeForce RTX 40 series laptop GPU specifications",
+    "NVIDIA GeForce RTX 50 series laptop GPU specifications",
+    "NVIDIA desktop GeForce RTX 40 and RTX 50 series specifications",
+    "NVIDIA Dynamic Boost, Advanced Optimus and DLSS 3 documentation",
+    "Independent laptop GPU reviews from Jarrod'sTech, Hardware Unboxed, Notebookcheck and TechPowerUp",
+    "Notebookcheck mobile graphics benchmark listings"
+  ],
+  "products": ["rtx-4070", "rtx-5070", "rtx-5070-ti", "rtx-5080", "rx-9070"],
+  "related": ["rtx-3050-laptop-gpu-equivalent", "laptop-gpu-equivalents", "rtx-5080-laptop-gpu-equivalent", "rtx-5060-laptop-gpu-equivalent", "amd-vs-nvidia-gpu-equivalents"]
+}

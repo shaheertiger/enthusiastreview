@@ -10,7 +10,7 @@
   "dek": "Find the closest GeForce and Radeon card to any Intel Arc GPU, with the driver and CPU catches that change the answer.",
   "quickAnswer": "In modern games, the Arc B580 roughly equals an RTX 4060 and is a little faster than an RX 7600 XT. The B570 sits near an RTX 3060 12GB and RX 7600. The A770 matches an RTX 3060 to RX 6600 XT, the A750 an RTX 3060 and RX 6600, the A580 sits just below the RX 6600, and the A380 roughly equals a GTX 1650 or RX 6400.",
   "intro": [
-    "This chart matches every desktop Intel Arc card, from the current Battlemage B580 and B570 back to the Alchemist A770, A750, A580, A380 and A310, to the NVIDIA and AMD cards that perform most like it in raster games. A separate column covers ray tracing, where Arc does better than its price suggests.",
+    "This chart matches every desktop Intel Arc card, from the current Battlemage B580 and B570 back to the Alchemist A770, A750, A580, A380 and A310, to the NVIDIA and AMD cards that perform most like it in raster games. A separate column covers ray tracing, where Arc does better than its price suggests. Further down, the same is done for Intel's laptop and integrated Arc graphics, from Meteor Lake to the Panther Lake Arc B390, the Arc A-series laptop GPUs, the Arc Pro workstation cards and the NVIDIA T-series cards often confused with them.",
     "Equivalents follow the broad pattern of published independent reviews, rounded to the nearest card. We have not bench-tested these GPUs. Arc results swing more from game to game than NVIDIA or AMD results do, so read the notes under each table before you buy."
   ],
   "sections": [
@@ -89,6 +89,89 @@
       ]
     },
     {
+      "h": "Intel Arc Laptop and Integrated Graphics Equivalents",
+      "body": [
+        "Intel uses the Arc name for three kinds of laptop graphics: the integrated GPUs in Core Ultra chips, the dedicated Arc A-series laptop GPUs from 2022, and the newer Arc B390 and B370 integrated graphics in Panther Lake. The integrated parts share system memory and the chip's power limit, so they need dual-channel RAM and vary more between laptops than the desktop cards above.",
+        "The table gives the closest desktop card for each, in games, estimated from the broad pattern of independent laptop reviews. For dedicated laptop GPUs from NVIDIA and AMD, see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/); for every integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel Arc laptop and integrated GPUs to desktop and laptop graphics, gaming, estimated",
+        "head": ["Arc laptop GPU", "Found in", "Closest desktop card", "Closest NVIDIA or AMD laptop graphics"],
+        "rows": [
+          ["Arc A770M (16 GB)", "Gaming laptops, 2022 to 2023", "A little below RTX 3060", "RTX 3060 Laptop (roughly)"],
+          ["Arc A730M (12 GB)", "Gaming laptops, 2022 to 2023", "Around RTX 2060", "Between RTX 3050 Ti Laptop and RTX 3060 Laptop"],
+          ["Arc A550M (8 GB)", "Mainstream laptops, 2022 to 2023", "GTX 1650 Super (roughly)", "RTX 3050 Laptop (roughly)"],
+          ["Arc A370M (4 GB)", "Thin laptops, 2022 to 2023", "Around GTX 1650", "GTX 1650 Laptop to RTX 3050 Laptop"],
+          ["Arc A350M (4 GB)", "Thin laptops, 2022", "Between GTX 1050 Ti and GTX 1650", "A step below A370M"],
+          ["Arc B390 (12 Xe3 cores, integrated)", "Core Ultra X (Panther Lake)", "Provisional: above GTX 1650", "Ahead of Radeon 890M; entry dedicated GPU range"],
+          ["Arc B370 (10 Xe3 cores, integrated)", "Core Ultra X (Panther Lake)", "Provisional: a step below B390", "Ahead of Arc 140V"],
+          ["Arc 140V (integrated)", "Core Ultra 7 and 9 200V (Lunar Lake)", "GTX 1650 class", "Close to Radeon 890M"],
+          ["Arc 130V (integrated)", "Core Ultra 5 200V (Lunar Lake)", "Between GTX 1050 Ti and GTX 1650", "Close to Radeon 780M"],
+          ["Arc 140T (integrated)", "Core Ultra 200H (Arrow Lake H)", "Between GTX 1050 Ti and GTX 1650", "Close to Radeon 780M"],
+          ["Arc Graphics, 8 Xe cores (integrated)", "Core Ultra 7 155H, 165H (Meteor Lake)", "Between GTX 1050 Ti and GTX 1650", "Close to Radeon 780M"]
+        ]
+      }
+    },
+    {
+      "h": "What Is Intel Arc Graphics (Integrated) Equivalent To?",
+      "body": [
+        "The Arc graphics built into Core Ultra 100H laptop chips (Meteor Lake), such as the Core Ultra 7 155H, perform between a desktop GTX 1050 Ti and a GTX 1650 in games, close to AMD's Radeon 780M. The Arc 140T in Core Ultra 200H (Arrow Lake H) chips lands in the same place. These are the GPUs Windows lists simply as Intel Arc Graphics.",
+        "The Arc 140V in Core Ultra 200V (Lunar Lake) laptops uses the newer Xe2 design and reaches roughly GTX 1650 class, near the Radeon 890M and often ahead of it at 15 to 20 W. The Arc 130V in Core Ultra 5 200V chips has one fewer Xe core and sits a little lower.",
+        "Two catches. Meteor Lake laptops only use the Arc name with dual-channel memory; with a single channel, Windows shows Intel Graphics and games run slower. And Core Ultra U-series chips, such as the Core Ultra 7 155U, carry a smaller four-core Intel Graphics, not Arc, which is only a little faster than the older Iris Xe. See the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page for that tier."
+      ]
+    },
+    {
+      "h": "What Is the Intel Arc B390 Equivalent?",
+      "body": [
+        "The Arc B390 is the integrated GPU in Intel's Core Ultra X Panther Lake laptop chips, launched in early 2026. It has 12 Xe3 graphics cores, and the B370 in lower Core Ultra X models has 10. Intel claims up to about 50 percent more graphics performance than Lunar Lake's Arc 140V. Despite the B-series name, these are integrated GPUs, not relatives of the desktop B580.",
+        "Early independent laptop reviews put the B390 clearly ahead of the Arc 140V and AMD's Radeon 890M in most games, and in the range of an entry dedicated laptop GPU such as an RTX 3050 Laptop, while still behind an RTX 4050 Laptop. Treat that as provisional: results so far come from a limited set of laptops, and the B390 depends on the laptop's power limit and memory speed more than a dedicated GPU does. The B370 sits a step below the B390.",
+        "Panther Lake models without the X label use a much smaller Intel Graphics with four Xe3 cores, so check the exact chip before buying a laptop for its graphics."
+      ]
+    },
+    {
+      "h": "What Are the Arc A770M and A370M Laptop Equivalents?",
+      "body": [
+        "Intel's first dedicated laptop GPUs, the Arc A-series mobile parts, appeared in a small number of laptops in 2022 and 2023. The Arc A770M, with 32 Xe cores and 16 GB, performs roughly like an RTX 3060 Laptop, a little below a desktop RTX 3060. The A730M, with 24 Xe cores and 12 GB, lands between an RTX 3050 Ti Laptop and an RTX 3060 Laptop.",
+        "The A550M, with 16 Xe cores and 8 GB, is roughly an RTX 3050 Laptop. The A370M, with 8 Xe cores and 4 GB, is the most common of them, mainly in thin laptops, and lands around a GTX 1650 Laptop to RTX 3050 Laptop; the A350M is a step below. As with the desktop Alchemist cards, driver updates raised their performance in older games after launch, and all of them depend on Resizable BAR.",
+        "Today, a laptop with an RTX 4050, RTX 5050 or an Arc 140V or B390 integrated GPU makes more sense than a used A-series laptop unless the price is very low."
+      ]
+    },
+    {
+      "h": "Intel Arc Pro Workstation Cards: NVIDIA and AMD Equivalents",
+      "body": [
+        "Arc Pro cards are Intel's workstation line, with certified professional drivers, compact designs and, on the newer models, more VRAM than gaming cards at the same price. They run games, but their drivers are tuned for CAD and content apps. The gaming match follows the gaming card with the same chip and core count, at lower clocks."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro to NVIDIA workstation cards and gaming tier, estimated",
+        "head": ["Arc Pro card", "VRAM", "Closest gaming Arc card", "Closest NVIDIA workstation tier"],
+        "rows": [
+          ["Arc Pro B60", "24 GB", "B580 class", "Mid-range workstation tier; its 24 GB is the main draw"],
+          ["Arc Pro B50", "16 GB", "A step below B570", "RTX A1000 (Intel's own comparison)"],
+          ["Arc Pro A60", "12 GB", "Between A380 and A580", "Entry workstation tier, below RTX A2000"],
+          ["Arc Pro A50", "6 GB", "A380 class", "T1000 class"],
+          ["Arc Pro A40", "6 GB", "A380 class, single slot", "T1000 or T600 class"]
+        ]
+      }
+    },
+    {
+      "h": "Is There an Intel Arc T20? NVIDIA T-Series Explained",
+      "body": [
+        "No. Intel has never made an Arc T20. Searches for it usually mean an NVIDIA T-series workstation card, such as the T400, T600 or T1000 desktop cards or the T500, T550, T1200 and T2000 laptop GPUs that ship in business laptops. The T stands for Turing, the same generation as the GTX 16 series.",
+        "In games, the desktop T1000 performs a little below a GTX 1650, roughly like an Arc A380 or Arc Pro A40. The T600 sits around a GTX 1050 Ti, between an Arc A310 and A380. The T400 is slower, between a GT 1030 and GTX 1050, below an Arc A310. The laptop T2000 lands close to a GTX 1650 Laptop, and the T1200 a little below it."
+      ],
+      "table": {
+        "caption": "NVIDIA T-series to GeForce and Intel Arc, gaming, estimated",
+        "head": ["NVIDIA T-series", "Type", "Closest GeForce", "Closest Intel Arc"],
+        "rows": [
+          ["T1000 (4 or 8 GB)", "Desktop, low profile", "A little below GTX 1650", "Arc A380, Arc Pro A40"],
+          ["T600 (4 GB)", "Desktop, low profile", "GTX 1050 Ti (roughly)", "Between A310 and A380"],
+          ["T400 (2 or 4 GB)", "Desktop, low profile", "Between GT 1030 and GTX 1050", "Below A310"],
+          ["T2000", "Laptop", "GTX 1650 Laptop (roughly)", "Arc A370M"],
+          ["T1200", "Laptop", "A little below GTX 1650 Laptop", "Arc A370M to A350M"]
+        ]
+      }
+    },
+    {
       "h": "Does Your CPU Change the Arc Equivalent?",
       "body": [
         "Yes, more than with NVIDIA or AMD. Independent testing found that the B580 and B570 lose more performance than an RTX 4060 or RX 7600 when paired with an older or slower CPU, because the Arc driver puts more load on the processor. On a Ryzen 5 2600 or Ryzen 5 3600, the B580 can fall behind an RTX 4060 that it beats on a fast CPU.",
@@ -103,7 +186,7 @@
     ["Judging Alchemist by 2022 reviews", "Arc A-series performance in DirectX 11 and older games improved a lot through driver updates. Launch-era reviews undersell the A750 and A770 today; use recent testing."],
     ["Ignoring the upscaler", "Arc cards use XeSS, which runs on any modern GPU but works best on Arc. NVIDIA's DLSS is supported in more games. If a game you play has DLSS but not XeSS, the GeForce match is the safer buy."]
   ],
-  "bottomLine": "For raster gaming on a modern CPU, the quick matches are: Arc B580 to RTX 4060 and RX 7600 XT, B570 to RTX 3060 12GB and RX 7600, A770 16GB to RTX 3060 and RX 6600 XT, A750 to RTX 3060 and RX 6600, A580 just below RX 6600, and A380 to GTX 1650 and RX 6400. Arc holds up better than AMD with ray tracing at the same tier. Check Resizable BAR and your CPU before buying: on an older platform, drop each Arc card a tier.",
+  "bottomLine": "For raster gaming on a modern CPU, the quick matches are: Arc B580 to RTX 4060 and RX 7600 XT, B570 to RTX 3060 12GB and RX 7600, A770 16GB to RTX 3060 and RX 6600 XT, A750 to RTX 3060 and RX 6600, A580 just below RX 6600, and A380 to GTX 1650 and RX 6400. Arc holds up better than AMD with ray tracing at the same tier. Check Resizable BAR and your CPU before buying: on an older platform, drop each Arc card a tier. On laptops, Meteor Lake Arc graphics are close to a Radeon 780M, the Arc 140V to a GTX 1650 and the Panther Lake Arc B390 provisionally above both.",
   "faqs": [
     {"q": "What is the Arc B580 equivalent to in NVIDIA?", "a": "The RTX 4060. The two are roughly level at 1080p, and the B580 is a little faster at 1440p thanks to 12 GB of VRAM against 8 GB. The newer RTX 5060 is slightly faster than the B580 in raster."},
     {"q": "What is the Arc B580 equivalent to in AMD?", "a": "The RX 7600 XT, with the B580 slightly faster in raster games and clearly faster with ray tracing. The RX 9060 XT 8GB is a little faster than the B580 at a similar price."},
@@ -112,16 +195,20 @@
     {"q": "What is the Arc A380 equivalent to?", "a": "Roughly a GTX 1650 or an RX 6400 in games, with 6 GB of VRAM. It is better known as a cheap AV1 encoding card for streaming and media servers."},
     {"q": "Is Intel Arc better than AMD at ray tracing?", "a": "At the same raster tier, usually yes. The B580 stays close to an RTX 4060 with ray tracing on, while the RX 7600 XT falls behind it. Arc still trails NVIDIA in heavy path-traced games."},
     {"q": "Does Intel Arc work on older PCs?", "a": "It works best on a 10th-gen Intel or Ryzen 3000 system or newer with Resizable BAR enabled. On older platforms without it, or with a slow CPU, Arc cards lose more performance than GeForce or Radeon cards."},
-    {"q": "Is the Arc B570 worth it over the B580?", "a": "Only when it is at least $30 to $40 cheaper. The B570 has 10 GB against 12 GB and is about 10 to 15 percent slower, landing near an RTX 3060 12GB and RX 7600."}
+    {"q": "Is the Arc B570 worth it over the B580?", "a": "Only when it is at least $30 to $40 cheaper. The B570 has 10 GB against 12 GB and is about 10 to 15 percent slower, landing near an RTX 3060 12GB and RX 7600."},
+    {"q": "What graphics card is Intel Arc Graphics equivalent to?", "a": "The integrated Intel Arc Graphics in Core Ultra 100H laptops performs between a desktop GTX 1050 Ti and a GTX 1650, close to a Radeon 780M. The Arc 140V in Lunar Lake laptops reaches roughly GTX 1650 class. Both need dual-channel memory."},
+    {"q": "What is the Intel Arc B390 equivalent to?", "a": "Early independent reviews put the Panther Lake Arc B390 integrated GPU ahead of the Arc 140V and Radeon 890M, in the range of an entry laptop GPU such as an RTX 3050 Laptop and behind an RTX 4050 Laptop. Treat that as provisional, as results vary with the laptop's power limit."}
   ],
   "sources": [
-    "Intel Arc B-series and A-series graphics specifications",
+    "Intel Arc B-series, A-series, Arc Pro and Arc A-series mobile graphics specifications",
+    "Intel Core Ultra 100H, 200V, 200H and Core Ultra X (Panther Lake) graphics specifications",
     "NVIDIA GeForce RTX 50, RTX 40, RTX 30 and GTX 16 series specifications",
+    "NVIDIA T-series workstation GPU specifications",
     "AMD Radeon RX 9000, RX 7000 and RX 6000 series specifications",
     "TechPowerUp GPU database relative performance listings",
     "Independent GPU reviews from Hardware Unboxed, Gamers Nexus, TechPowerUp and Tom's Hardware GPU hierarchy, including CPU-scaling tests of the Arc B580",
     "Intel Arc graphics driver release notes"
   ],
   "products": ["arc-b580", "rtx-4060", "rtx-5060", "rx-9060-xt-8gb", "rx-6600"],
-  "related": ["amd-vs-nvidia-gpu-equivalents", "best-budget-graphics-card", "nvidia-vs-amd"]
+  "related": ["amd-vs-nvidia-gpu-equivalents", "best-budget-graphics-card", "nvidia-vs-amd", "laptop-gpu-equivalents", "integrated-graphics-equivalents"]
 }
