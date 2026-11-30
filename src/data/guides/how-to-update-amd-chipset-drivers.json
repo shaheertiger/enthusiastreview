@@ -1,0 +1,192 @@
+{
+  "slug": "how-to-update-amd-chipset-drivers",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "AMD Chipset Drivers: How to Download, Install and Update",
+  "h1": "How to Update AMD Chipset Drivers",
+  "query": "amd chipset drivers",
+  "description": "Get AMD chipset drivers in 5 steps: find your chipset, open AMD's drivers page, pick AM5 or AM4 and the chipset, run the installer, restart. Takes 5 minutes.",
+  "dek": "What the AMD Chipset Software package does on a Ryzen PC, where to download it, how to install and check it, and how it differs from Radeon graphics drivers.",
+  "quickAnswer": "Find your motherboard's chipset, such as B650 or X870 on AM5 or B550 or X570 on AM4. On AMD's drivers and support page, browse Chipsets, choose the socket and chipset, and download the AMD Chipset Software installer for your Windows version. Run it, keep the recommended components ticked, install and restart. It takes about 5 minutes and is separate from Radeon graphics drivers.",
+  "intro": [
+    "This page is for anyone with a Ryzen desktop on an AM4 or AM5 motherboard, whether a new build or an older PC that has never had AMD's chipset package installed. It covers what chipset drivers actually do, where to download them, the install steps, how to check your version, what Windows Update does and does not cover, fixes for failed installs, and how chipset drivers differ from graphics drivers and BIOS updates."
+  ],
+  "stepsHeading": "How to Download and Install AMD Chipset Drivers",
+  "steps": [
+    {
+      "h": "Find your motherboard's chipset",
+      "body": [
+        "The chipset is part of your motherboard's model name: an MSI MAG B650 Tomahawk WiFi uses the B650 chipset, an ASUS TUF Gaming X570-Plus uses X570. If you do not know the model, press Windows + R, type msinfo32 and press Enter. System Information lists the board under BaseBoard Manufacturer and BaseBoard Product. The [chipset](/glossary/chipset/) glossary entry explains what the chipset itself does."
+      ]
+    },
+    {
+      "h": "Open AMD's drivers and support page",
+      "body": [
+        "Go to the drivers and support page on amd.com. You can search for your chipset by name or browse the product list. Choose Chipsets, then the socket: AMD Socket AM5 for Ryzen 7000, 8000 and 9000 desktop processors, or AMD Socket AM4 for Ryzen 1000 through 5000. Then pick your chipset from the list."
+      ]
+    },
+    {
+      "h": "Download the AMD Chipset Software installer",
+      "body": [
+        "Expand the entry for your version of Windows and download the AMD Chipset Software package. AMD uses one combined installer for its current AM4 and AM5 chipsets, so the file is usually the same whichever chipset you pick on the same socket. Check the release notes on the same page for the version number and any listed fixes."
+      ]
+    },
+    {
+      "h": "Run the installer and choose components",
+      "body": [
+        "Close games and other heavy apps, then run the file and accept the license. The installer detects your platform and lists the individual drivers in the package, showing which apply to your system and which are already installed. Keep the default selection unless you have a specific reason to change it. Click Install and let it finish."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Restart when prompted. Power management and core scheduling changes only take effect after a reboot. Then open Settings, Apps, Installed apps and look for AMD Chipset Software, which lists the installed version. If you have a dual-CCD X3D processor, also check that the Xbox Game Bar app is up to date in the Microsoft Store, as covered below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What do AMD chipset drivers do on a Ryzen PC?",
+      "body": [
+        "AMD Chipset Software is a bundle of small drivers for the platform around a Ryzen processor. Windows can boot and run without it, but several parts of the system work better, or only work fully, with AMD's versions installed. There is no separate AMD CPU driver: searches for AMD CPU drivers lead to this same chipset package.",
+        "The exact list changes between releases and depends on your platform, so read the release notes for the version you download. The main areas it covers are below."
+      ],
+      "list": [
+        "Power management: processor power management settings that tune how Windows' Balanced power plan ramps clock speeds up and down and parks cores. Older packages for Windows 10 also added a separate AMD Ryzen Balanced power plan.",
+        "The AMD 3D V-Cache Performance Optimizer driver, which works with Windows to steer games to the cache-equipped CCD on dual-CCD X3D processors.",
+        "Platform devices such as the AMD PSP (platform security processor) driver, plus GPIO, I2C, SMBus and PCI drivers that Windows otherwise identifies only generically.",
+        "Support components for newer platform features, such as USB4 on boards that have it."
+      ]
+    },
+    {
+      "h": "Why chipset drivers matter for X3D processors",
+      "body": [
+        "On Ryzen processors with two CCDs and [3D V-Cache](/glossary/3d-v-cache/), only one CCD has the extra cache. Games usually run best on that CCD, while some other work runs best on the higher-clocked one. AMD's 3D V-Cache Performance Optimizer driver, delivered in the chipset package, works with Windows and the Xbox Game Bar's game detection to park the other CCD when a game is running.",
+        "AMD's guidance for these chips is to install the latest chipset driver, keep the Xbox Game Bar app updated, and use Windows' Balanced power plan rather than High Performance. Without the chipset package, Windows has no way to prefer the cache CCD, and games can land on the wrong cores.",
+        "This applies to dual-CCD models such as the [Ryzen 9 9950X3D](/gear/ryzen-9-9950x3d/). Single-CCD chips such as the [Ryzen 7 9800X3D](/gear/ryzen-7-9800x3d/) and [Ryzen 7 7800X3D](/gear/ryzen-7-7800x3d/) have the cache on their only CCD, so there is nothing to steer, but they still use the rest of the chipset package for power management and platform devices."
+      ]
+    },
+    {
+      "h": "Which AMD chipsets and sockets are covered?",
+      "body": [
+        "AMD organizes its chipset downloads by socket. Pick the one that matches your processor and board. Workstation platforms such as Threadripper sockets have their own sections on the same page."
+      ],
+      "table": {
+        "caption": "AMD desktop sockets and chipsets on AMD's drivers page",
+        "head": ["Socket", "Processors", "Chipsets"],
+        "rows": [
+          ["AM5", "Ryzen 7000, 8000 and 9000 series", "X870E, X870, B850, B840, X670E, X670, B650E, B650, A620"],
+          ["AM4", "Ryzen 1000 to 5000 series", "X570, B550, A520, X470, B450, X370, B350, A320, A300 and X300"]
+        ]
+      }
+    },
+    {
+      "h": "Should you download from AMD or your motherboard maker?",
+      "body": [
+        "Either works, and both install AMD's package. AMD's own page usually has the newest release first. Motherboard makers such as ASUS, MSI, Gigabyte and ASRock list chipset drivers on each board's support page under drivers, but they often update less often and may still offer an older version.",
+        "Use the motherboard support page when AMD's installer will not run on your system, when the board maker lists a specific version as required for a feature, or for prebuilt PCs and laptops, where the maker may ship a customized package. Laptops in particular should get chipset drivers from the laptop maker first."
+      ]
+    },
+    {
+      "h": "Do you need AMD chipset drivers on Windows 11?",
+      "body": [
+        "AMD recommends installing them, and that is what to follow. Windows 11 includes generic drivers that handle USB, SATA storage and most motherboard devices, and Windows Update can deliver some individual AMD platform drivers on its own. Neither Microsoft nor AMD documents that as a full replacement for the AMD Chipset Software package.",
+        "The difference matters most for power management and for dual-CCD X3D processors, where the 3D V-Cache Performance Optimizer comes from AMD's package. On a single-CCD Ryzen chip the practical gap is smaller, but installing the package takes 5 minutes and avoids yellow-flagged unknown devices in Device Manager, so there is little reason to skip it."
+      ]
+    },
+    {
+      "h": "Do AMD chipset drivers handle USB and SATA?",
+      "body": [
+        "Mostly no, on current Windows versions. USB controllers and SATA drives in standard AHCI mode run on Windows' built-in Microsoft drivers on AM4 and AM5 boards. Older AMD chipset packages included storage drivers, but current ones focus on power management and platform devices.",
+        "The exception is RAID. If you want to combine SATA or NVMe drives in an AMD RAID array, AMD provides a separate RAID driver package on the same chipset download page. Most people do not need it. Extra USB or network controllers on your board, such as Wi-Fi, Bluetooth, Ethernet and audio, come from their own makers through the motherboard support page."
+      ]
+    },
+    {
+      "h": "How do you check which AMD chipset driver version you have?",
+      "body": [
+        "Open Settings, Apps, Installed apps and search for AMD Chipset Software. The version number is listed with the entry; in older Windows 10 layouts, use Apps and features in the same way. Compare it with the latest version on AMD's chipset page.",
+        "Another quick check is to run a newly downloaded installer. It shows each component with its installed and available versions before you commit. Device Manager also shows individual driver versions: expand System devices, open an AMD entry's Properties and look at the Driver tab. Unknown devices or yellow warning icons under System devices often mean the chipset package is missing."
+      ]
+    },
+    {
+      "h": "AMD chipset drivers vs AMD graphics drivers",
+      "body": [
+        "They are separate downloads for different hardware. Chipset drivers support the processor and motherboard platform. Graphics drivers, delivered with AMD Software: Adrenalin Edition, run Radeon graphics cards and the integrated graphics in Ryzen processors. A Ryzen PC with an NVIDIA card needs AMD chipset drivers and NVIDIA graphics drivers; one with a Radeon card needs both AMD packages.",
+        "AMD's Auto-Detect and Install tool focuses on graphics and may not install the chipset package, so do not assume it covered both. For the graphics side, see [how to update AMD drivers](/how-to-update-amd-drivers/), or [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) and [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) for other cards. If you need to strip out a broken graphics driver, see [how to use DDU](/how-to-use-ddu/); DDU is for graphics drivers, not chipset drivers."
+      ]
+    },
+    {
+      "h": "Chipset drivers vs BIOS updates",
+      "body": [
+        "A chipset driver runs in Windows. A BIOS update changes the motherboard's firmware, including the AGESA code AMD supplies to board makers, and comes only from the motherboard maker. New Ryzen processor support, memory compatibility fixes and security fixes usually arrive through the BIOS, not the chipset driver.",
+        "Keep both current, but update them separately. See [how to update an ASUS BIOS](/how-to-update-asus-bios/), [MSI](/how-to-update-msi-bios/), [Gigabyte](/how-to-update-gigabyte-bios/) or [ASRock](/how-to-update-asrock-bios/) for the firmware side."
+      ]
+    },
+    {
+      "h": "Fixes: AMD chipset driver install fails or will not run",
+      "body": [
+        "Most failed installs come from a mismatch between the package and the system, or from something interrupting the installer. Work through these in order."
+      ],
+      "list": [
+        "Installer says the platform is not supported: confirm you have an AMD Ryzen processor on an AM4 or AM5 board and that you downloaded the desktop chipset package, not a graphics or laptop package. Prebuilt PCs and laptops may need the maker's version.",
+        "Install stops partway or rolls back: restart, finish any pending Windows updates, then run the installer again by right-clicking it and choosing Run as administrator.",
+        "Error after a previous version: uninstall AMD Chipset Software from Installed apps, restart, and install the fresh download.",
+        "Download looks corrupt or will not open: download it again from AMD's page, and check whether security software quarantined part of it.",
+        "Older board on an early AM4 chipset: check that your Windows version is listed for the current package in the release notes. If it is not, use the newest version the motherboard maker's support page offers for your board.",
+        "Very old non-Ryzen platforms: AMD's pre-AM4 chipsets have older driver packages on AMD's site or the motherboard support page, and current packages do not cover them."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Assuming the graphics driver covers it", "AMD Software: Adrenalin Edition and the Auto-Detect tool handle Radeon graphics. They do not reliably install the chipset package. On every Ryzen build, download AMD Chipset Software separately from the Chipsets section of AMD's drivers page."],
+    ["Using High Performance on a dual-CCD X3D chip", "AMD's guidance for dual-CCD 3D V-Cache processors is Windows' Balanced power plan with the chipset driver installed. Switching to High Performance can stop the optimizer from parking the non-cache CCD during games."],
+    ["Confusing chipset drivers with BIOS updates", "The chipset driver does not add support for a new processor or fix memory training. Those come through the motherboard BIOS. Update the BIOS from the board maker's page and the chipset driver from AMD."],
+    ["Installing once and forgetting it", "AMD releases new chipset packages several times a year, sometimes with fixes for new processors or Windows versions. Check after building the PC, after a major Windows feature update, and after a CPU upgrade."]
+  ],
+  "bottomLine": "Every Ryzen PC should have AMD Chipset Software installed. Find your chipset in the motherboard's name, open AMD's drivers page, choose Chipsets, AM5 or AM4 and the chipset, then download, install and restart, about 5 minutes. It matters most for power management and for dual-CCD X3D processors, where it provides the 3D V-Cache optimizer. It is separate from Radeon graphics drivers and from BIOS updates, so keep all three current on their own schedules.",
+  "faqs": [
+    {
+      "q": "Where do I download AMD chipset drivers?",
+      "a": "From AMD's drivers and support page: browse Chipsets, choose AMD Socket AM5 or AM4, pick your chipset and download AMD Chipset Software for your Windows version. Your motherboard maker's support page also offers it, though often an older version."
+    },
+    {
+      "q": "Do I need AMD chipset drivers with an NVIDIA graphics card?",
+      "a": "Yes. Chipset drivers support the Ryzen processor and motherboard platform, not graphics. A Ryzen PC with an NVIDIA card needs AMD's chipset package and NVIDIA's graphics driver, installed separately."
+    },
+    {
+      "q": "Are AMD CPU drivers the same as chipset drivers?",
+      "a": "Yes, in practice. AMD does not offer a separate CPU driver for Ryzen desktop processors. The chipset package includes the power management and scheduling components the processor uses, and CPU firmware updates come through motherboard BIOS updates."
+    },
+    {
+      "q": "How often should I update AMD chipset drivers?",
+      "a": "Install the latest version when you build the PC, then check every few months, after a major Windows feature update and after upgrading the processor. You do not need every release unless its notes list a fix that applies to you."
+    },
+    {
+      "q": "Does Windows Update install AMD chipset drivers?",
+      "a": "Windows Update can deliver some individual AMD platform drivers, and Windows' built-in drivers run USB and SATA. That is not documented as a replacement for AMD's full package, which includes the 3D V-Cache optimizer and AMD's power management settings, so install the package from AMD."
+    },
+    {
+      "q": "Is the AMD chipset driver the same for AM4 and AM5?",
+      "a": "AMD currently uses one combined AMD Chipset Software installer that covers its recent AM4 and AM5 chipsets, so the download is usually the same file. The installer detects your platform and installs only the components that apply."
+    },
+    {
+      "q": "Do I need to uninstall the old chipset driver before updating?",
+      "a": "No. The installer updates components in place. Uninstall the old AMD Chipset Software from Installed apps only if an update fails, then restart and install the new version."
+    },
+    {
+      "q": "Do AMD chipset drivers improve gaming performance?",
+      "a": "On dual-CCD X3D processors, they can matter a lot, because the 3D V-Cache optimizer steers games to the cache-equipped cores. On other Ryzen chips the effect is mainly on power management and clock behavior rather than a large frame rate change."
+    }
+  ],
+  "sources": [
+    "AMD drivers and support page: Chipsets section for AM4 and AM5",
+    "AMD Chipset Software release notes",
+    "AMD guidance on Ryzen 9 dual-CCD 3D V-Cache processors: chipset driver, Xbox Game Bar and power plan",
+    "AMD RAID driver download and documentation",
+    "Microsoft support: update drivers through Windows Update and Device Manager",
+    "Motherboard maker support pages from ASUS, MSI, Gigabyte and ASRock"
+  ],
+  "products": ["ryzen-9-9950x3d", "ryzen-7-9800x3d", "msi-mag-b650-tomahawk-wifi", "msi-mag-b550-tomahawk"],
+  "related": ["how-to-use-ddu", "how-to-update-amd-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "how-to-update-intel-graphics-drivers", "how-to-update-asus-bios"]
+}

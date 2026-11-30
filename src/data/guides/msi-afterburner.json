@@ -1,0 +1,211 @@
+{
+  "slug": "msi-afterburner",
+  "published": "2026-11-30",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "MSI Afterburner: Safe Download, FPS Overlay, Fans and Fixes",
+  "h1": "MSI Afterburner: Download, Setup and Fixes",
+  "query": "msi afterburner",
+  "description": "MSI Afterburner is a free GPU tool for most NVIDIA and AMD cards. Set it up in 6 steps: official download, RivaTuner FPS overlay, fan curve, power, profiles.",
+  "dek": "Where to download Afterburner safely, how to get the in-game FPS overlay working, which settings are worth changing, and what to do when it will not show or apply.",
+  "quickAnswer": "MSI Afterburner is a free graphics card utility that works on most NVIDIA GeForce and AMD Radeon cards, not just MSI's. Download it only from MSI's official Afterburner page, install it together with RivaTuner Statistics Server for the in-game FPS overlay, then set a fan curve, optionally lower the power limit for quieter running, and save a profile that applies at startup.",
+  "intro": [
+    "MSI Afterburner is the most widely used graphics card tuning tool on Windows. It shows clock speeds, temperatures and fan speed, lets you set a custom fan curve and power limit, and, paired with RivaTuner Statistics Server (RTSS), puts a frame rate and hardware readout on screen while you play. It is free and works on cards from any board partner, including ASUS, Gigabyte, Zotac and PNY.",
+    "This guide covers the safe download, installation with RivaTuner, the on-screen display, fan and power settings in plain terms, startup profiles, fixes for the common problems, and how Afterburner compares with Zotac FireStorm and the NVIDIA app. Labels shift a little between versions, so where a menu name may differ we describe the control by what it does."
+  ],
+  "stepsHeading": "How to Download and Set Up MSI Afterburner",
+  "steps": [
+    {
+      "h": "Download Afterburner from MSI's official page",
+      "body": [
+        "Go to MSI's website and open the MSI Afterburner page, then download the current release. It is free and needs no account. Use MSI's own page, not a search result that looks like it. Fake Afterburner download sites have been reported spreading malware, including cryptocurrency miners and password stealers, so check the address in your browser is msi.com before you click download.",
+        "The download is a zip file containing the installer. Extract it before running it."
+      ]
+    },
+    {
+      "h": "Install it with RivaTuner Statistics Server",
+      "body": [
+        "Run the installer. When it lists components, leave RivaTuner Statistics Server ticked. RTSS is the separate program that draws the on-screen display inside games; Afterburner alone can tune the card but cannot show a frame rate in a game without it. Accept the defaults for the rest and restart Windows when setup finishes.",
+        "Make sure your graphics driver is current first. Afterburner reads the card through the driver, so an old or broken driver causes missing sensors. Our guides on [updating NVIDIA drivers](/how-to-update-nvidia-drivers/) and [updating AMD drivers](/how-to-update-amd-drivers/) cover that."
+      ]
+    },
+    {
+      "h": "Set a custom fan curve",
+      "body": [
+        "Open Afterburner's settings and go to the fan section. Turn on user-defined software automatic fan control, then drag the points on the graph to set fan speed against GPU temperature. A gentle curve keeps the fans quiet at low temperatures and ramps them up as the card approaches its normal gaming temperature, rather than jumping to full speed early.",
+        "Apply it, then play a demanding game for 15 to 20 minutes while watching temperature and fan speed. If the temperature settles and the fans are not pinned at maximum, the curve is fine. If you never wanted to change the fans, leave this off; the card's factory fan behaviour is designed to be safe."
+      ]
+    },
+    {
+      "h": "Adjust the power limit, carefully",
+      "body": [
+        "The main window has a power limit slider. Lowering it is the simplest and safest way to make a card run cooler and quieter: the card simply uses less power and runs slightly lower clocks. Many modern cards give up only a small share of performance for a noticeable drop in heat and noise, but the exact trade-off varies by card, so lower it in small steps and judge the result in your own games.",
+        "Raising clocks or the power limit for an overclock is optional. If you try it, use small steps, test each one in a demanding game, and back off at the first crash, freeze or visual glitch. Leave voltage control alone unless you know exactly what it does on your card."
+      ]
+    },
+    {
+      "h": "Turn on the on-screen display",
+      "body": [
+        "In Afterburner's settings, open the monitoring section. Click each reading you want in games, such as framerate, GPU temperature, GPU usage and memory usage, and tick the option to show it in the on-screen display. Then open the on-screen display section and set a hotkey to toggle the overlay on and off.",
+        "Keep RivaTuner Statistics Server running in the system tray; it starts with Afterburner by default. Launch a game and the readings appear in a corner of the screen. Position, colour and text size are set in RTSS."
+      ]
+    },
+    {
+      "h": "Save a profile and apply it at startup",
+      "body": [
+        "Once the fan curve and power limit are where you want them, click save and pick one of the numbered profile slots. Then turn on the option to apply settings at system startup and, in the general settings, the option to start Afterburner with Windows. Without both, your settings are gone after the next reboot.",
+        "Keep a second profile at stock settings. If a game becomes unstable, switching to the stock profile in one click tells you whether your tuning is the cause."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is MSI Afterburner?",
+      "body": [
+        "MSI Afterburner is MSI's free graphics card utility for Windows. It does four jobs: hardware monitoring (temperatures, clocks, usage, fan speed, power), fan control, power and clock tuning, and, with RivaTuner Statistics Server, an in-game overlay plus frame-time logging. It can also capture video and screenshots, though most people use other tools for that today.",
+        "Despite the MSI name, it is not limited to MSI cards. It works with most NVIDIA GeForce and AMD Radeon cards from any brand. Some controls depend on the card: certain boards lock voltage, some fan designs expose more than one fan channel, and support for the newest cards arrives in updates. Afterburner does not control RGB lighting; use the card maker's tool for that."
+      ]
+    },
+    {
+      "h": "Where Is the Safe MSI Afterburner Download?",
+      "body": [
+        "MSI's official Afterburner page on msi.com. That page carries the current release and links to the official installer. Afterburner is also distributed through Guru3D, a long-standing hardware site that hosts it in cooperation with its developer, but MSI's page is the simplest place to start.",
+        "Be careful with search results. Security researchers have reported lookalike Afterburner sites, with domains that resemble MSI's, serving malware in place of the real installer. Signs of a fake: a domain that is not msi.com, a download that is an .exe rather than the official zip, or a site asking you to disable antivirus. If you already ran an installer from an unofficial site, uninstall it, run a full antivirus scan and change important passwords from another device."
+      ]
+    },
+    {
+      "h": "Does MSI Afterburner Work on Non-MSI and AMD Cards?",
+      "body": [
+        "Yes. Afterburner works with most NVIDIA and AMD cards regardless of brand, which is why it is the default tool for many owners of ASUS, Gigabyte, Zotac, PNY and Sapphire cards. Monitoring, fan curves, the power limit and the overlay are the parts that work almost everywhere.",
+        "On recent Radeon cards, AMD's own tuning page in AMD Software: Adrenalin Edition offers more control over clocks, voltage and fans than Afterburner, so many AMD owners tune there and use Afterburner and RTSS only for the overlay. On GeForce cards, Afterburner remains the most complete free tuning tool. Intel Arc support is more limited; check MSI's release notes for your card."
+      ]
+    },
+    {
+      "h": "How Do You Undervolt With Afterburner Safely?",
+      "body": [
+        "On GeForce cards, Afterburner has a voltage-frequency curve editor, opened from the main window, which advanced users use to cap the voltage the card runs at a given clock. Done well, this keeps most of the performance with less power and heat. Done carelessly, it causes crashes.",
+        "If you are new to this, lower the power limit instead. It gets much of the same benefit with no risk of instability, because the card manages its own voltage within the new limit. If you do edit the curve, change one thing at a time, test in several demanding games for a while, keep a stock profile saved, and use the reset button to return to factory settings if anything goes wrong. We do not list specific voltage or clock numbers because they differ from card to card, even between two cards of the same model."
+      ]
+    },
+    {
+      "h": "Afterburner Overlay Not Showing? How to Fix It",
+      "body": [
+        "Work through these in order. First, check RivaTuner Statistics Server is actually running: its icon should be in the system tray. If it is not, start it from the Start menu, or reinstall Afterburner with RTSS ticked.",
+        "Second, check that at least one reading has the show in on-screen display option ticked in Afterburner's monitoring settings, and that the overlay hotkey has not been pressed to hide it. Third, in RTSS, make sure on-screen display support is on and the global profile, or a profile for that game, is not set to hide it.",
+        "Fourth, close other overlays that hook into games, such as the NVIDIA app overlay, AMD's overlay, Discord, Steam or Xbox Game Bar, and try again; two overlays can collide. Our guides on [turning off the NVIDIA overlay](/how-to-turn-off-nvidia-overlay/) and [turning off the AMD overlay](/how-to-turn-off-amd-overlay/) show how. Finally, some games with strict anti-cheat block third-party overlays entirely. If the overlay works in other games but not one, that is the likely reason, and updating RTSS is the only thing that might help."
+      ]
+    },
+    {
+      "h": "Afterburner Settings Not Applying or Resetting?",
+      "body": [
+        "If a fan curve or power limit will not stick, another program is usually controlling the card. Zotac FireStorm, ASUS GPU Tweak, EVGA Precision, Gigabyte's control software, AMD's tuning page and some RGB suites can all write to the same settings. Close them, remove them from startup, and keep one tuning tool in charge.",
+        "If settings reset after a reboot, the profile was not saved or the apply-at-startup and start-with-Windows options are off; see the last step above. If settings reset after a driver update, re-apply your profile, since a new driver can return the card to defaults.",
+        "If sliders are greyed out or sensors are missing, update Afterburner to the latest version from MSI's page, since newer cards need newer releases, and reinstall the graphics driver. A clean reinstall with Display Driver Uninstaller (DDU) is a last resort when the driver itself is damaged."
+      ]
+    },
+    {
+      "h": "MSI Afterburner vs Zotac FireStorm vs the NVIDIA App",
+      "body": [
+        "All three are free. Afterburner works on almost any GeForce or Radeon card, has the most detailed monitoring and the most configurable overlay through RTSS, and offers custom fan curves and a voltage curve editor. [Zotac FireStorm](/zotac-firestorm/) is made for Zotac cards; it covers fans, clocks and the power limit like Afterburner, and its advantage is control of Zotac's Spectra lighting.",
+        "The NVIDIA app includes a performance overlay with frame rate and GPU readings, and an automatic tuning option, with no extra install beyond the driver package. It is the easiest choice if you only want an FPS counter on a GeForce card. It does not offer the custom fan curves or the depth of overlay options that Afterburner has.",
+        "A sensible setup: pick one tuning tool, either Afterburner or the card maker's own, and use only one overlay at a time."
+      ],
+      "table": {
+        "caption": "What each free tool covers",
+        "head": ["Feature", "MSI Afterburner", "Zotac FireStorm", "NVIDIA app"],
+        "rows": [
+          ["Works on", "Most NVIDIA and AMD cards", "Zotac GeForce cards", "NVIDIA GeForce cards"],
+          ["Custom fan curve", "Yes", "Yes", "No"],
+          ["Power limit and clock offsets", "Yes", "Yes", "Automatic tuning"],
+          ["In-game FPS overlay", "Yes, via RTSS (most detailed)", "Limited; check your version", "Yes"],
+          ["RGB lighting", "No", "Yes, Spectra", "No"]
+        ]
+      }
+    },
+    {
+      "h": "Is MSI Afterburner Safe to Use?",
+      "body": [
+        "Yes, when it comes from MSI's official page. It is long-established software used by a very large number of gamers. The risks are the fake download sites and aggressive settings, not the tool itself.",
+        "Modern GPUs protect themselves: they slow down when they reach their temperature or power limits. A bad overclock or undervolt typically causes crashes or glitches, not damage, and the reset button returns everything to factory settings. Uninstalling Afterburner also returns the card to its own defaults after a restart."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Downloading from a lookalike site",
+      "Fake Afterburner sites have been used to spread malware. Check the address is msi.com, expect a zip file, and never disable antivirus because a download page tells you to."
+    ],
+    [
+      "Skipping RivaTuner during install",
+      "Without RivaTuner Statistics Server there is no in-game overlay. If you skipped it, rerun the installer and tick it."
+    ],
+    [
+      "Running two tuning tools",
+      "Afterburner plus FireStorm, GPU Tweak or AMD's tuning page means two programs writing the same settings. Fans hunt and settings will not stick. Keep one in charge."
+    ],
+    [
+      "Overclocking in big jumps",
+      "Large clock offsets or aggressive curve edits cause crashes that are hard to trace. Change one thing at a time, in small steps, and test each in a demanding game."
+    ],
+    [
+      "Never saving a profile",
+      "Without a saved profile set to apply at startup, every reboot resets the fan curve and power limit."
+    ]
+  ],
+  "bottomLine": "MSI Afterburner is a free, brand-agnostic GPU tool for most NVIDIA and AMD cards. Download it only from MSI's official page, install RivaTuner Statistics Server with it for the FPS overlay, set a gentle fan curve, and lower the power limit if you want a cooler, quieter card. Save a profile that applies at startup. If the overlay is missing, check RTSS and other overlays first; if settings will not stick, close other tuning apps such as FireStorm. For an FPS counter alone on GeForce, the NVIDIA app is simpler.",
+  "faqs": [
+    {
+      "q": "Is MSI Afterburner free?",
+      "a": "Yes. MSI Afterburner is free to download and use, with no account needed. Download it from MSI's official Afterburner page; any site asking for payment or personal details for it is not legitimate."
+    },
+    {
+      "q": "Does MSI Afterburner work with non-MSI graphics cards?",
+      "a": "Yes. It works with most NVIDIA GeForce and AMD Radeon cards from any brand. Monitoring, fan curves, the power limit and the overlay work almost everywhere; some voltage and fan controls depend on the card."
+    },
+    {
+      "q": "Where is the official MSI Afterburner download?",
+      "a": "On MSI's website, on the MSI Afterburner page. The download is a zip containing the installer. Avoid lookalike domains, which have been reported serving malware in place of the real installer."
+    },
+    {
+      "q": "How do I show FPS with MSI Afterburner?",
+      "a": "Install RivaTuner Statistics Server with Afterburner, then in Afterburner's monitoring settings select framerate and tick the option to show it in the on-screen display. Keep RTSS running and launch a game."
+    },
+    {
+      "q": "Why is the Afterburner overlay not showing in games?",
+      "a": "Usually RivaTuner Statistics Server is not running, no reading is set to show in the on-screen display, or another overlay is conflicting. Some games with anti-cheat also block third-party overlays."
+    },
+    {
+      "q": "Can MSI Afterburner damage my GPU?",
+      "a": "Not under normal use. Modern cards slow down at their temperature and power limits, so bad settings usually cause crashes rather than damage. Use small steps, keep voltage untouched unless you understand it, and reset to defaults if anything goes wrong."
+    },
+    {
+      "q": "Can I use Afterburner and Zotac FireStorm together?",
+      "a": "Not at the same time for tuning. Both control fans, clocks and the power limit, so they fight over the same settings. Use one for tuning; FireStorm is still useful on Zotac cards for Spectra lighting."
+    },
+    {
+      "q": "Do I need Afterburner if I have the NVIDIA app?",
+      "a": "Not if you only want an FPS counter and automatic tuning on a GeForce card; the NVIDIA app covers that. Afterburner is worth installing for custom fan curves, manual power and clock control, and a more detailed overlay."
+    }
+  ],
+  "sources": [
+    "MSI Afterburner official product and download page",
+    "RivaTuner Statistics Server documentation and release notes",
+    "Security researcher reports on fake MSI Afterburner download sites",
+    "NVIDIA app documentation: performance overlay and automatic tuning",
+    "AMD Software: Adrenalin Edition documentation: performance tuning",
+    "Zotac FireStorm download and support pages"
+  ],
+  "products": [
+    "rtx-5070",
+    "rx-9070-xt",
+    "rtx-5060"
+  ],
+  "related": [
+    "zotac-firestorm",
+    "how-to-turn-off-nvidia-overlay",
+    "how-to-update-nvidia-drivers",
+    "how-to-update-amd-drivers",
+    "how-to-use-ddu"
+  ]
+}
