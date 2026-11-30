@@ -159,7 +159,7 @@
         "Windows installed an older driver anyway: you were online during or after the reboot. Repeat the steps fully offline, then install your driver before reconnecting.",
         "The new driver installer fails: confirm it is the right package for your exact card and Windows version, run it again as administrator, and check Device Manager for the card's name. If the card is not detected at all, check that it is seated and its power cables are fully inserted with the PC off and unplugged.",
         "DDU will not open or is blocked: check whether your security software quarantined it, and re-download from Wagnardsoft or Guru3D rather than restoring a copy from elsewhere.",
-        "Crashes come back with the new driver: reset any GPU overclock or undervolt in tuning tools such as MSI Afterburner, AMD Software or the NVIDIA App to default before blaming the driver, since a fresh driver install does not undo a tuning tool that reapplies its profile at startup.",
+        "Crashes come back with the new driver: reset any GPU overclock or undervolt in tuning tools such as [MSI Afterburner](/msi-afterburner/), AMD Software or the NVIDIA App to default before blaming the driver, since a fresh driver install does not undo a tuning tool that reapplies its profile at startup.",
         "Stuck booting into Safe Mode: if Windows keeps restarting into Safe Mode, open System Configuration (msconfig), go to the Boot tab and clear the Safe boot option, then restart."
       ]
     }
