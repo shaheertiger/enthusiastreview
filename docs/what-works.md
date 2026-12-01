@@ -170,6 +170,16 @@ the OEM pages need 14 days before they count as a winner).
 
 The daily run is now 5 pages a day chosen from the last 24 hours of Vercel data (owner, 1 Dec 2026).
 
+**1 Dec run 2:** `/how-to-enter-asrock-bios` beat its 7-day average for a second 24h window (4 vs 0.6) and
+`/gigabyte-control-center` earned 3 search visits on each of its first two days: board-software and BIOS
+how-tos keep winning. Wrote the brand-free BIOS update hub, HP and Lenovo BIOS updates and TPM 2.0. The OEM BIOS
+cluster now has 8 pages (enter hub, update hub, Dell, HP, Lenovo, Secure Boot, TPM, plus the board-brand pages):
+check on 8 and 15 Dec which of them earn search visits before adding more OEM brands (Acer, ASUS laptops,
+Microsoft Surface). **Next targets:** NVIDIA Profile Inspector (software format; "nvidia profile inspector
+download" 3,150, "nvidia inspector" 1,860), Intel Arc Control / Intel Graphics Software ("intel arc control" 3,096,
+"intel arc drivers" 3,528; sits next to the Intel Arc chart, today's top page), Snapdragon X and Apple M follow-ups
+only if Bing shows the exact query.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

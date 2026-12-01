@@ -11,7 +11,7 @@
   "quickAnswer": "The easiest HP BIOS update is in Windows: open HP Support Assistant, check for updates on your computer and install the BIOS item, or download the BIOS SoftPaq for your product from HP's Software and Driver Downloads page and run it. Connect the AC adapter and suspend BitLocker first. If Windows will not start, create a BIOS USB drive on another PC and use HP's recovery or diagnostics tools.",
   "intro": [
     "This guide covers every common way to update the BIOS (UEFI firmware) on an HP computer: HP Support Assistant, the BIOS SoftPaq downloaded from HP's site and run in Windows, and updating from a USB flash drive when Windows will not start. It applies to HP consumer laptops and desktops such as Pavilion, Envy, Spectre, OMEN and Victus, and to business lines such as EliteBook, ProBook, EliteDesk and ProDesk.",
-    "HP handles the BIOS differently from a DIY motherboard maker. You find the file by product name, product number or serial number rather than by board model, and most updates run from inside Windows. Menus and app layouts change between generations, so where wording differs we describe what to look for instead of quoting a label that may not match your screen. Everything here comes from HP's own support documents."
+    "HP differs from a DIY motherboard maker: you find the file by product or serial number, and most updates run inside Windows. Menus change between generations, so where wording may differ we describe what to look for rather than quote a label. Everything here comes from HP's own support documents."
   ],
   "stepsHeading": "How to Update an HP BIOS in Windows, Step by Step",
   "steps": [
@@ -24,7 +24,7 @@
     {
       "h": "Find the BIOS for your product",
       "body": [
-        "Go to HP's Software and Driver Downloads page and identify your computer, either by letting HP detect it or by typing the product name, product number or serial number. The serial and product number are on a label on the bottom of a laptop or the back or side of a desktop, and in the System Information window. Choose your operating system, open the BIOS category, and read the Details section to confirm the update is newer than your version and applies to your computer."
+        "Go to HP's Software and Driver Downloads page and let HP detect your computer, or type the product name, product number or serial number from the label on the bottom or back of the PC. Choose your operating system, open the BIOS category, and read Details to confirm the update is newer than your version and applies to your computer."
       ]
     },
     {
@@ -36,7 +36,7 @@
     {
       "h": "Run the update",
       "body": [
-        "Either install the BIOS from HP Support Assistant, or double-click the SoftPaq file you downloaded, approve the administrator prompt and follow the HP BIOS Update and Recovery window, choosing the option to update this computer. The PC restarts and shows the HP BIOS Update screen. Click Apply Update Now, or wait for the update to start automatically."
+        "Install the BIOS from HP Support Assistant, or double-click the SoftPaq you downloaded and follow the HP BIOS Update and Recovery window. The PC restarts to the HP BIOS Update screen. Click Apply Update Now, or wait for the update to start automatically."
       ]
     },
     {
@@ -56,7 +56,7 @@
     {
       "h": "Which HP BIOS Update Method Should You Use?",
       "body": [
-        "HP documents several ways to update the BIOS, and the right one depends on whether your PC is a consumer or business model and whether Windows still starts. For most home users, HP Support Assistant is the simplest. The SoftPaq from HP's download page works on any HP that runs Windows and is the usual fallback. The USB and recovery methods are for a PC that cannot boot into Windows."
+        "The right method depends on whether your PC is a consumer or business model and whether Windows still starts. HP Support Assistant is simplest for home users, the SoftPaq from HP's download page is the universal fallback, and the USB and recovery methods are for a PC that cannot boot."
       ],
       "table": {
         "caption": "HP BIOS update methods at a glance",
@@ -118,8 +118,8 @@
     {
       "h": "How Do You Update an HP BIOS from a USB Drive?",
       "body": [
-        "Use this route when Windows will not start or the Windows installer keeps failing. You need a second working computer with internet access and a USB flash drive. HP notes that USB Type-C flash drives are not supported for BIOS recovery on Intel platforms, so use a standard USB-A drive.",
-        "On the working computer, download the BIOS SoftPaq for the broken PC's exact product, as in the previous section, and run it. In the HP BIOS Update and Recovery window, select Create Recovery USB flash drive, click Next, choose your flash drive and wait while the files are copied. Let HP's tool build the drive rather than copying the BIOS files across by hand, because the BIOS looks for them in a specific folder layout.",
+        "Use this route when Windows will not start or the Windows installer keeps failing. You need a second working computer and a USB flash drive; HP notes USB Type-C flash drives are not supported for BIOS recovery on Intel platforms, so use a USB-A drive.",
+        "On the working computer, download the BIOS SoftPaq for the broken PC's exact product and run it. In the HP BIOS Update and Recovery window, select Create Recovery USB flash drive, click Next, choose the drive and wait while the files copy. Let HP's tool build the drive rather than copying files by hand.",
         "On many HP PCs you can then install the update from the HP PC Hardware Diagnostics UEFI menu. Plug the drive into the PC you want to update, turn it on and immediately press Esc repeatedly, about once a second, until the Startup Menu opens. Press F2 to open HP PC Hardware Diagnostics UEFI. Choose Firmware Management or BIOS Management, then BIOS Update, select the BIOS image on the USB drive and confirm. Not every diagnostics version shows a firmware option; if yours does not, use the Windows + B recovery method below with the same USB drive inserted.",
         "Some HP business desktops also offer a BIOS update inside BIOS Setup, with an option to update from local media. If you see nothing like it in your setup menus, your model does not offer it there."
       ]
@@ -134,8 +134,7 @@
         "Suspend BitLocker under Manage BitLocker (Suspend protection, then Yes), and resume it afterwards. Windows 11 Home device encryption may not offer a suspend option, so make sure your recovery key is saved in your Microsoft account first.",
         "Close open programs and temporarily turn off antivirus software, as HP recommends.",
         "Only install BIOS files from HP, and only the one listed for your product. HP says an incorrect BIOS can stop the computer from starting or being recovered.",
-        "Read the Details section on the download page for any version you must install first.",
-        "Back up important files before any firmware change."
+        "Read the Details section on the download page for any version you must install first."
       ]
     },
     {
@@ -149,7 +148,7 @@
       "h": "How Does HP BIOS Recovery with Windows + B Work?",
       "body": [
         "Many HP computers keep a copy of the BIOS on the hard drive or can read one from a USB recovery drive, and a key combination at power-on starts the recovery. On a laptop, turn the computer off and connect the AC adapter. Press and hold the Windows key and the B key, then press the power button while still holding them. After 2 to 3 seconds, release the power button but keep holding Windows + B. You may hear a series of beeps, usually 8, and the HP BIOS Update screen should open and start the recovery. HP says some notebook models use Windows + V instead.",
-        "On a desktop the sequence is the same: hold Windows + B, press the power button for 2 to 3 seconds, release the power button and keep holding the keys. HP says the power light stays on and the screen stays blank for about 40 seconds before anything appears. When the recovery finishes, a Continue Startup button and countdown appear, and after restarting the PC may show a BIOS Recovery (500) message. That is expected.",
+        "Desktops use the same sequence. HP says the power light stays on and the screen stays blank for about 40 seconds before anything appears. When recovery finishes, a Continue Startup button with a countdown appears, and the PC may then show a BIOS Recovery (500) message. That is expected.",
         "Timing matters. If the PC boots into Windows, you released the keys too soon; if the power light goes off, you held the power button too long. If the HP BIOS Update screen never opens after repeated attempts, HP says the computer does not support the function or has a hardware problem. Create a USB recovery drive on another computer, insert it and repeat the key combination."
       ]
     },
@@ -210,7 +209,7 @@
     },
     {
       "q": "What key opens the BIOS on an HP computer?",
-      "a": "Turn the PC on and press Esc repeatedly until the Startup Menu appears, then press F10 for BIOS Setup. On many HP desktops, pressing F10 repeatedly at power-on also works. F2 in the same menu opens HP PC Hardware Diagnostics."
+      "a": "Press Esc repeatedly at power-on until the Startup Menu appears, then press F10 for BIOS Setup. On many HP desktops, pressing F10 repeatedly at power-on also works."
     },
     {
       "q": "Can I update an HP BIOS from a USB drive?",
