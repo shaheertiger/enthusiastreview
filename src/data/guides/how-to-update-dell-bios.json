@@ -1,0 +1,207 @@
+{
+  "slug": "how-to-update-dell-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell BIOS Update: How to Update It in Windows or from USB",
+  "h1": "How to Update Dell BIOS",
+  "query": "dell bios update",
+  "description": "Update a Dell BIOS in 3 ways: SupportAssist, the BIOS file from Dell's site run in Windows, or F12 BIOS Flash Update from a FAT32 USB drive. Steps and fixes.",
+  "dek": "Three ways to install a newer BIOS on a Dell laptop or desktop, what to do first so BitLocker does not lock you out, and how Dell's BIOS Recovery works if an update fails.",
+  "quickAnswer": "The easiest Dell BIOS update is in Windows: open SupportAssist, choose Update software and let it install the BIOS, or download the BIOS file for your Service Tag from Dell's Drivers & Downloads page and run it. Plug in the AC adapter and suspend BitLocker first. If Windows will not start, put the file on a FAT32 USB drive and use BIOS Flash Update in the F12 menu.",
+  "intro": [
+    "This guide covers every common way to update the BIOS (UEFI firmware) on a Dell computer: SupportAssist or Dell Command | Update, the standalone BIOS file run in Windows, and the BIOS Flash Update option in the F12 one-time boot menu with a USB drive. It applies to Inspiron, XPS, Vostro, G-Series, Alienware, Latitude, OptiPlex and Precision systems.",
+    "Dell handles the BIOS differently from a DIY motherboard maker. You find the file by Service Tag instead of by board model, and most updates run from inside Windows. Menus vary between generations, so where wording differs we describe what to look for rather than quote a label that may not match your screen. Everything here comes from Dell's own support articles."
+  ],
+  "stepsHeading": "How to Update a Dell BIOS in Windows, Step by Step",
+  "steps": [
+    {
+      "h": "Check your current BIOS version",
+      "body": [
+        "Press Windows key + R, type msinfo32 and press Enter. In System Information, find the line BIOS Version/Date. The version number, such as 1.24.0, is what Dell lists on its download page, so write it down. You can also see it in BIOS setup: restart, press F2 at the Dell logo, and look on the Overview or System Information page. Dell also documents the command wmic bios get smbiosbiosversion in Command Prompt."
+      ]
+    },
+    {
+      "h": "Find the BIOS for your Service Tag",
+      "body": [
+        "Go to Dell's Drivers & Downloads page and enter your Service Tag or Express Service Code. The Service Tag is printed on a sticker on the bottom of a laptop or the back or side of a desktop, and it also shows in BIOS setup. Pick your operating system, set the category filter to BIOS, and compare the newest listed version with the one you wrote down. Read the release notes: Dell says some updates need a minimum BIOS version installed first."
+      ]
+    },
+    {
+      "h": "Prepare the PC",
+      "body": [
+        "On a laptop, connect the Dell AC adapter and keep it connected for the whole update; Dell's troubleshooting advice is a battery charged to at least 50 percent as well. Save your work, close open programs, and unplug docks, external drives and printers. Then suspend BitLocker: search for BitLocker in Windows, open Manage BitLocker and choose Suspend protection. If you skip this, Windows asks for the BitLocker recovery key at the next restart."
+      ]
+    },
+    {
+      "h": "Run the update",
+      "body": [
+        "The simplest route is SupportAssist: open it from the Start menu, select Update software on the Home tab, then start the check and follow the prompts. Or run the BIOS file you downloaded, approve the administrator prompt, and follow the on-screen instructions. Either way, the PC restarts automatically to install the new firmware."
+      ]
+    },
+    {
+      "h": "Wait while the BIOS flashes",
+      "body": [
+        "After the restart you see a Dell logo with a progress bar while the firmware is written. The screen may go dark and the PC may restart more than once. This is normal. Do not turn the computer off, close the lid or unplug the power cable until Windows has loaded again."
+      ]
+    },
+    {
+      "h": "Confirm the version and turn BitLocker back on",
+      "body": [
+        "Open msinfo32 again and check that BIOS Version/Date shows the new version. Then go back to Manage BitLocker and resume protection. If you cleared a BIOS admin or system password before updating, set it again now. Check that settings you rely on, such as boot order, virtualization and Secure Boot, are still the way you had them."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Dell BIOS Update Method Should You Use?",
+      "body": [
+        "Dell lists several ways to update the BIOS, and the right one depends on your model and whether Windows still starts. Dell recommends SupportAssist for most home users. Business systems use Dell Command | Update instead. The standalone file works on any Dell that runs Windows, and the USB method is for Linux or a PC where Windows is not accessible."
+      ],
+      "table": {
+        "caption": "Dell BIOS update methods at a glance",
+        "head": ["Method", "Best for", "Needs Windows?"],
+        "rows": [
+          ["SupportAssist", "Most home Inspiron, XPS, G-Series and Alienware users", "Yes"],
+          ["Dell Command | Update", "Business systems: Latitude, OptiPlex, Precision", "Yes"],
+          ["Windows Update", "Systems where Dell offers the BIOS as an optional update", "Yes"],
+          ["Standalone BIOS file", "Any Dell running Windows, and a fallback when other tools fail", "Yes"],
+          ["F12 BIOS Flash Update with USB", "Linux, or when Windows will not start", "No"],
+          ["Over-the-air (BIOSConnect)", "Newer models that list a remote flash option in the F12 menu", "No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Update a Dell BIOS with SupportAssist or Dell Command | Update?",
+      "body": [
+        "SupportAssist comes preinstalled on most consumer Dell laptops and desktops. Search for it in the Start menu and open it. On the Home tab, select Update software, then start the scan. SupportAssist checks Dell's servers for drivers and firmware that match your Service Tag, and if a BIOS update is available it appears in the list. Install it, accept the restart, and the update completes during the reboot. If SupportAssist is missing, you can download it from Dell's site, but the standalone file in the next section is faster for a one-off update.",
+        "Dell Command | Update is Dell's tool for business systems: Latitude, OptiPlex and Precision. It works the same way in principle: run a check for updates, select the BIOS item in the results, and apply it. IT departments often manage it centrally, so on a work PC check with your administrator before updating, because company policy may hold BIOS versions back on purpose.",
+        "Some Dell systems also receive BIOS updates through Windows Update, as an optional update. If you see a Dell firmware item there, it installs the same way, with a restart at the end. Suspend BitLocker before you let any of these tools restart the PC."
+      ]
+    },
+    {
+      "h": "How Do You Update a Dell BIOS from a USB Drive with F12?",
+      "body": [
+        "Use this method when Windows will not start, when you run Linux, or when the Windows installer fails. You need a working computer with internet access, a USB flash drive and a Dell that supports flashing from the F12 one-time boot menu. If your model does not offer it, Dell points to a separate deployment package method instead.",
+        "On the working computer, download the BIOS file for your Service Tag from Drivers & Downloads. Format the USB drive as FAT32, which Dell says the BIOS Flash Update tool needs. For a drive of 32 GB or less, right-click it in File Explorer, choose Format, set File System to FAT32 and click Start. For a larger drive, Windows does not offer FAT32 in that dialog, so Dell's article uses the command format /FS:FAT32 X: in an administrator PowerShell window, where X is the drive letter. Copy the downloaded BIOS file to the drive.",
+        "Plug the drive into the Dell and restart it. Tap F12 as soon as the Dell logo appears to open the one-time boot menu. Under Other Options, choose BIOS Flash Update. Select your file from the list with the mouse or the Tab key, then click it or press Enter to start. A progress bar shows while the BIOS is written. Keep the PC powered and leave the USB drive in until it finishes and restarts. If F12 does not open the menu because the PC boots too fast, our guide on [how to enter BIOS](/how-to-enter-bios/) covers the timing tricks."
+      ]
+    },
+    {
+      "h": "What Should You Do Before a Dell BIOS Update?",
+      "body": [
+        "Dell's checklist is short but each item matters. Skipping the BitLocker step is the one that causes the most panic afterwards, because the PC suddenly asks for a 48-digit key the owner has never seen."
+      ],
+      "list": [
+        "Connect the AC adapter on a laptop and keep it connected. Dell says not to run the update on battery alone, and its troubleshooting advice is a battery charged to at least 50 percent.",
+        "Suspend BitLocker under Manage BitLocker, then resume it after the update. If you forget, your recovery key is usually stored in your Microsoft account under Devices.",
+        "Clear any BIOS admin password, system password and hard drive or SSD password, and suspend other drive encryption. Dell says these can make an update fail or lock the drive. Set them again only after the new BIOS boots normally.",
+        "Back up your files, save your work and close open programs.",
+        "Disconnect docking stations, external drives, printers and other USB devices you do not need.",
+        "Read the release notes on the download page for any minimum version you must install first."
+      ]
+    },
+    {
+      "h": "What Happens During a Dell BIOS Update?",
+      "body": [
+        "Whichever method you use, the actual write happens outside Windows. The PC restarts, shows the Dell logo with a progress bar, and writes the new firmware. On many models the screen goes dark between stages. The computer may restart several times before Windows loads again. Dell does not publish a single time for this, and it varies by model, so give it as long as it needs rather than reaching for the power button.",
+        "On a laptop, the update may refuse to start if the charger is not connected or the battery is too low. That is a safety check, not a fault: plug in, let the battery charge, and run the update again.",
+        "After the update, Windows starts normally. Check BIOS Version/Date in msinfo32 to confirm the new version is installed, and resume BitLocker."
+      ]
+    },
+    {
+      "h": "What If a Dell BIOS Update Fails or Gets Stuck?",
+      "body": [
+        "If the installer stops with an error in Windows before the restart, nothing has been written. Dell's advice is to check the preparation steps (AC power, BitLocker suspended, passwords cleared) and then try a different method. The standalone BIOS file is the usual fallback when SupportAssist fails, and the F12 USB method is the fallback when the Windows installer fails.",
+        "If the progress bar seems frozen, wait. Dell's recovery guidance says to keep power connected and wait at least 15 minutes before deciding something is wrong. Cutting power during the write is the one thing that can actually damage the firmware.",
+        "If the PC no longer starts after an update, with no Dell logo, a black screen, constant restarts or a BIOS corrupted message, use Dell's BIOS Recovery, covered in the next section. Diagnostic LED blink codes also help: Dell lists 3-6 as BIOS corruption and 3-7 as a BIOS or CPU failure, and says recovery should be tried for both."
+      ]
+    },
+    {
+      "h": "How Does Dell BIOS Recovery with Ctrl+Esc Work?",
+      "body": [
+        "Dell BIOS Recovery is built into systems made from December 2015 onward, or with an Intel 6th gen or newer processor. If your PC still starts, you can confirm support by pressing F2 at startup and looking for an option called BIOS Recovery from Hard Drive. Dell says not to use recovery on a PC that boots to Windows, or one with physical or liquid damage.",
+        "Dell suggests trying hard drive recovery first, which uses a recovery image the BIOS keeps on the original drive. On a desktop or all-in-one, disconnect USB drives, use a wired USB keyboard, power on and immediately press and hold Ctrl+Esc until the recovery screen appears. On a laptop, charge the battery to at least 25 percent, unplug the power cable, hold Ctrl+Esc on the built-in keyboard, plug the power cable back in while still holding the keys, and release them when the recovery screen appears. On the recovery screen, choose Recover BIOS (some models word it slightly differently) and confirm. The PC restarts several times; do not turn it off.",
+        "If the screen says no recovery image was found, use USB recovery. On another computer, download the BIOS for your model, rename the file to exactly BIOS_IMG.rcv, and copy it to the root of an empty FAT32 USB drive of at least 2 GB. Plug it into the Dell and repeat the Ctrl+Esc sequence. If it still fails, Dell suggests holding the keys longer (about 30 seconds), trying a USB 2.0 port, rechecking the file name and format, and trying another drive. If none of that works, contact Dell support, because the motherboard may need replacing."
+      ]
+    },
+    {
+      "h": "Should You Update Your Dell BIOS at All?",
+      "body": [
+        "Dell's guidance is to update when it is needed: as part of regular maintenance, when you have a specific problem the release notes say is fixed, or when Dell marks an update as critical. BIOS updates bring security fixes, hardware and compatibility fixes, and sometimes battery, thermal or stability improvements.",
+        "Dell BIOS updates are generally cumulative, so the newest file usually includes earlier fixes and you only need to install that one. The exceptions are spelled out in the release notes, where an update requires a minimum version first. Be aware that Dell may block going back to an older version once you install one with critical security fixes, so read the notes before updating if you depend on a specific older behavior.",
+        "If you built your own desktop instead, the process is different and runs from the motherboard's own flash tool: see our guides for [ASUS](/how-to-update-asus-bios/), [MSI](/how-to-update-msi-bios/), [Gigabyte](/how-to-update-gigabyte-bios/) and [ASRock](/how-to-update-asrock-bios/) boards. After any BIOS update, it is worth checking that Secure Boot is still on; [how to enable Secure Boot](/how-to-enable-secure-boot/) shows where to look."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Updating without suspending BitLocker",
+      "Many Dell laptops ship with BitLocker or device encryption on. A BIOS update changes what the TPM measures, so Windows asks for the recovery key at the next start. Suspend protection under Manage BitLocker first, and know where your key is stored before you begin."
+    ],
+    [
+      "Running the update on battery",
+      "Dell says to keep the AC adapter connected for the whole update, and the installer may refuse to run on a low battery. A laptop that shuts down mid-flash is the classic way to corrupt the firmware. Plug in and let the battery charge before you start."
+    ],
+    [
+      "Downloading by model name instead of Service Tag",
+      "Dell sells many variants under one model name. Entering the Service Tag on Drivers & Downloads shows only files for your exact system, so you cannot pick a BIOS for a similar but different model by mistake."
+    ],
+    [
+      "Using an NTFS or exFAT USB drive",
+      "BIOS Flash Update in the F12 menu and BIOS Recovery both read FAT32. A drive formatted any other way may not show the file at all. Format it as FAT32, and for recovery rename the file to exactly BIOS_IMG.rcv in the root of the drive."
+    ],
+    [
+      "Turning the PC off when the screen goes black",
+      "Dark screens and several restarts are a normal part of a Dell BIOS update. Pressing the power button during the write is what causes real damage. Wait at least 15 minutes before assuming the update is stuck."
+    ]
+  ],
+  "bottomLine": "For most people the Dell BIOS update is a Windows job: check BIOS Version/Date in msinfo32, plug in the charger, suspend BitLocker, then use SupportAssist or run the BIOS file for your Service Tag from Dell's Drivers & Downloads page. Business systems use Dell Command | Update. If Windows will not start, copy the file to a FAT32 USB drive and choose BIOS Flash Update in the F12 menu. If the PC will not start after an update, Ctrl+Esc BIOS Recovery on systems from late 2015 onward is the fix.",
+  "faqs": [
+    {
+      "q": "How do I update my Dell BIOS?",
+      "a": "Open SupportAssist and choose Update software, or download the BIOS for your Service Tag from Dell's Drivers & Downloads page and run it in Windows. Connect the AC adapter and suspend BitLocker first. The PC restarts and installs the update with a progress bar."
+    },
+    {
+      "q": "How do I check my Dell BIOS version?",
+      "a": "Press Windows key + R, type msinfo32 and press Enter, then read the BIOS Version/Date line. You can also press F2 at the Dell logo and check the Overview or System Information page, or run wmic bios get smbiosbiosversion in Command Prompt."
+    },
+    {
+      "q": "Where is the BIOS version in msinfo32?",
+      "a": "In the System Summary page that opens first, look for the line BIOS Version/Date. On a Dell it shows the manufacturer, the version number and the release date. Compare the version number with the newest one on Dell's download page."
+    },
+    {
+      "q": "Can I update a Dell BIOS without Windows?",
+      "a": "Yes, on models that support it. Copy the BIOS file to a FAT32 USB drive, restart, tap F12 at the Dell logo, choose BIOS Flash Update under Other Options and select the file. Some newer models can also flash over the internet from the F12 menu."
+    },
+    {
+      "q": "Is it safe to update the BIOS on a Dell laptop?",
+      "a": "Yes, when you use the file for your Service Tag, keep the charger connected and do not turn the laptop off during the update. Dell systems from December 2015 onward also have BIOS Recovery, which can restore the firmware if an update goes wrong."
+    },
+    {
+      "q": "Why is my Dell asking for a BitLocker recovery key after a BIOS update?",
+      "a": "Because BitLocker was not suspended before the update. Enter the key, which is usually saved in your Microsoft account under Devices. Next time, suspend protection under Manage BitLocker before updating and resume it afterwards."
+    },
+    {
+      "q": "Do I need to install every Dell BIOS version in order?",
+      "a": "Usually not. Dell says its BIOS updates are generally cumulative, so the newest file includes earlier fixes. Some updates require a minimum version installed first, and the release notes on the download page say so when that applies."
+    },
+    {
+      "q": "What do I do if my Dell will not turn on after a BIOS update?",
+      "a": "Use Dell BIOS Recovery. On a desktop, hold Ctrl+Esc while powering on; on a laptop, hold Ctrl+Esc while plugging the charger back in. Choose Recover BIOS. If no recovery image is found, use a FAT32 USB drive with the file renamed BIOS_IMG.rcv."
+    }
+  ],
+  "sources": [
+    "Dell support: Dell BIOS and UEFI Update Download and Installation Guide (article 000124211)",
+    "Dell support: How to Update BIOS: Install and Upgrade BIOS on Windows",
+    "Dell support: How to Update Dell BIOS Using a USB Flash Drive (article 000123870)",
+    "Dell support: How to Recover BIOS on a Dell Computer After Boot or POST Failure (article 000132453)",
+    "Dell support: Update Your Computer's BIOS Remotely Using Firmware Update Over the Air (article 000226691)",
+    "Microsoft support: checking BIOS version with System Information"
+  ],
+  "related": [
+    "how-to-enter-bios",
+    "how-to-update-asus-bios",
+    "how-to-enable-secure-boot"
+  ]
+}
