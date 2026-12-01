@@ -117,6 +117,46 @@ pages convert best, so keep answering each such query with an H2 on the existing
 RX 7600 H2s to `/amd-vs-nvidia-gpu-equivalents/` on 30 Nov) rather than splitting single-card pages off the
 site's #1 page.
 
+## R11. FROZEN: the top 20 pages (owner, 1 Dec 2026)
+
+**Do not edit these pages in any way**: no title, description, body, FAQ, table, related-link or
+date changes. They are frozen by the owner. Improve and link from every other page instead, and put new pages
+next to them. Chosen by Vercel non-Google search visitors, 1-30 Nov 2026 (ties at #20 both kept, so 21 pages):
+
+| # | Page | Search visitors | # | Page | Search visitors |
+|---:|---|---:|---:|---|---:|
+| 1 | `/amd-vs-nvidia-gpu-equivalents/` | 84 | 12 | `/gigabyte-rgb-fusion-software/` | 19 |
+| 2 | `/asrock-polychrome-rgb-software/` | 47 | 13 | `/equivalents/` (hub) | 17 |
+| 3 | `/laptop-gpu-equivalents/` | 45 | 14 | `/steam-machine-gpu-equivalent/` | 14 |
+| 4 | `/intel-arc-gpu-equivalents/` | 41 | 15 | `/how-to-update-asus-bios/` | 13 |
+| 5 | `/console-gpu-equivalents/` | 32 | 16 | `/compare/rtx-5060-ti-8gb-vs-rtx-5060-ti-16gb/` | 11 |
+| 6 | `/how-to-update-asrock-bios/` | 31 | 17 | `/intel-vs-amd-cpu-equivalents/` | 11 |
+| 7 | `/how-to-turn-off-nvidia-overlay/` | 23 | 18 | `/zotac-firestorm/` | 11 |
+| 8 | `/how-to-update-gigabyte-bios/` | 22 | 19 | `/black-friday-gpu-deals/` | 10 |
+| 9 | `/compare/rx-9070-xt-vs-rtx-5080/` | 21 | 20 | `/amd-vs-intel/` | 8 |
+| 10 | `/best-budget-gaming-pc/` | 20 | 20 | `/how-to-enter-asrock-bios/` | 8 |
+| 11 | `/compare/samsung-990-pro-vs-samsung-9100-pro/` | 19 | | | |
+
+Shared code and templates (`src/lib/`, layouts) may still change site-wide, but never to target one frozen page.
+The list changes only when the owner says so. R5 CTR rewrites, R9 restores and "add H2s to the chart" ideas above
+apply only to pages NOT on this list.
+
+## How the daily run works from 1 Dec 2026 (owner)
+
+5 pages a day, mostly NEW pages (at least 4 new; at most 1 rewrite of a non-frozen page), chosen from the last
+24 hours of Vercel data and Bing Webmaster data. Keep learning: every run writes what earned clicks and what did
+not into this file, and the next run copies the formats and topics that earn clicks. Lessons borrowed from
+thehonestreviewers.com (study of 1,081 pages, 1 Dec 2026), applied under the rules here:
+- Winners are complete answers to a head term with real Bing demand: cover every follow-up question Bing shows
+  (aim for depth, never padding), and expect wins to take weeks, not days.
+- Inbound links track wins: link each new page from several related NON-frozen pages inside paragraphs, with
+  the new page's exact query as the anchor.
+- Only Bing's top 3 earns clicks (about 28% / 9% / 4% CTR, about 1% at 4-10): prefer long-tail phrasings this site
+  can reach #1-2 for.
+- Titles: exact query in the first 5 words plus a number and a colon hook, 44-62 characters (no year on how-tos).
+  Description and first sentences: the answer with a number.
+- Never "we tested"; use a true method line.
+
 ## Update 1 Dec 2026: BIOS how-tos rising, OEM BIOS is the next lever
 
 Last 24h vs 7-day daily average (Vercel, non-Google search): `/how-to-enter-asrock-bios` 4 vs 0.6 and
