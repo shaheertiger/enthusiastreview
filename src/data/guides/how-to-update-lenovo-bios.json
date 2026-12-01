@@ -1,0 +1,211 @@
+{
+  "slug": "how-to-update-lenovo-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Lenovo BIOS Update: 3 Ways, Vantage, System Update or USB",
+  "h1": "How to Update Lenovo BIOS",
+  "query": "lenovo bios update",
+  "description": "Update a Lenovo BIOS in 3 ways: Lenovo Vantage, Lenovo System Update or Commercial Vantage, or the BIOS utility from Lenovo Support. Steps, prep and fixes.",
+  "dek": "Three ways to install a newer BIOS on a Lenovo laptop or desktop, what to do first so BitLocker does not lock you out, and what to do if an update fails.",
+  "quickAnswer": "The easiest Lenovo BIOS update runs in Windows: open Lenovo Vantage, go to System Update, check for updates and install the BIOS package. ThinkPad and ThinkCentre owners can use Lenovo System Update or Commercial Vantage instead, or download the BIOS update utility for their serial number from Lenovo Support and run it. Plug in the AC adapter and suspend BitLocker first.",
+  "intro": [
+    "This guide covers every common way to update the BIOS (UEFI firmware) on a Lenovo computer: Lenovo Vantage on IdeaPad, Yoga and Legion models, Lenovo System Update and Commercial Vantage on ThinkPad, ThinkCentre and ThinkBook, the BIOS update utility downloaded from Lenovo Support, and the bootable CD image Lenovo offers for many ThinkPads.",
+    "Lenovo handles the BIOS like Dell and HP rather than like a DIY motherboard maker: you find the file by serial number or machine type, and most updates run from inside Windows. Vantage menus have changed between versions, so where wording differs we describe what to look for instead of quoting a label that may not match your screen. The facts here come from Lenovo's own support pages and user guides."
+  ],
+  "stepsHeading": "How to Update a Lenovo BIOS in Windows, Step by Step",
+  "steps": [
+    {
+      "h": "Check your current BIOS version",
+      "body": [
+        "Press Windows key + R, type msinfo32 and press Enter. In System Information, find the line BIOS Version/Date. Lenovo BIOS versions are a short code, often with a version number in brackets on ThinkPads, and that is what Lenovo lists on its download page, so write it down. You can also see the version on the main page of BIOS setup: press F1 at the logo on a ThinkPad or ThinkCentre, or F2 (Fn+F2 on many laptops) on an IdeaPad."
+      ]
+    },
+    {
+      "h": "Run Windows Update first",
+      "body": [
+        "Lenovo recommends running Windows Update before Lenovo System Update, because some updates depend on Windows components. On some newer Lenovo models the BIOS is also offered in Windows Update itself: open Settings, select Windows Update, check for updates, and if a Lenovo firmware item appears, download and install it."
+      ]
+    },
+    {
+      "h": "Prepare the PC",
+      "body": [
+        "On a laptop, connect the AC adapter firmly and keep it connected; Lenovo's utility instructions call for an AC adapter and a charged battery. Save your work, close open programs and unplug docks and external drives. Then suspend BitLocker: search for BitLocker in Windows, open Manage BitLocker and choose Suspend protection. If you skip this, Windows may ask for the recovery key at the next start."
+      ]
+    },
+    {
+      "h": "Install the BIOS update",
+      "body": [
+        "On an IdeaPad, Yoga or Legion, open Lenovo Vantage, go to System Update (under Device on current versions), check for updates, select the BIOS or UEFI package and install it. On a ThinkPad or ThinkCentre, use Lenovo System Update or Commercial Vantage the same way. Or run the BIOS update utility you downloaded from Lenovo Support as an administrator. Lenovo advises installing the BIOS on its own, not together with other updates."
+      ]
+    },
+    {
+      "h": "Let it restart and flash",
+      "body": [
+        "A reboot is required to install the BIOS. Lenovo warns that the machine may restart several times during the flash, and that you must not interrupt it or unplug the AC adapter. Do not press the power button, close the lid or pull the cable until Windows has loaded again. On some ThinkPads you then see a message that the BIOS has been backed up or self-healed; that is normal."
+      ]
+    },
+    {
+      "h": "Confirm the version and turn BitLocker back on",
+      "body": [
+        "Open msinfo32 again and check that BIOS Version/Date shows the new version. Go back to Manage BitLocker and resume protection if Windows has not done so already. Check that settings you rely on, such as boot order, virtualization and Secure Boot, are still the way you had them."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Lenovo BIOS Update Method Should You Use?",
+      "body": [
+        "Lenovo splits its update tools by product line. Consumer laptops and desktops (IdeaPad, Yoga, Legion and most Lenovo-branded desktops) come with Lenovo Vantage. Business systems (ThinkPad, ThinkCentre, ThinkStation and ThinkBook) use Lenovo System Update or Commercial Vantage, the business edition of Vantage. The manual download from Lenovo Support works on any Lenovo that runs Windows and is the fallback when the tools fail.",
+        "The idea is the same at other PC makers: see the [Dell BIOS update](/how-to-update-dell-bios/) and [HP BIOS update](/how-to-update-hp-bios/) guides, or [how to update BIOS](/how-to-update-bios/) for self-built desktops and every brand at once."
+      ],
+      "table": {
+        "caption": "Lenovo BIOS update methods at a glance",
+        "head": ["Method", "Best for", "Needs Windows?"],
+        "rows": [
+          ["Lenovo Vantage, System Update", "IdeaPad, Yoga, Legion and other consumer models", "Yes"],
+          ["Lenovo System Update or Commercial Vantage", "ThinkPad, ThinkCentre, ThinkStation, ThinkBook", "Yes"],
+          ["Windows Update", "Models where Lenovo publishes the BIOS through Windows Update", "Yes"],
+          ["BIOS update utility from Lenovo Support", "Any Lenovo running Windows, and the fallback when the tools fail", "Yes"],
+          ["Bootable CD image (ISO)", "Many ThinkPads, for Linux or when Windows will not start", "No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Update a Lenovo BIOS with Lenovo Vantage?",
+      "body": [
+        "Lenovo Vantage is preinstalled on most consumer Lenovo laptops and desktops. If it is missing, it is a free download from the Microsoft Store. Open it from the Start menu. On current versions, Lenovo's user guides say to click Device, then System Update. Older versions put System Update on the Dashboard with a button to check for system updates. Either way, click Check for Updates.",
+        "Vantage lists the available packages grouped as critical, recommended and optional. If a BIOS or UEFI package is listed, select it and click Install selected. Vantage downloads the package and starts the installer, and a restart is required to finish the flash. Install the BIOS on its own: if other updates are also selected, run those first or afterwards in a separate pass, and then run the check again, since Lenovo notes that System Update may need more than one run to install everything. If Vantage does not show a BIOS update that the support site lists, download it manually as described below."
+      ]
+    },
+    {
+      "h": "What Is Lenovo System Update, and How Does It Update a ThinkPad BIOS?",
+      "body": [
+        "Lenovo System Update, formerly ThinkVantage System Update, is Lenovo's small Windows tool for finding and installing the latest drivers, BIOS and applications on business systems: ThinkPad, ThinkCentre, ThinkStation and several Lenovo V and K series models. It runs on Windows only, and Windows 10 and 11 need System Update version 5 or later. You download it from Lenovo Support if it is not already installed.",
+        "Open System Update, let it check Lenovo's servers for your machine type, and review the list. Updates are sorted by importance, with critical updates first. Select the BIOS update, install it, and accept the restart when prompted. Lenovo's guidance is not to install the BIOS together with other updates, and to run Windows Update before System Update.",
+        "Newer ThinkPads ship with Commercial Vantage instead, the business edition of Vantage. Its System Update section works the same way: check for updates, select the BIOS package, install and restart. Lenovo now points business customers toward Commercial Vantage, so if System Update is not installed on your ThinkPad, use Commercial Vantage or the manual download. On a work computer, check with your IT department first. Commercial Vantage can be set to install updates on a schedule or to hold BIOS and firmware back, so your company may manage BIOS versions on purpose."
+      ]
+    },
+    {
+      "h": "How Do You Download the BIOS from Lenovo Support and Run It?",
+      "body": [
+        "This is the method to use when Vantage or System Update does not offer the BIOS, or when you only want one update. Go to Lenovo Support (support.lenovo.com) and enter your product name, serial number or machine type. You can also let the site detect your product, which installs a small Windows helper called Lenovo Service Bridge. The serial number is printed on a label on the bottom of a laptop or the back of a desktop, and the command wmic bios get serialnumber in Command Prompt shows it too.",
+        "On your product page, open Drivers & Software, filter the list to BIOS/UEFI and pick your operating system. Compare the newest listed version with the one you noted from msinfo32. Lenovo warns that installing the wrong BIOS can stop your computer from working, so check that the machine type on the download page matches the label on your PC, because Lenovo sells many variants under one model name.",
+        "Download the file (Lenovo suggests saving it to the Windows desktop), read the README linked next to it, then right-click the file and run it as an administrator. The utility unpacks itself and starts the BIOS update program; follow its prompts. On many ThinkPads the program asks you to choose between updating the BIOS now and creating a USB key, and asks you to confirm before it restarts. The flash completes during the restart."
+      ]
+    },
+    {
+      "h": "Can You Update a Lenovo BIOS from a USB Drive or Bootable CD?",
+      "body": [
+        "On many ThinkPads, yes. Lenovo publishes two downloads for the same BIOS version: the BIOS Update Utility for Windows and a BIOS Update (Bootable CD) package, which is an ISO image. The ISO is the route for Linux users or a ThinkPad where Windows is not accessible. Burn it to a CD, boot from it (press F12 at the Lenovo logo for the boot menu) and follow the on-screen prompts. The README for that download explains the steps for your model.",
+        "Most ThinkPads no longer have an optical drive. Some newer Windows utility packages include an option or a folder to create a bootable USB key, described in that package's README; when it exists, use it. Lenovo does not document writing the CD image to a USB stick on most models; Linux users do it with a tool called geteltorito, but that is unofficial.",
+        "IdeaPad, Yoga and Legion models generally get only the Windows utility. If the boot menu key does not respond because the laptop boots too fast, our guide on [how to enter BIOS](/how-to-enter-bios/) covers the timing tricks and the Windows Advanced startup route."
+      ]
+    },
+    {
+      "h": "What Should You Do Before a Lenovo BIOS Update?",
+      "body": [
+        "Lenovo's warning is blunt: even a small power interruption while the BIOS is being written can corrupt it and leave the computer unusable. Most of the checklist protects against that, and the BitLocker step prevents the most common scare afterwards."
+      ],
+      "list": [
+        "Connect the AC adapter firmly on a laptop and keep it connected, and start with a charged battery. Lenovo's utilities expect both.",
+        "Suspend BitLocker under Manage BitLocker and note where your recovery key is saved; with a Microsoft account it is usually listed under your devices online.",
+        "Remove any BIOS supervisor password you no longer need, and make sure you know it if one is set, because some updates ask for it.",
+        "Back up your files, save your work and close open programs.",
+        "Install the BIOS on its own, not in a batch with drivers and apps.",
+        "Read the README for minimum versions or model-specific steps.",
+        "Do not use the PC while the update runs, and never force it off."
+      ]
+    },
+    {
+      "h": "How Do You Enter the BIOS on a Lenovo After an Update?",
+      "body": [
+        "You do not need to enter BIOS setup to install an update, but it is the quickest place to confirm the version and check your settings afterwards. On ThinkPad and ThinkCentre models, press F1 as soon as the Lenovo logo appears; on some ThinkPads, press Enter first for the startup interrupt menu and then F1. On IdeaPad laptops, press F2 or Fn+F2 at the logo. Many IdeaPads also have a Novo button, a small button or pinhole near the power button or on the side: with the laptop off, press it (with a paper clip if it is a pinhole) and choose BIOS Setup from the Novo Button Menu.",
+        "Once inside, the BIOS version is on the main or information page. While you are there, check that Secure Boot is still on; [how to enable Secure Boot](/how-to-enable-secure-boot/) shows where to look. The full key list for every brand is in [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    },
+    {
+      "h": "What If a Lenovo BIOS Update Fails?",
+      "body": [
+        "If the installer stops with an error in Windows before the restart, nothing has been written. Check the preparation steps (AC power, battery charge, BitLocker suspended), restart normally and try again, then try a different method: the manual download if Vantage fails, or Windows Update or the bootable CD if the Windows utility fails. Lenovo has documented cases where Windows security changes blocked the ThinkPad BIOS Update Utility and Vantage from flashing on some Windows 10 and 11 builds, with Windows Update, the bootable CD or a USB key as its suggested workarounds. Some ThinkCentre models have their own error-code articles on Lenovo Support, so search the exact code you see.",
+        "If the screen seems frozen during the flash, wait. Cutting power during the write is the one thing that can actually damage the firmware. Many recent ThinkPads keep a backup copy of the BIOS and can restore it automatically, which is why you may see a message about the BIOS being restored from backup after a failed attempt. Let that process finish.",
+        "If a ThinkCentre desktop no longer starts after a failed update, Lenovo's user guides describe a recovery with the Clear CMOS/Recovery jumper on the motherboard and a BIOS update disc: power off and unplug, move the jumper to the maintenance position, power on so the system rewrites the BIOS, then return the jumper to its default position. Follow the guide for your exact model, since jumper positions differ. If a laptop will not start at all, or recovery fails, contact Lenovo support with your serial number, because the system board may need service."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Updating without suspending BitLocker",
+      "Many Lenovo laptops ship with BitLocker or device encryption on. A BIOS update can change what the TPM measures, so Windows may ask for the recovery key at the next start. Suspend protection under Manage BitLocker first, and know where your key is saved before you begin."
+    ],
+    [
+      "Running the update on battery alone",
+      "Lenovo's utilities need the AC adapter connected and a charged battery, and Lenovo warns that even a small power fluctuation during the write can corrupt the BIOS. A laptop that shuts down mid-flash is the classic way to brick it. Plug in and let the battery charge first."
+    ],
+    [
+      "Downloading by model name instead of serial number",
+      "Lenovo sells many variants under one name, with different BIOS files. Entering the serial number or machine type on Lenovo Support shows only the files for your exact system. Lenovo warns that the wrong BIOS can stop the computer from working."
+    ],
+    [
+      "Installing the BIOS together with other updates",
+      "Lenovo advises against installing BIOS updates alongside drivers and apps in Vantage or System Update. Items that need a restart can fail if another is pending. Install the BIOS on its own, restart, then run the check again for the rest."
+    ],
+    [
+      "Forcing the PC off when it restarts repeatedly",
+      "Several restarts, dark screens and a BIOS backup message are a normal part of a Lenovo BIOS update. Holding the power button during the write is what causes real damage. Give the update as long as it needs."
+    ]
+  ],
+  "bottomLine": "For most people the Lenovo BIOS update is a Windows job: check BIOS Version/Date in msinfo32, run Windows Update, plug in the charger, suspend BitLocker, then install the BIOS package from Lenovo Vantage on an IdeaPad, Yoga or Legion, or from Lenovo System Update or Commercial Vantage on a ThinkPad or ThinkCentre. If the tools do not offer it, download the BIOS update utility for your serial number from Lenovo Support and run it. Many ThinkPads also have a bootable CD image for Linux or a PC that will not start Windows.",
+  "faqs": [
+    {
+      "q": "How do I do a Lenovo BIOS update?",
+      "a": "Open Lenovo Vantage, go to System Update and check for updates, then select the BIOS package and install it. On a ThinkPad or ThinkCentre, use Lenovo System Update or Commercial Vantage. Connect the AC adapter and suspend BitLocker first. The PC restarts to finish."
+    },
+    {
+      "q": "What is Lenovo System Update?",
+      "a": "It is Lenovo's free Windows tool for business systems such as ThinkPad, ThinkCentre and ThinkStation. It checks Lenovo's servers for your machine type and installs the latest drivers, BIOS and applications. Newer ThinkPads use Commercial Vantage, which has the same System Update function."
+    },
+    {
+      "q": "Where do I get the Lenovo System Update download?",
+      "a": "From Lenovo Support: search for Lenovo System Update or find it under Drivers & Software for your ThinkPad or ThinkCentre. Consumer models use Lenovo Vantage instead, which is preinstalled or free from the Microsoft Store."
+    },
+    {
+      "q": "How do I check for Lenovo updates?",
+      "a": "Open Lenovo Vantage (or Commercial Vantage on business models), go to System Update and click Check for Updates. Updates are grouped as critical, recommended and optional. Run Windows Update as well, since Lenovo recommends it first and publishes some firmware through it."
+    },
+    {
+      "q": "Is Lenovo driver update the same as a BIOS update?",
+      "a": "They come through the same tools. Vantage and System Update list drivers, BIOS and apps together. The BIOS is the firmware on the motherboard, while drivers live in Windows. Lenovo advises installing the BIOS on its own, not in the same batch as drivers."
+    },
+    {
+      "q": "How do I check my Lenovo BIOS version?",
+      "a": "Press Windows key + R, type msinfo32 and press Enter, then read the BIOS Version/Date line. You can also enter BIOS setup, with F1 on a ThinkPad or ThinkCentre or F2 or Fn+F2 on an IdeaPad, and read the version on the main page."
+    },
+    {
+      "q": "Is it safe to update the BIOS on a Lenovo laptop?",
+      "a": "Yes, when you use the file for your serial number or machine type, keep the AC adapter connected and do not turn the laptop off during the update. Lenovo warns that a power interruption while the BIOS is written can make the computer unusable."
+    },
+    {
+      "q": "Why is my Lenovo asking for a BitLocker recovery key after a BIOS update?",
+      "a": "BitLocker was not suspended before the update. Enter the key, which is usually stored in your Microsoft account under your devices. Next time, choose Suspend protection in Manage BitLocker before updating and resume it afterwards."
+    }
+  ],
+  "sources": [
+    "Lenovo support: How to update system BIOS - Windows (HT500008)",
+    "Lenovo support: Lenovo System Update: Update Drivers, BIOS, and Applications (HT003029)",
+    "Lenovo support: Lenovo System Update for Windows 11, 10 and 7 - Desktop, Notebook, Workstation (DS012808)",
+    "Lenovo support: Update Your Lenovo PC with Lenovo Vantage",
+    "Lenovo support: ThinkPad BIOS Update Utility fails to update BIOS (HT517407)",
+    "Lenovo support: BIOS Update (Utility and Bootable CD) download pages for ThinkPad models, such as the ThinkPad T480",
+    "Lenovo user guides: Update UEFI BIOS, From the Vantage app, and From the Windows Update (ThinkPad and IdeaPad)",
+    "Lenovo user guide: Recover from a BIOS update failure (ThinkCentre)",
+    "Lenovo support: Find the system Serial Number using Detect My Product",
+    "Lenovo support: Recommended ways to enter BIOS, ThinkPad, ThinkCentre, ThinkStation; Introduction to NOVO button, ideapad",
+    "Lenovo Press: guidance to suspend BitLocker before a firmware update"
+  ],
+  "related": [
+    "how-to-update-bios",
+    "how-to-update-hp-bios",
+    "how-to-update-dell-bios"
+  ]
+}
