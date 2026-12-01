@@ -1,0 +1,186 @@
+{
+  "slug": "how-to-enter-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter BIOS: Key by Brand and the Windows 11 Way",
+  "h1": "How to Enter BIOS",
+  "query": "how to enter bios",
+  "description": "Press Del or F2 right after power-on to enter BIOS on most PCs. Dell uses F2, HP Esc then F10, ThinkPads F1. Or restart into UEFI settings from Windows 11.",
+  "dek": "The BIOS key for every major motherboard and laptop brand, the Windows 11 route that works on any modern PC, and what to do when the key does nothing.",
+  "quickAnswer": "Restart the PC and tap Delete or F2 repeatedly the moment the screen lights up; one of the two opens the BIOS on most desktops and laptops. If the PC boots too fast to catch the key, open Windows Settings, then System, Recovery, Advanced startup, Restart now, and choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart.",
+  "intro": [
+    "This guide shows how to enter the BIOS (the UEFI setup) on any Windows PC: a self-built desktop, a prebuilt from Dell, HP, Lenovo or Acer, or a Surface. It covers the key-press method, the Windows 11 and Windows 10 route that skips the key entirely, and a one-line command that restarts straight into the firmware.",
+    "It also lists the BIOS and boot menu keys by brand in one table, explains why fast boot hides the key, and covers what to do when nothing works. For brand-specific screens and menus, see the dedicated guides for [ASUS](/how-to-enter-asus-bios/), [MSI](/how-to-enter-msi-bios/), [Gigabyte](/how-to-enter-gigabyte-bios/) and [ASRock](/how-to-enter-asrock-bios/) boards."
+  ],
+  "stepsHeading": "How to Enter BIOS, Step by Step (Two Methods)",
+  "steps": [
+    {
+      "h": "Method 1, step 1: Restart the PC with a wired keyboard attached",
+      "body": [
+        "Choose Restart from the Windows Start menu rather than Shut down. Windows Fast Startup, which is on by default on many installs, makes a shutdown behave like hibernation, so the next power-on can skip the moment where the firmware reads keys. Restart always runs the full firmware start-up.",
+        "On a desktop, plug a wired USB keyboard into a rear USB port on the motherboard. Front-panel ports and some wireless receivers wake up too late to register the key."
+      ]
+    },
+    {
+      "h": "Method 1, step 2: Tap the BIOS key as soon as the screen lights up",
+      "body": [
+        "Tap the key about twice a second from the moment the screen goes black on restart until the setup screen appears. On most motherboards and many laptops the key is Delete or F2. Dell uses F2, Lenovo ThinkPad and ThinkCentre models use F1, and HP uses Esc to open a Startup Menu, then F10. The full list is in the table further down.",
+        "Tapping works better than holding the key down. If you see the Windows logo or the spinning dots, you missed the window: let Windows load and restart again."
+      ]
+    },
+    {
+      "h": "Method 1, step 3: Switch to the advanced view and save with F10",
+      "body": [
+        "Many motherboard BIOS screens open in a simplified view. ASUS and MSI use F7 to switch to Advanced Mode, Gigabyte uses F2, and most ASRock boards use F6. Make your changes, then press F10 and confirm to save and restart. To leave without saving, use the Exit menu and choose the discard option."
+      ]
+    },
+    {
+      "h": "Method 2, step 1: Open Advanced startup in Windows",
+      "body": [
+        "In Windows 11, open Settings, then System, then Recovery, and click Restart now next to Advanced startup. In Windows 10, the same button is under Settings, Update and Security, Recovery. Save any open work first, because the PC restarts right away.",
+        "A faster shortcut on either version: hold Shift while you click Restart in the Start menu's power options."
+      ]
+    },
+    {
+      "h": "Method 2, step 2: Choose UEFI Firmware Settings",
+      "body": [
+        "On the blue Choose an option screen, click Troubleshoot, then Advanced options, then UEFI Firmware Settings, then Restart. The PC restarts directly into the BIOS setup without you pressing any key. This works the same way on every brand, because Windows asks the firmware to open setup on the next boot."
+      ]
+    },
+    {
+      "h": "Method 2, step 3: Or use the shutdown command",
+      "body": [
+        "Open Command Prompt or Terminal as administrator and run shutdown /r /fw /t 0. The /fw switch tells Windows to restart into the firmware user interface, and /t 0 removes the delay. If UEFI Firmware Settings is missing from the menu, or this command returns an error, Windows was installed in legacy (CSM) mode and only the key-press method will work."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the BIOS Key for My PC? Keys by Brand",
+      "body": [
+        "On a self-built desktop, the key depends on the motherboard brand, not the case or the PC builder. On a laptop or prebuilt desktop, it depends on the PC maker. Most boot screens print the key at the bottom while the logo is up, so look there first. If the logo flashes by too fast, try Delete and F2 together, then the keys below.",
+        "The boot menu key is different from the BIOS key. It opens a one-time list of drives so you can boot a USB installer once without changing the saved boot order. On some machines, including many Acer laptops, the boot menu has to be enabled in the BIOS first."
+      ],
+      "table": {
+        "caption": "BIOS and boot menu keys by brand",
+        "head": ["Brand", "BIOS key", "Boot menu key", "Notes"],
+        "rows": [
+          ["ASUS motherboards", "Delete or F2", "F8", "F7 switches EZ Mode and Advanced Mode"],
+          ["ASUS laptops", "Hold F2, then press power", "Esc", "Keep holding F2 until setup appears"],
+          ["MSI motherboards", "Delete", "F11", "Opens Click BIOS 5; F7 for Advanced Mode"],
+          ["Gigabyte and Aorus motherboards", "Delete", "F12", "End opens Q-Flash directly"],
+          ["ASRock motherboards", "F2 or Delete", "F11", "F6 for Advanced Mode on most boards"],
+          ["Dell desktops and laptops", "F2", "F12", "The F12 menu also lists BIOS Setup"],
+          ["HP desktops and laptops", "Esc, then F10", "Esc, then F9", "Esc opens the Startup Menu first"],
+          ["Lenovo ThinkPad and ThinkCentre", "F1", "F12", "Some models need Enter first, then F1"],
+          ["Lenovo IdeaPad laptops", "F2 or Fn+F2", "F12 or Fn+F12", "Many have a Novo button for BIOS Setup"],
+          ["Acer laptops", "F2", "F12", "F12 menu may need enabling in the BIOS"],
+          ["Acer desktops", "Delete", "F12", "Same F12 caveat as laptops"],
+          ["Microsoft Surface", "Hold volume-up, press and release power", "Hold volume-down, press power", "Keep holding volume-up until UEFI appears"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enter BIOS on a Laptop?",
+      "body": [
+        "Laptops follow the same two methods, with two catches. First, the top row of keys on many laptops controls brightness and volume by default, so F2 may need Fn held down: Fn+F2 on many Dell, Lenovo IdeaPad and Acer models. Second, laptops boot fast and the logo can be on screen for under a second, so start tapping as soon as you press the power button.",
+        "HP is the odd one out. Tap Esc right after power-on to open the Startup Menu, then press F10 for BIOS Setup or F9 for Boot Device Options. Lenovo IdeaPads often have a Novo button, a small pinhole or button near the power button or on the side: with the laptop off, press it with a paper clip and choose BIOS Setup from the Novo Button Menu. Surface devices have no BIOS key at all: shut down, hold volume-up, press and release power, and keep holding volume-up until the Surface UEFI screen appears.",
+        "If none of that works, the Windows Advanced startup route does, on every brand. It is often the easiest option on a laptop."
+      ]
+    },
+    {
+      "h": "Why Does Fast Boot Skip the BIOS Key?",
+      "body": [
+        "Two different settings can make the key window too short to hit. The first is Windows Fast Startup. It saves part of the system to disk at shutdown, like hibernation, so a cold power-on can resume Windows without the normal firmware pause. Restart is not affected, which is why the steps above say to restart. To turn it off, open Control Panel, Power Options, Choose what the power buttons do, click Change settings that are currently unavailable, and clear Turn on fast startup.",
+        "The second is the motherboard's own fast boot option in the BIOS. A mild setting shortens the start-up checks. The most aggressive settings, such as Ultra Fast on ASRock and Gigabyte boards or MSI Fast Boot on MSI boards, skip USB initialization, so the keyboard does nothing until Windows loads. With those on, the Windows route is the way in. Once inside, set fast boot back to Disabled or the mild option so the key works again. The brand guides for [MSI](/how-to-enter-msi-bios/) and [ASRock](/how-to-enter-asrock-bios/) name the exact settings."
+      ]
+    },
+    {
+      "h": "What If the BIOS Key Does Nothing?",
+      "body": [
+        "Work through these in order. They are listed from most to least likely."
+      ],
+      "list": [
+        "Use Restart, not Shut down, so Windows Fast Startup cannot skip the firmware pause.",
+        "Use a wired USB keyboard in a rear motherboard USB port. Avoid USB hubs, front-panel ports and wireless or Bluetooth keyboards while entering the BIOS.",
+        "On a desktop with a graphics card, plug the monitor into the graphics card, not the motherboard's video outputs. Otherwise the screen stays black until Windows loads and you never see the logo.",
+        "Give the monitor time. Some monitors take several seconds to wake and miss the logo entirely; keep tapping from the moment you press power.",
+        "Try Fn plus the key on a laptop.",
+        "Use the Windows route: Settings, System, Recovery, Advanced startup, then Troubleshoot, Advanced options, UEFI Firmware Settings. Or run shutdown /r /fw /t 0 as administrator.",
+        "If Windows will not boot either, clear the CMOS. That resets every BIOS setting, including an aggressive fast boot option, so the key works on the next start. Every method is in the [clear CMOS guide](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "What If the Screen Stays Black After a BIOS Change?",
+      "body": [
+        "On AMD AM5 desktops, the first boot after a BIOS update, a memory change or a CMOS clear can sit on a black screen for a minute or more while the memory trains. Wait at least three minutes before assuming something is wrong. Pressing reset during training starts it over.",
+        "If a setting you changed stops the PC from starting, many motherboards fall back to defaults after a few failed boots. If yours does not, clear the CMOS. It resets the settings but does not change the BIOS version."
+      ]
+    },
+    {
+      "h": "What Is the Difference Between BIOS and UEFI?",
+      "body": [
+        "BIOS (Basic Input/Output System) is the original firmware that starts a PC and hands off to the operating system. UEFI (Unified Extensible Firmware Interface) replaced it on PCs built over the last decade or so. UEFI supports drives larger than 2TB through GPT partitioning, a mouse-driven setup screen, and Secure Boot, which Windows 11 expects.",
+        "People still say BIOS out of habit, and motherboard makers still label the setup screen BIOS, so the two words mean the same screen in practice. Windows calls it UEFI Firmware Settings. Most UEFI firmware can also emulate an old BIOS through a Compatibility Support Module (CSM). If Windows was installed with CSM on, the Windows route to the firmware is missing and Secure Boot cannot be turned on until the disk is converted to GPT. Our [Secure Boot guide](/how-to-enable-secure-boot/) covers that conversion."
+      ]
+    },
+    {
+      "h": "What BIOS Settings Can You Change Safely?",
+      "body": [
+        "Most visits to the BIOS are for a short list of settings, and all of them are safe to change and easy to undo."
+      ],
+      "list": [
+        "Memory profile: turn on XMP (Intel) or EXPO (AMD) so the RAM runs at its rated speed instead of the slower default. See [how to enable XMP or EXPO](/how-to-enable-xmp-expo/).",
+        "Boot order: put the Windows drive first, or a USB installer first for a fresh install.",
+        "Secure Boot and the firmware TPM (AMD fTPM or Intel PTT): needed for Windows 11 and some anti-cheat. See [how to enable Secure Boot](/how-to-enable-secure-boot/).",
+        "Fan curves: quieter or cooler fan behavior, usually under a hardware monitor or Q-Fan style menu.",
+        "Resizable BAR (or Above 4G Decoding): lets a modern graphics card access its full memory at once.",
+        "Virtualization (SVM on AMD, VT-x on Intel): needed for WSL2, virtual machines and some emulators."
+      ]
+    },
+    {
+      "h": "Which BIOS Settings Should You Leave Alone?",
+      "body": [
+        "Manual CPU voltages, memory voltages beyond the profile, and load-line settings can damage hardware or cause instability that is hard to trace. Leave them on Auto unless you know exactly what the setting does. Do not turn on the most aggressive fast boot mode unless you are comfortable using the Windows route to get back in. Turning CSM on, or Secure Boot off, on a working Windows 11 PC can stop it from booting or break games that need Secure Boot.",
+        "If you get lost, every BIOS has a load defaults option: F5 on ASUS boards, F6 on MSI, F7 on Gigabyte, and an entry in the Exit or Save and Exit menu on most others. Loading defaults and saving puts everything back the way it shipped."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Shutting down instead of restarting", "With Windows Fast Startup on, a shutdown and power-on can skip the firmware pause, so the key never registers. Use Restart, or the Windows Advanced startup route, which works no matter how fast the PC boots."],
+    ["Using a wireless keyboard or front USB port", "Some wireless receivers and front-panel ports start too late in the boot to catch the key. Use a wired keyboard in a rear motherboard USB port when entering the BIOS."],
+    ["Plugging the monitor into the motherboard", "With a graphics card installed, the motherboard's video outputs usually show nothing. Connect the display to the graphics card or you will not see the logo or the BIOS."],
+    ["Turning on the most aggressive fast boot", "Ultra Fast and similar modes skip USB start-up, so the keyboard does nothing until Windows loads. Leave fast boot on a mild setting unless you can reach the BIOS from Windows."],
+    ["Holding the key down", "Many machines read a fresh key press, not a held key. Tap the key about twice a second from power-on until setup appears. Surface is the exception: there you hold volume-up."]
+  ],
+  "bottomLine": "To enter the BIOS, restart the PC and tap Delete or F2 the moment the screen lights up. Dell uses F2, HP uses Esc then F10, ThinkPads and ThinkCentres use F1, and Surface uses volume-up plus power. If the key does nothing, use the Windows route: Settings, System, Recovery, Advanced startup, Restart now, then Troubleshoot, Advanced options, UEFI Firmware Settings. If Windows will not boot and fast boot blocks the keyboard, clear the CMOS. For brand menus, see the ASUS, MSI, Gigabyte and ASRock guides.",
+  "faqs": [
+    {"q": "How do I get into BIOS?", "a": "Restart the PC and tap the BIOS key as soon as the screen lights up: Delete or F2 on most PCs, F2 on Dell, Esc then F10 on HP, F1 on Lenovo ThinkPad and ThinkCentre. Or use Windows Advanced startup and choose UEFI Firmware Settings."},
+    {"q": "How to open BIOS on Windows 11?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 in an administrator terminal does the same thing."},
+    {"q": "How do I access BIOS settings on this PC?", "a": "Use the Windows route, which works on any brand: Settings, System, Recovery, Advanced startup, Restart now, then Troubleshoot, Advanced options, UEFI Firmware Settings. To use a key instead, check the bottom of the boot screen or the brand table above."},
+    {"q": "How do I get to BIOS if F2 and Delete do nothing?", "a": "Restart rather than shut down, use a wired keyboard in a rear USB port, and connect the monitor to the graphics card. If the keys still fail, enter from Windows Advanced startup, or clear the CMOS if Windows will not boot."},
+    {"q": "What is the boot menu key?", "a": "It depends on the brand: F8 on ASUS boards, F11 on MSI and ASRock, F12 on Gigabyte, Dell, Lenovo and Acer, and Esc then F9 on HP. The boot menu picks a drive for one boot without changing the saved order."},
+    {"q": "Why is UEFI Firmware Settings missing in Windows?", "a": "Windows was installed in legacy (CSM) mode, so it cannot restart into the firmware. Use the BIOS key at start-up instead. Converting the disk to GPT and turning CSM off also lets Secure Boot work."},
+    {"q": "Is it safe to change BIOS settings?", "a": "Common settings such as XMP or EXPO, boot order, Secure Boot, fan curves and virtualization are safe and easy to undo. Leave manual voltages on Auto. If something goes wrong, load defaults in the BIOS or clear the CMOS."},
+    {"q": "Are BIOS and UEFI the same thing?", "a": "In everyday use, yes. UEFI is the modern firmware that replaced the old BIOS, but motherboard makers and most people still call its setup screen the BIOS. Windows labels it UEFI Firmware Settings."}
+  ],
+  "sources": [
+    "Dell support: How to Enter BIOS or UEFI Setup on a Dell Computer",
+    "HP support: HP Consumer Notebook PCs, BIOS Setup Information and Menu Options",
+    "HP support: HP Desktop PCs, BIOS Setup Utility information and menu options",
+    "Lenovo support: Recommended ways to enter BIOS, ThinkPad, ThinkCentre, ThinkStation",
+    "Lenovo support: Recommended way to enter BIOS, ideapad",
+    "Lenovo support: Introduction to NOVO button, ideapad",
+    "Lenovo support: How to select boot device, set boot order, and enable boot menu",
+    "Acer Community knowledge base: How to Enter the BIOS Setup",
+    "Acer Community knowledge base: Why can't I get the F12 Boot Menu to work on my notebook or netbook?",
+    "Microsoft support: How to use Surface UEFI",
+    "Microsoft support: Boot Surface from a USB device",
+    "Microsoft support: Advanced startup options and UEFI Firmware Settings in Windows 11 and Windows 10",
+    "Microsoft documentation: shutdown command /fw option",
+    "ASUS, MSI, Gigabyte and ASRock motherboard user manuals: BIOS setup and boot menu sections"
+  ],
+  "products": ["asus-tuf-gaming-b650-plus-wifi", "msi-mag-b650-tomahawk-wifi", "gigabyte-b650-aorus-elite-ax", "asrock-b850-steel-legend-wifi"],
+  "related": ["how-to-enter-asus-bios", "how-to-enter-msi-bios", "how-to-enable-secure-boot"]
+}
