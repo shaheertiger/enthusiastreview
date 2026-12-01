@@ -1,0 +1,271 @@
+{
+  "slug": "how-to-enable-tpm-2-0",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enable TPM 2.0: Check tpm.msc, Then fTPM or PTT",
+  "h1": "How to Enable TPM 2.0",
+  "query": "how to enable tpm 2.0",
+  "description": "Enable TPM 2.0 in 3 steps: run tpm.msc to check it, turn on AMD fTPM or Intel PTT in the BIOS Security or Advanced menu, then save and check tpm.msc again.",
+  "dek": "How to check for TPM 2.0 in Windows, where AMD fTPM and Intel PTT live on ASUS, MSI, Gigabyte, ASRock, Dell, HP and Lenovo PCs, and what to do when it will not show up.",
+  "quickAnswer": "Press Windows+R, type tpm.msc and press Enter. If it says Compatible TPM cannot be found, the TPM is off in the BIOS. Restart into the BIOS and turn on the firmware TPM: AMD fTPM (AMD CPU fTPM) on AMD systems or Intel PTT (Platform Trust Technology) on Intel systems, usually under Advanced, Security or Trusted Computing. Press F10 to save, then check that tpm.msc shows Specification Version 2.0.",
+  "intro": [
+    "This guide is for anyone whose PC says it has no TPM, usually because Windows 11 setup, the PC Health Check app or Call of Duty has refused to continue. Almost every desktop CPU from the last several years has a firmware TPM 2.0 built in; on many retail motherboards it simply ships switched off.",
+    "We cover the check in Windows, the BIOS setting on AMD and Intel systems, where it sits on ASUS, MSI, Gigabyte and ASRock boards and on Dell, HP and Lenovo PCs, and the problems that stop it from appearing. Menu names change between BIOS versions, so we describe what each setting does as well as its usual label."
+  ],
+  "stepsHeading": "How to Enable TPM 2.0, Step by Step",
+  "steps": [
+    {
+      "h": "Check the TPM with tpm.msc",
+      "body": [
+        "Press Windows+R, type tpm.msc and press Enter to open the TPM Management console. If it says Compatible TPM cannot be found, the TPM is most likely disabled in the firmware and you need the BIOS steps below. If it says the TPM is ready for use, look at Specification Version under TPM Manufacturer Information. If that reads 2.0, you are already done."
+      ]
+    },
+    {
+      "h": "Save your BitLocker recovery key",
+      "body": [
+        "If the drive is encrypted with BitLocker or Device Encryption, save the 48-digit recovery key from your Microsoft account before you change anything. Turning on a TPM for the first time is safe, but switching between TPM types or changing firmware security settings can trigger a recovery prompt on the next boot."
+      ]
+    },
+    {
+      "h": "Restart into the BIOS",
+      "body": [
+        "Restart and tap Delete as the logo appears; F2 also works on many desktop boards and most Dell PCs, F10 on HP and F1 on ThinkPads. If the PC boots too fast, use Windows: Settings, System, Recovery, Restart now next to Advanced startup, then Troubleshoot, Advanced options, UEFI Firmware Settings, Restart. Our guide on [how to enter BIOS](/how-to-enter-bios/) covers every brand. On a desktop board, switch to Advanced Mode (F7 on ASUS and MSI, F2 on Gigabyte, F6 on most ASRock boards)."
+      ]
+    },
+    {
+      "h": "Turn on AMD fTPM or Intel PTT",
+      "body": [
+        "Look in the Advanced, Security or Trusted Computing menu. Microsoft lists the usual names as AMD fTPM switch or AMD PSP fTPM on AMD systems, Intel PTT or Intel Platform Trust Technology on Intel systems, and Security Device, Security Device Support or TPM State on others. Set it to Enabled, or choose the firmware TPM if the option asks which TPM device to use. Per-brand locations are in the table further down."
+      ]
+    },
+    {
+      "h": "Save, reboot and confirm",
+      "body": [
+        "Press F10 and confirm to save and exit. Some PCs ask you to accept the TPM change on the next boot; follow the on-screen prompt. Back in Windows, run tpm.msc again. It should say the TPM is ready for use, with Specification Version 2.0. Device Manager should also list Trusted Platform Module 2.0 under Security devices."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the tpm.msc Command, and How Do You Check TPM in PowerShell?",
+      "body": [
+        "tpm.msc is the TPM Management console built into Windows. Typing it into the Run box (Windows+R) or the Start menu opens a window that shows whether Windows can see a TPM, whether it is ready, and which specification version it follows. It is the check Microsoft gives first in its Enable TPM 2.0 support article, and the quickest way to answer the question before you open the BIOS.",
+        "The same information is in Windows Security: open Device security and look for a Security processor section. If there is none, the TPM is probably off. If it is there, Security processor details shows the Specification version, which needs to be 2.0 for Windows 11.",
+        "In PowerShell, the Get-Tpm command (run in an administrator window) returns a list of properties. TpmPresent says whether a TPM exists and TpmReady says whether Windows has it ready to use. Get-Tpm does not print the specification version, so use tpm.msc or Windows Security to confirm 2.0.",
+        "You do not need to set anything up inside tpm.msc. Microsoft says Windows initializes and takes ownership of the TPM automatically, and recommends avoiding configuration through the console except when clearing it."
+      ],
+      "table": {
+        "caption": "What tpm.msc is telling you",
+        "head": [
+          "tpm.msc shows",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "The TPM is ready for use, Specification Version 2.0",
+            "TPM 2.0 is on and working",
+            "Nothing. Windows 11 and Call of Duty will see it."
+          ],
+          [
+            "Compatible TPM cannot be found",
+            "The TPM is off in the firmware, or the PC has none",
+            "Enable AMD fTPM or Intel PTT in the BIOS."
+          ],
+          [
+            "The TPM is ready for use, Specification Version 1.2",
+            "An older discrete TPM 1.2 is active",
+            "Switch to the CPU's firmware TPM if the board offers one; Windows 11 needs 2.0."
+          ],
+          [
+            "TPM present but not ready",
+            "Windows has not finished preparing it",
+            "Restart once; if it persists, see the section on clearing the TPM."
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is TPM 2.0: a Firmware TPM or a Separate Chip?",
+      "body": [
+        "A Trusted Platform Module is a secure processor that creates and stores cryptographic keys and records measurements of the boot process. Microsoft lists BitLocker, Windows Hello and System Guard among the Windows features that rely on it. Version 2.0 supports newer, stronger cryptographic algorithms than the older 1.2 standard, and it requires UEFI firmware.",
+        "It comes in two forms. A firmware TPM (fTPM) runs inside the processor's own security hardware: AMD calls it AMD fTPM, and Intel calls it Platform Trust Technology, or PTT. A discrete TPM (dTPM) is a separate chip, either soldered to the board or sold as a small module that plugs into a TPM header on many motherboards. Both count as TPM 2.0 for Windows 11, and Activision lists both as acceptable for Call of Duty.",
+        "On a self-built desktop you almost never need to buy a module. Activision lists Intel 8th Gen or newer with PTT and AMD Ryzen 2000 series or newer with fTPM as supported, and Microsoft notes that retail motherboards often ship with the TPM turned off. Turning on the firmware TPM costs nothing and does not change performance in normal use."
+      ]
+    },
+    {
+      "h": "Where Is TPM 2.0 on ASUS, MSI, Gigabyte and ASRock Boards?",
+      "body": [
+        "Every brand uses the same two features, AMD fTPM and Intel PTT, but puts them in different menus. The table shows the usual locations on recent desktop boards. Older boards and BIOS versions can differ, so a missing label is a reason to check the manual, not proof the board lacks the feature.",
+        "ASUS: in Advanced Mode (F7), Intel boards keep it under Advanced, PCH-FW Configuration, where you set PTT to Enable and accept the notice. AMD boards keep it under Advanced, AMD fTPM configuration, where TPM Device Selection (or Firmware TPM switch on some boards) is set to Firmware TPM. ASUS notes it is disabled by default on most of its motherboards. If Delete does not get you in, see [how to enter the ASUS BIOS](/how-to-enter-asus-bios/).",
+        "MSI: in Advanced Mode (F7), open Settings, Security, Trusted Computing. Set Security Device Support to Enable, then choose PTT on an Intel board or AMD CPU fTPM on an AMD board as the TPM device. Older MSI BIOS layouts put Trusted Computing directly under Security. Our [MSI BIOS guide](/how-to-enter-msi-bios/) covers getting in.",
+        "Gigabyte: in Advanced Mode (F2), open the Settings tab. On AMD boards set AMD CPU fTPM to Enabled; on many boards it sits inside the Miscellaneous page. Intel boards have an Intel Platform Trust Technology (PTT) option in the same Settings area on most recent models. Gigabyte warns that BIOS updates can move these options, so check the manual if yours differ. See [how to enter the Gigabyte BIOS](/how-to-enter-gigabyte-bios/).",
+        "ASRock: in Advanced Mode (F6 on most boards), ASRock's FAQ puts Intel Platform Trust Technology on the Security page. On AMD boards the AMD CPU fTPM option is usually under Advanced, CPU Configuration, though some boards show it on the Security page instead. ASRock says its AMD 600 and 800 series boards ship with TPM 2.0 and Secure Boot already on. While you are there, our [ASRock Secure Boot guide](/asrock-secure-boot/) covers the other setting most games now check."
+      ],
+      "table": {
+        "caption": "Usual TPM 2.0 locations by brand",
+        "head": [
+          "Brand",
+          "Advanced Mode key",
+          "Intel (PTT)",
+          "AMD (fTPM)"
+        ],
+        "rows": [
+          [
+            "ASUS",
+            "F7",
+            "Advanced, PCH-FW Configuration, PTT: Enable",
+            "Advanced, AMD fTPM configuration, TPM Device Selection: Firmware TPM"
+          ],
+          [
+            "MSI",
+            "F7",
+            "Settings, Security, Trusted Computing, Security Device Support: Enable, then PTT",
+            "Settings, Security, Trusted Computing, Security Device Support: Enable, then AMD CPU fTPM"
+          ],
+          [
+            "Gigabyte",
+            "F2",
+            "Settings, Intel Platform Trust Technology (PTT): Enabled",
+            "Settings (often Miscellaneous), AMD CPU fTPM: Enabled"
+          ],
+          [
+            "ASRock",
+            "F6",
+            "Security, Intel Platform Trust Technology: Enabled",
+            "Advanced, CPU Configuration (or Security), AMD CPU fTPM: Enabled"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enable TPM on a Dell, HP or Lenovo PC?",
+      "body": [
+        "Most laptops and prebuilt PCs sold in recent years ship with the TPM already on, so run tpm.msc first. If it is off, the setting is almost always in the firmware's Security menu, and the PC maker's support site has a page for your model.",
+        "Dell: tap F2 at the Dell logo to open BIOS setup. Dell's support article says that on Latitude, OptiPlex, Precision, Vostro and some XPS models you expand Security, select TPM 2.0 Security and make sure TPM On is checked. Other models label it Intel Platform Trust Technology, Trusted Platform Module or Firmware TPM. Select Apply, then Exit. Dell suggests a BIOS update if the option is missing.",
+        "HP: press F10 at power-on to open BIOS Setup. HP's support page says to check the Security tab: if TPM Device shows Hidden, set it to Available, then set TPM State to Enabled. Press F10 to save, and press F1 if you are asked to confirm the change at the next start. HP notes that some older models shipped with an earlier TPM that cannot be upgraded to 2.0.",
+        "Lenovo: enter setup with F1 on ThinkPads and most desktops, or F2 (or Fn+F2) on IdeaPads. Lenovo's support article says to open the Security or Advanced tab with the arrow keys, find the TPM option (often called Security Chip on ThinkPads), enable it, then save and exit."
+      ]
+    },
+    {
+      "h": "Does Windows 11 Require TPM 2.0?",
+      "body": [
+        "Yes. Microsoft's Windows 11 specifications list Trusted Platform Module version 2.0 as a minimum requirement, alongside UEFI firmware that is Secure Boot capable, a compatible 64-bit processor, 4 GB of RAM and 64 GB of storage. Microsoft says both new and upgraded Windows 11 devices must have TPM 2.0, and that all new Windows 11 PCs come with it built in.",
+        "A TPM that is present but switched off counts as missing, which is the most common reason a capable desktop fails the Windows 11 check. Enable fTPM or PTT, confirm it in tpm.msc, then run the check again. Windows 10 support ended on October 14, 2025, so this matters for anyone still upgrading.",
+        "If the check still fails after the TPM reads 2.0, the usual next cause is the firmware mode. Windows 11 needs UEFI rather than legacy boot, which our guide on [how to enable Secure Boot](/how-to-enable-secure-boot/) walks through, including converting an older MBR disk."
+      ]
+    },
+    {
+      "h": "Why Do Call of Duty Black Ops 7 and Warzone Need TPM 2.0?",
+      "body": [
+        "For anti-cheat. Activision's support page says both TPM 2.0 and Secure Boot are required for Call of Duty: Black Ops 7 and Call of Duty: Warzone on PC, along with Windows 10 version 22H2 or later or any version of Windows 11. In Black Ops 7, players who do not meet the requirements are restricted from certain modes and playlists, including Ranked Play. In Warzone they are restricted from playing any online mode.",
+        "Activision lists Intel PTT on 8th Gen or newer Intel CPUs, AMD CPU fTPM on Ryzen 2000 series or newer, or a discrete TPM chip as meeting the TPM requirement. Secure Boot also needs the BIOS in UEFI mode and the system disk on GPT.",
+        "The Call of Duty Secure Attestation Wizard, a free download linked from that Activision page, scans the PC's firmware settings and lists which ones need changing. If it flags TPM, enable fTPM or PTT as above. If it flags Secure Boot, follow our guide on [how to enable Secure Boot](/how-to-enable-secure-boot/). On AMD AM4 boards, ASUS also links TPM attestation errors in games to outdated fTPM firmware and recommends a BIOS update that brings fTPM to version 3.x.2.x or newer; see [how to update BIOS](/how-to-update-bios/)."
+      ]
+    },
+    {
+      "h": "What Happens When You Clear the TPM, and What About BitLocker?",
+      "body": [
+        "Clearing the TPM resets it to an unowned state, and Windows takes ownership again on the next start. Microsoft uses it as a troubleshooting step when Windows cannot initialize the TPM, and as preparation before a clean install. It is not part of enabling TPM 2.0, and most people never need it.",
+        "Microsoft warns that clearing the TPM can result in data loss. It removes every key the TPM created and the data those keys protect, such as a Windows Hello PIN or a virtual smart card, and a BitLocker-encrypted drive will ask for its recovery key. Back up the recovery key first, and do not clear the TPM on a work or school PC without your IT administrator.",
+        "Microsoft says to clear it from Windows, not from the firmware: open Windows Security, then Device security, Security processor details, Security processor troubleshooting, and Clear TPM. Restart when asked and confirm if the firmware prompts you.",
+        "The same BitLocker caution applies to switching TPMs. Microsoft notes that toggling between TPMs on a system with two of them puts BitLocker into recovery mode, so moving from fTPM to a discrete module, or back, needs the recovery key in hand."
+      ]
+    },
+    {
+      "h": "Why Is TPM 2.0 Missing or Greyed Out in the BIOS?",
+      "body": [
+        "The setting usually disappears for one of a few reasons. On boards with a discrete TPM header, the board may be set to use the header while no module is fitted; switch the TPM device selection to the firmware TPM. Older BIOS versions on some early boards also lack the option or label it differently, and a BIOS update often adds or renames it.",
+        "BIOS updates and CMOS resets usually restore defaults, which can switch fTPM or PTT back off. If a game or Windows 11 check starts failing after an update, run tpm.msc before anything else.",
+        "Very old processors are a harder stop. Activision's list starts at Intel 8th Gen and Ryzen 2000, and ASUS says its AMD 100 and 200 series boards are not supported for Windows 11. A PC that reports TPM 1.2 needs a 2.0 firmware TPM or module; some older OEM machines cannot be upgraded at all."
+      ]
+    },
+    {
+      "h": "Can AMD fTPM Cause Stuttering?",
+      "body": [
+        "On some older firmware, yes. AMD's support article PA-410 says select Ryzen system configurations with fTPM enabled on Windows 10 and 11 could intermittently perform extended fTPM memory transactions in the motherboard's SPI flash chip, causing brief pauses in responsiveness.",
+        "AMD's fix is a motherboard BIOS based on AGESA 1.2.0.7 or newer, which board makers began shipping in 2022. If you see periodic hitches on an AM4 system with an old BIOS, update it rather than turning fTPM off, since Windows 11 and Call of Duty need it on. AMD's interim workaround was a discrete TPM module, with the warning to suspend BitLocker and back up data before switching."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming the PC has no TPM",
+      "Compatible TPM cannot be found usually means the firmware TPM is switched off, not missing. Any Intel 8th Gen or Ryzen 2000 series or newer CPU has one. Turn on fTPM or PTT before buying a module or a new board."
+    ],
+    [
+      "Buying a TPM module you do not need",
+      "A discrete module only helps if the CPU lacks a firmware TPM or you have a specific reason to use one. It must match the board's header, and switching an encrypted PC between TPMs triggers BitLocker recovery."
+    ],
+    [
+      "Clearing the TPM to fix a missing TPM",
+      "Clearing only resets a TPM Windows can already see, and it deletes keys, including a Windows Hello PIN. If tpm.msc cannot find one, the fix is in the BIOS. Never clear it from the firmware menu."
+    ],
+    [
+      "Changing TPM settings without the BitLocker key",
+      "Switching TPM type or clearing it locks an encrypted drive behind the 48-digit recovery key. Save the key from your Microsoft account before you open the BIOS."
+    ],
+    [
+      "Enabling TPM but forgetting Secure Boot",
+      "Call of Duty checks both, and Windows 11 needs UEFI firmware that is Secure Boot capable. Turn Secure Boot on in the same BIOS visit and recheck both after every BIOS update."
+    ]
+  ],
+  "bottomLine": "Enabling TPM 2.0 is one BIOS switch on almost every PC from the last several years. Check tpm.msc first: Compatible TPM cannot be found means it is off. Turn on AMD fTPM or Intel PTT (Security Device Support on MSI, TPM State on HP, TPM 2.0 Security on Dell), press F10, and confirm Specification Version 2.0. Save your BitLocker key before changing TPM settings, enable Secure Boot in the same visit for Windows 11 and Call of Duty, and recheck after every BIOS update.",
+  "faqs": [
+    {
+      "q": "How do I enable TPM 2.0?",
+      "a": "Restart into the BIOS, find the firmware TPM under Advanced, Security or Trusted Computing, and set it to Enabled: AMD fTPM on AMD systems, Intel PTT on Intel systems. Press F10 to save, then check that tpm.msc shows Specification Version 2.0."
+    },
+    {
+      "q": "What is the tpm.msc command?",
+      "a": "It opens the TPM Management console in Windows. Press Windows+R, type tpm.msc and press Enter. It shows whether a TPM is present and ready, and its Specification Version, which must read 2.0 for Windows 11."
+    },
+    {
+      "q": "What is TPM management?",
+      "a": "TPM Management on Local Computer is the console tpm.msc opens. It shows the TPM's status and version and can clear it. Windows sets up the TPM automatically, so you normally only use it to check that TPM 2.0 is on."
+    },
+    {
+      "q": "What is TPM 2.0?",
+      "a": "A security processor that creates and stores encryption keys and measures the boot process. It is built into most modern CPUs as AMD fTPM or Intel PTT, or fitted as a separate chip. Windows 11, BitLocker and Windows Hello use it."
+    },
+    {
+      "q": "Why does tpm.msc say Compatible TPM cannot be found?",
+      "a": "Usually because the firmware TPM is switched off in the BIOS, which is common on retail motherboards. Enable AMD fTPM or Intel PTT and save. On older PCs it can mean there is no TPM 2.0 at all."
+    },
+    {
+      "q": "What is the Call of Duty Secure Attestation Wizard?",
+      "a": "A free Activision tool, linked from its TPM and Secure Boot support page, that scans your PC's firmware settings and lists which must change to meet the TPM 2.0 and Secure Boot requirements for Black Ops 7 and Warzone."
+    },
+    {
+      "q": "Does enabling TPM 2.0 affect performance or delete files?",
+      "a": "No. Turning on fTPM or PTT does not touch your files or change frame rates. Some older AMD firmware caused brief stutters with fTPM on, which AMD fixed in BIOS updates based on AGESA 1.2.0.7 or newer."
+    },
+    {
+      "q": "Can I check TPM with PowerShell?",
+      "a": "Yes. Run Get-Tpm in an administrator PowerShell window. TpmPresent shows whether a TPM exists and TpmReady whether it is ready. It does not show the version, so use tpm.msc to confirm 2.0."
+    }
+  ],
+  "sources": [
+    "Microsoft support: Enable TPM 2.0 on your PC",
+    "Microsoft: Windows 11 specifications and system requirements",
+    "Microsoft Learn: Trusted Platform Module (TPM) overview",
+    "Microsoft Learn: Troubleshoot the TPM (clear all the keys from the TPM)",
+    "Microsoft Learn: Get-Tpm (TrustedPlatformModule PowerShell module)",
+    "ASUS support FAQ: Which ASUS model supports Windows 11 and how to set up TPM 2.0 in BIOS",
+    "ASUS support FAQ: Fix FPS game launch errors, enable Secure Boot and update TPM 2.0 (fTPM)",
+    "MSI blog: How to enable TPM on MSI motherboards featuring TPM 2.0",
+    "Gigabyte support FAQ: Enabling Secure Boot and AMD CPU fTPM on AMD motherboards",
+    "ASRock support FAQ: Enabling Intel PTT or AMD CPU fTPM for Windows 11",
+    "Dell support: How to enable TPM 2.0 on Dell computers",
+    "HP support: Enabling TPM for Windows 11",
+    "Lenovo support: How to enable or disable TPM in BIOS",
+    "AMD support article PA-410: Intermittent system stutter experienced with fTPM enabled on Windows 10 and 11",
+    "Activision support: Trusted Platform Module (TPM) 2.0 and Secure Boot for Call of Duty"
+  ],
+  "related": [
+    "how-to-enable-secure-boot",
+    "how-to-enter-bios",
+    "how-to-update-bios"
+  ]
+}

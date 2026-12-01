@@ -483,7 +483,7 @@ export const SERIES: Series[] = [
   { key: 'cooler-for', heading: 'Best CPU Cooler for Other CPUs', re: /^best-cpu-cooler-for-/, hub: { href: '/best-cpu-cooler/', text: 'Best CPU cooler for any build' } },
   { key: 'board-for', heading: 'Best Motherboard for Other CPUs', re: /^best-motherboard-for-/, hub: { href: '/best-am5-motherboard/', text: 'Best AM5 motherboard' } },
   { key: 'ram-for', heading: 'Best RAM for Other CPUs', re: /^best-ram-for-(?!gaming$)/, hub: { href: '/best-ram-for-gaming/', text: 'Best RAM for gaming' } },
-  { key: 'bios', heading: 'More BIOS Guides by Brand', re: /^how-to-(update|enter)-[a-z]+-bios$|^how-to-enter-bios$|^(asrock-secure-boot|how-to-enable-secure-boot)$|^how-to-clear-cmos$|^how-to-enable-xmp-expo$/ },
+  { key: 'bios', heading: 'More BIOS Guides by Brand', re: /^how-to-(update|enter)-[a-z]+-bios$|^how-to-(enter|update)-bios$|^(asrock-secure-boot|how-to-enable-secure-boot|how-to-enable-tpm-2-0)$|^how-to-clear-cmos$|^how-to-enable-xmp-expo$/ },
   { key: 'rgb', heading: 'RGB and Motherboard Software by Brand', re: /-rgb-(fusion-)?software$|^(armoury-crate|msi-center|gigabyte-control-center|signalrgb|nzxt-cam)$/ },
   { key: 'drivers', heading: 'More Driver and GPU Software Guides', re: /^how-to-update-[a-z-]+-drivers$|^how-to-turn-off-(nvidia|amd)-overlay$|^how-to-roll-back-nvidia-drivers$|^nvidia-(?!vs-)|^amd-software-|^how-to-check-what-graphics-card|^zotac-firestorm$|^msi-afterburner$|^how-to-use-ddu$/ },
   { key: 'gpu-buying', heading: 'Graphics Cards by Budget and Brand', re: /^best-(graphics-card(-under-\d+|-for-1440p)?|budget-graphics-card|nvidia-graphics-card|amd-graphics-card)$|^how-much-does-a-graphics-card-cost$|^black-friday-gpu-deals$|^nvidia-vs-amd$|^best-gpu-for-ai$/ },

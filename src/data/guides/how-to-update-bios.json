@@ -1,0 +1,179 @@
+{
+  "slug": "how-to-update-bios",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Update BIOS: 3 Steps, Plus the Method for Your Brand",
+  "h1": "How to Update BIOS",
+  "query": "how to update bios",
+  "description": "Update BIOS in 3 steps: check your version in msinfo32, download the file for your exact model, then flash it from USB in the BIOS or with the maker's app.",
+  "dek": "The three-step process that works on every PC, the flash tool and no-CPU option for each motherboard and laptop brand, and what to do when an update fails.",
+  "quickAnswer": "Press Windows key + R, run msinfo32 and note BIOS Version/Date. Download the newest BIOS for your exact model from the maker's support page. On a self-built PC, copy it to a FAT32 USB drive and flash it with the board's built-in tool (EZ Flash, M-FLASH, Q-Flash or Instant Flash). On a Dell, HP or Lenovo, run the maker's Windows app or the downloaded file, on AC power.",
+  "intro": [
+    "This guide shows how to update the BIOS (the UEFI firmware) on any Windows PC: a desktop you built on an ASUS, MSI, Gigabyte or ASRock motherboard, or a laptop or prebuilt from Dell, HP or Lenovo. The core process is the same everywhere: check the version you have, get the file for your exact model, and flash it without interrupting power.",
+    "The brand table below names each maker's flash tool, how to open it, and whether the board can update with no CPU installed. The sections after it cover whether to update at all, flashing from Windows, failed updates and new CPUs."
+  ],
+  "stepsHeading": "How to Update BIOS, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Check your current BIOS version with msinfo32",
+      "body": [
+        "Press Windows key + R, type msinfo32 and press Enter. In System Information, read the line BIOS Version/Date. This is the built-in BIOS version checker in Windows, and it needs no extra software. Write the version down, because you will compare it with the newest one on the maker's site.",
+        "On the same page, BaseBoard Product names a self-built PC's motherboard and System Model names a laptop or prebuilt. You can also see the version on the first screen of the BIOS itself, or by running wmic bios get smbiosbiosversion in Command Prompt, a command Dell documents for its systems."
+      ]
+    },
+    {
+      "h": "Step 2: Find your exact model and revision",
+      "body": [
+        "A BIOS file only works on the board it was built for, so match the model exactly. Small suffixes matter: a WiFi and a non-WiFi board, a WIFI II or MAX refresh, or a different revision can each take a different file. Gigabyte prints the revision, such as rev. 1.0 or rev. 1.1, on the board, and ASRock revisions such as R4.0 also change the file.",
+        "On a Dell, use the Service Tag on the sticker or in the BIOS. On an HP, use the exact product name or number from the label. On a Lenovo, use the machine type or product name."
+      ]
+    },
+    {
+      "h": "Step 3: Download the newest stable BIOS",
+      "body": [
+        "Open the support page for your model on the maker's site, choose the BIOS section and compare the newest listed version with yours. Read the release notes before you download. They list new CPU support, AMD AGESA or Intel microcode updates and fixes, and they also say when a minimum version must be installed first or when you cannot roll back afterward. Skip releases marked beta unless they fix a problem you have."
+      ]
+    },
+    {
+      "h": "Step 4: Prepare a FAT32 USB drive (motherboards)",
+      "body": [
+        "For a motherboard flash, unzip the download and copy the BIOS file to the root of a USB drive formatted as FAT32, not inside a folder. NTFS and exFAT drives are the most common reason a flash tool shows no file. A small, ordinary flash drive is the most reliable. For the in-BIOS tools you can leave the file name as the maker supplied it; only the no-CPU flashback buttons need a renamed file.",
+        "On a Dell, HP or Lenovo laptop or prebuilt you usually skip the USB drive and run the update in Windows instead. Before you start, connect the AC adapter, save your work and suspend BitLocker so Windows does not ask for the recovery key after the restart."
+      ]
+    },
+    {
+      "h": "Step 5: Flash the BIOS and do not interrupt it",
+      "body": [
+        "On a motherboard, restart, press Delete to enter the BIOS and open the flash tool: EZ Flash 3 on ASUS, M-FLASH on MSI, Q-Flash on Gigabyte (End at boot or F8 inside the BIOS) or Instant Flash on ASRock. Pick the file on the USB drive and confirm. On a Dell, HP or Lenovo, run the update from SupportAssist, HP Support Assistant or Lenovo Vantage, or run the downloaded file, and let the PC restart.",
+        "The write usually takes two to five minutes, and the PC may restart more than once. Do not turn it off, press reset, close a laptop lid or unplug the drive until it is back at the logo, the BIOS or Windows."
+      ]
+    },
+    {
+      "h": "Step 6: Load defaults, then turn XMP or EXPO and your settings back on",
+      "body": [
+        "Enter the BIOS again and load optimized defaults: F5 on most ASUS boards, F6 on MSI, F7 on Gigabyte, and the Exit menu on ASRock. Save and restart, then re-apply what you use: the XMP or EXPO memory profile, fan curves, Resizable BAR, Secure Boot and the firmware TPM. A BIOS update usually resets these, and the RAM drops to its slower default speed until you turn the profile back on; see [how to enable XMP or EXPO](/how-to-enable-xmp-expo/). Finally, run msinfo32 again to confirm the new version, and resume BitLocker if you suspended it."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which BIOS Update Tool Does Your Brand Use?",
+      "body": [
+        "Every motherboard maker builds a flash tool into the BIOS, and most mid-range and higher boards add a rear-panel button that flashes from USB with no CPU, memory or graphics card installed. Laptops and prebuilts from Dell, HP and Lenovo are updated mainly from Windows, and they have their own recovery routes instead of a flashback button. Use the table to find your tool, then follow the brand guide for exact menus and file names."
+      ],
+      "table": {
+        "caption": "BIOS update tools by brand",
+        "head": ["Brand", "Main tool", "How to open it", "No-CPU or recovery option", "Guide"],
+        "rows": [
+          ["ASUS motherboards", "EZ Flash 3", "Delete at boot, F7 for Advanced Mode, Tool tab", "USB BIOS FlashBack (file renamed with BIOSRenamer)", "[ASUS BIOS update](/how-to-update-asus-bios/)"],
+          ["MSI motherboards", "M-FLASH", "Delete at boot, click M-FLASH, reboot into flash mode", "Flash BIOS Button (file renamed MSI.ROM)", "[MSI BIOS update](/how-to-update-msi-bios/)"],
+          ["Gigabyte and Aorus motherboards", "Q-Flash", "End at boot, or F8 inside the BIOS", "Q-Flash Plus (file renamed GIGABYTE.bin)", "[Gigabyte BIOS update](/how-to-update-gigabyte-bios/)"],
+          ["ASRock motherboards", "Instant Flash or Internet Flash", "Delete or F2 at boot, Tool menu in Advanced Mode", "BIOS Flashback (file name from the manual)", "[ASRock BIOS update](/how-to-update-asrock-bios/)"],
+          ["Dell laptops and desktops", "SupportAssist or the BIOS file from Drivers & Downloads", "Run in Windows; or F12, then BIOS Flash Update from USB", "Ctrl+Esc BIOS Recovery", "[Dell BIOS update](/how-to-update-dell-bios/)"],
+          ["HP laptops and desktops", "HP Support Assistant or the BIOS file from HP support", "Run in Windows", "Windows + B recovery on many laptops; HP Sure Start repairs itself", "[HP BIOS update](/how-to-update-hp-bios/)"],
+          ["Lenovo laptops and desktops", "Lenovo Vantage or Lenovo System Update", "Run in Windows; or the BIOS file from Lenovo support", "Bootable update image on selected models", "[Lenovo BIOS update](/how-to-update-lenovo-bios/)"]
+        ]
+      }
+    },
+    {
+      "h": "Should You Update Your BIOS at All?",
+      "body": [
+        "Update when the release notes list something you need. The three good reasons are support for a processor your board does not yet run, a fix for a problem you actually have, and security or stability fixes the maker marks as important.",
+        "Some updates are worth installing even on a PC that seems fine. On Intel 13th and 14th Gen Core desktops, BIOS releases carrying Intel's 0x12B microcode or later address the elevated voltage requests behind the instability problem on those chips, so any 600- or 700-series board running them should have one. On AM5, AGESA updates have improved EXPO memory compatibility, shortened memory training and adjusted SoC voltage limits.",
+        "If the PC is stable, already supports your CPU and the notes list nothing that affects you, waiting is reasonable. Most problems blamed on an update come from reset settings, not the new firmware."
+      ]
+    },
+    {
+      "h": "How Do You Check Your BIOS Version?",
+      "body": [
+        "The fastest BIOS version checker is already in Windows. Press Windows key + R, type msinfo32 and press Enter, and read BIOS Version/Date on the System Summary page. It shows the maker, the version string and the release date. Compare the version with the newest one on your model's support page; the numbering style differs by brand, such as an F followed by digits on Gigabyte or a dotted number such as 1.24.0 on Dell.",
+        "Two other ways work too. In Command Prompt, wmic bios get smbiosbiosversion prints just the version; on newer Windows builds where wmic is not installed, the PowerShell command Get-CimInstance Win32_BIOS shows the same value as SMBIOSBIOSVersion. Or open the BIOS itself: the version is on the main or overview screen. If you cannot get in, [how to enter BIOS](/how-to-enter-bios/) lists the key for every brand."
+      ]
+    },
+    {
+      "h": "Can You Update the BIOS From Windows?",
+      "body": [
+        "Yes, and on laptops and prebuilts it is the normal way. Dell recommends SupportAssist for most home users, with Dell Command | Update on business models. HP Support Assistant checks for BIOS updates and offers to download and install them. In Lenovo Vantage, open System Update and choose Check for Updates; Lenovo also offers the separate Lenovo System Update tool. Each maker also lets you download the BIOS file for your model and run it, and some systems receive firmware through Windows Update, listed under Settings, Windows Update, Advanced options, Optional updates.",
+        "Motherboard makers have Windows apps too: Armoury Crate on ASUS, MSI Center, Gigabyte Control Center (GCC) with @BIOS, and older ASRock utilities. They are handy for finding and downloading a new BIOS. For the flash itself, the tool inside the BIOS is the safer route on a self-built PC, because it does not depend on Windows, drivers and background apps staying up while the firmware is written."
+      ]
+    },
+    {
+      "h": "What If a BIOS Update Fails or Gets Stuck?",
+      "body": [
+        "First, wait. A progress bar that seems frozen is usually still working, and Dell's recovery guidance says to keep power connected and wait at least 15 minutes before deciding something is wrong. On AMD AM5 desktops, the first boot after an update can sit on a black screen for a minute or more while the memory trains; give it at least three minutes, because pressing reset starts the training over.",
+        "If the tool refused the file or stopped before it started writing, the old BIOS is still there. Re-download the file, check that it matches your exact model and revision, reformat the drive as FAT32, put the file in the root and try again. On a Dell, if the Windows installer fails, try the standalone file or the F12 USB method instead.",
+        "If the PC no longer starts after a real interruption, use the recovery route for your brand. These do not need the old firmware to run."
+      ],
+      "list": [
+        "ASUS: USB BIOS FlashBack with the BIOSRenamer file, or CrashFree BIOS 3 from a USB drive.",
+        "MSI: the Flash BIOS Button with the file renamed MSI.ROM.",
+        "Gigabyte: Q-Flash Plus with the file renamed GIGABYTE.bin, or the backup chip on boards with DualBIOS.",
+        "ASRock: BIOS Flashback, or the backup chip on boards with a dual BIOS switch.",
+        "Dell: hold Ctrl+Esc at power-on for BIOS Recovery from the hard drive, or from a FAT32 USB drive holding the file renamed BIOS_IMG.rcv.",
+        "HP: on many laptops, hold Windows + B, press the power button for two to three seconds, release it and keep holding the keys until the HP BIOS update screen appears (some models use Windows + V). PCs with HP Sure Start repair a corrupted BIOS automatically from a protected copy.",
+        "Any brand: if none of that works, contact the maker or the retailer. A board whose BIOS chip cannot be rewritten in place needs service."
+      ]
+    },
+    {
+      "h": "Does Updating the BIOS Reset Your Settings?",
+      "body": [
+        "Usually, yes. On most motherboards a BIOS update returns every setting to its default, so the memory runs at its slower default speed until you turn XMP or EXPO back on, and custom fan curves, boot order, Resizable BAR, Secure Boot and the firmware TPM may need re-enabling. Take phone photos of any screens you changed before you update.",
+        "Your files, Windows and installed programs are not touched. The one Windows-side catch is BitLocker: a firmware change can trigger the recovery prompt, so suspend it first or have the 48-digit recovery key ready. It is usually stored in your Microsoft account under Devices.",
+        "Clearing the CMOS resets settings but never changes the BIOS version; it is the fix when a setting stops the PC from posting. See the [clear CMOS guide](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "How Long Does a BIOS Update Take?",
+      "body": [
+        "The in-BIOS tools on ASUS, MSI, Gigabyte and ASRock boards usually finish in two to five minutes, followed by one or more automatic restarts. The no-CPU flashback buttons are slower, around five to eight minutes on many boards, and the blinking LED is the only sign they are working: wait until it stops. On AM5, add a minute or more of black screen on the first boot while the memory trains.",
+        "Dell, HP and Lenovo updates run during a restart and vary by model. Expect a logo with a progress bar, several restarts and sometimes a dark screen between stages. Give it time, and only start worrying after the 15 minutes Dell suggests."
+      ]
+    },
+    {
+      "h": "How Do You Update the BIOS for a New CPU?",
+      "body": [
+        "A motherboard made before a processor launched may not boot with it until the BIOS is updated. Common cases: early AM5 B650 and X670 boards need a BIOS whose notes list Ryzen 9000 support, including the Ryzen 7 9800X3D; AM4 B450, B550 and X570 boards need a late-2020 or newer release for Ryzen 5000, and newer still for the Ryzen 7 5700X3D; and Intel 600-series boards need an update to run 13th and 14th Gen Core chips. Check the CPU support list on your board's support page, which names the first BIOS version for each processor.",
+        "If the old CPU is still in the board, update first with the normal in-BIOS tool, then swap the processor. If you only have the new CPU, use the no-CPU button: USB BIOS FlashBack on ASUS, the Flash BIOS Button on MSI, Q-Flash Plus on Gigabyte or BIOS Flashback on ASRock. Connect the 24-pin and CPU power cables, switch the PSU on with the PC off, put the renamed file on a FAT32 drive in the marked rear USB port, and press the button.",
+        "If the board has no such button, borrow or buy a cheap CPU the current BIOS supports, update, then fit the new chip. Some older AM4 boards dropped support for early Ryzen chips to fit newer ones, so read the notes first if the board will keep an older processor."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Flashing the file for a similar model", "A WiFi and non-WiFi board, a refreshed WIFI II or MAX model, or a different revision can each take its own BIOS. Match the exact model from msinfo32 or the label, and the revision printed on the board, before you download."],
+    ["Using an NTFS or exFAT drive", "The in-BIOS flash tools and the flashback buttons read FAT32. A drive in another format, or a file left inside a folder, simply does not show up. Format a small drive as FAT32 and copy only the BIOS file to its root."],
+    ["Cutting power during the flash", "An interrupted write is the main way an update leaves a PC unbootable. Keep a laptop on AC power, do not press reset or the power button, and wait for the automatic restarts to finish, even when the screen goes dark for a while."],
+    ["Forgetting BitLocker", "A firmware change can make Windows ask for the BitLocker recovery key at the next start. Suspend BitLocker before updating and resume it afterward, or make sure you can find the key in your Microsoft account first."],
+    ["Leaving XMP or EXPO off afterward", "Most updates reset the memory profile, so the RAM quietly drops to its default speed. Load defaults once after the update, then turn XMP or EXPO and your other settings back on."]
+  ],
+  "bottomLine": "To update the BIOS, check BIOS Version/Date in msinfo32, download the newest stable file for your exact model and revision, and flash it without interrupting power. On a self-built PC, use the board's built-in tool from a FAT32 USB drive: EZ Flash 3, M-FLASH, Q-Flash or Instant Flash, or the no-CPU flashback button for a new processor. On a Dell, HP or Lenovo, use SupportAssist, HP Support Assistant or Lenovo Vantage on AC power with BitLocker suspended. Afterward, load defaults and turn XMP or EXPO back on.",
+  "faqs": [
+    {"q": "How do I update my BIOS?", "a": "Check your current version in msinfo32, download the newest BIOS for your exact model from the maker's support page, then flash it. Motherboards use a built-in tool and a FAT32 USB drive; Dell, HP and Lenovo PCs usually update from a Windows app or the downloaded file."},
+    {"q": "How do I update BIOS on this computer?", "a": "Run msinfo32 to see the model and BIOS version, then use the maker's tool: SupportAssist on Dell, HP Support Assistant on HP, Lenovo Vantage on Lenovo. On a self-built PC, use the motherboard's flash tool inside the BIOS, as shown in the brand table above."},
+    {"q": "How do I check my BIOS version in msinfo32?", "a": "Press Windows key + R, type msinfo32 and press Enter. The BIOS Version/Date line on the System Summary page shows the maker, version and release date. Compare it with the newest version on your model's support page."},
+    {"q": "Is there a BIOS version checker?", "a": "Yes, msinfo32 in Windows is one, and it needs no download. The command wmic bios get smbiosbiosversion also prints the version. Dell SupportAssist, HP Support Assistant and Lenovo Vantage compare your version with the newest release automatically."},
+    {"q": "What is the difference between a BIOS update and a firmware update?", "a": "A BIOS update is a firmware update: modern PCs run UEFI firmware that people still call the BIOS. Makers sometimes list it as system firmware or UEFI BIOS, and Windows Update may label it as a firmware item for your PC."},
+    {"q": "How do I do an HP BIOS update?", "a": "Open HP Support Assistant and install the BIOS update if one is listed, or download the BIOS for your exact model from HP's support site and run it. Keep the laptop on AC power and suspend BitLocker first. See the HP guide for recovery steps."},
+    {"q": "Is it safe to update the BIOS?", "a": "Yes, when you use the right file for your exact model and keep power on until it finishes. The risk is an interrupted flash. Most modern boards and laptops have a recovery route, such as a flashback button or Dell and HP keyboard recovery."},
+    {"q": "Do I need to update my BIOS for a new CPU?", "a": "Often, yes, if the board is older than the processor. Check the CPU support list for your board. If the board will not boot with the new chip, use its no-CPU flashback button, or update with a supported CPU first."}
+  ],
+  "sources": [
+    "Microsoft support: System Information (msinfo32) and the BIOS Version/Date field",
+    "ASUS support: ASUS EZ Flash 3 and USB BIOS FlashBack instructions, and motherboard user manuals",
+    "MSI support: M-FLASH and Flash BIOS Button instructions, and motherboard user manuals",
+    "Gigabyte support: Q-Flash, Q-Flash Plus and DualBIOS sections of motherboard user manuals",
+    "ASRock support: Instant Flash, Internet Flash and BIOS Flashback instructions",
+    "Dell support: Dell BIOS and UEFI Update Download and Installation Guide (article 000124211)",
+    "Dell support: How to Update Dell BIOS Using a USB Flash Drive (article 000123870)",
+    "Dell support: How to Recover BIOS on a Dell Computer After Boot or POST Failure (article 000132453)",
+    "HP support: Updating the BIOS (HP Support Assistant, Windows Update and manual download)",
+    "HP support: Recovering the BIOS (Windows + B key combination and HP Sure Start)",
+    "Lenovo support: How to get the latest drivers and BIOS with Lenovo Vantage",
+    "Lenovo support: Lenovo System Update, update drivers, BIOS and applications",
+    "Lenovo user guides: Update UEFI BIOS",
+    "Intel community statement on the 0x12B microcode for 13th and 14th Gen desktop processors",
+    "AMD AGESA release notes and processor support lists for AM4 and AM5"
+  ],
+  "products": ["asus-tuf-gaming-b650-plus-wifi", "msi-mag-b650-tomahawk-wifi", "gigabyte-b650-aorus-elite-ax", "asrock-b850-steel-legend-wifi"],
+  "related": ["how-to-enter-bios", "how-to-update-msi-bios", "how-to-update-dell-bios"]
+}
