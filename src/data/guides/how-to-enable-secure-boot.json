@@ -1,0 +1,265 @@
+{
+  "slug": "how-to-enable-secure-boot",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enable Secure Boot: ASUS, MSI, Gigabyte and ASRock",
+  "h1": "How to Enable Secure Boot",
+  "query": "how to enable secure boot",
+  "description": "Enable Secure Boot in 5 steps: confirm Windows uses UEFI on a GPT disk, disable CSM in the BIOS, turn Secure Boot on, install the default keys, then save.",
+  "dek": "The four BIOS settings that switch on Secure Boot on any desktop motherboard, how to confirm it worked, and how to fix the errors that stop it.",
+  "quickAnswer": "Run msinfo32 and check that BIOS Mode says UEFI. Then restart into the BIOS, disable CSM, set Secure Boot to Enabled (on ASUS, set OS Type to Windows UEFI mode), install or restore the default Secure Boot keys, and press F10 to save. Back in Windows, msinfo32 should show Secure Boot State: On. If BIOS Mode says Legacy, convert the disk to GPT with MBR2GPT first.",
+  "intro": [
+    "This guide is for anyone whose PC reports Secure Boot as off or unsupported, usually because Windows 11, Call of Duty: Black Ops 7 or Battlefield 6 has asked for it. It covers the check in Windows, the prerequisites, the BIOS steps, and where the settings live on ASUS, MSI, Gigabyte and ASRock motherboards.",
+    "Menu names change between board generations and BIOS versions, so we describe what each setting does as well as its usual label. If your screen differs, your board's manual has the exact name. Nothing here wipes your files, and you only need to touch the disk if Windows was installed in the older legacy (MBR) mode."
+  ],
+  "stepsHeading": "How to Enable Secure Boot, Step by Step",
+  "steps": [
+    {
+      "h": "Check Secure Boot State and BIOS Mode in Windows",
+      "body": [
+        "Press Windows+R, type msinfo32 and press Enter. On the System Summary page, find two lines: BIOS Mode and Secure Boot State. If BIOS Mode says UEFI and Secure Boot State says Off, you only need the BIOS steps below. If BIOS Mode says Legacy, Secure Boot State will usually say Unsupported, and the disk must be converted to GPT first (see the section on unsupported below).",
+        "While you are in Windows, if the drive is encrypted with BitLocker or Device Encryption, save the recovery key from your Microsoft account. Changing firmware security settings can trigger a recovery prompt on the next boot."
+      ]
+    },
+    {
+      "h": "Restart into the BIOS (UEFI setup)",
+      "body": [
+        "Restart and tap Delete as the motherboard logo appears; F2 also works on many boards. If the PC boots too fast, use Windows instead: Settings, System, Recovery, then Restart now next to Advanced startup, and choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart. Our guide on [how to enter the BIOS](/how-to-enter-bios/) covers every brand and every fallback.",
+        "Most boards open in a simplified screen first. Switch to the full menus: F7 on ASUS and MSI, F2 on Gigabyte and F6 on most ASRock boards."
+      ]
+    },
+    {
+      "h": "Disable CSM (legacy boot)",
+      "body": [
+        "CSM, the Compatibility Support Module, is the layer that lets a modern board boot old legacy installs. Secure Boot cannot run while it is on, and on many boards the Secure Boot options stay hidden or greyed out until it is off. On ASUS, Gigabyte and ASRock it sits in the Boot menu. On MSI boards the equivalent is often a BIOS UEFI/CSM Mode setting, which you set to UEFI.",
+        "Save and restart once after disabling CSM, then go back into the BIOS. Some boards only show the Secure Boot page after a full reboot with CSM off."
+      ]
+    },
+    {
+      "h": "Turn on Secure Boot",
+      "body": [
+        "Open the Secure Boot page and set Secure Boot to Enabled. On ASUS boards there is no plain on switch: you set OS Type to Windows UEFI mode instead of Other OS, and Secure Boot State follows the keys. If there is a Secure Boot Mode option, Standard uses the factory keys and suits almost everyone."
+      ]
+    },
+    {
+      "h": "Install or restore the default Secure Boot keys",
+      "body": [
+        "This is the step most people miss. Secure Boot only becomes active when the board holds its keys (the platform key, KEK, db and dbx). Look for Install Default Secure Boot Keys or Restore Factory Keys, often inside a Key Management page that appears only when Secure Boot Mode is set to Custom. Confirm the prompt. After the keys are loaded you can leave the mode on Custom or set it back to Standard; both use the default keys."
+      ]
+    },
+    {
+      "h": "Save, exit and confirm",
+      "body": [
+        "Press F10 to save and exit, or use Save Changes and Reset in the Exit menu. Once Windows loads, run msinfo32 again. Secure Boot State should now read On and BIOS Mode should read UEFI. If it still reads Off, go back and check that CSM stayed disabled and that the keys were actually installed."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "How Do You Check if Secure Boot Is Enabled?",
+      "body": [
+        "The quickest check is System Information. Press Windows+R, type msinfo32, and read Secure Boot State on the System Summary page. It shows one of three values, and the BIOS Mode line next to it tells you why.",
+        "For a single command, Confirm-SecureBootUEFI in an administrator PowerShell window returns True when Secure Boot is on, False when it is off, and an error when the PC is booting in legacy mode."
+      ],
+      "table": {
+        "caption": "What msinfo32 is telling you",
+        "head": [
+          "Secure Boot State",
+          "BIOS Mode",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "On",
+            "UEFI",
+            "Nothing. Secure Boot is enabled and active."
+          ],
+          [
+            "Off",
+            "UEFI",
+            "Enable Secure Boot and install the default keys in the BIOS. No disk changes needed."
+          ],
+          [
+            "Unsupported",
+            "Legacy",
+            "Windows is booting through CSM. Convert the disk to GPT, then switch the board to UEFI and enable Secure Boot."
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is Secure Boot, and Is UEFI Secure Boot Different?",
+      "body": [
+        "Secure Boot is a UEFI firmware feature that lets only trusted, digitally signed software load while the PC starts. The firmware checks the bootloader and early drivers against the keys stored on the motherboard and refuses anything that is unsigned or on the revoked list. That blocks bootkits and rootkits that try to load before Windows and its security tools.",
+        "UEFI Secure Boot is the same thing: Secure Boot only exists on UEFI firmware, which is why the old legacy BIOS mode (CSM) has to be off. It has no effect on performance once Windows is running; frame rates and load times are unchanged.",
+        "Microsoft says Windows 11 requires a PC that is Secure Boot capable, which in practice means UEFI mode. Having it switched on is recommended rather than strictly required for Windows itself, but games with kernel anti-cheat now check that it is actually on. Microsoft is also replacing the Secure Boot certificates issued in 2011, which begin expiring in June 2026; on supported versions of Windows this happens automatically through Windows Update, and some board makers have released BIOS updates that add the new certificates."
+      ]
+    },
+    {
+      "h": "Where Is Secure Boot on ASUS, MSI, Gigabyte and ASRock Boards?",
+      "body": [
+        "The settings are the same everywhere; only the menus move. The table shows the usual locations on recent desktop boards. Older boards and BIOS versions can differ, so treat a missing label as a reason to check the manual, not as proof the board lacks the feature.",
+        "ASUS: in Advanced Mode (F7), open the Boot tab. CSM is in its own submenu, where Launch CSM is set to Disabled. Then open Secure Boot and change OS Type from Other OS to Windows UEFI mode. ASUS notes that Secure Boot State is greyed out and follows the keys. If it stays off, set Secure Boot Mode to Custom, open Key Management and choose Install Default Secure Boot Keys. See [how to enter the ASUS BIOS](/how-to-enter-asus-bios/) if Delete does not work.",
+        "MSI: in Advanced Mode (F7), the legacy setting on many boards is BIOS UEFI/CSM Mode, found under Settings, Advanced, Windows OS Configuration; set it to UEFI. MSI says the Secure Boot option appears once UEFI mode is selected. On recent boards the Secure Boot page sits under Settings, Security, Secure Boot. Set Secure Boot to Enabled, and if it does not activate, set Secure Boot Mode to Custom and use Restore Factory Keys under Key Management. Our [MSI BIOS guide](/how-to-enter-msi-bios/) covers getting in.",
+        "Gigabyte: in Advanced Mode (F2), open the Boot tab and set CSM Support to Disabled, then save and reboot. Gigabyte's own FAQ says the Secure Boot option appears once CSM is off. Open Secure Boot under the Boot tab, set it to Enabled, change Secure Boot Mode to Custom and run Restore Factory Keys, confirming both prompts. See [how to enter the Gigabyte BIOS](/how-to-enter-gigabyte-bios/).",
+        "ASRock: in Advanced Mode (F6 on most boards), disable CSM in the Boot menu, then open the Security menu and the Secure Boot page. Set Secure Boot to Enabled and choose Install Default Secure Boot Keys or Restore Factory Keys. Our [ASRock Secure Boot guide](/asrock-secure-boot/) covers the 'enabled but not active' message in detail, and [how to enter the ASRock BIOS](/how-to-enter-asrock-bios/) covers getting in."
+      ],
+      "table": {
+        "caption": "Usual Secure Boot locations by brand",
+        "head": [
+          "Brand",
+          "Advanced Mode key",
+          "Legacy (CSM) setting",
+          "Secure Boot page",
+          "Load keys"
+        ],
+        "rows": [
+          [
+            "ASUS",
+            "F7",
+            "Boot, CSM, Launch CSM: Disabled",
+            "Boot, Secure Boot, OS Type: Windows UEFI mode",
+            "Key Management, Install Default Secure Boot Keys"
+          ],
+          [
+            "MSI",
+            "F7",
+            "Settings, Advanced, Windows OS Configuration, BIOS UEFI/CSM Mode: UEFI",
+            "Settings, Security, Secure Boot (or Windows OS Configuration on older boards)",
+            "Secure Boot Mode: Custom, Key Management, Restore Factory Keys"
+          ],
+          [
+            "Gigabyte",
+            "F2",
+            "Boot, CSM Support: Disabled",
+            "Boot, Secure Boot",
+            "Secure Boot Mode: Custom, Restore Factory Keys"
+          ],
+          [
+            "ASRock",
+            "F6",
+            "Boot, CSM: Disabled",
+            "Security, Secure Boot",
+            "Install Default Secure Boot Keys or Restore Factory Keys"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Fix 'Secure Boot State Unsupported'?",
+      "body": [
+        "Unsupported in msinfo32 almost always means Windows is booting in legacy mode through CSM, so the firmware is not running Secure Boot at all. Check BIOS Mode on the same page: if it says Legacy, the system disk is almost certainly MBR, and simply turning CSM off will leave the PC unable to boot.",
+        "The fix is to convert the system disk to GPT first. Microsoft's MBR2GPT tool, built into Windows, does this without deleting data. Open Command Prompt as administrator and run mbr2gpt /validate /allowFullOS to check the disk, then mbr2gpt /convert /allowFullOS to convert it. Microsoft notes the conversion cannot be undone, BitLocker protection must be suspended first, and the firmware must be switched to UEFI mode afterwards or the PC will not boot. Back up anything important before you start.",
+        "Once the conversion finishes, restart into the BIOS, disable CSM, then enable Secure Boot and install the default keys as in the steps above. If the disk is already GPT and BIOS Mode still says Legacy, CSM is set to prefer legacy boot entries; disabling it fixes that.",
+        "On a very old PC, Unsupported can mean the firmware has no Secure Boot at all. A BIOS update sometimes adds it; our guides on updating the [ASUS](/how-to-update-asus-bios/), [MSI](/how-to-update-msi-bios/), [Gigabyte](/how-to-update-gigabyte-bios/) and [ASRock](/how-to-update-asrock-bios/) BIOS cover how."
+      ]
+    },
+    {
+      "h": "What Does 'Secure Boot Can Be Enabled When the System Is in User Mode' Mean?",
+      "body": [
+        "It means the firmware has no platform key installed, so it is sitting in Setup Mode. Secure Boot can only enforce signatures in User Mode, which the board enters once its keys are loaded. The same root cause produces 'enabled but not active' on ASRock and a Secure Boot State of Off on boards where the switch is already on.",
+        "The fix is to load the factory keys. Set Secure Boot Mode to Custom, open Key Management, and choose Install Default Secure Boot Keys or Restore Factory Keys, depending on the brand. Confirm, save with F10 and reboot. The Secure Boot page should now show the system mode as User and Secure Boot as active.",
+        "Keys are often wiped by a BIOS update, a CMOS reset or an earlier 'clear keys' choice, which is why Secure Boot can switch itself off on a PC where it used to work. If you have just [cleared the CMOS](/how-to-clear-cmos/), expect to repeat these steps."
+      ]
+    },
+    {
+      "h": "How Do You Enable TPM 2.0 (fTPM on AMD, PTT on Intel)?",
+      "body": [
+        "TPM 2.0 is a separate security chip function that stores keys and measures the boot process. Windows 11 requires it, and Call of Duty requires it alongside Secure Boot. Most recent desktop CPUs have a firmware TPM built in, so you usually just switch it on.",
+        "First check it in Windows: press Windows+R, type tpm.msc and press Enter. If it says Compatible TPM cannot be found, it is off in the BIOS. If a TPM is listed, Specification Version under TPM Manufacturer Information should read 2.0.",
+        "To turn it on, look in the BIOS for the processor's firmware TPM. Microsoft lists the common names as AMD fTPM switch or AMD PSP fTPM on AMD systems and Intel PTT or Intel Platform Trust Technology on Intel systems, sometimes under a Security Device Support or Trusted Computing page. On ASUS AMD boards it is under Advanced, AMD fTPM configuration, Firmware TPM. On MSI boards it is under the Security menu's Trusted Computing page. On ASRock boards it is under the Advanced or Security menu. Enable it, save, reboot and check tpm.msc again.",
+        "Like Secure Boot keys, fTPM and PTT can switch off after a BIOS update or CMOS reset. If BitLocker is on, have your recovery key ready before changing TPM settings."
+      ]
+    },
+    {
+      "h": "Why Do Call of Duty and Battlefield 6 Ask for Secure Boot?",
+      "body": [
+        "Anti-cheat. Kernel-level cheats often load before Windows does, and Secure Boot plus TPM 2.0 let the game's anti-cheat confirm that the PC started with only signed, trusted boot software. Activision says the features help verify a PC's integrity from startup to gameplay.",
+        "Activision's support page lists both TPM 2.0 and Secure Boot as required for Call of Duty: Black Ops 7, along with Windows 10 version 22H2 or later or any version of Windows 11. Players who do not meet them are restricted from certain modes, including Ranked Play, and Activision lists Warzone as restricting all online modes without them. Activision also offers the Call of Duty Secure Attestation Wizard, a small download that scans the PC's firmware settings and shows which ones need changing. If it flags Secure Boot, follow the steps above; if it flags TPM, enable fTPM or PTT.",
+        "EA says Secure Boot is a requirement to play Battlefield 6 on PC, on both Windows 10 and Windows 11, and the game shows a prompt and will not start without it. Requirements change between seasons, so check the publisher's support page if a game still refuses to launch once Secure Boot State reads On."
+      ]
+    },
+    {
+      "h": "What If Windows Won't Boot After Enabling Secure Boot?",
+      "body": [
+        "If the PC drops straight back into the BIOS or shows a boot device error, Windows was installed in legacy mode on an MBR disk. Turn CSM back on to boot normally, convert the disk with MBR2GPT, then try again.",
+        "A black screen with no picture after disabling CSM usually means an older graphics card without UEFI firmware (GOP). Clear the CMOS to bring CSM back, then either update the card's firmware where the maker offers it or use a newer card. Unsigned bootloaders, such as some Linux installs and old disk tools, will also be blocked once Secure Boot is active; mainstream Linux distributions ship a signed shim that works with it."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Switching Secure Boot on without loading keys",
+      "Without the default keys the board stays in Setup Mode, so msinfo32 still shows Off and games still refuse to launch. Install or restore the default Secure Boot keys every time, and again after any BIOS update or CMOS reset."
+    ],
+    [
+      "Disabling CSM on a legacy MBR install",
+      "If BIOS Mode says Legacy, Windows needs CSM to boot. Turning it off first leaves you with a PC that will not start. Convert the disk with MBR2GPT, then switch the board to UEFI."
+    ],
+    [
+      "Changing settings without the BitLocker recovery key",
+      "Toggling Secure Boot or the TPM can trigger a BitLocker recovery prompt on encrypted drives. Save the 48-digit key from your Microsoft account before you open the BIOS."
+    ],
+    [
+      "Enabling Secure Boot but forgetting TPM",
+      "Call of Duty checks both, and Windows 11 needs TPM 2.0. Turn on fTPM or PTT in the same visit and confirm it in tpm.msc."
+    ],
+    [
+      "Not rechecking after a BIOS update",
+      "BIOS updates usually restore defaults, which can clear keys, turn CSM back on and switch off the firmware TPM. If a game stops launching after an update, check msinfo32 and tpm.msc first."
+    ]
+  ],
+  "bottomLine": "Enabling Secure Boot takes four BIOS changes: CSM off, Secure Boot on, the default keys installed, and a save. Check msinfo32 first: if BIOS Mode says Legacy, convert the disk with MBR2GPT before touching anything. On ASUS set OS Type to Windows UEFI mode; on MSI, Gigabyte and ASRock look for Restore Factory Keys or Install Default Secure Boot Keys. Turn on fTPM or PTT at the same time, confirm both in Windows, and recheck after every BIOS update.",
+  "faqs": [
+    {
+      "q": "How do I turn on Secure Boot?",
+      "a": "Enter the BIOS with Delete or F2, switch to Advanced Mode, disable CSM, set Secure Boot to Enabled (OS Type: Windows UEFI mode on ASUS), install the default Secure Boot keys, then press F10 to save. Check msinfo32 shows Secure Boot State: On."
+    },
+    {
+      "q": "How do I know if Secure Boot is enabled?",
+      "a": "Press Windows+R, type msinfo32 and look at Secure Boot State. On means enabled and active. Off means it is supported but switched off. Unsupported usually means the PC is booting in legacy mode."
+    },
+    {
+      "q": "What is Secure Boot?",
+      "a": "A UEFI firmware feature that only lets signed, trusted bootloaders and early drivers run while the PC starts. It blocks malware that tries to load before Windows and has no effect on performance."
+    },
+    {
+      "q": "What is UEFI Secure Boot?",
+      "a": "It is the same thing as Secure Boot. The feature only exists on UEFI firmware, so the PC must boot in UEFI mode, with CSM disabled and Windows on a GPT disk, for it to work."
+    },
+    {
+      "q": "Why does Secure Boot State say Unsupported?",
+      "a": "Windows is booting in legacy mode through CSM, usually from an MBR disk. Convert the disk with MBR2GPT, switch the firmware to UEFI by disabling CSM, then enable Secure Boot and load the default keys."
+    },
+    {
+      "q": "Do I need TPM 2.0 as well as Secure Boot?",
+      "a": "For Windows 11 and Call of Duty, yes. Battlefield 6 requires Secure Boot. Enable AMD fTPM or Intel PTT in the BIOS and check that tpm.msc shows Specification Version 2.0."
+    },
+    {
+      "q": "What is the Call of Duty Secure Attestation Wizard?",
+      "a": "A free Activision tool, downloaded from its TPM and Secure Boot support page, that scans your PC's firmware settings and lists which ones must change to meet Call of Duty's TPM 2.0 and Secure Boot requirements."
+    },
+    {
+      "q": "Will enabling Secure Boot delete my files?",
+      "a": "No. It only checks signatures at startup. The risk is a PC that will not boot if Windows was installed in legacy MBR mode, which msinfo32 shows as BIOS Mode: Legacy before you change anything."
+    }
+  ],
+  "sources": [
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft support: Enable TPM 2.0 on your PC",
+    "Microsoft Learn: MBR2GPT disk conversion tool",
+    "ASUS support FAQ: How to enable or disable Secure Boot (motherboards)",
+    "ASUS support FAQ: Fix FPS game launch errors, enable Secure Boot and update TPM 2.0 (fTPM)",
+    "MSI blog: How to enable Secure Boot and TPM 2.0 on MSI AM4 motherboards",
+    "Gigabyte support FAQ: Enabling Secure Boot on AMD motherboards",
+    "ASRock motherboard user manuals: Boot and Security menu sections",
+    "Activision support: Trusted Platform Module (TPM) 2.0 and Secure Boot for Call of Duty",
+    "EA: Battlefield 6 Secure Boot information"
+  ],
+  "related": [
+    "how-to-enter-bios",
+    "asrock-secure-boot",
+    "how-to-clear-cmos"
+  ]
+}

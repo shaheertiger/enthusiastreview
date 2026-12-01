@@ -117,6 +117,19 @@ pages convert best, so keep answering each such query with an H2 on the existing
 RX 7600 H2s to `/amd-vs-nvidia-gpu-equivalents/` on 30 Nov) rather than splitting single-card pages off the
 site's #1 page.
 
+## Update 1 Dec 2026: BIOS how-tos rising, OEM BIOS is the next lever
+
+Last 24h vs 7-day daily average (Vercel, non-Google search): `/how-to-enter-asrock-bios` 4 vs 0.6 and
+`/how-to-update-asrock-bios` 5 vs 2.7, while the equivalents charts were flat (`/amd-vs-nvidia-gpu-equivalents`
+8 vs 9.4) except `/intel-arc-gpu-equivalents` (7 vs 3.7). Bing keyword demand for brand-free and OEM BIOS queries is
+far larger than the board-brand pages capture ("bios update" 31.7k, "how to update bios" 9.4k, "dell bios update"
+5.2k, "how to enter bios" 3.3k, "how to enable secure boot" 3.9k, "tpm 2.0" 9.5k, 3 months US). Wrote the
+all-brand enter-BIOS hub, Dell BIOS update and all-brand Secure Boot pages. **Next in this format:** HP and Lenovo
+BIOS update (4,672 / 3,580), how to enable TPM 2.0, how to update BIOS (brand-free hub). Recheck on 15 Dec (R4:
+the OEM pages need 14 days before they count as a winner).
+
+The daily run is now 5 pages a day chosen from the last 24 hours of Vercel data (owner, 1 Dec 2026).
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
