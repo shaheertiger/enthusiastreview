@@ -166,7 +166,7 @@
     {
       "h": "How Do You Enable TPM 2.0 (fTPM on AMD, PTT on Intel)?",
       "body": [
-        "TPM 2.0 is a separate security chip function that stores keys and measures the boot process. Windows 11 requires it, and Call of Duty requires it alongside Secure Boot. Most recent desktop CPUs have a firmware TPM built in, so you usually just switch it on.",
+        "TPM 2.0 is a separate security chip function that stores keys and measures the boot process. Windows 11 requires it, and Call of Duty requires it alongside Secure Boot. Most recent desktop CPUs have a firmware TPM built in, so you usually just switch it on; our guide on [how to enable TPM 2.0](/how-to-enable-tpm-2-0/) has the tpm.msc check and the menu path for each brand.",
         "First check it in Windows: press Windows+R, type tpm.msc and press Enter. If it says Compatible TPM cannot be found, it is off in the BIOS. If a TPM is listed, Specification Version under TPM Manufacturer Information should read 2.0.",
         "To turn it on, look in the BIOS for the processor's firmware TPM. Microsoft lists the common names as AMD fTPM switch or AMD PSP fTPM on AMD systems and Intel PTT or Intel Platform Trust Technology on Intel systems, sometimes under a Security Device Support or Trusted Computing page. On ASUS AMD boards it is under Advanced, AMD fTPM configuration, Firmware TPM. On MSI boards it is under the Security menu's Trusted Computing page. On ASRock boards it is under the Advanced or Security menu. Enable it, save, reboot and check tpm.msc again.",
         "Like Secure Boot keys, fTPM and PTT can switch off after a BIOS update or CMOS reset. If BitLocker is on, have your recovery key ready before changing TPM settings."
@@ -258,6 +258,7 @@
     "EA: Battlefield 6 Secure Boot information"
   ],
   "related": [
+    "how-to-enable-tpm-2-0",
     "how-to-enter-bios",
     "asrock-secure-boot",
     "how-to-clear-cmos"

@@ -3,10 +3,10 @@
   "type": "article",
   "kind": "howto",
   "category": "motherboards",
-  "title": "How to Update MSI BIOS: M-FLASH or Flash BIOS Button (No CPU)",
+  "title": "MSI BIOS Update: M-FLASH or the Flash BIOS Button (2 Ways)",
   "h1": "How to Update the BIOS on an MSI Motherboard",
-  "query": "how to update msi bios",
-  "description": "Update an MSI BIOS in 2 ways: M-FLASH from a FAT32 USB drive inside the BIOS, or the Flash BIOS Button with no CPU and the file renamed MSI.ROM. Steps inside.",
+  "query": "msi bios update",
+  "description": "MSI BIOS update in 2 ways: M-FLASH from a FAT32 USB drive inside the BIOS, or the Flash BIOS Button with no CPU and the file renamed MSI.ROM. Steps inside.",
   "dek": "The two reliable ways to flash a newer BIOS on an MSI board, which boards have the no-CPU button, and what to do when an update fails.",
   "quickAnswer": "Download the BIOS for your exact board from MSI's support page, unzip it and copy the file to a FAT32 USB drive. Press Delete at boot, click M-FLASH, let the board restart into flash mode and pick the file. If the board won't boot because the CPU is too new, rename the file to MSI.ROM, plug the drive into the Flash BIOS port and press the Flash BIOS Button; no CPU or memory is needed.",
   "intro": [
@@ -142,6 +142,10 @@
   "bottomLine": "The easiest MSI BIOS update is M-FLASH: download the file for your exact board, copy it to the root of a FAT32 USB drive, press Delete at boot and click M-FLASH. If the board won't boot because the CPU is too new, rename the file to MSI.ROM, use the Flash BIOS port and press the Flash BIOS Button; no CPU is needed. Use MSI Center to check for updates rather than to flash. Afterwards, load defaults and turn EXPO, Resizable BAR, Secure Boot and TPM back on.",
   "faqs": [
     {
+      "q": "How do I do an MSI BIOS update from USB?",
+      "a": "Copy the unzipped BIOS file to a FAT32 USB drive, press Delete at boot to enter the BIOS, click M-FLASH and confirm the restart into flash mode, then pick the file on the drive. Do not turn the PC off until it restarts on its own. If the board cannot boot, rename the file to MSI.ROM, plug the drive into the Flash BIOS port and press the Flash BIOS Button. Every brand's method is on our [how to update BIOS](/how-to-update-bios/) page."
+    },
+    {
       "q": "Do I need a CPU to update an MSI BIOS?",
       "a": "Not on boards with the Flash BIOS Button. Rename the file to MSI.ROM, connect the 24-pin and 8-pin CPU power cables, and press the button. M-FLASH and MSI Center do need a working, supported CPU because they run inside the BIOS or Windows."
     },
@@ -189,6 +193,7 @@
     "msi-mag-b850-tomahawk-max-wifi"
   ],
   "related": [
+    "how-to-update-bios",
     "how-to-update-dell-bios",
     "how-to-update-gigabyte-bios",
     "how-to-update-asrock-bios",
