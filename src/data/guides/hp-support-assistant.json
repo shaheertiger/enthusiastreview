@@ -1,0 +1,171 @@
+{
+  "slug": "hp-support-assistant",
+  "published": "2026-12-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "HP Support Assistant: Download, 3 Uses and When to Remove It",
+  "h1": "HP Support Assistant",
+  "query": "hp support assistant",
+  "description": "HP Support Assistant comes preinstalled on HP PCs and does 3 jobs: driver and BIOS updates, warranty info and fixes. Download, use, repair or remove it.",
+  "dek": "What HP's built-in support app does, where to download it safely, how to check for driver and BIOS updates, and what to use instead when it will not open or your PC runs Windows in S mode.",
+  "quickAnswer": "HP Support Assistant is HP's free support app that comes preinstalled on new HP desktops and laptops. It does three main jobs: finds and installs driver, software and BIOS updates for your exact model, shows warranty and device details, and runs automated fixes. If it is missing, download it from HP's HP Support Assistant page on hp.com. If you remove it, get updates from HP's Software and Driver Downloads page instead.",
+  "intro": [
+    "HP Support Assistant (often shortened to HPSA) is the app behind the question icon in the taskbar of most HP consumer PCs. Most people meet it when it pops up an update notice, and most searches for HP drivers or HP updates for this computer end with it or with HP's download page.",
+    "This guide covers what the app does, where to download it, how to check for driver and BIOS updates, how to read warranty details, how it differs from HP's other apps, what to do when it will not open, and the manual route that works without it. Menus change between versions, so where a label varies we describe what to look for. Facts come from HP's own support pages."
+  ],
+  "stepsHeading": "How to Check for HP Updates with HP Support Assistant, Step by Step",
+  "steps": [
+    {
+      "h": "Open HP Support Assistant",
+      "body": [
+        "Click the HP Support Assistant icon in the taskbar, or type HP Support Assistant in the Windows search box and open it. If it is not installed, download it from HP's HP Support Assistant page first. The first launch can take a minute while it identifies your computer, and it needs an internet connection."
+      ]
+    },
+    {
+      "h": "Find your computer under My devices",
+      "body": [
+        "HP Support Assistant lists your HP products, including the PC you are using, on its device tab. Most versions call it My devices; some older versions call it My Dashboard, and the computer may show as My notebook or My desktop. If the PC is missing, use the option to detect or add a device, or enter its serial number."
+      ]
+    },
+    {
+      "h": "Open Updates and check for new versions",
+      "body": [
+        "Select Updates for your computer, then choose Check for updates and messages. The app analyzes the system and compares your installed drivers, HP software and BIOS against what HP offers for your exact model. This takes a few minutes on the first run."
+      ]
+    },
+    {
+      "h": "Pick the updates you want",
+      "body": [
+        "Updates appear as a list with checkboxes. Read each entry, tick what you want and leave anything you do not recognise or need. A BIOS update is listed here too; if you tick it, follow the preparation in the next step first."
+      ]
+    },
+    {
+      "h": "Prepare for a BIOS update, then install",
+      "body": [
+        "If a BIOS item is selected, connect a laptop to its AC adapter and suspend BitLocker under Manage BitLocker, as HP advises. Then click Download and install. Driver updates may ask for a restart; a BIOS update restarts to the HP BIOS Update screen. Do not turn the PC off until it boots back to Windows. Our [HP BIOS update](/how-to-update-hp-bios/) guide covers that screen in detail."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is HP Support Assistant and Does It Come Preinstalled?",
+      "body": [
+        "HP Support Assistant is HP's free support app for its PCs and printers. HP describes it as built-in support, and it comes preinstalled on new HP desktop and notebook PCs, where it starts from the taskbar icon. HP also lets you install it on PCs from other manufacturers, though updates and warranty features are built around HP hardware.",
+        "HP lists four main features:"
+      ],
+      "list": [
+        "Automatic updates: it can install firmware and driver updates automatically, or notify you when they are available.",
+        "Automated fixes and troubleshooters for common problems, which point you to other support resources if they cannot solve them.",
+        "Personalised support: sign in with an HP account to manage devices, get notifications for devices you add and see HP services, some of which need sign-in.",
+        "HP Virtual Agent, a chat-style assistant for PC and printer problems, in selected countries."
+      ]
+    },
+    {
+      "h": "Where Do You Download HP Support Assistant?",
+      "body": [
+        "From HP's own HP Support Assistant page on hp.com (support.hp.com). It offers the current version 9 installer for Windows and keeps the older version 8 available. HP states version 9 needs Windows 10 RS4 or later, and version 8 needs .NET Framework 4.5 or later. Run the installer, accept the prompts and restart if asked. On a typical HP the app is already there, so check the Start menu before downloading.",
+        "HP also lists a Chrome Web Store extension for Chromebooks on Chrome OS M99 or later, and mobile apps for iOS and Android for following your devices from a phone. The Windows app is the one that installs drivers and BIOS updates.",
+        "Two limits matter. HP says HP Support Assistant is not supported on PCs with ARM processors; owners of those use HP's support and software download pages instead. And HP points Windows PC users to its own download page, not to the Microsoft Store, for the full app. HP's newer HP app is a different program that is distributed through the Microsoft Store (see the comparison below). Avoid third-party download sites, which can carry old or repackaged installers."
+      ]
+    },
+    {
+      "h": "How Do You Check Warranty and Device Info in HP Support Assistant?",
+      "body": [
+        "Open the app and select your computer under My devices. HP's own guide says the device appears in a category such as My notebook for laptops and tablets, My desktop for desktops, or My printers for printers. Open the Warranty and services tab to see the warranty status, end date and any Care Pack attached to the device. If the warranty has expired, HP says the same tab can show other support options. The app needs an internet connection to fetch this.",
+        "The device page also shows the product name, product number and serial number, which is useful because those are what HP's download and warranty pages ask for. If the warranty status looks wrong or stale, check it on HP's online Product Warranty Checker: choose your country or region, enter the serial number and click Check Warranty. HP owners report occasional mismatches between the app and the website, and the website is the record to trust."
+      ]
+    },
+    {
+      "h": "How Does HP Support Assistant Compare with HP Smart, the HP App and HP PC Hardware Diagnostics?",
+      "body": [
+        "HP ships several apps with similar-sounding names. Each has a different job:"
+      ],
+      "table": {
+        "caption": "HP's support and device apps compared",
+        "head": ["App", "Main job", "Where HP offers it"],
+        "rows": [
+          ["HP Support Assistant", "Driver, software and BIOS updates for your PC, warranty info, automated fixes", "Preinstalled on new HP PCs; download from HP's site"],
+          ["HP Smart", "Printer setup, printing and scanning", "HP says it is no longer available for download; replaced by the HP app"],
+          ["HP app", "Combines features of HP Smart and myHP: setup, settings, printing, scanning and support for HP devices", "Microsoft Store (Windows 10 64-bit and 11), Mac App Store, iOS and Android"],
+          ["HP PC Hardware Diagnostics Windows", "Tests hardware inside Windows and gives a failure ID for repairs", "Preinstalled on new HP PCs; download from HP's site"],
+          ["HP PC Hardware Diagnostics UEFI", "Tests hardware outside Windows, for a PC that will not boot", "Built into many HP PCs (Esc, then F2 at startup); download from HP's site"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Difference Between HP Support Assistant, HP Smart and HP Diagnostics?",
+      "body": [
+        "HP Support Assistant is the maintenance tool: it keeps the PC's drivers and firmware current and tells you about warranty and fixes. HP Smart was the printer app, and HP now says it is no longer available for download: its features moved to the HP app, which HP says combines HP Smart and myHP and is not the same as either. If you only need to print and scan, the HP app is what HP points you to. HP notes not every device, service or app is available in the HP app yet.",
+        "HP PC Hardware Diagnostics answers a different question: is a part failing? The Windows version tests components inside Windows and produces a 24-digit failure ID that HP's support uses to start a repair. The UEFI version runs outside Windows, which HP recommends when the computer will not boot; on most HP PCs press Esc repeatedly at power-on, then F2 from the Startup Menu. Support Assistant can tell you a driver is old; diagnostics can tell you the drive or memory is bad. Keep both."
+      ]
+    },
+    {
+      "h": "Does HP Support Assistant Work in Windows S Mode?",
+      "body": [
+        "No. HP states that HP Support Assistant is not available for Windows 10 in S mode, and that a computer in S mode should use Windows Update to check for updated software and drivers. HP also says that in Windows 11 or Windows 10 in S mode, drivers are available only through Windows Update, and only apps from the Microsoft Store can be installed.",
+        "So on an S mode laptop, open Settings, Windows Update, check for updates and look under Advanced options, Optional updates for driver items. If you want the full HP Support Assistant or HP's downloadable drivers, you have to switch out of S mode first, through the Microsoft Store page Windows opens from the Activation settings. Microsoft makes that switch one-way: you cannot go back to S mode afterwards."
+      ]
+    },
+    {
+      "h": "Is HP Support Assistant Safe, and Can You Uninstall It?",
+      "body": [
+        "The copy that came with your PC or from HP's own download page is HP's official, signed software, and it is safe to keep. Like any app with update rights, keep it current: HP releases newer versions through the app itself and on its download page, and an old copy is the one to worry about.",
+        "You can uninstall it. Windows, your files and your other drivers keep working, and the warranty belongs to the hardware, not to the app. Open Settings, Apps, Installed apps, find HP Support Assistant and choose Uninstall, then restart. HP Support Assistant relies on a companion component called HP Support Solutions Framework; if that is still listed afterwards and you want a clean removal, uninstall it too and restart.",
+        "What you lose: automatic notices of new drivers and BIOS releases for your model, the warranty and device page, HP's automated troubleshooters and the Virtual Agent. You can do all of it by hand on HP's website. If your PC is managed by an employer, ask IT before removing it, since business PCs are often maintained with HP Image Assistant or the IT department's own tools instead."
+      ]
+    },
+    {
+      "h": "Why Is HP Support Assistant Not Working or Not Opening?",
+      "body": [
+        "The usual causes are an interrupted update of the app itself, a damaged HP Support Solutions Framework, no connection to HP's servers, or an unsupported setup such as S mode or an ARM processor. Work through these in order:"
+      ],
+      "list": [
+        "Restart the PC. HPSA updates itself in the background, and a pending update can stop it opening until Windows restarts.",
+        "Check the internet connection and any VPN, proxy or third-party firewall. The app needs to reach HP's servers to identify the PC, list updates and show warranty details.",
+        "Confirm the PC is supported: not in S mode, not ARM-based, and on Windows 10 RS4 or later for version 9.",
+        "Reinstall cleanly: uninstall HP Support Assistant under Settings, Apps, Installed apps, restart, uninstall HP Support Solutions Framework if it remains, restart again, then install a fresh copy from HP's HP Support Assistant page. The installer adds the framework back.",
+        "If it opens but finds no updates or cannot analyze the system, skip it and use HP's Software and Driver Downloads page for your product. The drivers there are the same packages."
+      ]
+    },
+    {
+      "h": "How Do You Get HP Drivers Without HP Support Assistant?",
+      "body": [
+        "Use HP's Software and Driver Downloads page on support.hp.com. This is where searches for HP drivers download and HP support drivers lead, and it works on any browser, on any PC, even one that is not the HP you are fixing.",
+        "Let HP detect your product, which may ask you to install a small HP detection component, or choose the product type and type the product name, product number or serial number. The serial number is on a label on the bottom or back of the PC, and in BIOS Setup. HP sells many variants under one model name, so the serial number is the safest choice: it maps to your exact configuration.",
+        "Choose your operating system, then open the category you need, such as BIOS, chipset, network or audio drivers. Each download is a SoftPaq, an installer whose file name starts with sp and a number. Open Details to read what the release fixes and which computers it applies to, download it and double-click to install. For the BIOS SoftPaq, follow the preparation and the HP BIOS Update screen steps in our [HP BIOS update](/how-to-update-hp-bios/) guide. If you are working on a custom-built desktop rather than an HP, the general guide to [how to update BIOS](/how-to-update-bios/) applies instead.",
+        "Dell and Lenovo have their own equivalents, with the same idea and different menus: see [Dell SupportAssist](/dell-supportassist/) and [Lenovo Vantage](/lenovo-vantage/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Installing a BIOS update without suspending BitLocker", "HP Support Assistant lists BIOS updates next to drivers, and it can install them automatically. HP warns that the BitLocker recovery key is needed to start the PC afterwards if protection is on. Suspend it first and know where the key is saved."],
+    ["Ticking every update without reading it", "The update list can include optional HP software you do not use. Read each entry, install drivers and BIOS releases that apply to your model, and leave extras you never asked for. Fewer installs means fewer restarts and fewer things to go wrong."],
+    ["Downloading HPSA from a mirror site", "Third-party download sites can host old or repackaged installers. Get HP Support Assistant from HP's own page on hp.com, or use the copy that came preinstalled and let it update itself."],
+    ["Fighting the app in S mode", "HP does not support HP Support Assistant on Windows in S mode. Use Windows Update for drivers, or leave S mode first if you need HP's tools, knowing that the switch cannot be undone."],
+    ["Trusting a stale warranty status", "The app's warranty tab sometimes lags behind HP's records. If the status or end date looks wrong, check the serial number on HP's online Product Warranty Checker before you pay for a repair."]
+  ],
+  "bottomLine": "HP Support Assistant is HP's free, preinstalled support app, and it is the easiest way to keep an HP PC's drivers and BIOS current, see warranty details and run HP's fixes. Download it only from HP's own page if it is missing. It does not work in Windows S mode or on ARM-based PCs, where Windows Update and HP's website take over. You can safely uninstall it; you then lose automatic update notices, so check HP's Software and Driver Downloads page by serial number every few months instead.",
+  "faqs": [
+    {"q": "What is HP Support Assistant?", "a": "HP Support Assistant is HP's free support app for HP PCs and printers. It comes preinstalled on new HP desktops and laptops and finds driver, software and BIOS updates for your model, shows warranty information and runs automated troubleshooters."},
+    {"q": "Where is the HP Support Assistant download?", "a": "On HP's HP Support Assistant page on hp.com, which offers the current Windows version and the older version 8. HP also lists a Chrome Web Store extension and iOS and Android apps. Avoid third-party download sites."},
+    {"q": "How do I check HP updates for this computer?", "a": "Open HP Support Assistant, select your computer under My devices, choose Updates, then Check for updates and messages. Tick the updates you want and click Download and install. Without the app, use HP's Software and Driver Downloads page with your serial number."},
+    {"q": "Where do I get HP drivers without the app?", "a": "From HP's Software and Driver Downloads page on support.hp.com. Let it detect your computer or enter the product or serial number, pick your operating system, open a category and download the SoftPaq installer for each driver you need."},
+    {"q": "Is HP Support Assistant necessary?", "a": "No. Windows runs fine without it, and every driver and BIOS it offers is also on HP's download page. It is worth keeping if you want automatic notices of new drivers and BIOS releases and a one-click warranty check."},
+    {"q": "Can I uninstall HP Support Assistant?", "a": "Yes. Go to Settings, Apps, Installed apps, uninstall HP Support Assistant and restart; remove HP Support Solutions Framework too for a clean removal. You lose update notices, the warranty page and HP's troubleshooters, not your drivers."},
+    {"q": "Why won't HP Support Assistant open?", "a": "Usually an interrupted self-update or a damaged HP Support Solutions Framework. Restart, check your connection, then uninstall the app and the framework, restart and reinstall a fresh copy from HP's site. It also does not run in S mode or on ARM-based PCs."},
+    {"q": "Does HP Support Assistant work in S mode?", "a": "No. HP says HP Support Assistant is not available for Windows in S mode and that S mode PCs get drivers through Windows Update. To use the full app you must switch out of S mode, which cannot be reversed."}
+  ],
+  "sources": [
+    "HP support: HP Support Assistant (product and download page, features and system requirements)",
+    "HP support: HP Support Assistant is not available for Windows 10 in S mode",
+    "HP support: drivers for Windows 11 and Windows 10 in S mode are available only through Windows Update",
+    "HP support: Checking for a BIOS update using HP Support Assistant",
+    "HP support: HP PC Hardware Diagnostics (Windows and UEFI)",
+    "HP support: Software and Driver Downloads and product identification",
+    "HP Tech Takes: HP Warranty Check (HP Support Assistant, My Devices, Warranty and services tab)",
+    "HP: The HP app overview (HP Smart and myHP replacement, Microsoft Store availability)",
+    "HP support: HP Consumer Notebook PCs - Updating the BIOS (Basic Input Output System) (Windows)"
+  ],
+  "related": ["how-to-update-hp-bios", "dell-supportassist", "lenovo-vantage"]
+}
