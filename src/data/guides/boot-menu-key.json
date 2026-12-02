@@ -1,0 +1,174 @@
+{
+  "slug": "boot-menu-key",
+  "published": "2026-12-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Boot Menu Key for Every Brand: F12, F11, F8 or Esc (Table)",
+  "h1": "Boot Menu Key by Brand",
+  "query": "boot menu key",
+  "description": "The boot menu key is F12 on Dell, Lenovo, Acer and Gigabyte, F11 on MSI and ASRock, F8 on ASUS boards, Esc on ASUS laptops and Esc then F9 on HP.",
+  "dek": "The one-time boot menu key for every major motherboard and laptop brand, how to boot a USB drive with it, and what to do when the key or the USB drive does not show up.",
+  "quickAnswer": "Restart the PC and tap the boot menu key as soon as the screen lights up: F12 on Dell, Lenovo, Acer and Gigabyte, F11 on MSI and ASRock, F8 on ASUS motherboards, Esc on ASUS laptops, and Esc then F9 on HP. Pick the drive with the arrow keys and press Enter. If the key does nothing, hold Shift, click Restart in Windows and choose Use a device.",
+  "intro": [
+    "This page lists the boot menu key for every major motherboard and laptop brand in one table, and explains how the one-time boot menu differs from the BIOS setup. It is for anyone who needs to start a PC from a USB drive once: to install or reinstall Windows, try Linux, or run a recovery or firmware tool.",
+    "It also covers what to do when the key does nothing, why the USB drive can be missing from the list, and what Windows Boot Manager means. To change settings rather than pick a drive, see [how to enter BIOS](/how-to-enter-bios/)."
+  ],
+  "stepsHeading": "How to Boot From a USB Drive With the Boot Menu, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Plug in the USB drive before you restart",
+      "body": [
+        "Insert the bootable USB drive first. Most firmware builds the boot list during start-up, so a drive plugged in after the logo appears may not be listed. On a desktop, use a rear USB port on the motherboard rather than a front-panel port or a hub. On a laptop, any built-in port normally works; if one does not, try another."
+      ]
+    },
+    {
+      "h": "Step 2: Restart, do not shut down",
+      "body": [
+        "Choose Restart from the Windows Start menu. With Windows Fast Startup on, a shutdown followed by a power-on can resume Windows without the normal firmware pause, so the key has no time to register. Restart always runs the full firmware start-up."
+      ]
+    },
+    {
+      "h": "Step 3: Tap the boot menu key as the screen lights up",
+      "body": [
+        "Tap the key about twice a second from the moment the screen goes black until a list of drives appears. Use the key for your brand from the table below. On laptops where the top row controls brightness and volume, hold Fn as well, for example Fn+F12 on many Lenovo IdeaPads.",
+        "On HP, Esc opens the Startup Menu first; press F9 there for Boot Device Options. On a Surface, the routine is different: shut it down, hold volume-down, then press and release power, and keep holding volume-down until the Surface logo appears."
+      ]
+    },
+    {
+      "h": "Step 4: Choose the UEFI entry for the USB drive",
+      "body": [
+        "Move to the USB drive with the arrow keys and press Enter. If the drive appears twice, once with a UEFI prefix and once without, choose the UEFI entry for a modern Windows or Linux install. The other entry starts the drive in legacy mode, which installs Windows in a way that blocks Secure Boot."
+      ]
+    },
+    {
+      "h": "Step 5: Let the PC boot from the drive, then remove it when asked",
+      "body": [
+        "The installer or tool loads from the USB drive. The choice applies to this one boot only, so the saved boot order is unchanged. When a Windows install restarts partway through, the PC goes back to its normal order and continues from the internal drive. If it starts the installer again from the start, remove the USB drive and restart."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Boot Menu Key for My PC? Keys by Brand",
+      "body": [
+        "On a self-built desktop, the key depends on the motherboard brand. On a laptop or prebuilt desktop, it depends on the PC maker. Many boot screens print the key at the bottom while the logo is up, often as a line such as F12 Boot Menu or F11 Boot Menu, so look there first. The table below covers the brands most people search for.",
+        "If you only remember one rule: try F12 first, then F11, then Esc. Those three cover most PCs. ASUS desktop boards are the main exception, with F8."
+      ],
+      "table": {
+        "caption": "Boot menu keys by brand",
+        "head": ["Brand", "Boot menu key", "BIOS key", "Notes"],
+        "rows": [
+          ["ASUS motherboards", "F8", "Delete or F2", "F8 also opens the boot menu from inside EZ Mode"],
+          ["MSI motherboards", "F11", "Delete", "MSI Fast Boot can disable the keyboard at start-up"],
+          ["Gigabyte and Aorus motherboards", "F12", "Delete", "Ultra Fast boot can disable the keyboard at start-up"],
+          ["ASRock motherboards", "F11", "F2 or Delete", "Ultra Fast boot can disable the keyboard at start-up"],
+          ["Dell desktops and laptops", "F12", "F2", "The F12 menu also lists BIOS Setup"],
+          ["HP desktops and laptops", "Esc, then F9", "Esc, then F10", "Esc opens the Startup Menu first"],
+          ["Lenovo ThinkPad and ThinkCentre", "F12", "F1", "Some models need Enter first, then F12"],
+          ["Lenovo IdeaPad laptops", "F12 or Fn+F12", "F2 or Fn+F2", "Novo button menu has a Boot Menu option"],
+          ["Acer laptops and desktops", "F12", "F2 (laptops), Delete (desktops)", "Enable F12 Boot Menu in the BIOS first"],
+          ["ASUS laptops", "Esc", "Hold F2, then press power", "Check the manual if Esc does nothing"],
+          ["MSI laptops", "F11", "Delete", "Tap F11 repeatedly from power-on"],
+          ["Microsoft Surface", "Hold volume-down, press power", "Hold volume-up, press power", "Boots straight from a USB drive; no menu"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Difference Between the Boot Menu and BIOS Setup?",
+      "body": [
+        "The boot menu is a short list of drives the PC can start from: the internal SSD, usually shown as Windows Boot Manager, plus any USB drive, optical drive or network option. You pick one, the PC boots from it once, and the next restart goes back to the saved boot order. Nothing is changed or saved.",
+        "BIOS setup (the UEFI setup screen) is where settings live: the saved boot order, Secure Boot, CSM, fast boot, memory profiles and the rest. Changing the boot order there makes the change permanent until you change it back. That is why the boot menu is the better tool for a one-off install or rescue: you cannot forget to put the internal drive back first.",
+        "The two use different keys on almost every brand, as the table shows. Some boot menus include a shortcut into setup, such as BIOS Setup in Dell's F12 menu, and the ASUS and Gigabyte setup screens have their own boot override list, so either route can get you to the USB drive."
+      ]
+    },
+    {
+      "h": "What Is the Boot Menu Key on Dell, HP and Lenovo?",
+      "body": [
+        "Dell uses F12 on its desktops and laptops. The one-time boot menu lists the bootable drives under a UEFI boot heading, along with entries for BIOS Setup and diagnostics. If F12 does nothing on a Dell laptop, try Fn+F12.",
+        "HP works in two stages. Tap Esc right after power-on to open the Startup Menu, then press F9 for Boot Device Options. The same Startup Menu offers F10 for BIOS Setup. On many HP models you can also tap F9 directly at power-on, but Esc first is the method that works across HP's consumer and business lines.",
+        "Lenovo uses F12 on ThinkPad, ThinkCentre and IdeaPad models. On ThinkPads, some models need Enter at the logo first to open a startup interrupt menu, then F12. IdeaPads often need Fn+F12 because the top row defaults to media keys. Many IdeaPads also have a Novo button, a small button or pinhole near the power button or on the side: with the laptop off, press it with a paper clip and choose Boot Menu from the Novo Button Menu. That is the most reliable way in when the key timing is hard to hit. Lenovo's support pages also note that the boot menu can be turned off in the BIOS on some business models; if F12 is ignored, check for a boot menu option there."
+      ]
+    },
+    {
+      "h": "What Is the Boot Menu Key on ASUS, MSI, Gigabyte and ASRock Boards?",
+      "body": [
+        "On desktop motherboards, the key comes from the board maker. ASUS uses F8, which also works from inside EZ Mode. MSI and ASRock use F11. Gigabyte and Aorus boards use F12. All four list each USB drive and internal drive, often twice on boards with CSM enabled, and the choice applies to one boot only.",
+        "Laptops from the same brands can differ. ASUS laptops use Esc, not F8, while MSI laptops use F11 like MSI boards. For each board brand's full menus, keys and fast boot settings, see the guides for [ASUS](/how-to-enter-asus-bios/), [MSI](/how-to-enter-msi-bios/), [Gigabyte](/how-to-enter-gigabyte-bios/) and [ASRock](/how-to-enter-asrock-bios/) boards.",
+        "Acer is the brand that most often looks broken. On many Acer laptops and desktops F12 does nothing until you turn on F12 Boot Menu in the BIOS: press F2 (laptops) or Delete (desktops), open the Main tab, set F12 Boot Menu to Enabled, then press F10 to save. After that, F12 at power-on opens the list."
+      ]
+    },
+    {
+      "h": "What If the Boot Menu Key Does Nothing?",
+      "body": [
+        "Work through these in order, from most to least likely. If none of them helps, the Windows route at the end works on every brand as long as Windows still starts."
+      ],
+      "list": [
+        "Restart instead of shutting down. Windows Fast Startup makes a cold power-on skip the firmware pause. To turn it off for good, open Control Panel, Power Options, Choose what the power buttons do, click Change settings that are currently unavailable, and clear Turn on fast startup.",
+        "Turn off the motherboard's aggressive fast boot. Ultra Fast on ASRock and Gigabyte boards and MSI Fast Boot on MSI boards skip USB start-up, so the keyboard does nothing until Windows loads. Set fast boot to Disabled or the mild option in the BIOS.",
+        "Use a wired USB keyboard in a rear motherboard port. Avoid hubs, front-panel ports and wireless or Bluetooth keyboards while you press the key.",
+        "On a laptop, hold Fn with the key, or turn on the Fn lock so the top row sends F-keys by default. Many laptops toggle Fn lock with Fn+Esc, but the combination varies by model.",
+        "On a desktop with a graphics card, connect the monitor to the graphics card. Otherwise the screen stays dark during start-up and you never see the menu.",
+        "Check that the boot menu is enabled. Acer's F12 Boot Menu and some Lenovo business models ship with it off.",
+        "Use Windows instead: hold Shift and click Restart in the Start menu, or open Settings, System, Recovery and click Restart now next to Advanced startup. On the blue screen, choose Use a device and pick the USB drive. If that option is missing, choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart, and use the boot override list inside the BIOS."
+      ]
+    },
+    {
+      "h": "Why Is My USB Drive Not Showing in the Boot Menu?",
+      "body": [
+        "The usual cause is a mismatch between how the USB drive was made and how the firmware is set to boot. Modern PCs boot in UEFI mode, and UEFI firmware reads boot files from a FAT32 partition. A drive made by Microsoft's Media Creation Tool is built for UEFI and works on most PCs. A drive made with a third-party tool set to MBR and legacy BIOS only, or an ISO copied onto an NTFS drive by hand, can be invisible to a UEFI-only boot list.",
+        "If the drive was made for legacy boot and the PC has CSM turned off, the firmware skips it. The fix is to remake the drive for UEFI with a GPT partition scheme, not to turn on CSM. Turning on CSM to boot an old drive installs Windows in legacy mode, and that blocks Secure Boot later. Our [Secure Boot guide](/how-to-enable-secure-boot/) explains how to check and convert an existing install.",
+        "Secure Boot causes a different symptom: the drive is listed but refuses to start, often with a Secure Boot violation or a similar message. That happens with boot media whose loader is not signed with a key the firmware trusts, such as some older recovery tools and a few Linux distributions. Current Windows installers and the major Linux distributions boot with Secure Boot on. For unsigned media, turn off Secure Boot in the BIOS for that one task and turn it back on afterwards.",
+        "Other causes are simpler. Plug the drive in before you power on, try a rear USB 2.0 or USB 3 port on the motherboard, and if the drive still does not appear, remake it or try another drive. Some cheap or worn flash drives are not recognized at start-up even when they work in Windows."
+      ]
+    },
+    {
+      "h": "What Is the Windows 11 Boot Menu and Windows Boot Manager?",
+      "body": [
+        "Windows Boot Manager is the Windows boot loader, stored on a small EFI system partition on the drive Windows is installed on. In the firmware boot menu, the entry called Windows Boot Manager is your Windows drive. Pick it to start Windows normally. If you see two Windows Boot Manager entries, the PC has two drives with Windows boot files, which happens after cloning a drive or installing Windows with a second SSD connected.",
+        "Windows 11 also has its own boot options, reached from inside Windows rather than with a key. Hold Shift and click Restart, or use Settings, System, Recovery, Advanced startup. The blue Choose an option screen offers Use a device, which boots a USB drive or network option once, like the firmware boot menu. It also offers Troubleshoot, where you find Startup Settings for Safe Mode, System Restore, Startup Repair and UEFI Firmware Settings.",
+        "If the PC has more than one operating system installed, Windows Boot Manager can show its own list of systems at start-up. To set the default and how long the list stays up, open System Properties, Advanced, then Settings under Startup and Recovery. This list only chooses between installed systems; to start a USB installer, use the firmware boot menu or Use a device."
+      ]
+    },
+    {
+      "h": "How Do You Make the USB Drive Boot Every Time?",
+      "body": [
+        "Usually you should not. The boot menu exists so the USB drive is used once and the PC goes back to the internal drive. If you leave a USB drive first in the saved boot order, a Windows install can restart into the installer again, and a forgotten drive can stop the PC from reaching Windows.",
+        "If you do need it, for example on a PC that runs a Linux system from USB, enter the BIOS, open the Boot section and move the USB entry to Boot Option 1, then press F10 to save. On most boards the USB drive must be plugged in for it to appear in that list. The brand guides for [ASUS](/how-to-enter-asus-bios/), [MSI](/how-to-enter-msi-bios/), [Gigabyte](/how-to-enter-gigabyte-bios/) and [ASRock](/how-to-enter-asrock-bios/) boards show where the boot order lives.",
+        "A USB drive is also how you flash firmware on many PCs. Motherboard flash tools such as ASUS EZ Flash, MSI M-Flash and Gigabyte Q-Flash read the file from a FAT32 drive inside the BIOS, so they do not need the boot menu at all. See [how to update BIOS](/how-to-update-bios/), and the brand guides to [update Dell BIOS](/how-to-update-dell-bios/), [update HP BIOS](/how-to-update-hp-bios/) and [update Lenovo BIOS](/how-to-update-lenovo-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Shutting down instead of restarting", "With Windows Fast Startup on, a shutdown and power-on can skip the firmware pause, so the boot menu key never registers. Use Restart, or the Windows Shift+Restart route and choose Use a device, which works however fast the PC boots."],
+    ["Picking the non-UEFI entry for the USB drive", "When a USB drive is listed twice, the entry without the UEFI prefix boots in legacy mode. A Windows install started that way uses an MBR disk and blocks Secure Boot later. Choose the UEFI entry."],
+    ["Turning on CSM to make an old USB drive appear", "Enabling legacy support to boot a drive made for BIOS mode can leave Windows installed in legacy mode. Remake the drive for UEFI with a GPT scheme instead, and leave CSM off on a Windows 11 PC."],
+    ["Pressing the BIOS key instead of the boot menu key", "Delete, F2, F1 or F10 open the full setup screen, not the one-time list. That still works, but changing the saved boot order there is easy to forget. Use the boot menu key from the table for a one-off boot."],
+    ["Leaving Secure Boot off after booting unsigned media", "If you turned Secure Boot off to start an older tool, turn it back on when you are done. Windows 11 and some games with anti-cheat expect it, and leaving it off removes a layer of boot protection."]
+  ],
+  "bottomLine": "The boot menu key is F12 on Dell, Lenovo, Acer and Gigabyte boards, F11 on MSI and ASRock, F8 on ASUS motherboards, Esc on ASUS laptops, and Esc then F9 on HP. Surface boots from USB with volume-down held while you press power. Plug the USB drive in first, restart rather than shut down, tap the key, and pick the UEFI entry. If the key does nothing, hold Shift, click Restart, and choose Use a device. If the drive is missing, remake it for UEFI and GPT rather than turning on CSM.",
+  "faqs": [
+    {"q": "What is the Lenovo boot menu key?", "a": "F12 on ThinkPad, ThinkCentre and IdeaPad models, or Fn+F12 on IdeaPads where the top row defaults to media keys. Some ThinkPads need Enter first, then F12. On IdeaPads with a Novo button, press it with the laptop off and choose Boot Menu."},
+    {"q": "What is the HP boot menu key?", "a": "Tap Esc right after power-on to open the Startup Menu, then press F9 for Boot Device Options. From the same menu, F10 opens BIOS Setup."},
+    {"q": "What is the Dell boot menu key?", "a": "F12 on Dell desktops and laptops. Tap it at the Dell logo to open the one-time boot menu, which lists the bootable drives and also has an entry for BIOS Setup. Try Fn+F12 if F12 alone does nothing on a laptop."},
+    {"q": "What is the ASUS boot menu key?", "a": "F8 on ASUS desktop motherboards, and Esc on most ASUS laptops. Tap the key at the logo, then pick the drive with the arrow keys and Enter. The choice applies to that one boot only."},
+    {"q": "What is the MSI boot menu key?", "a": "F11, on both MSI motherboards and MSI laptops. Tap it repeatedly from power-on. If it does nothing on a desktop, MSI Fast Boot may be on, which disables the keyboard until Windows loads."},
+    {"q": "How do I open the boot menu in Windows 11?", "a": "Hold Shift and click Restart, or open Settings, System, Recovery and click Restart now next to Advanced startup. On the blue screen, choose Use a device and pick the USB drive. This boots it once, like the firmware boot menu."},
+    {"q": "What is Windows Boot Manager in the boot menu?", "a": "It is the entry for your Windows drive. Windows Boot Manager is the Windows boot loader stored on the drive's EFI system partition. Choose it to start Windows normally; choose the USB entry to boot the installer."},
+    {"q": "Why does the boot menu not show my USB drive?", "a": "The drive was likely made for legacy BIOS boot while the PC boots in UEFI mode. Remake it for UEFI with a GPT scheme, plug it in before power-on and use a rear USB port. If it is listed but will not start, Secure Boot may be blocking unsigned media."}
+  ],
+  "sources": [
+    "Dell support: How to Enter BIOS or UEFI Setup on a Dell Computer",
+    "HP support: HP Consumer Notebook PCs, BIOS Setup Information and Menu Options",
+    "HP support: HP Desktop PCs, BIOS Setup Utility information and menu options",
+    "Lenovo support: Recommended ways to enter BIOS, ThinkPad, ThinkCentre, ThinkStation",
+    "Lenovo support: Introduction to NOVO button, ideapad",
+    "Lenovo support: How to select boot device, set boot order, and enable boot menu",
+    "Acer Community knowledge base: Why can't I get the F12 Boot Menu to work on my notebook or netbook?",
+    "MSI support: Notebook OS USB device detection (F11 boot device selection)",
+    "Microsoft support: Boot Surface from a USB device",
+    "Microsoft support: Advanced startup options and UEFI Firmware Settings in Windows 11 and Windows 10",
+    "ASUS, MSI, Gigabyte and ASRock motherboard user manuals: boot menu, Fast Boot, CSM and Secure Boot sections"
+  ],
+  "related": ["how-to-enter-bios", "how-to-enable-secure-boot", "how-to-update-bios"]
+}

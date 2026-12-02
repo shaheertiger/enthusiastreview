@@ -1,0 +1,219 @@
+{
+  "slug": "intel-driver-and-support-assistant",
+  "published": "2026-12-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Driver and Support Assistant: Download, Use, 4 Fixes",
+  "h1": "Intel Driver and Support Assistant",
+  "query": "intel driver and support assistant",
+  "description": "Intel Driver and Support Assistant is a free Intel tool that scans your PC in 3 to 6 minutes and offers Intel driver updates. How to use it, plus 4 fixes.",
+  "dek": "What Intel DSA updates and what it skips, how to install and run it, when your laptop maker's tool is the better choice, how it differs from Intel Graphics Software, and the fixes Intel documents for scans that fail.",
+  "quickAnswer": "Intel Driver and Support Assistant (Intel DSA) is Intel's free Windows app that scans your PC and offers newer Intel drivers for graphics, Wi-Fi and Bluetooth, some Ethernet adapters and a few other Intel products. Download it from Intel's support site, install it, click Launch, and it opens a dashboard in your web browser listing the updates it found. On laptops, check the maker's driver first.",
+  "intro": [
+    "Intel Driver and Support Assistant, usually shortened to Intel DSA or IDSA, is the tool Intel points people to when they search its site for drivers. It checks which Intel hardware is in the PC, compares the installed drivers with what Intel currently publishes, and downloads the newer ones for you. It is free and made by Intel.",
+    "This guide covers what DSA detects, the download and install, how its browser dashboard works, what it does not update, when Dell, HP or Lenovo's own tools are the better choice, how it differs from the Intel Graphics Software app for Arc graphics, the fixes Intel documents for failed scans, and how to uninstall it. For the graphics driver specifically, see [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Use Intel Driver and Support Assistant",
+  "steps": [
+    {
+      "h": "Download Intel DSA from Intel's support site",
+      "body": [
+        "On intel.com, open Support and search for Intel Driver & Support Assistant, or go to Intel's support detection page, which is where Intel's own install guide sends you. Download the installer there. Avoid driver-download mirror sites, which can carry old or repackaged copies. Intel says there is no fee for the tool."
+      ]
+    },
+    {
+      "h": "Run the installer and accept the license",
+      "body": [
+        "Run the downloaded file, accept the license terms and select Install. You need administrator rights on the PC. Intel says installing, loading and the first analysis typically take about three to six minutes on a broadband connection."
+      ]
+    },
+    {
+      "h": "Click Launch to open the dashboard",
+      "body": [
+        "When the install finishes, click Launch. Intel describes what happens next: the tray icon starts and DSA automatically opens your default web browser. After a short scan, a dashboard appears in a browser tab listing your Intel hardware and any updates available."
+      ]
+    },
+    {
+      "h": "Download and install the updates one at a time",
+      "body": [
+        "Each update has its own download and install option. Install the most important one first, usually graphics or Wi-Fi, restart if asked, then come back for the next. Doing them one at a time makes it easy to tell which update caused a problem if something misbehaves afterward."
+      ]
+    },
+    {
+      "h": "Run it again later from the tray or Start menu",
+      "body": [
+        "DSA stays installed. To check again, click its system tray icon and choose Check for new drivers, or search for Intel Driver & Support Assistant in the Start menu. Either way it reopens the browser dashboard and rescans."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Intel Driver and Support Assistant?",
+      "body": [
+        "Intel describes DSA as a free downloadable application for computers running Windows that keeps Intel drivers and software up to date. It identifies the drivers installed on the PC, including ones installed by third parties such as your computer maker, scans for newer Intel versions, and gives you links to Intel support pages for each product it finds.",
+        "Intel's support article on what the tool detects lists these product groups:"
+      ],
+      "list": [
+        "Graphics: integrated and discrete Intel graphics on desktops and laptops, which covers Arc graphics cards, Arc graphics in Core Ultra chips, and Iris Xe and UHD graphics.",
+        "Wireless: active Intel wireless products, the Wi-Fi and Bluetooth adapters found in most laptops and many desktop boards. Discontinued wireless products may be detected, but Intel says updates may not be offered.",
+        "Wired networking: certain add-in Intel Ethernet adapters, and Intel desktop boards with built-in networking bought from a retailer.",
+        "Intel NUC: drivers on certain NUC mini PC models.",
+        "Intel Rapid Storage Technology: updates for Intel's storage driver are detected."
+      ]
+    },
+    {
+      "h": "How Does Intel DSA Work?",
+      "body": [
+        "DSA has two parts. A small Windows program runs in the background with an icon in the system tray, and the interface you actually click through is a web page that opens in your default browser. Intel's install guide says DSA uses the default browser to display its dashboard, which is why launching it opens a new tab instead of a normal app window.",
+        "The browser page talks to the program on your own PC. Intel's FAQ says DSA accesses localhost on ports 28385 to 28389, and connects out to www.intel.com, dsadata.intel.com and downloadmirror.intel.com over HTTPS. That local connection is the part that breaks when a browser, extension or security tool blocks it, which is behind most failed scans covered below.",
+        "Intel validates DSA on Firefox, Chrome and Edge, and says it may work in other browsers but is only tested on those. Downloaded installers are saved by default to C:\\ProgramData\\Intel\\DSA\\Downloads, and you can change that folder in DSA's Settings. Intel's release notes for recent versions also list opt-in options for automatic downloads of update installers and for beta updates, plus an installation history view."
+      ]
+    },
+    {
+      "h": "What Does Intel DSA Not Update?",
+      "body": [
+        "More than people expect. Intel says DSA offers a subset of the drivers and software on its Download Center, not all of it, so some Intel products still need a manual download. Intel also lists the common reasons DSA will not show a piece of hardware: the component is older, it is discontinued or unsupported, it is not made by Intel, or it is not in Intel's database.",
+        "It does not touch anything outside Intel's catalog. NVIDIA and AMD graphics, Realtek audio and Ethernet, Killer or MediaTek wireless cards, and the BIOS come from their own makers. For non-Intel graphics controllers, Intel tells you to contact the computer maker or place of purchase. If your PC has an AMD Ryzen processor but an Intel Wi-Fi card, DSA can still update the Wi-Fi, while the chipset comes from AMD; see [how to update AMD chipset drivers](/how-to-update-amd-chipset-drivers/).",
+        "The biggest gap is computer-maker drivers. Intel notes that PC makers may customize Intel drivers, and some network drivers are supported only by the computer manufacturer. On laptops and branded desktops, that changes how you should use DSA, as the next section explains."
+      ],
+      "table": {
+        "caption": "What Intel DSA covers and where the rest comes from",
+        "head": ["Component", "Does DSA update it?", "Where else to get it"],
+        "rows": [
+          ["Intel graphics (Arc, Iris Xe, UHD)", "Yes", "Intel Graphics Software, Intel Download Center, PC maker"],
+          ["Intel Wi-Fi and Bluetooth", "Yes, for active products", "Intel Download Center, PC maker"],
+          ["Intel Ethernet adapters", "Certain retail adapters", "PC maker for customized network drivers"],
+          ["Intel Rapid Storage Technology", "Yes", "Intel Download Center, PC maker"],
+          ["NVIDIA or AMD graphics", "No", "NVIDIA or AMD"],
+          ["BIOS and firmware", "No", "Motherboard or PC maker"]
+        ]
+      }
+    },
+    {
+      "h": "Should You Use Intel DSA or Your Laptop Maker's Tool?",
+      "body": [
+        "On a laptop or a branded desktop, start with the maker's tool. Dell, HP and Lenovo all ship Intel graphics and wireless drivers that may be customized for their hardware, such as display panels, power settings or switchable graphics. Intel's own advice is that if a newer graphics driver is available from your computer manufacturer, you should install that one instead of Intel's generic driver.",
+        "Intel also warns that its generic graphics driver is not validated for each computer and may cause system-specific issues. When DSA spots a maker's customized graphics driver, it can show an error that installing Intel's driver may remove customizations from your computer manufacturer (OEM). Treat that as a prompt to check the maker's support page first, not as something to click through.",
+        "Use the maker's tool for routine updates, because it also covers the BIOS, firmware, audio and the non-Intel parts DSA ignores. Use DSA when the maker's driver is old and you need a newer Intel release for a game fix or a bug, and keep the maker's driver handy in case brightness, external displays or sleep misbehave afterward. Our guides cover each maker's tool: [Dell SupportAssist](/dell-supportassist/), [HP Support Assistant](/hp-support-assistant/) and [Lenovo Vantage](/lenovo-vantage/). On a self-built desktop with an Intel processor or an Arc card, there is no maker's tool to defer to, and DSA is the simplest option."
+      ]
+    },
+    {
+      "h": "Intel DSA vs Intel Graphics Software and Arc Control: Which Do You Need?",
+      "body": [
+        "They do different jobs. DSA is a driver updater for many kinds of Intel hardware. Intel Graphics Software is the settings and control app for Intel graphics: Intel describes it as letting you download drivers, tune detailed settings and monitor performance. It installs with the Intel graphics driver package on supported hardware.",
+        "Intel Graphics Software replaced Arc Control. Intel's support article comparing the apps says Arc Control is considered End Of Life and has no further changes, that Intel will provide feature and stability updates only through Intel Graphics Software, and that the new app has many of the same features as Arc Control and Intel Graphics Command Center. Intel lists Intel Graphics Software as needing Arc dedicated graphics or Intel Xe graphics on supported processors, with Windows 10 22H2 or later.",
+        "Intel Graphics Command Center (IGCC) is the older settings app for integrated graphics from 6th gen Core processors onward, and Intel says it will only receive critical legacy fixes. If you own an Arc card, Intel Graphics Software is the one to use for game and display settings and can handle graphics driver updates on its own; DSA adds Wi-Fi, Bluetooth and the rest. For how Arc cards stack up against NVIDIA and AMD, see our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) chart."
+      ],
+      "table": {
+        "caption": "Intel's driver and graphics apps compared",
+        "head": ["App", "What it does", "Status per Intel"],
+        "rows": [
+          ["Intel Driver and Support Assistant", "Scans and updates Intel drivers across graphics, wireless, Ethernet and more", "Current"],
+          ["Intel Graphics Software", "Graphics settings, performance monitoring and graphics driver downloads", "Current; receives feature updates"],
+          ["Arc Control", "Earlier Arc graphics settings and driver app", "End Of Life, no further changes"],
+          ["Intel Graphics Command Center", "Display and graphics settings for older integrated graphics", "Critical legacy fixes only"]
+        ]
+      }
+    },
+    {
+      "h": "Fix 1: Why Does Intel DSA Say Something Went Wrong While Trying to Scan?",
+      "body": [
+        "In Chrome and Edge, the usual cause is a browser security feature. Intel's support article on the 'Sorry, something went wrong while trying to scan' error explains that Chrome and Chromium-based browsers added Local Network Access, starting with Chrome version 142, and it must be allowed for DSA's page to reach the DSA program on your PC.",
+        "In Chrome, click the site information icon at the left of the address bar on the DSA page, turn on the Local Network Access toggle and refresh. In Edge, open the same site information icon, set Local Network Access to Allow and refresh. If the error continues, Intel says to also allow the Apps on Device setting for the site, which you may need to find under Site Settings. If neither works, reinstall DSA or run it in a non-Chromium browser such as Firefox."
+      ]
+    },
+    {
+      "h": "Fix 2: Why Is Intel DSA Stuck Scanning or Not Loading?",
+      "body": [
+        "Intel's troubleshooting article for scans that never finish or show an error starts with the background services. Search Windows for Services, find the two Intel Driver & Support Assistant entries, the DSA service and the DSA updater service, and make sure both show Running. Start any that are stopped, or restart both if they are already running. Then make sure no Windows updates are pending and restart the PC.",
+        "If the scan still hangs, clear your browser cache, close the browser and rescan in Firefox, Chrome or Edge. Turn off ad-blocking and privacy extensions on the DSA page, since they can block the local connection. Intel also lists two commands to run one at a time in an administrator Command Prompt or PowerShell: netsh http add iplisten 127.0.0.1, then net stop DSAService && net start DSAService.",
+        "As a last step, Intel says to remove DSA with its separate Intel Driver & Support Assistant Uninstaller tool and install the latest version from Intel's support site. A security suite or VPN that filters local web traffic can cause the same symptom, so check those too if the steps above do not help."
+      ]
+    },
+    {
+      "h": "Fix 3 and 4: Why Is Intel DSA Not Detecting Hardware or Refusing a Driver?",
+      "body": [
+        "If DSA reports no updates for a component you know is Intel, Intel's reasons are the ones listed earlier: it is an older or discontinued product, it is not in Intel's database, or it is not actually an Intel part. Laptops often use Realtek, MediaTek or Killer wireless chips, so check Device Manager for the real maker. For an older Intel chip, no update can simply mean you already have the last release, which is common on 6th to 10th gen integrated graphics that moved to Intel's legacy driver package.",
+        "If DSA finds the graphics but shows the error that installing Intel's driver may remove customizations from your computer manufacturer, Intel's support article gives two causes. On 6th gen Core processors and newer, it means an older non-DCH graphics driver is installed; Intel says the error does not occur with the latest DCH driver, and points you to its article on moving from the maker's driver. On 5th gen and older, a maker's driver blocks the generic one, and Intel's advice is to get the latest driver from the computer manufacturer. A clean install of Intel's generic driver is possible, but Intel warns it risks instability and lost maker features. For a full reset of the graphics driver, see [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "Is Intel DSA Safe, and Can You Uninstall It?",
+      "body": [
+        "Yes, when you download it from intel.com. It is Intel's own software, and Intel's FAQ says it only collects system and device information. A separate Intel Computing Improvement Program, which collects performance information, is opt-in. The trade-off is that DSA leaves a background service and a tray icon running so it can check for updates; if you would rather not have that, use it when you need it and uninstall it afterward.",
+        "Uninstalling DSA does not remove the drivers it installed; they stay in place. To remove it, open Add or Remove Programs in Windows (Settings, Apps, Installed apps), select Intel Driver & Support Assistant and click Uninstall. If that fails, Intel provides a separate Intel DSA Uninstaller you can download and run. To go back to an older driver after an update, use Roll Back Driver in Device Manager or install the previous version from Intel's Download Center."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Clicking through the OEM customization warning",
+      "That message means your PC maker's driver is installed. Intel recommends the maker's newer driver when one exists, so check the laptop's support page before replacing it with Intel's generic driver."
+    ],
+    [
+      "Installing every update in one go",
+      "Several driver installs between restarts make it hard to tell which one caused a problem. Install graphics or Wi-Fi first, restart, confirm everything works, then do the next."
+    ],
+    [
+      "Expecting DSA to update everything",
+      "It covers a subset of Intel's own products. NVIDIA, AMD, Realtek and MediaTek drivers, plus the BIOS, come from their makers or your PC maker's tool."
+    ],
+    [
+      "Downloading DSA from a mirror site",
+      "Third-party download sites can host outdated or repackaged copies. Get it from Intel's support site, which always has the current version."
+    ],
+    [
+      "Blaming DSA when the browser blocks it",
+      "A failed scan in Chrome or Edge is often the Local Network Access setting or an ad blocker. Allow access for the DSA page or try Firefox before reinstalling."
+    ]
+  ],
+  "bottomLine": "Intel Driver and Support Assistant is the easiest way to keep Intel graphics, Wi-Fi, Bluetooth and a few other Intel drivers current: download it from intel.com, click Launch, and install the updates its browser dashboard lists, one at a time. On Dell, HP and Lenovo laptops, use the maker's tool first and treat DSA's OEM warning seriously. Arc owners get graphics settings and driver updates in Intel Graphics Software, which replaced Arc Control. If a scan fails, allow Local Network Access, restart the DSA services, or reinstall.",
+  "faqs": [
+    {
+      "q": "What is Intel Driver and Support Assistant?",
+      "a": "It is Intel's free Windows app that scans your PC for Intel hardware and offers newer drivers. Intel lists graphics, wireless, certain Ethernet adapters, Intel NUC and Rapid Storage Technology among what it detects. It shows results in a dashboard in your web browser."
+    },
+    {
+      "q": "Is Intel Driver Support Assistant the same as Intel Support Assistant?",
+      "a": "Yes. Intel's full name is Intel Driver & Support Assistant, shortened to Intel DSA or IDSA. 'Intel driver support assistant' and 'Intel support assistant' are common ways of searching for the same tool."
+    },
+    {
+      "q": "Do I need Intel Driver and Support Assistant?",
+      "a": "No. It is a convenience. You can download Intel drivers by hand from Intel's Download Center, and laptop owners often get better-matched drivers from Dell, HP or Lenovo's tools. It is most useful on self-built PCs with Intel graphics or Wi-Fi."
+    },
+    {
+      "q": "How do I get Intel drivers without the Support Assistant?",
+      "a": "Use Intel's Download Center: search for your product, check its supported-products list, and download the installer. Arc and Core Ultra owners can also update graphics drivers in the Intel Graphics Software app."
+    },
+    {
+      "q": "Can Intel DSA update my Intel graphics driver?",
+      "a": "Yes. It detects integrated and discrete Intel graphics and offers the current driver. On laptops it may warn that a maker-customized driver is installed; check the maker's support page first. Full steps are in our Intel graphics driver update guide."
+    },
+    {
+      "q": "Does Intel DSA update Intel Arc drivers?",
+      "a": "Yes, Arc graphics are among the Intel graphics it detects. Arc owners can also update from Intel Graphics Software, the app that replaced Arc Control and installs with the driver."
+    },
+    {
+      "q": "Why does Intel Driver and Support Assistant say something went wrong?",
+      "a": "In Chrome or Edge, the browser's Local Network Access setting usually blocks it. Allow Local Network Access for the DSA page from the site information icon and refresh, or use Firefox. If that fails, restart the DSA services or reinstall."
+    },
+    {
+      "q": "Can I uninstall Intel Driver and Support Assistant?",
+      "a": "Yes. Uninstall it from Windows Settings under installed apps. The drivers it installed stay in place. If the normal uninstall fails, Intel offers a separate DSA Uninstaller tool."
+    }
+  ],
+  "sources": [
+    "Intel support: Intel Driver & Support Assistant (Intel DSA) FAQ",
+    "Intel support: Intel Driver & Support Assistant Fundamentals (operating systems, browsers, fee, data collected, ports and URLs)",
+    "Intel support: What Components Does Intel Driver & Support Assistant Detect?",
+    "Intel support: How to Install, Run and Uninstall Intel Driver & Support Assistant",
+    "Intel support: Intel Driver & Support Assistant release notes",
+    "Intel support: Troubleshooting Intel Driver & Support Assistant scan errors",
+    "Intel support: Sorry, something went wrong while trying to scan error in Chrome or Edge (Local Network Access)",
+    "Intel support: Error Message: Computer Manufacturer Graphics Driver Detected",
+    "Intel support: Generic Intel graphics drivers and computer manufacturer customizations",
+    "Intel support: Intel Graphics Software, Arc Control and Intel Graphics Command Center compared"
+  ],
+  "related": ["how-to-update-intel-graphics-drivers", "intel-arc-gpu-equivalents", "how-to-use-ddu"]
+}

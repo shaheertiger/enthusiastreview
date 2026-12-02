@@ -180,6 +180,18 @@ download" 3,150, "nvidia inspector" 1,860), Intel Arc Control / Intel Graphics S
 "intel arc drivers" 3,528; sits next to the Intel Arc chart, today's top page), Snapdragon X and Apple M follow-ups
 only if Bing shows the exact query.
 
+**2 Dec:** search visits fell from ~100 to ~65 in 24h after Cyber Monday; the buying pages lost most (R8 holds:
+deal-season gains do not last). The enter-BIOS pages did not fall: `/how-to-enter-asrock-bios` beat its 7-day
+average for a 3rd straight day (5 vs 1.1) and `/how-to-enter-msi-bios` rose (2 vs 0.4). The 1 Dec OEM BIOS pages
+got first search visits within a day (Lenovo BIOS update, Secure Boot). **Learned: evergreen BIOS and firmware
+how-tos hold traffic when seasonal buying pages fade; keep the daily run mostly in this cluster through December.**
+Wrote the boot menu key table plus OEM/driver software pages (HP Support Assistant, Dell SupportAssist, Lenovo
+Vantage, Intel DSA): same "brand software" format as Gigabyte Control Center, but on terms with 10-100x the Bing
+demand. **Next targets:** NVIDIA Profile Inspector (3,150 + 1,860), how to enter HP / Dell / Lenovo BIOS only if
+the hub's Bing queries show brand phrasings, Windows "startup settings" / safe mode from the boot menu
+("find safe mode and other startup settings in windows 10" 4,194, "startup settings" 1,743). Check on 8 Dec which
+of the 1-2 Dec pages earned visits.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
