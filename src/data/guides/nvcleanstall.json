@@ -17,7 +17,7 @@
     {
       "h": "Download NVCleanstall from TechPowerUp",
       "body": [
-        "Get NVCleanstall from TechPowerUp's download page, the only official source. It is free, runs on 32-bit and 64-bit Windows, and TechPowerUp lists Windows 11, 10, 8 and 7. The download is a small executable of a few megabytes, and TechPowerUp publishes MD5 and SHA1 hashes for each version so you can confirm the file has not been altered. The latest release listed is version 1.19.0, from April 2025.",
+        "Get NVCleanstall from TechPowerUp's download page, the only official source. It is free, runs on 32-bit and 64-bit Windows, and TechPowerUp lists Windows 11, 10, 8 and 7. The download is a small executable of a few megabytes, and TechPowerUp publishes MD5 and SHA1 hashes for each version so you can confirm the file has not been altered.",
         "You can install it or run it as a portable program with nothing written to Program Files. Portable is handy if you keep it on a USB drive for several PCs."
       ]
     },
@@ -105,7 +105,7 @@
         "Disable Ansel: removes NVIDIA's in-game photo mode hooks.",
         "Disable Multiplane Overlay (MPO): a known workaround for flicker on some multi-monitor setups.",
         "NVENC session limit: removes the cap on simultaneous hardware video encoding sessions on GeForce cards.",
-        "Cloudflare CDN bypass (added in 1.19.0): for regions where Cloudflare is blocked and driver downloads fail."
+        "Cloudflare CDN bypass: for regions where Cloudflare is blocked and driver downloads fail."
       ]
     },
     {
@@ -137,7 +137,7 @@
     {
       "h": "Does NVCleanstall work with the NVIDIA App?",
       "body": [
-        "Yes. Version 1.18.0, released in January 2025, added full NVIDIA App support: you can have NVCleanstall fetch the latest NVIDIA App and install it with the driver, or skip it entirely. TechPowerUp's developer notes that if you include the NVIDIA App and accept its dependencies when asked, the app works fully, including recording and the overlay.",
+        "Yes. Current versions support the NVIDIA App: you can have NVCleanstall fetch the latest NVIDIA App and install it with the driver, or skip it entirely. TechPowerUp's developer notes that if you include the NVIDIA App and accept its dependencies when asked, the app works fully, including recording and the overlay.",
         "If you leave the NVIDIA App out, you lose its automatic driver alerts, in-game overlay and recording, while NVIDIA Control Panel still handles display and 3D settings. If the overlay is what you were trying to get rid of, you can also keep the app and [turn off the NVIDIA overlay](/how-to-turn-off-nvidia-overlay/) instead. Be aware that if the NVIDIA App is installed, it may offer to install future driver updates as full NVIDIA packages, which would put back components you removed. Rebuild each new driver with NVCleanstall if you want to keep your selection."
       ]
     },
@@ -209,7 +209,7 @@
     "TechPowerUp NVCleanstall download page: version history, supported Windows versions, file hashes",
     "TechPowerUp NVCleanstall product page: features, component examples, offline and portable modes",
     "TechPowerUp announcement: NVCleanstall launch",
-    "TechPowerUp release notes: NVCleanstall 1.3.0, 1.7.0, 1.10.0, 1.15.0, 1.16.0, 1.18.0 and 1.19.0",
+    "TechPowerUp NVCleanstall release notes",
     "TechPowerUp NVCleanstall support forum: NVIDIA App compatibility answer from the developer",
     "NVIDIA support: custom and clean driver installation",
     "NVIDIA App support pages: driver updates and installation options"
