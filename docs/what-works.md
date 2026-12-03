@@ -192,6 +192,20 @@ the hub's Bing queries show brand phrasings, Windows "startup settings" / safe m
 ("find safe mode and other startup settings in windows 10" 4,194, "startup settings" 1,743). Check on 8 Dec which
 of the 1-2 Dec pages earned visits.
 
+**3 Dec:** ~75 search visits in 24h (DuckDuckGo 32, Bing 31, Brave 10), up from ~65. Bing's latest day (1 Dec)
+hit a new high of 3,778 impressions (27 clicks). Beating their 7-day average: `/how-to-enter-msi-bios` (4 vs 0.9,
+second day up), `/how-to-roll-back-nvidia-drivers` (3 vs 0.4), `/best-graphics-card-brands` (3 vs 0.3),
+`/how-to-update-asrock-bios` (5 vs 2.7) and `/equivalents` (6 vs 3). New OEM pages kept earning: Dell BIOS
+update 3 visits, Dell SupportAssist, HP and Lenovo BIOS 1 each. **Learned: GPU driver how-tos (roll back, DDU)
+are now rising next to the BIOS how-tos; the evergreen "fix/tool" cluster is where clicks grow in December.**
+Wrote NVIDIA Control Panel (104,293 + 12,896 "download"), NVIDIA Profile Inspector (3,150 + 1,860), NVCleanstall
+(2,480) and how to boot into Safe Mode (12,592 "safe mode", 1,684 exact), all linked from the DDU and NVIDIA
+driver pages. Rewrote `/how-to-update-nvidia-drivers/` (566 Bing impressions, 0 clicks, pos 7): title now leads
+with the exact query and "3 Ways", plus FAQs for the NVIDIA App clean-install and roll-back queries Bing shows.
+**Next targets:** "intel arc drivers" (3,528) / "intel graphics software" (1,335) only if not already served by
+`/how-to-update-intel-graphics-drivers/`; MSI Dragon Center (3,188) and "msi driver utility installer" (3,037)
+next to `/msi-center/`; "how to reset graphics card" (1,342). Check the NVIDIA drivers rewrite CTR on 10 Dec.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
