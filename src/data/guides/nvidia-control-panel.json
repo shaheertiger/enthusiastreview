@@ -1,0 +1,183 @@
+{
+  "slug": "nvidia-control-panel",
+  "published": "2026-12-03",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA Control Panel: 3 Ways to Open It, Download and Settings",
+  "h1": "NVIDIA Control Panel: How to Open, Download and Set It Up",
+  "query": "nvidia control panel",
+  "description": "NVIDIA Control Panel opens 3 ways: desktop right-click, Start search or the tray icon. Missing? Get it free from the Microsoft Store. Settings explained.",
+  "dek": "What the NVIDIA Control Panel is, how to open it on Windows 11 and 10, where to download it when it is missing, how it compares with the NVIDIA App now that NVIDIA is retiring it for GeForce drivers, and what the settings gamers change actually do.",
+  "quickAnswer": "The NVIDIA Control Panel is NVIDIA's free Windows settings app for GeForce and RTX graphics. Open it by right-clicking the desktop (on Windows 11, click Show more options first), by typing NVIDIA Control Panel in Start, or from its tray icon. If it is missing, install NVIDIA Control Panel from the Microsoft Store. Since May 2026, NVIDIA points GeForce users to the NVIDIA App for new settings.",
+  "intro": [
+    "The NVIDIA Control Panel has been the place to change GeForce graphics settings for about 20 years: 3D settings per game, resolution and refresh rate, G-SYNC, color and multiple displays. On current drivers it is a separate Microsoft Store app rather than part of the driver, which is why people search for a download.",
+    "This page covers how to open it, how to download or reinstall it, what changed when NVIDIA retired it for Game Ready and Studio drivers, what each section does and which settings gamers commonly change. If it will not open at all, go to [NVIDIA Control Panel not opening](/nvidia-control-panel-not-opening/) for the fixes."
+  ],
+  "stepsHeading": "How to Open the NVIDIA Control Panel, Step by Step",
+  "steps": [
+    {
+      "h": "Right-click the desktop",
+      "body": [
+        "Right-click an empty part of the desktop. On Windows 10, NVIDIA Control Panel is in the menu that appears. On Windows 11, the first menu is the short one: click Show more options (or press Shift + F10 after right-clicking) to see the full menu, which lists NVIDIA Control Panel."
+      ]
+    },
+    {
+      "h": "Or search for it in Start",
+      "body": [
+        "Press the Windows key, type NVIDIA Control Panel and press Enter. This works even when the desktop menu entry has been turned off, and it is the quickest way to check whether the app is installed at all. If Start finds nothing, the app is missing; see the download section below."
+      ]
+    },
+    {
+      "h": "Or use the notification tray icon",
+      "body": [
+        "If the green NVIDIA icon is in the notification area by the clock (check the up arrow for hidden icons), right-click it and choose NVIDIA Control Panel. If the icon is not there, open the Control Panel once by another route, then use its Desktop menu and tick Show Notification Tray Icon."
+      ]
+    },
+    {
+      "h": "Pin it for next time",
+      "body": [
+        "When Start finds the app, right-click it and choose Pin to Start or Pin to taskbar. That saves digging through the Windows 11 right-click menu every time. You can also re-add the desktop entry from the Control Panel's Desktop menu with Add Desktop Context Menu."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the NVIDIA Control Panel?",
+      "body": [
+        "The NVIDIA Control Panel is NVIDIA's settings app for its graphics cards on Windows. It sits on top of the GeForce driver and changes how the driver renders games and drives your monitors. It is free, published by NVIDIA, and needs an NVIDIA GPU with an NVIDIA driver installed; it does nothing on a PC with only AMD or Intel graphics.",
+        "It is not the driver itself, and it is not the NVIDIA App. The driver does the work, the Control Panel is the older settings window for it, and the NVIDIA App is NVIDIA's newer all-in-one app that also handles driver updates, the overlay and recording. To update the driver, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "Where Do You Download the NVIDIA Control Panel?",
+      "body": [
+        "From the Microsoft Store. Current NVIDIA drivers for Windows are DCH drivers, a Microsoft driver design in which the Control Panel is shipped as a separate Store app instead of inside the driver package. NVIDIA's notes say it is distributed through the Microsoft Store and normally installed after the driver installs.",
+        "To install it: open the Microsoft Store app from Start (not the website in a browser), search for NVIDIA Control Panel, check that the publisher is NVIDIA Corp, and click Get or Install. It is free. When it finishes, open it from Start.",
+        "Do not download it from third-party sites, and do not look for a standalone installer on nvidia.com for GeForce cards: NVIDIA does not offer one. If the Store will not install it, the [not opening guide](/nvidia-control-panel-not-opening/) covers the driver and service checks; a clean driver reinstall with [DDU](/how-to-use-ddu/) is the last step there."
+      ]
+    },
+    {
+      "h": "Is the NVIDIA Control Panel Being Discontinued?",
+      "body": [
+        "For GeForce users, yes, in effect. With the Game Ready driver 610.47 on May 26, 2026, NVIDIA announced that the classic NVIDIA Control Panel is officially retiring for Game Ready and Studio drivers after 20 years. The key points from NVIDIA's announcement:"
+      ],
+      "list": [
+        "Existing installs stay on your PC unless you do a clean installation of the driver.",
+        "You can still download it from the Microsoft Store, but NVIDIA says it will not add features, fixes or other changes.",
+        "NVIDIA says the NVIDIA App now contains all the modern Control Panel functions for GeForce RTX GPUs.",
+        "For NVIDIA RTX PRO (workstation) users, the Control Panel stays supported until NVIDIA has moved the professional features into the NVIDIA App."
+      ]
+    },
+    {
+      "h": "NVIDIA Control Panel vs NVIDIA App: Which Should You Use?",
+      "body": [
+        "On a GeForce card, the NVIDIA App is the one NVIDIA now maintains. NVIDIA says Graphics, Program Settings in the app replaces the Control Panel's 3D Settings, Manage 3D settings page, and display options live in the app's System tab. Recent app releases moved over the last Control Panel holdouts, including Surround, custom resolutions, anisotropic filtering, antialiasing and background application max frame rate.",
+        "The Control Panel still works if you have it, and many guides and game forums still quote its menu names, so it is fine to keep using it for settings you already know. Just do not expect fixes. If you use the NVIDIA App and want it without the in-game overlay, see [how to turn off NVIDIA Overlay](/how-to-turn-off-nvidia-overlay/)."
+      ],
+      "table": {
+        "caption": "Where the main settings live in each app",
+        "head": ["Setting", "NVIDIA Control Panel", "NVIDIA App"],
+        "rows": [
+          ["Global 3D settings", "3D Settings, Manage 3D settings, Global Settings", "Graphics, Global Settings"],
+          ["Per-game 3D settings", "Manage 3D settings, Program Settings", "Graphics, Program Settings"],
+          ["Resolution and refresh rate", "Display, Change resolution", "System, Displays"],
+          ["G-SYNC", "Display, Set up G-SYNC", "System, Displays"],
+          ["Driver updates", "Not available", "Drivers"],
+          ["Overlay, recording, DLSS override", "Not available", "Overlay (Alt + Z) and Graphics"]
+        ]
+      }
+    },
+    {
+      "h": "What Are the Main Sections of the NVIDIA Control Panel?",
+      "body": [
+        "The left side is a task list grouped into sections. Which pages you see depends on your GPU, monitors and whether you are on a laptop. The common ones:"
+      ],
+      "list": [
+        "3D Settings: Adjust image settings with preview (a simple quality-versus-performance slider), Manage 3D settings (every driver setting, globally or per program), Configure Surround, PhysX (which GPU or CPU runs PhysX) and, on laptops with switchable graphics, the preferred graphics processor.",
+        "Display: Change resolution (resolution and refresh rate), Adjust desktop color settings, Rotate display, Set up G-SYNC, Adjust desktop size and position (scaling) and Set up multiple displays.",
+        "Video: Adjust video color settings and Adjust video image settings, which affect video playback, including RTX Video enhancement on supported cards.",
+        "Menus: Desktop (context menu and tray icon options) and Help, where System Information shows your driver version and GPU details."
+      ]
+    },
+    {
+      "h": "Which NVIDIA Control Panel Settings Do Gamers Change?",
+      "body": [
+        "All of these are in 3D Settings, Manage 3D settings, either under Global Settings (every game) or Program Settings (one game). Per-game is the safer habit: you can test a change on one title without touching the rest. NVIDIA does not publish a single best set of values, and the right choice depends on the game and monitor, so treat these as what each option does, not a recipe."
+      ],
+      "table": {
+        "caption": "Common gamer settings in Manage 3D settings",
+        "head": ["Setting", "What it does", "Common choice"],
+        "rows": [
+          ["Low Latency Mode", "Limits how many frames the CPU queues ahead of the GPU. On cuts the queue; Ultra submits frames just in time. Applies to DirectX 9 and 11 games; DirectX 12 and Vulkan games manage their own queue.", "On or Ultra in GPU-limited games; use NVIDIA Reflex instead when the game offers it"],
+          ["Max Frame Rate", "Caps frames per second in the driver for every game or one game.", "A cap a few FPS under your refresh rate is a common G-SYNC pairing"],
+          ["Power management mode", "Sets how eagerly the GPU holds high clocks. Normal lets it clock down when idle; Prefer maximum performance keeps clocks higher.", "Normal globally; Prefer maximum performance per game if clocks drop mid-game"],
+          ["Vertical sync", "Forces V-Sync on or off, or leaves it to the game (Use the 3D application setting).", "Usually left to the game; test it per game with G-SYNC"],
+          ["Texture filtering - Quality", "Trades a little texture sharpness for speed.", "Quality or High quality on modern cards"],
+          ["Preferred refresh rate", "Lets the driver use the monitor's highest refresh rate in games that set their own.", "Highest available on high-refresh monitors"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Change Refresh Rate in the NVIDIA Control Panel?",
+      "body": [
+        "Open Display, Change resolution, select the monitor at the top, pick the resolution under PC, then choose the highest value in the Refresh rate list and click Apply. If your 144 Hz or higher monitor only lists 60 Hz, the cable, port or monitor menu is usually the limit: use DisplayPort or a high-speed HDMI cable on a port the monitor rates for that refresh rate, and check the monitor's own settings.",
+        "Windows has the same control in Settings, System, Display, Advanced display, Choose a refresh rate. Either one sets the desktop refresh rate; a game's own refresh setting can still override it in fullscreen."
+      ]
+    },
+    {
+      "h": "How Do You Turn On G-SYNC in the NVIDIA Control Panel?",
+      "body": [
+        "Open Display, Set up G-SYNC, tick Enable G-SYNC, G-SYNC Compatible, choose fullscreen mode or windowed and fullscreen mode, select your monitor if there are several, and click Apply. Before that, turn on the monitor's own adaptive sync or FreeSync option in its on-screen menu and use DisplayPort where possible, or the page may not appear.",
+        "Set up G-SYNC only appears when the driver sees a supported G-SYNC or G-SYNC Compatible display. On a monitor NVIDIA has not validated, the option may still be available, but NVIDIA has not certified it, so flicker or blanking is possible."
+      ]
+    },
+    {
+      "h": "How Do You Reset the NVIDIA Control Panel to Default?",
+      "body": [
+        "Open 3D Settings, Manage 3D settings, select Global Settings and click Restore in the lower right. That puts every global 3D setting back to the driver default. For one game, switch to Program Settings, pick the game and click Restore there.",
+        "Display settings such as resolution, color and scaling are reset on their own pages. If settings will not stick or keep reverting, a clean driver reinstall resets everything at once; NVIDIA says existing Control Panel installs are kept unless you do a clean installation, so after one, reinstall it from the Store."
+      ]
+    },
+    {
+      "h": "What If the NVIDIA Control Panel Will Not Open?",
+      "body": [
+        "That is a separate problem with its own causes: a stopped NVIDIA Display Container service, a missing Store app, a laptop screen wired to the integrated graphics, or a broken driver. All the fixes, in order, are in [NVIDIA Control Panel not opening or missing](/nvidia-control-panel-not-opening/). If a new driver broke it, [rolling back the NVIDIA driver](/how-to-roll-back-nvidia-drivers/) is often quicker than troubleshooting."
+      ]
+    },
+    {
+      "h": "What About Settings the Control Panel Does Not Show?",
+      "body": [
+        "The Control Panel only shows part of what the driver profile system holds. Enthusiasts use a third-party tool to read and edit the hidden profile values; see our [NVIDIA Profile Inspector guide](/nvidia-profile-inspector/) for what it does and the risks. For most players, the Control Panel or NVIDIA App settings above are all that is needed."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading it from a mirror site", "There is no official standalone GeForce Control Panel installer. Copies on download sites can be old or repackaged. Install it from the Microsoft Store app, publisher NVIDIA Corp, or let the NVIDIA driver installer add it."],
+    ["Changing everything under Global Settings", "A global change hits every game, including ones it hurts. Use Program Settings to test a change on one game first, and click Restore under Global Settings if things go wrong."],
+    ["Forcing V-Sync and a frame cap without G-SYNC in mind", "Low latency, frame caps and V-Sync interact. Change one at a time and check how the game feels before stacking settings from a forum post."],
+    ["Doing a clean install and expecting the Control Panel to stay", "NVIDIA says existing Control Panel installs survive driver updates unless you do a clean installation. After a clean install, reinstall it from the Microsoft Store, or use the NVIDIA App."]
+  ],
+  "bottomLine": "The NVIDIA Control Panel is NVIDIA's free settings window for GeForce graphics. Open it from the desktop right-click menu (Show more options on Windows 11), Start search or the tray icon, and install it from the Microsoft Store if it is missing. NVIDIA retired it for Game Ready and Studio drivers in May 2026, so it still works but gets no fixes; the NVIDIA App now holds the same 3D and display settings. Change settings per game, one at a time, and click Restore if a change backfires.",
+  "faqs": [
+    {"q": "How do I open the NVIDIA Control Panel on Windows 11?", "a": "Right-click the desktop, click Show more options, then choose NVIDIA Control Panel. Faster: press the Windows key, type NVIDIA Control Panel and press Enter. If neither finds it, the app is not installed; get it from the Microsoft Store."},
+    {"q": "Is the NVIDIA Control Panel free?", "a": "Yes. It is a free app published by NVIDIA Corp in the Microsoft Store and normally installs alongside the NVIDIA driver. Any site asking you to pay for it, or offering it as a separate download, is not NVIDIA."},
+    {"q": "Why is there no NVIDIA Control Panel on my PC?", "a": "Usually because the Store app never installed. Current DCH drivers rely on the Microsoft Store to add it, so a disabled Store, a driver from Windows Update or a clean driver install can leave it missing. Install it from the Store, or see our not opening guide for the other causes."},
+    {"q": "Is the NVIDIA Control Panel still supported?", "a": "Not for GeForce. NVIDIA announced in May 2026 that it is retiring for Game Ready and Studio drivers: it still works and stays in the Store, but gets no new features or fixes. It stays supported for RTX PRO workstation cards until their features move to the NVIDIA App."},
+    {"q": "Do I need the NVIDIA Control Panel if I have the NVIDIA App?", "a": "Not on a GeForce card. NVIDIA says the app now has all the modern Control Panel functions, with 3D settings under Graphics and display settings under System. Keep the Control Panel only if you prefer its layout."},
+    {"q": "Can I use the NVIDIA Control Panel with an AMD or Intel GPU?", "a": "No. It needs an NVIDIA GPU and an NVIDIA driver. On a laptop with both Intel or AMD and NVIDIA graphics, it opens but some display pages are missing when the screen is wired to the integrated GPU."},
+    {"q": "What does Low Latency Mode do in the NVIDIA Control Panel?", "a": "It limits how many frames the CPU prepares ahead of the GPU, which can cut input lag when the GPU is the bottleneck. On reduces the queue and Ultra submits frames just in time. It applies to DirectX 9 and 11 games; in games with NVIDIA Reflex, use Reflex instead."},
+    {"q": "Should I set Power management mode to Prefer maximum performance?", "a": "Only per game, if clocks drop and cause stutter. Globally it keeps the GPU at higher clocks even on the desktop, which raises idle power and heat for no gain. Normal is the default and suits most games."}
+  ],
+  "sources": [
+    "NVIDIA GeForce News: 007 First Light GeForce Game Ready Driver (610.47, 26 May 2026), section on the NVIDIA Control Panel retirement",
+    "NVIDIA App updates and release highlights (settings migrated from the NVIDIA Control Panel, versions 11.0.2 to 11.0.9)",
+    "NVIDIA Control Panel listing on the Microsoft Store (publisher NVIDIA Corp, free)",
+    "NVIDIA driver release notes: Control Panel distribution through the Microsoft Store for DCH drivers",
+    "NVIDIA GeForce News: Low Latency Mode and Max Frame Rate driver feature announcements",
+    "NVIDIA G-SYNC and G-SYNC Compatible setup guidance",
+    "Microsoft support: change the refresh rate on your monitor in Windows"
+  ],
+  "products": ["rtx-5070", "rtx-5060"],
+  "related": ["nvidia-control-panel-not-opening", "how-to-update-nvidia-drivers", "how-to-turn-off-nvidia-overlay"]
+}

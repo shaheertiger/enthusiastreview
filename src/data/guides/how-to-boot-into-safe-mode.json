@@ -1,0 +1,158 @@
+{
+  "slug": "how-to-boot-into-safe-mode",
+  "published": "2026-12-03",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Boot Into Safe Mode: 5 Ways in Windows 11 and 10",
+  "h1": "How to Boot Into Safe Mode",
+  "query": "how to boot into safe mode",
+  "description": "Boot into safe mode in 4 steps: hold Shift, click Restart, choose Troubleshoot, Advanced options, Startup Settings, Restart, then press 4 for Safe Mode.",
+  "dek": "Every way to start Windows 11 and Windows 10 in safe mode, including from the sign-in screen and from a black screen, plus how to get back out and why F8 no longer works.",
+  "quickAnswer": "Hold Shift and click Power, then Restart, in the Start menu or on the sign-in screen. On the blue Choose an option screen pick Troubleshoot, Advanced options, Startup Settings, Restart. After the restart, press 4 for Safe Mode, 5 for Safe Mode with Networking or 6 for Safe Mode with Command Prompt. A normal restart takes you back out.",
+  "intro": [
+    "Safe mode starts Windows in a basic state, using a limited set of files and drivers. For PC hardware owners it is where you remove a broken graphics driver with [DDU](/how-to-use-ddu/), undo a driver that crashes after an update, or check whether a problem comes from a driver or from the hardware itself.",
+    "This guide covers all five ways in on Windows 11 and Windows 10: Shift plus Restart, the Advanced startup button in Settings, System Configuration (msconfig), the forced route from a black or blank screen, and a USB recovery drive. It also explains how to exit safe mode, what to do if the PC keeps booting into it, and why tapping F8 at power-on no longer works."
+  ],
+  "stepsHeading": "How to Boot Into Safe Mode, Step by Step (Shift + Restart)",
+  "steps": [
+    {
+      "h": "Step 1: Hold Shift and click Restart",
+      "body": [
+        "Save your work. Open the Start menu, click the Power icon, then hold down the Shift key while you click Restart. Keep Shift held until the screen changes. This works the same way in Windows 11 and Windows 10.",
+        "If you cannot sign in, do the same thing from the sign-in screen: click the Power icon in the bottom-right corner, hold Shift and click Restart. Microsoft added this route so the boot options are reachable even when nobody is signed in."
+      ]
+    },
+    {
+      "h": "Step 2: Choose Troubleshoot, then Advanced options",
+      "body": [
+        "Windows restarts into a blue screen titled Choose an option. This is the Windows Recovery Environment (Windows RE). Click Troubleshoot, then Advanced options."
+      ]
+    },
+    {
+      "h": "Step 3: Choose Startup Settings, then Restart",
+      "body": [
+        "On the Advanced options screen, click Startup Settings, then click Restart. The PC restarts again.",
+        "If the drive is encrypted with BitLocker, Windows may ask for the BitLocker recovery key at this point. Microsoft notes that you need the key to complete this task, so have it ready before you start. It is usually saved to the Microsoft account used to set up the PC."
+      ]
+    },
+    {
+      "h": "Step 4: Press 4, 5 or 6",
+      "body": [
+        "The Startup Settings screen lists nine numbered options. Press the number key or the matching function key: 4 or F4 for Enable Safe Mode, 5 or F5 for Safe Mode with Networking, and 6 or F6 for Safe Mode with Command Prompt. Press Enter instead to start Windows normally.",
+        "Windows loads with a low resolution and the words Safe Mode in the corners of the screen."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Safe Mode Option Should You Pick: 4, 5 or 6?",
+      "body": [
+        "All three load the same minimal set of drivers. The difference is networking and the shell. Pick 4 for driver work such as running DDU, where you want the PC offline anyway. Pick 5 if you need to download a driver or a fix while in safe mode. Pick 6 only if the desktop itself will not load, or you want to run repair commands."
+      ],
+      "table": {
+        "caption": "The Startup Settings menu in Windows 11 and Windows 10",
+        "head": ["Key", "Option", "What it does"],
+        "rows": [
+          ["1 or F1", "Enable debugging", "Starts Windows in an advanced troubleshooting mode for IT professionals"],
+          ["2 or F2", "Enable boot logging", "Creates ntbtlog.txt, a list of the drivers installed during start-up"],
+          ["3 or F3", "Enable low-resolution video", "Starts Windows with the current video driver at low resolution and refresh rate"],
+          ["4 or F4", "Enable Safe Mode", "Basic state with a limited set of files and drivers, no networking"],
+          ["5 or F5", "Safe Mode with Networking", "Safe mode plus the network drivers and services needed for the internet"],
+          ["6 or F6", "Safe Mode with Command Prompt", "Safe mode with a command prompt window instead of the usual Windows interface"],
+          ["7 or F7", "Disable Driver Signature Enforcement", "Allows drivers with improper signatures to be installed"],
+          ["8 or F8", "Disable early launch anti-malware protection", "Temporarily disables early launch anti-malware (ELAM)"],
+          ["9 or F9", "Disable automatic restart on system failure", "Stops Windows from restarting by itself when an error makes it fail"],
+          ["Enter", "Start Windows normally", "Leaves the menu and boots as usual"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Start Safe Mode From Settings in Windows 11 and 10?",
+      "body": [
+        "This route reaches the same Choose an option screen as Shift plus Restart, so use it if you prefer menus to a key held down. Microsoft also lists ms-settings:recovery as a shortcut that opens the page directly: paste it into the Run box (Windows key + R)."
+      ],
+      "list": [
+        "Windows 11: open Settings, then System, then Recovery. Under Recovery options, click Restart now next to Advanced startup.",
+        "Windows 10: open Settings, then Update and Security, then Recovery. Under Advanced startup, click Restart now.",
+        "Then, on both: Troubleshoot, Advanced options, Startup Settings, Restart, and press 4, 5 or 6."
+      ]
+    },
+    {
+      "h": "How Do You Boot Into Safe Mode From a Black or Blank Screen?",
+      "body": [
+        "If Windows never reaches the desktop or the sign-in screen, you cannot use Shift plus Restart. Windows has an automatic answer for this: when it fails to start correctly several times in a row, it loads the Windows Recovery Environment by itself. Microsoft designed this failover to catch cases where Windows appears to boot but the screen is unusable, such as a faulty display driver leaving the sign-in screen blank.",
+        "You can trigger it on purpose. Microsoft's steps: interrupt the start-up twice by holding the power button until the PC turns off, before Windows finishes loading. On the third start, the Automatic Repair screen should appear. Select Advanced options, then Troubleshoot, Advanced options, Startup Settings, Restart, and press 4 or 5.",
+        "If the screen is black on a desktop with a graphics card, check the basics first: the monitor cable belongs in the graphics card, not the motherboard's video outputs."
+      ]
+    },
+    {
+      "h": "How Do You Use msconfig to Boot Into Safe Mode?",
+      "body": [
+        "System Configuration (msconfig) makes Windows start in safe mode on every boot until you switch it off. That is handy when you need several restarts in safe mode in a row, but it is also the usual reason people get stuck there.",
+        "To turn it on: press Windows key + R, type msconfig and click OK. Open the Boot tab, tick Safe boot under Boot options, leave Minimal selected (or choose Network if you need the internet), click OK and restart.",
+        "To turn it off afterward: in safe mode, open msconfig the same way, go to the Boot tab, clear the Safe boot checkbox, click OK and restart. Skip this and the PC will boot into safe mode again on every start. Prefer Shift plus Restart for a one-off visit, because that route returns to normal Windows on the next restart by itself."
+      ]
+    },
+    {
+      "h": "How Do You Get Into Safe Mode if Windows RE Will Not Load?",
+      "body": [
+        "If the automatic repair screen never appears, boot from external media. A USB recovery drive opens Windows RE directly. Without one, use the Media Creation Tool on a working PC to make a Windows installation USB drive, boot the broken PC from it with the [boot menu key](/boot-menu-key/), and select Repair my PC on the setup screen. From there the path is the same: Troubleshoot, Advanced options, Startup Settings.",
+        "Some PCs also have a maker-configured recovery button or key combination that boots into Windows RE. Check the PC maker's support page for your model."
+      ]
+    },
+    {
+      "h": "Why Does F8 Not Work for Safe Mode Anymore?",
+      "body": [
+        "In Windows 95 through Windows 7, you pressed F8 at the start of boot to reach the Advanced Boot Options menu with Safe Mode. Microsoft explained the change when it launched Windows 8: on SSD-based UEFI PCs, the window in which Windows can read the F8 key is less than 200 milliseconds, too short to catch reliably even by tapping. So Windows 8, 10 and 11 replaced the key with Shift plus Restart, the Advanced startup button and the automatic recovery menu after failed starts.",
+        "This is also why the firmware keys for the [BIOS](/how-to-enter-bios/) and the boot menu are hard to hit on some fast-booting PCs. F8 on the Startup Settings screen still has a job, but there it selects option 8, not safe mode."
+      ]
+    },
+    {
+      "h": "How Do You Exit Safe Mode?",
+      "body": [
+        "Restart the PC normally. Microsoft says a restart should be enough to leave safe mode when you entered it through Startup Settings.",
+        "If it boots straight back into safe mode, the Safe boot option in msconfig is on. Press Windows key + R, type msconfig, click OK, open the Boot tab, clear Safe boot under Boot options, click OK and restart. If you entered safe mode with Command Prompt and have no desktop, type msconfig in the command window to open the same tool, or type shutdown /r to restart."
+      ]
+    },
+    {
+      "h": "When Should a PC Hardware Owner Use Safe Mode?",
+      "body": [
+        "Safe mode loads a basic display driver instead of the NVIDIA, AMD or Intel graphics driver, and skips most start-up programs. That makes it the right place for a few hardware jobs."
+      ],
+      "list": [
+        "Clean GPU driver reinstall: run [DDU](/how-to-use-ddu/) in safe mode with the internet unplugged, then install the fresh driver from [NVIDIA](/how-to-update-nvidia-drivers/) or [AMD](/how-to-update-amd-drivers/).",
+        "A crash or black screen right after a driver update: boot into safe mode and [roll back the NVIDIA driver](/how-to-roll-back-nvidia-drivers/) in Device Manager, or remove it with DDU.",
+        "Narrowing down a fault: if crashes stop in safe mode, a driver or start-up program is the likely cause. If they continue, suspect hardware, such as unstable memory settings, heat or the power supply.",
+        "Removing RGB, fan-control or monitoring software that stops Windows from loading, since most of it does not start in safe mode.",
+        "Running System Restore or uninstalling an update when normal Windows is unusable."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Leaving Safe boot ticked in msconfig", "The msconfig option sticks until you clear it, so the PC returns to safe mode on every restart. Clear Safe boot on the Boot tab when you are done, or use Shift plus Restart for one-off visits instead."],
+    ["Not having the BitLocker key ready", "On an encrypted drive, Windows RE can ask for the BitLocker recovery key before Startup Settings. Look it up on your Microsoft account from another device before you start."],
+    ["Picking Safe Mode with Networking for DDU", "DDU works best with the PC offline so Windows Update cannot reinstall a graphics driver during the cleanup. Press 4, not 5, unless you actually need to download something."],
+    ["Tapping F8 at power-on", "On Windows 8, 10 and 11 the F8 window at boot is too short to catch on modern hardware. Use Shift plus Restart, the Advanced startup button, or two interrupted starts to reach the recovery menu."],
+    ["Pulling the plug instead of holding power", "To force the recovery screen, hold the power button until the PC turns off during loading. Cutting wall power mid-write is harsher on the drive and gains nothing."]
+  ],
+  "bottomLine": "To boot into safe mode, hold Shift and click Restart, then choose Troubleshoot, Advanced options, Startup Settings, Restart, and press 4 (or 5 for networking). In Settings, the same route starts from Recovery, Advanced startup. If Windows will not load, interrupt start-up twice with the power button to reach Automatic Repair, or boot a recovery USB. Use msconfig only for repeated safe-mode restarts, and clear Safe boot afterward. F8 no longer works on modern PCs. A normal restart exits safe mode.",
+  "faqs": [
+    {"q": "How do I restart in safe mode?", "a": "Hold Shift while you click Power, then Restart. Choose Troubleshoot, Advanced options, Startup Settings, Restart, and press 4 for Safe Mode or 5 for Safe Mode with Networking. This works in Windows 11 and Windows 10, and also from the sign-in screen."},
+    {"q": "How do I start Windows 11 in safe mode?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup, or hold Shift and click Restart. Then choose Troubleshoot, Advanced options, Startup Settings, Restart, and press 4, 5 or 6."},
+    {"q": "Where do I find safe mode and other startup settings in Windows 10?", "a": "In Settings, Update and Security, Recovery, click Restart now under Advanced startup. On the blue screen, choose Troubleshoot, Advanced options, Startup Settings, Restart. The numbered Startup Settings list includes Safe Mode at 4, 5 and 6."},
+    {"q": "How do I boot into safe mode if Windows will not start?", "a": "Interrupt start-up twice by holding the power button before Windows finishes loading. On the third start, the Automatic Repair screen should appear: choose Advanced options, Troubleshoot, Advanced options, Startup Settings, Restart, then press 4. A recovery or installation USB also works."},
+    {"q": "Does F8 still work for safe mode?", "a": "Not on most modern PCs. Microsoft found the F8 window on SSD-based UEFI systems is under 200 milliseconds, too short to catch, so Windows 8 and later use Shift plus Restart and the automatic recovery menu instead."},
+    {"q": "How do I get out of safe mode?", "a": "Restart the PC. If it comes back in safe mode, open msconfig with Windows key + R, go to the Boot tab, clear Safe boot and restart."},
+    {"q": "What is the difference between Safe Mode and Safe Mode with Networking?", "a": "Safe Mode (4) loads only the basic drivers and has no internet. Safe Mode with Networking (5) adds the network drivers and services, so you can download a driver or a fix. For DDU, use plain Safe Mode."},
+    {"q": "Is the safe mode restart the same as Advanced startup?", "a": "Advanced startup is the route in. It restarts the PC into the Windows Recovery Environment, where Startup Settings offers safe mode along with options such as UEFI Firmware Settings and System Restore."}
+  ],
+  "sources": [
+    "Microsoft support: Start your PC in safe mode in Windows",
+    "Microsoft support: Windows startup settings",
+    "Microsoft support: Windows Recovery Environment (Windows RE)",
+    "Microsoft support: Find your BitLocker recovery key",
+    "Microsoft Building Windows 8 blog (Microsoft Learn archive): Designing for PCs that boot faster than ever before"
+  ],
+  "related": ["how-to-use-ddu", "how-to-roll-back-nvidia-drivers", "how-to-enter-bios", "boot-menu-key"]
+}

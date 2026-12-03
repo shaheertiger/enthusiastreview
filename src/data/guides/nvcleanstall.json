@@ -1,0 +1,218 @@
+{
+  "slug": "nvcleanstall",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVCleanstall: Build a Lean NVIDIA Driver in 6 Steps",
+  "h1": "NVCleanstall: How to Use It and What to Remove",
+  "query": "nvcleanstall",
+  "description": "Use NVCleanstall in 6 steps: pick a driver, untick parts like telemetry, set tweaks, then build and install. Free, and safe only from TechPowerUp.",
+  "dek": "What TechPowerUp's free NVIDIA driver customizer does, where to download it, which components to keep, and when DDU or NVIDIA's own clean install is the better tool.",
+  "quickAnswer": "NVCleanstall is a free Windows tool from TechPowerUp that builds a custom NVIDIA driver installer containing only the components you choose. Download it from TechPowerUp, let it fetch a driver for your card or point it at one you already have, untick the parts you do not want (such as telemetry), pick any tweaks, then build and run the new installer. Keep the display driver itself; everything else is optional.",
+  "intro": [
+    "This page is for NVIDIA GeForce owners who want a driver install without the extras NVIDIA's own installer will not let you skip. It covers what NVCleanstall is, the only safe place to download it, the full build-and-install procedure, which components most people keep or remove, the tweak options, how it differs from DDU and NVIDIA's clean install, and whether it works with the NVIDIA App and on laptops."
+  ],
+  "stepsHeading": "How to Use NVCleanstall, Step by Step",
+  "steps": [
+    {
+      "h": "Download NVCleanstall from TechPowerUp",
+      "body": [
+        "Get NVCleanstall from TechPowerUp's download page, the only official source. It is free, runs on 32-bit and 64-bit Windows, and TechPowerUp lists Windows 11, 10, 8 and 7. The download is a small executable of a few megabytes, and TechPowerUp publishes MD5 and SHA1 hashes for each version so you can confirm the file has not been altered. The latest release listed is version 1.19.0, from April 2025.",
+        "You can install it or run it as a portable program with nothing written to Program Files. Portable is handy if you keep it on a USB drive for several PCs."
+      ]
+    },
+    {
+      "h": "Choose the driver to customize",
+      "body": [
+        "When NVCleanstall opens it gives you a choice of driver source. You can let it find the latest driver for the NVIDIA card it detects, pick a specific driver version from the list, which is useful if you want to stay on an older release, or point it at an NVIDIA driver package you have already downloaded from NVIDIA's site.",
+        "The first two options download only the components you select, so they need an internet connection. Using a driver file already on disk works without one. If you need a particular version, see [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) for finding older releases on NVIDIA's site."
+      ]
+    },
+    {
+      "h": "Pick the components to install",
+      "body": [
+        "The next screen lists every component in the NVIDIA driver package with a checkbox. The display driver itself is always included; you cannot build a working package without it. Everything else can be ticked or unticked, including parts NVIDIA's own Custom installation does not let you skip, such as telemetry, USB-C driver support, 3D Vision stereo glasses support and notebook optimizations.",
+        "NVCleanstall checks dependencies automatically, so if one component needs another it tells you. The section below explains what most people keep and remove."
+      ]
+    },
+    {
+      "h": "Set installer and driver tweaks",
+      "body": [
+        "After the component list comes a tweaks page. It holds installation options, such as a clean installation that resets NVIDIA settings and profiles, plus optional changes to the driver itself. Leave anything you do not understand at its default. The main tweak options are covered in their own section below.",
+        "Some advanced tweaks change the driver files, which means the package's original NVIDIA digital signature no longer matches. NVCleanstall handles that when it builds the package, but it is a good reason to use those tweaks only if you have a specific need."
+      ]
+    },
+    {
+      "h": "Build the custom package",
+      "body": [
+        "Click Next to let NVCleanstall download the selected parts, if needed, and assemble a new installer. When it finishes you can start the installation right away, or save the built package to a folder or portable drive to install later or on a PC without a network connection."
+      ]
+    },
+    {
+      "h": "Run the installer and restart",
+      "body": [
+        "Run the built installer and follow NVIDIA's usual setup screens. The screen may go black or flicker for a moment while the display driver installs; that is normal. Restart when asked, then check the installed version in NVIDIA Control Panel under System Information, or in Device Manager under Display adapters."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is NVCleanstall?",
+      "body": [
+        "NVCleanstall is a free utility made by TechPowerUp, the site behind GPU-Z, that lets you control what gets installed from an NVIDIA GeForce driver package. NVIDIA's own installer offers Express and Custom installation, but Custom still forces some components on you. NVCleanstall rebuilds the package so it contains only what you ticked, then runs NVIDIA's normal installer on that smaller package.",
+        "TechPowerUp has updated it regularly since launch. It works only with NVIDIA GeForce drivers. It does not overclock, update other drivers or replace NVIDIA Control Panel. Think of it as a custom installer builder for people who want a lean driver or one without NVIDIA's telemetry."
+      ]
+    },
+    {
+      "h": "Where do you download NVCleanstall safely?",
+      "body": [
+        "Only from TechPowerUp's own NVCleanstall download page. TechPowerUp hosts every release there for free with no sign-up, alongside the file hashes. Copies on download portals, driver updater sites and lookalike pages can be outdated or bundled with other software, and some ads for NVCleanstall download lead to exactly that.",
+        "TechPowerUp's page offers several mirror servers; any of them is fine because they come from TechPowerUp's download system. If you want extra assurance, compare the SHA1 hash TechPowerUp lists with the downloaded file's hash in Windows PowerShell using Get-FileHash -Algorithm SHA1 followed by the file name."
+      ]
+    },
+    {
+      "h": "Which NVCleanstall components should you keep or remove?",
+      "body": [
+        "There is no single right list, because components that are useless on one PC are needed on another. The rule is simple: keep anything tied to a feature you use, and remove the rest. TechPowerUp's own examples of what people commonly drop are telemetry, USB-C support, 3D Vision stereo glasses support and notebook optimizations.",
+        "Two warnings from TechPowerUp's release notes and support forum: removing the FrameView component breaks NVIDIA's in-game overlay, and removing the legacy game panel stops game profiles from working. Also, disabling the NVIDIA Container service can break NVIDIA's companion software. If you change your mind later, build a new package with the component ticked and install again."
+      ],
+      "table": {
+        "caption": "Common NVCleanstall component choices",
+        "head": ["Component", "Keep if", "Usually safe to remove if"],
+        "rows": [
+          ["Display driver", "Always", "Never; it is the driver"],
+          ["HD Audio driver", "You send sound over HDMI or DisplayPort to a TV or monitor speakers", "Your audio goes through a sound card, motherboard audio or USB headset only"],
+          ["PhysX", "You play older games that use GPU PhysX", "You do not play PhysX titles; many current games do not need it"],
+          ["NVIDIA App", "You want overlay recording, driver alerts or in-app tuning", "You manage drivers yourself and use NVIDIA Control Panel only"],
+          ["Telemetry", "Never needed for the driver to work", "Almost always; it is the most common removal"],
+          ["USB-C driver support", "Your card has a USB-C or VirtualLink port in use", "Your card has no USB-C port, or you do not use it"],
+          ["3D Vision / stereo glasses", "You still use NVIDIA 3D Vision hardware", "You do not, which is nearly everyone"],
+          ["Notebook optimizations", "You are on a laptop", "You are on a desktop"],
+          ["FrameView and game panel parts", "You use the in-game overlay or game profiles", "You use neither"]
+        ]
+      }
+    },
+    {
+      "h": "What do NVCleanstall's tweaks do?",
+      "body": [
+        "The tweaks page changes how the driver installs and behaves. Every option is off unless you tick it, and most PCs need none of them. These are the ones TechPowerUp has added in its release notes:"
+      ],
+      "list": [
+        "Clean installation: resets NVIDIA settings and per-game profiles during install, the same as NVIDIA's own clean install option.",
+        "Disable driver telemetry: turns off NVIDIA's telemetry in the driver, beyond just leaving out the telemetry component.",
+        "Message Signaled Interrupts (MSI mode): switches the GPU's interrupt mode. Leave it alone unless you are troubleshooting latency and know what it does.",
+        "Disable HDCP: turns off the copy protection used by some streaming and Blu-ray playback. Protected video may then refuse to play, so only use it if you need it.",
+        "Disable Ansel: removes NVIDIA's in-game photo mode hooks.",
+        "Disable Multiplane Overlay (MPO): a known workaround for flicker on some multi-monitor setups.",
+        "NVENC session limit: removes the cap on simultaneous hardware video encoding sessions on GeForce cards.",
+        "Cloudflare CDN bypass (added in 1.19.0): for regions where Cloudflare is blocked and driver downloads fail."
+      ]
+    },
+    {
+      "h": "NVCleanstall vs DDU vs the NVIDIA App clean install: which should you use?",
+      "body": [
+        "They solve different problems. NVCleanstall controls what gets installed. [DDU](/how-to-use-ddu/) controls what gets removed: it wipes every trace of an existing NVIDIA, AMD or Intel driver, ideally from Safe Mode. NVIDIA's clean install, offered through Custom installation in both the NVIDIA App and the standalone installer, resets NVIDIA settings and profiles while installing over the old driver.",
+        "For a routine update with no problems, use the NVIDIA App or the normal installer covered in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). Use NVCleanstall when you want to leave components out. Use DDU when switching GPU brands or when installs keep failing; you can then install with an NVCleanstall-built package afterward, since the two work well together. If you need Safe Mode for the DDU step, see [how to boot into Safe Mode](/how-to-boot-into-safe-mode/)."
+      ],
+      "table": {
+        "caption": "NVCleanstall vs DDU vs NVIDIA clean install",
+        "head": ["", "NVCleanstall", "DDU", "NVIDIA clean install"],
+        "rows": [
+          ["Made by", "TechPowerUp", "Wagnardsoft", "NVIDIA"],
+          ["What it does", "Builds an installer with only the components you pick", "Fully removes an existing graphics driver", "Resets NVIDIA settings and profiles while installing"],
+          ["Removes telemetry", "Yes, if unticked", "Not its job", "No"],
+          ["Works across brands", "NVIDIA GeForce only", "NVIDIA, AMD and Intel", "NVIDIA only"],
+          ["Needs Safe Mode", "No", "Recommended", "No"],
+          ["Best for", "A lean install, skipping parts NVIDIA forces", "Brand switches, badly broken installs", "Same-brand glitches, settings problems"]
+        ]
+      }
+    },
+    {
+      "h": "Is NVCleanstall safe?",
+      "body": [
+        "Yes, when downloaded from TechPowerUp. It is made by an established hardware site, it builds its packages from NVIDIA's own driver files, and the final install runs NVIDIA's own setup program. Removing optional components does not harm the hardware; the worst case is that a feature you wanted, such as HDMI audio or the overlay, is missing until you reinstall with it ticked.",
+        "The tweaks carry more risk than the component list. Options that modify the driver, such as disabling HDCP or changing interrupt mode, can cause playback or stability issues on some systems, and NVIDIA support may ask you to reproduce a problem on a standard driver. Create a Windows restore point before installing, and keep the tweaks off unless you have a reason to use one."
+      ]
+    },
+    {
+      "h": "Does NVCleanstall work with the NVIDIA App?",
+      "body": [
+        "Yes. Version 1.18.0, released in January 2025, added full NVIDIA App support: you can have NVCleanstall fetch the latest NVIDIA App and install it with the driver, or skip it entirely. TechPowerUp's developer notes that if you include the NVIDIA App and accept its dependencies when asked, the app works fully, including recording and the overlay.",
+        "If you leave the NVIDIA App out, you lose its automatic driver alerts, in-game overlay and recording, while NVIDIA Control Panel still handles display and 3D settings. If the overlay is what you were trying to get rid of, you can also keep the app and [turn off the NVIDIA overlay](/how-to-turn-off-nvidia-overlay/) instead. Be aware that if the NVIDIA App is installed, it may offer to install future driver updates as full NVIDIA packages, which would put back components you removed. Rebuild each new driver with NVCleanstall if you want to keep your selection."
+      ]
+    },
+    {
+      "h": "Does NVCleanstall work on laptops?",
+      "body": [
+        "It works with laptops that use NVIDIA GeForce mobile GPUs and standard NVIDIA drivers. Keep the notebook optimizations component ticked on a laptop; TechPowerUp lists it as something desktop users can safely drop, which means laptop users should not.",
+        "Some laptop makers ship customized drivers through their own support pages, especially on older models and hybrid graphics designs. If NVIDIA's standard driver does not install on your laptop, use the laptop maker's driver instead. Avoid NVCleanstall's advanced tweaks on laptops unless you know you need them."
+      ]
+    },
+    {
+      "h": "What to do if an NVCleanstall install goes wrong",
+      "body": [
+        "Most problems come from a removed component or a tweak, not the tool itself. Work through these in order."
+      ],
+      "list": [
+        "No sound through HDMI or DisplayPort: you left out the HD Audio driver. Build a new package with it ticked and install again.",
+        "Overlay or game profiles missing: FrameView or the legacy game panel component was removed. Reinstall with them included.",
+        "Streaming video or Blu-ray will not play: HDCP was disabled. Reinstall without that tweak.",
+        "The driver will not install at all: confirm the driver supports your card and Windows version, then try again without any tweaks. If it still fails, run [DDU](/how-to-use-ddu/) in Safe Mode and install fresh.",
+        "Windows replaced your driver: Windows Update can install its own NVIDIA driver. Install your package again and check for updates only after it is in place.",
+        "Black screen or crashes after install: roll back with the steps in [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) or reinstall a standard package."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading from an unofficial site", "NVCleanstall is free and published only on TechPowerUp. Copies on download portals or behind ads can be outdated or bundled with unwanted software. Use TechPowerUp's download page and, if you want, check the published SHA1 hash."],
+    ["Removing HD Audio when you use a TV", "If your speakers are in a TV or monitor connected over HDMI or DisplayPort, the HD Audio driver carries that sound. Leaving it out is the most common reason audio disappears after an NVCleanstall install."],
+    ["Ticking every tweak", "Most tweaks fix one specific problem. Turning on HDCP removal, MSI mode and other driver changes without a reason can break protected video playback or cause odd behavior. Start with components only."],
+    ["Treating NVCleanstall as a driver remover", "NVCleanstall builds a smaller install; it does not scrub a broken driver or another brand's leftovers. For brand switches or repeated install failures, run DDU first, then install."],
+    ["Letting a full update undo your choices", "A normal update from the NVIDIA App or NVIDIA's site installs the standard package, including components you removed. Build each new driver version through NVCleanstall to keep the same lean setup."]
+  ],
+  "bottomLine": "NVCleanstall is the easiest way to install an NVIDIA driver without the extras, telemetry first among them. Download it only from TechPowerUp, let it fetch a driver or use one you have, keep the display driver, HD Audio if you use HDMI sound, and the NVIDIA App if you want its overlay, then build and install. Leave the tweaks alone unless you need one. Use DDU when you need to wipe a driver, and NVIDIA's own clean install for same-brand glitches.",
+  "faqs": [
+    {
+      "q": "What is NVCleanstall used for?",
+      "a": "NVCleanstall is used to install NVIDIA GeForce drivers with only the components you choose. It is free from TechPowerUp, and people mainly use it to leave out telemetry, the NVIDIA App, 3D Vision support and other parts NVIDIA's own Custom installation will not let you skip."
+    },
+    {
+      "q": "Is NVCleanstall free?",
+      "a": "Yes. NVCleanstall is free from TechPowerUp with no sign-up or paid version. Any site that asks for payment or wraps it in its own downloader is not the official release."
+    },
+    {
+      "q": "Is NVCleanstall better than DDU?",
+      "a": "They do different jobs. NVCleanstall builds a lean NVIDIA installer; DDU completely removes an existing NVIDIA, AMD or Intel driver. For a brand switch or a broken install, run DDU first, then install with an NVCleanstall package if you want a custom component list."
+    },
+    {
+      "q": "Can I use NVCleanstall without an internet connection?",
+      "a": "Yes, if you point it at an NVIDIA driver package already on disk. That mode needs no internet connection, and you can save the built package to a USB drive to install on a PC that is offline."
+    },
+    {
+      "q": "Does NVCleanstall remove NVIDIA telemetry?",
+      "a": "Yes. You can untick the telemetry component so it is never installed, and the tweaks page has an option to disable driver telemetry as well. Removing telemetry does not affect gaming performance or driver features."
+    },
+    {
+      "q": "Will I still get driver updates with NVCleanstall?",
+      "a": "Not automatically. NVCleanstall installs a driver when you run it; it does not check for updates in the background. When NVIDIA releases a new driver, open NVCleanstall again and build a new package, or update through the NVIDIA App if you keep it."
+    },
+    {
+      "q": "Does NVCleanstall work with AMD or Intel graphics?",
+      "a": "No. NVCleanstall only works with NVIDIA GeForce driver packages. For AMD use the AMD Software installer's options, and for a full removal of any brand's driver use DDU."
+    },
+    {
+      "q": "Should I remove PhysX in NVCleanstall?",
+      "a": "Only if you do not play games that use GPU PhysX. Most current games do not need it, but some older titles do. If a game later asks for it, rebuild the package with PhysX ticked and reinstall."
+    }
+  ],
+  "sources": [
+    "TechPowerUp NVCleanstall download page: version history, supported Windows versions, file hashes",
+    "TechPowerUp NVCleanstall product page: features, component examples, offline and portable modes",
+    "TechPowerUp announcement: NVCleanstall launch",
+    "TechPowerUp release notes: NVCleanstall 1.3.0, 1.7.0, 1.10.0, 1.15.0, 1.16.0, 1.18.0 and 1.19.0",
+    "TechPowerUp NVCleanstall support forum: NVIDIA App compatibility answer from the developer",
+    "NVIDIA support: custom and clean driver installation",
+    "NVIDIA App support pages: driver updates and installation options"
+  ],
+  "related": ["how-to-use-ddu", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "how-to-turn-off-nvidia-overlay"]
+}
