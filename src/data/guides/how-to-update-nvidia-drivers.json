@@ -3,10 +3,10 @@
   "type": "article",
   "kind": "howto",
   "category": "graphics-cards",
-  "title": "How to Update NVIDIA Drivers in the NVIDIA App (+ Roll Back)",
+  "title": "How to Update NVIDIA Drivers: 3 Ways (+ Roll Back)",
   "h1": "How to Update NVIDIA Drivers",
   "query": "how to update nvidia drivers",
-  "description": "Update NVIDIA drivers in about 5 minutes: NVIDIA App, Drivers, Download, Express. To roll back, use Roll Back Driver in Device Manager or an older driver.",
+  "description": "How to update NVIDIA drivers in 3 ways: the NVIDIA App (about 5 minutes), nvidia.com or Windows Update. Plus clean install and roll back steps.",
   "dek": "Three ways to get the current GeForce driver, plus what to do when a new one causes trouble.",
   "quickAnswer": "Open the NVIDIA App, select Drivers in the left menu, click Download, then choose Express Installation. The screen may go black for a few seconds while the driver loads, and the whole job usually takes about 5 minutes. No NVIDIA App? Download the same driver from the drivers page on nvidia.com, or check Optional updates in Windows Update.",
   "intro": [
@@ -156,6 +156,14 @@
   "bottomLine": "For most GeForce owners, the NVIDIA App's Drivers page is the only tool needed: check, download, Express install, done in about 5 minutes. Use the manual download from nvidia.com if you skip the app or need an older version, and treat Windows Update as a fallback. Pick Studio drivers only if creative apps matter more than new game support. When an update causes trouble, roll back in Device Manager or install an older release, and save DDU in Safe Mode for brand switches and installs that keep failing.",
   "faqs": [
     {
+      "q": "How do I do a clean install of NVIDIA drivers in the NVIDIA App?",
+      "a": "Open the NVIDIA App, go to Drivers, start the download or reinstall of the driver, then choose Custom Installation instead of Express and tick the clean installation option. It resets NVIDIA settings and per-game profiles to default before installing. For a full removal, for example when switching from an AMD card, use [DDU](/how-to-use-ddu/) first."
+    },
+    {
+      "q": "How do I go back to an older NVIDIA driver?",
+      "a": "Use Roll Back Driver in Device Manager (Display adapters, your GeForce card, Properties, Driver tab). If that button is grayed out, download an older version from NVIDIA's archive of previous drivers on nvidia.com and install it with Custom Installation and a clean install. Our guide on [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) covers both ways step by step."
+    },
+    {
       "q": "How often does NVIDIA release driver updates?",
       "a": "NVIDIA usually releases a new Game Ready driver once or twice a month, often timed to major game launches. Studio drivers come out less often. You do not need every release: update for a new game, a fix listed in the release notes or a security bulletin, and otherwise there is no harm in waiting a few days."
     },
@@ -198,5 +206,5 @@
     "Wagnardsoft Display Driver Uninstaller documentation"
   ],
   "products": ["rtx-5070", "rtx-5060-ti-16gb", "rtx-5080"],
-  "related": ["how-to-update-intel-graphics-drivers", "how-to-update-amd-drivers", "nvidia-control-panel-not-opening", "how-to-turn-off-nvidia-overlay", "how-to-roll-back-nvidia-drivers"]
+  "related": ["how-to-update-intel-graphics-drivers", "how-to-update-amd-drivers", "nvidia-control-panel-not-opening", "how-to-turn-off-nvidia-overlay", "how-to-roll-back-nvidia-drivers", "nvidia-control-panel", "nvcleanstall"]
 }

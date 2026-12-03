@@ -1,0 +1,224 @@
+{
+  "slug": "nvidia-profile-inspector",
+  "published": "2026-12-03",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA Profile Inspector: Safe Download and 6 Steps to Use It",
+  "h1": "NVIDIA Profile Inspector: Download, Settings and Backups",
+  "query": "nvidia profile inspector",
+  "description": "Get NVIDIA Profile Inspector in 3 steps from Orbmu2k's GitHub: download the zip, extract it, run the exe as admin. Then edit game profiles and back them up.",
+  "dek": "What the free tool does that NVIDIA Control Panel does not, the only safe download, how it differs from the old NVIDIA Inspector, how to change a game's settings, and how to back up and reset everything.",
+  "quickAnswer": "NVIDIA Profile Inspector is a free, open-source Windows tool by Orbmu2k that edits the NVIDIA driver's profile database, including settings NVIDIA Control Panel hides. Download it only from the Releases page of the Orbmu2k/nvidiaProfileInspector repository on GitHub. It is portable: extract the zip, run nvidiaProfileInspector.exe, pick a game profile, change a setting and click Apply Changes. Export a .nip backup first.",
+  "intro": [
+    "This page is for anyone who searched for an NVIDIA Profile Inspector download, wants to know if it is the same thing as NVIDIA Inspector, or wants to change a driver setting that NVIDIA Control Panel and the NVIDIA App do not show. It covers what the tool is, the one safe download source, a step-by-step first use, the settings people change most, backups and resets, safety, and how it sits alongside the NVIDIA App.",
+    "Everything here is based on the project's own GitHub README, its release notes and its setting definitions file, plus NVIDIA's documentation. Setting names are quoted as the tool lists them."
+  ],
+  "stepsHeading": "How to Use NVIDIA Profile Inspector, Step by Step",
+  "steps": [
+    {
+      "h": "Download the release zip from GitHub",
+      "body": [
+        "Go to github.com/Orbmu2k/nvidiaProfileInspector and open Releases on the right side of the page. The release marked Latest is the stable build; releases marked Pre-release are newer test builds. Under Assets, download the zip archive for that release. Do not download it from mirror sites or anything that offers an installer."
+      ]
+    },
+    {
+      "h": "Extract it and run the exe",
+      "body": [
+        "Extract the zip to a normal folder you can write to, such as a folder in Documents or on the desktop, and run nvidiaProfileInspector.exe. There is no installer: the tool is portable, so the folder is the whole program. It needs .NET Framework 4.8, which Windows 10 and 11 already include, and administrator rights, because it writes to the driver's profile database. Accept the Windows administrator prompt when it appears."
+      ]
+    },
+    {
+      "h": "Export a backup before changing anything",
+      "body": [
+        "Before your first edit, use the Export button in the toolbar to save your customized profiles to a .nip file. Keep it outside the driver folder, for example next to the program or in Documents. If a change goes wrong, Import brings it back. The README recommends doing the same before every driver update."
+      ]
+    },
+    {
+      "h": "Pick the game's profile",
+      "body": [
+        "The Global profile, which the Navigate to Global Profile button jumps to, applies to every program. Changes here affect everything, so most edits belong in a single game's profile. Type the game's name in the profile box at the top to find it; the NVIDIA driver already ships profiles for many games. If the game has no profile, use the Create a new profile button, then Add Application and point it at the game's exe file."
+      ]
+    },
+    {
+      "h": "Change a setting",
+      "body": [
+        "Settings are grouped into sections such as 02 - Sync and Refresh, 04 - Texture Filtering and 05 - Upscaling and Frame Generation. Use the search box (Ctrl+F) to jump to a setting by name, click its value and pick a new one from the list. The Show active or modified settings only filter hides everything you have not touched."
+      ]
+    },
+    {
+      "h": "Click Apply Changes, then restart the game",
+      "body": [
+        "Nothing is saved until you click Apply Changes in the toolbar. The driver reads profile settings when a game starts, so close the game fully and launch it again to see the change. If the result is worse, select the setting and reset it to its default value, or restore the whole profile to NVIDIA's defaults, both covered below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is NVIDIA Profile Inspector?",
+      "body": [
+        "NVIDIA Profile Inspector is a free Windows utility, written by the developer Orbmu2k and released as open source under the MIT license, that reads and edits the NVIDIA driver's profile database through NVIDIA's own driver settings interface. That database is the same one NVIDIA Control Panel and the NVIDIA App use. The difference is how much of it you can see: Control Panel shows a curated list of options, while Profile Inspector also shows hidden, undocumented and driver-specific settings.",
+        "The driver keeps one Global profile plus a separate profile for each supported game or application, and each profile can override global values. Profile Inspector lets you view and edit all of them, add or remove programs from a profile, create profiles for programs the driver does not know, and back everything up. It does not overclock the card, monitor temperatures or install drivers. The project describes it as a tool for advanced users."
+      ]
+    },
+    {
+      "h": "Where do you download NVIDIA Profile Inspector safely?",
+      "body": [
+        "Only from the official GitHub repository, Orbmu2k/nvidiaProfileInspector, on its Releases page. The developer's own site, orbmu2k.de, links to the same repository. The tool is free, has no installer and asks for no account, so any site offering a setup wizard, a download manager or a paid version is not the real thing.",
+        "Search results for nvidia profile inspector download and nvidia inspector download include many file portals that host old or repackaged copies. They are often several versions behind, which matters because newer releases add the names of new driver settings, such as the DLSS override options. Because the tool changes driver settings with administrator rights, a tampered copy is a real risk. Check the address before you click.",
+        "The app can also check GitHub for new releases itself. To update, download the new zip and replace the old folder. Your settings live in the driver, not in the program folder, so they are not lost when you swap versions."
+      ],
+      "table": {
+        "caption": "Official NVIDIA Profile Inspector download at a glance",
+        "head": ["Question", "Answer"],
+        "rows": [
+          ["Official source", "github.com/Orbmu2k/nvidiaProfileInspector, Releases page"],
+          ["Stable or test build", "Latest is stable; Pre-release builds are newer test versions"],
+          ["Installer", "None: extract the zip and run nvidiaProfileInspector.exe"],
+          ["Requirements", "Windows, a supported NVIDIA GPU and driver, .NET Framework 4.8, admin rights"],
+          ["Price", "Free, open source (MIT license)"]
+        ]
+      }
+    },
+    {
+      "h": "NVIDIA Profile Inspector on GitHub: why the repo matters",
+      "body": [
+        "The GitHub repository is not just the download page. It holds the full source code, the release notes for every version and the CustomSettingNames.xml file that gives friendly names and descriptions to driver settings. That file is why a setting appears as DLSS - Enable DLL Override instead of a raw hex ID, and it is updated as NVIDIA adds settings to new drivers.",
+        "Release notes on GitHub say what changed in each version. For example, the 3.0.2.1 release notes describe support for current DLSS, DLSS Ray Reconstruction and DLSS Frame Generation override settings, and later pre-releases updated setting names and values. If a setting you read about is missing, check that you are on a recent release before assuming your driver lacks it."
+      ]
+    },
+    {
+      "h": "NVIDIA Inspector vs NVIDIA Profile Inspector: what's the difference?",
+      "body": [
+        "NVIDIA Inspector is the older tool from the same developer. It combined a GPU information window with clock and fan controls, plus a button that opened the driver profile editor. People still search for nvidia inspector when they mean the profile editor.",
+        "NVIDIA Profile Inspector is that profile editor as a standalone, open-source project on GitHub, and it is the version that is maintained today. If you want to edit driver settings, Profile Inspector is the one to use. If you wanted the old tool for overclocking or monitoring, use a current tuning tool such as [MSI Afterburner](/msi-afterburner/) instead of an outdated copy of NVIDIA Inspector from a download portal."
+      ]
+    },
+    {
+      "h": "Which settings do people change in NVIDIA Profile Inspector?",
+      "body": [
+        "The table lists settings that appear in the tool's own setting definitions, with what the project says they do. Treat it as a map, not a list of recommended values: which setting helps depends on the game. Change one thing at a time in the game's own profile and keep a backup."
+      ],
+      "table": {
+        "caption": "Common settings, as named in NVIDIA Profile Inspector",
+        "head": ["Setting", "Group", "What it does"],
+        "rows": [
+          ["Frame Rate Limiter V3", "02 - Sync and Refresh", "The driver's frame-rate cap for the game; needs driver 441.87 or newer"],
+          ["Frame Rate Limiter - Background Application", "02 - Sync and Refresh", "A separate cap used when the game is in the background"],
+          ["Vertical Sync", "02 - Sync and Refresh", "Forces V-Sync on or off for the profile"],
+          ["Ultra Low Latency - Enabled", "02 - Sync and Refresh", "Turns the driver's low-latency mode on or off; the tool suggests pairing it with Maximum Pre-Rendered Frames set to 1"],
+          ["Anisotropic Filtering - Setting", "04 - Texture Filtering", "The anisotropic filtering level used when the driver forces it"],
+          ["DLSS - Enable DLL Override", "05 - Upscaling and Frame Generation", "Swaps a game's DLSS Super Resolution for the latest version the driver has installed; DLSS 2 and newer games only"],
+          ["DLSS - Override DLSS modes to be DLAA", "05 - Upscaling and Frame Generation", "Runs DLSS quality modes at full resolution, DLAA-style"],
+          ["Shader Cache - Cache Size", "07 - System, Memory and Compute", "The maximum shader cache size for the profile"],
+          ["rBAR - Enable", "07 - System, Memory and Compute", "Profile-level Resizable BAR control"]
+        ]
+      }
+    },
+    {
+      "h": "How do DLSS overrides work in Profile Inspector?",
+      "body": [
+        "Recent releases list a family of DLSS settings: DLL overrides for Super Resolution, Ray Reconstruction and Frame Generation, forced preset letters, forced quality levels and scaling ratios, and multi frame generation counts. The DLL override settings tell the driver to use the latest DLSS version it has installed instead of the version the game shipped with.",
+        "The project's own notes add three limits. Only DLSS 2 and newer games support the override, and some games block it. The version the driver installs arrives through NVIDIA's over-the-air updates and can lag behind the newest release. And settings only work when your driver and GPU support them; on older cards or drivers, a forced value may simply do nothing.",
+        "For most people, the NVIDIA App's own DLSS Override options, found in its per-game program settings for supported games, are the simpler route. Profile Inspector is useful when you want an option the app does not expose, or a game the app does not list."
+      ]
+    },
+    {
+      "h": "How do you back up, restore and reset NVIDIA profiles?",
+      "body": [
+        "Profile Inspector saves backups as .nip files. Export can save the current profile or all customized profiles in one file, and Import restores or merges a .nip file back into the driver. The README recommends keeping these files outside the driver installation folder and exporting before every driver update, since a clean driver install can wipe custom profiles.",
+        "Resetting works at three levels, and the project advises starting small. To undo one change, select the setting and use Reset setting to default value. To undo everything you changed in one game, use the button that restores the profile to NVIDIA default settings. Only reset the whole profile database when nothing else works; reinstalling the driver with NVIDIA's clean installation option also returns every profile to default."
+      ],
+      "list": [
+        "Back up everything: click Export and choose to export all customized profiles.",
+        "Back up from the command line: run nvidiaProfileInspector.exe -exportCustomized to write a timestamped .nip next to the exe and exit.",
+        "Restore: click Import and choose the .nip file, or pass the .nip file to the exe. Add -silentImport to skip the success dialog.",
+        "Undo one setting: select it and use Reset setting to default value.",
+        "Undo one game: use Restore profile to NVIDIA default settings, then Apply Changes.",
+        "See what you changed: View Modified Profiles lists every profile with custom values."
+      ]
+    },
+    {
+      "h": "Is NVIDIA Profile Inspector safe?",
+      "body": [
+        "Yes, when it comes from the official GitHub repository. The code is open for anyone to read, it uses NVIDIA's own driver settings interface rather than patching files, and every change can be reset from inside the tool. It cannot damage the graphics card: it changes how the driver behaves, not voltages or clocks.",
+        "The real risk is the settings themselves. The project warns that many entries are hidden, experimental, deprecated, driver-specific or undocumented, so a value may do nothing or cause problems such as crashes, stutter or visual glitches. Most problems come from changing the Global profile, which affects every program, including the desktop. Keep changes in individual game profiles, change one setting at a time, and keep a .nip backup. If a game breaks after an edit, restore its profile to NVIDIA defaults first.",
+        "Some anti-cheat systems and online games may not expect forced driver settings. Profile Inspector does not inject anything into the game, but if a game misbehaves only with your custom profile, reset that profile before you report a bug."
+      ]
+    },
+    {
+      "h": "Does NVIDIA Profile Inspector work with the NVIDIA App?",
+      "body": [
+        "Yes. The NVIDIA App, the older [NVIDIA Control Panel](/nvidia-control-panel/) and Profile Inspector all read and write the same driver profile database, so they work side by side and you do not have to uninstall anything. A change made in one shows up in the others where they display the same setting.",
+        "The catch is that the last change wins. If you set a value in Profile Inspector and later change the same option in the NVIDIA App's graphics settings, the app's value replaces yours. Driver updates can also reset profiles. Export a .nip file after you finish tuning so you can re-import it. If NVIDIA's own tools are misbehaving, see [NVIDIA Control Panel not opening](/nvidia-control-panel-not-opening/); Profile Inspector still works without them because it talks to the driver directly."
+      ]
+    },
+    {
+      "h": "Fixes: when Profile Inspector won't open or a setting doesn't stick",
+      "body": [
+        "Most problems come from permissions, an outdated copy or the driver itself. Work through these in order."
+      ],
+      "list": [
+        "It closes or errors on launch: confirm an NVIDIA driver is installed and working, and that .NET Framework 4.8 is present. Reinstall the driver from NVIDIA if Device Manager shows a problem; see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/).",
+        "Changes do not save: run the exe as administrator and click Apply Changes before closing. Run it from a writable folder, not straight from inside the zip.",
+        "A setting has no effect: restart the game fully, check the change is in the profile the game actually uses, and check the game's own options do not override it. Some settings only apply to certain APIs, drivers or GPUs.",
+        "A setting you read about is missing: download the latest release from GitHub, since setting names are added over time, and make sure your driver is new enough.",
+        "Games crash or stutter after a change: restore that game's profile to NVIDIA defaults. If the problem is everywhere, check the Global profile for changed values.",
+        "Problems started after a driver update: roll back with [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/), then import your .nip backup. For a badly broken driver, a clean removal with [DDU](/how-to-use-ddu/) resets all profiles before a fresh install."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading from a file portal", "Copies on download sites are often old, missing current DLSS and driver setting names, and some wrap the tool in an installer. The only official source is the Releases page of Orbmu2k/nvidiaProfileInspector on GitHub."],
+    ["Editing the Global profile", "The Global profile applies to every program, including the Windows desktop. A forced value that helps one game can break another. Put changes in the specific game's profile so a mistake affects one game only."],
+    ["Skipping the backup", "Without an exported .nip file, a driver clean install or a bad change means rebuilding your tweaks from memory. Exporting takes seconds and Import restores everything."],
+    ["Forgetting Apply Changes", "Profile Inspector does not save as you click. Close it without pressing Apply Changes and your edits are gone, which looks like the setting does not work."],
+    ["Changing many settings at once", "Hidden settings are often undocumented. Change one value, test the game, then move on, so you know which change caused a problem."]
+  ],
+  "bottomLine": "NVIDIA Profile Inspector is the free, open-source way to reach driver settings that NVIDIA Control Panel and the NVIDIA App hide, from frame-rate limits to DLSS overrides. Download it only from Orbmu2k's GitHub Releases page, extract the zip, run it as administrator and export a .nip backup before editing. Make changes in the game's own profile, click Apply Changes and restart the game. If anything goes wrong, reset the setting or restore the profile to NVIDIA defaults. It works alongside the NVIDIA App, but the last change wins.",
+  "faqs": [
+    {
+      "q": "Where is the official NVIDIA Profile Inspector download?",
+      "a": "The official download is on the Releases page of the Orbmu2k/nvidiaProfileInspector repository on GitHub. Download the zip under Assets for the release marked Latest, extract it and run nvidiaProfileInspector.exe. It is free and has no installer, so avoid any site that offers a setup file."
+    },
+    {
+      "q": "Is NVIDIA Profile Inspector made by NVIDIA?",
+      "a": "No. It is an independent, open-source tool by the developer Orbmu2k, released under the MIT license. It uses NVIDIA's driver settings interface to read and edit the same profile database that NVIDIA Control Panel and the NVIDIA App use, but NVIDIA does not make or support it."
+    },
+    {
+      "q": "Do I need to install NVIDIA Profile Inspector?",
+      "a": "No. It is a portable program: extract the zip to a folder and run the exe. It needs administrator rights and .NET Framework 4.8, which Windows 10 and 11 include. To update, replace the folder with a newer release; your settings are stored in the driver, not the folder."
+    },
+    {
+      "q": "Is NVIDIA Inspector the same as NVIDIA Profile Inspector?",
+      "a": "Not quite. NVIDIA Inspector was the developer's older tool that combined GPU information and clock controls with a profile editor. NVIDIA Profile Inspector is the profile editor as its own open-source project on GitHub, and it is the maintained version. For overclocking, use a current tool such as MSI Afterburner."
+    },
+    {
+      "q": "Can NVIDIA Profile Inspector damage my GPU?",
+      "a": "No. It changes driver settings, not voltages or clocks, so it cannot physically harm the card. A bad setting can cause crashes, stutter or visual glitches, which you fix by resetting the setting or restoring the profile to NVIDIA defaults."
+    },
+    {
+      "q": "How do I reset NVIDIA Profile Inspector to default?",
+      "a": "Select a changed setting and reset it to its default value, or use the button that restores the current profile to NVIDIA default settings, then click Apply Changes. Reset one setting or one profile before resetting everything. A clean driver reinstall also returns all profiles to default."
+    },
+    {
+      "q": "Do my Profile Inspector settings survive driver updates?",
+      "a": "Not always. A clean driver installation removes custom profiles, which is why the project's README recommends a backup before driver updates. Export your customized profiles to a .nip file before updating and import it afterward if anything is missing."
+    },
+    {
+      "q": "Can I use NVIDIA Profile Inspector and the NVIDIA App together?",
+      "a": "Yes. Both edit the same driver profiles, so they work side by side. If you change the same setting in both, whichever you changed last applies. Export a .nip backup after tuning so you can restore your values if the app or a driver update overwrites them."
+    }
+  ],
+  "sources": [
+    "Orbmu2k/nvidiaProfileInspector GitHub repository README: features, requirements, backups, safety notice and command-line options",
+    "Orbmu2k/nvidiaProfileInspector GitHub Releases page and release notes (3.0.x)",
+    "nvidiaProfileInspector CustomSettingNames.xml: setting names, groups, descriptions and minimum driver versions",
+    "nvidiaProfileInspector main window source (UI labels: Apply Changes, Export, Import, restore defaults)",
+    "orbmu2k.de, the developer's site linking to the official repository",
+    "NVIDIA App documentation: graphics program settings and DLSS Override",
+    "NVIDIA driver installer documentation: custom and clean installation"
+  ],
+  "products": ["rtx-5070"],
+  "related": ["nvidia-control-panel-not-opening", "how-to-update-nvidia-drivers", "how-to-use-ddu", "msi-afterburner", "how-to-roll-back-nvidia-drivers"]
+}

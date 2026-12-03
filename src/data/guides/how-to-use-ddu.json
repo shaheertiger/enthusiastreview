@@ -36,7 +36,7 @@
     {
       "h": "Restart into Safe Mode",
       "body": [
-        "Wagnardsoft recommends running DDU in Safe Mode, where Windows loads no graphics driver and nothing holds the driver files open. When you open DDU in normal Windows, it shows its launch options and offers to restart into Safe Mode for you. That is the easiest route.",
+        "Wagnardsoft recommends running DDU in Safe Mode (see [how to boot into safe mode](/how-to-boot-into-safe-mode/) if the shortcut below fails), where Windows loads no graphics driver and nothing holds the driver files open. When you open DDU in normal Windows, it shows its launch options and offers to restart into Safe Mode for you. That is the easiest route.",
         "To do it by hand on Windows 11, open Settings, System, Recovery and click Restart now next to Advanced startup. On Windows 10, the same option is under Update and Security, Recovery. Then choose Troubleshoot, Advanced options, Startup Settings, Restart, and press 4 for Safe Mode. If BitLocker device encryption is on, have your recovery key handy in case Windows asks for it."
       ]
     },
@@ -216,5 +216,5 @@
     "Microsoft documentation: Windows Update driver installation behavior"
   ],
   "products": ["rtx-5070", "rx-9070-xt", "arc-b580"],
-  "related": ["how-to-update-amd-chipset-drivers", "how-to-update-amd-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "how-to-update-intel-graphics-drivers", "msi-afterburner"]
+  "related": ["how-to-update-amd-chipset-drivers", "how-to-update-amd-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "how-to-update-intel-graphics-drivers", "msi-afterburner", "nvcleanstall", "how-to-boot-into-safe-mode"]
 }
