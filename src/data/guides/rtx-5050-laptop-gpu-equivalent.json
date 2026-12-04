@@ -37,7 +37,7 @@
     {
       "h": "How TGP Changes the RTX 5050 Laptop's Desktop Match",
       "body": [
-        "TGP (total graphics power) is the power limit the laptop maker sets. NVIDIA allows the RTX 5050 Laptop anywhere from 35 to 100 W, the widest relative range of any RTX 50 laptop chip: the top of the range is nearly three times the bottom. The cores are identical at every setting; what changes is how high and how long they can clock.",
+        "TGP (total graphics power) is the power limit the laptop maker sets. NVIDIA allows the RTX 5050 Laptop anywhere from 35 to 100 W, the widest range of any RTX 50 laptop chip relative to its ceiling: the top is nearly three times the bottom. The cores are identical at every setting; what changes is how high and how long they can clock.",
         "Budget 15 and 16-inch gaming laptops often run it at or near the top of the range. Thin laptops and 14-inch creator models often run it well under 70 W to keep heat and fan noise down. As the [laptop GPU equivalents chart](/laptop-gpu-equivalents/) explains, a laptop GPU near the top of its power range is often 15 to 30 percent faster than the same GPU near the bottom, according to independent reviews.",
         "So every match below names the power level it assumes. All of them are for raster games, plugged in, with the laptop's performance mode on. On battery most gaming laptops cut GPU power sharply, and none of these matches apply."
       ]
@@ -120,7 +120,7 @@
         "Almost all of them at 1080p, with the right settings. At full power, RTX 3060 12GB-class performance means:"
       ],
       "list": [
-        "Esports games (Valorant, Counter-Strike 2, League of Legends, Fortnite at competitive settings): high frame rates at 1080p, enough for a 144 Hz screen in most of them.",
+        "Esports games (Valorant, Counter-Strike 2, League of Legends, Fortnite at competitive settings): high frame rates at 1080p, the lightest load for this GPU.",
         "Recent AAA games: 1080p medium to high, with DLSS Super Resolution on in the heaviest titles. Multi frame generation can push a playable base frame rate higher for a high-refresh screen.",
         "Ray tracing: light ray tracing works at 1080p with DLSS on; heavy ray tracing and path tracing are better left to an RTX 5070 Ti Laptop or above.",
         "1440p and 1600p screens: playable in lighter games and with DLSS upscaling, but 1080p or 1200p is the resolution this GPU suits best.",
@@ -196,5 +196,5 @@
     "NVIDIA GeForce RTX 5050 desktop graphics card specifications (nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5050/)"
   ],
   "products": ["rtx-4060", "rtx-5060", "rx-6600"],
-  "related": ["rtx-5060-laptop-gpu-equivalent", "laptop-gpu-equivalents", "rtx-4060-laptop-gpu-equivalent", "rtx-5070-laptop-gpu-equivalent", "rtx-3050-laptop-gpu-equivalent", "amd-vs-nvidia-gpu-equivalents", "equivalents"]
+  "related": ["rtx-5060-laptop-gpu-equivalent", "laptop-gpu-equivalents", "rtx-4060-laptop-gpu-equivalent", "rtx-5070-laptop-gpu-equivalent", "rtx-3050-laptop-gpu-equivalent", "amd-vs-nvidia-gpu-equivalents"]
 }
