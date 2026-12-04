@@ -63,14 +63,14 @@
       "body": [
         "In NVIDIA terms, the Radeon 780M sits between a desktop GTX 1050 Ti and a GTX 1650 in games. NVIDIA lists the GTX 1650 with 896 CUDA cores, 4 GB of memory and 75 W of board power, and a well-fed 780M at 35 W or more comes close to it on average. In a thin laptop at low power it lands nearer the GTX 1050 Ti.",
         "It is not an RTX 3050 or RTX 4050. A laptop RTX 3050 runs from about GTX 1650 level upward depending on its power limit, so it is a step faster than the 780M at its best and adds DLSS. A laptop RTX 4050 or RTX 5050 is several times faster. See the [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page for where that card lands.",
-        "Against older laptop GPUs, a good 780M laptop is faster than an MX450 or MX550 and roughly level with a GTX 1650 Max-Q laptop."
+        "Against older laptop GPUs, a good 780M laptop is faster than an MX450."
       ]
     },
     {
       "h": "What Is the Radeon 780M Equivalent in AMD?",
       "body": [
-        "Among AMD desktop cards, the 780M lands below an RX 6400 class card at best and well below an [RX 6600](/gear/rx-6600/), which is roughly four to five times faster in games by the broad pattern of independent reviews. Among older AMD integrated graphics, the 780M is a clear step over the Radeon 680M (RDNA 2, also 12 compute units), which lands around a GTX 1050 Ti, and roughly two tiers over Vega 8.",
-        "AMD's own chart places it against the cards on our [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/) page: everything from an RX 6600 up is a different class of performance."
+        "Among AMD desktop cards, the 780M is well below an [RX 6600](/gear/rx-6600/), which is roughly four to five times faster in games by the broad pattern of independent reviews. Among older AMD integrated graphics, the 780M is a clear step over the Radeon 680M (RDNA 2, also 12 compute units), which lands around a GTX 1050 Ti, and roughly two tiers over Vega 8.",
+        "Our [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/) chart places each desktop card against the others: everything from an RX 6600 up is a different class of performance."
       ]
     },
     {
@@ -133,7 +133,7 @@
       },
       "list": [
         "Ryzen 7040 laptops launched in 2023, the Ryzen 8040 refresh in early 2024; both use the same 780M.",
-        "The 8040 chips and the 8700G add a faster NPU for AI tasks; it does not change gaming performance.",
+        "The 8700G and many of these laptop chips include an NPU for AI tasks (Ryzen AI); it does not change gaming performance.",
         "Many handheld PCs, such as the original ROG Ally and Legion Go, use the Ryzen Z1 Extreme, which has 12 RDNA 3 compute units like the 780M. See the [ROG Ally GPU equivalent](/rog-ally-gpu-equivalent/) page."
       ]
     },
@@ -197,7 +197,7 @@
         "More than anything else you can change. The 780M reads all its textures and frame data from system memory, so two memory channels and fast RAM are the difference between GTX 1650-class and GTX 1050 Ti-class results.",
         "Single channel is the big loss. A laptop with one SO-DIMM installed, or a desktop with one stick, halves the bandwidth available to the GPU and can cut gaming performance by roughly a third or more. If your 780M laptop has two slots and one stick, adding a matching second stick is the cheapest upgrade it can get. Laptops with soldered LPDDR5X are always dual channel.",
         "Speed matters next. AMD rates laptop 780M chips for DDR5-5600 or LPDDR5X-7500; LPDDR5X laptops generally give the iGPU more bandwidth than DDR5-5600 SO-DIMM laptops. On the Ryzen 7 8700G, AMD's rated speed is DDR5-5200 with two sticks (DDR5-3600 with four). Many builders run a DDR5-6000 EXPO kit, which counts as memory overclocking but is where independent 8700G reviews show the 780M at its best. Use two sticks, not four.",
-        "Memory size matters less, but the GPU takes its share from it. With 16 GB, games and Windows compete for the same pool; 32 GB leaves more headroom. Some laptops and most AM5 boards let you set how much memory is reserved for graphics; games can also use shared memory beyond that reserve."
+        "Memory size matters less, but the GPU takes its share from it. With 16 GB, games and Windows compete for the same pool; 32 GB leaves more headroom. Some laptops and many AM5 boards let you set how much memory is reserved for graphics; games can also use shared memory beyond that reserve."
       ]
     },
     {
@@ -299,7 +299,7 @@
       "h": "What Games Can the Radeon 780M Play?",
       "body": [
         "The 780M is enough for esports games, older titles and lighter recent games at 1080p low or medium, and many demanding new games at 1080p low with upscaling or at 720p. Valorant, League of Legends, Counter-Strike 2, Fortnite on performance settings, Rocket League and Minecraft run well on a well-configured 780M machine. Demanding 2024 to 2026 releases are a struggle and often need FSR upscaling and the lowest settings to hold 30 fps.",
-        "AMD's driver features help. FSR upscaling, in many games, and AMD Fluid Motion Frames, which AMD's Adrenalin software can apply in DirectX 11 and 12 games, raise frame rates at some cost in image quality and responsiveness. Set the laptop to its highest performance power mode while gaming, and plug it in."
+        "AMD's driver features help. FSR upscaling, in many games, and AMD Fluid Motion Frames in AMD's Adrenalin software raise frame rates at some cost in image quality and responsiveness. Set the laptop to its highest performance power mode while gaming, and plug it in."
       ]
     },
     {
@@ -392,7 +392,7 @@
     },
     {
       "q": "Can the Radeon 780M run Cyberpunk 2077 or GTA 5?",
-      "a": "GTA 5 runs well at 1080p on normal settings. Cyberpunk 2077 is playable at 1080p low with FSR upscaling on a well-configured 780M machine at higher power, at around console-like 30 fps targets rather than high frame rates; thin laptops at 15 W struggle."
+      "a": "GTA 5 runs well at 1080p on normal settings. Cyberpunk 2077 is a struggle: expect 1080p low with FSR upscaling on a well-configured 780M machine at higher power, and lower resolutions on thin laptops at 15 W."
     }
   ],
   "sources": [
