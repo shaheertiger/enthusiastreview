@@ -1,0 +1,180 @@
+{
+  "slug": "radeon-8060s-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "Radeon 8060S GPU Equivalent: 40 CUs vs RTX 4060 and 4070",
+  "h1": "Radeon 8060S GPU Equivalent",
+  "query": "radeon 8060s gpu equivalent",
+  "description": "The Radeon 8060S has 40 RDNA 3.5 compute units and plays games roughly like a desktop RTX 4060, between an RTX 4060 and RTX 4070 Laptop at high power.",
+  "dek": "The closest NVIDIA and AMD graphics to the Radeon 8060S in Ryzen AI Max+ (Strix Halo) laptops and mini PCs, with the chips that use it, its memory and how power changes the match.",
+  "quickAnswer": "At the higher power limits used in larger laptops and mini PCs, the Radeon 8060S in the Ryzen AI Max+ 395 performs roughly like a desktop RTX 4060, or between an RTX 4060 Laptop and an RTX 4070 Laptop. It has 40 RDNA 3.5 compute units on a 256-bit LPDDR5X bus. In thin systems at low power it drops about a tier. The 32 CU Radeon 8050S sits a step below.",
+  "intro": [
+    "The Radeon 8060S is the integrated GPU in AMD's Ryzen AI Max+ chips, codenamed Strix Halo, found in the ASUS ROG Flow Z13 (2025), the HP ZBook Ultra G1a and a growing number of mini PCs. It is far bigger than any other integrated GPU, so the usual iGPU comparisons do not apply. This page matches it to the dedicated desktop and laptop graphics it performs most like in games.",
+    "Specs come from AMD's and NVIDIA's official spec pages. The matches are estimates from those specs, the GPU class and the broad pattern of independent reviews, rounded to the nearest card. We have not tested these systems. The power limit the system maker sets changes the result more than anything else, so read the first section before comparing two machines."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why Power Changes the Answer",
+      "body": [
+        "AMD rates the Ryzen AI Max+ 395 at a default TDP of 55 W, with a configurable range of 45 to 120 W. That power is shared between 16 CPU cores and the 40 compute unit GPU. A tablet such as the ROG Flow Z13 runs toward the lower end of that range; larger laptops and mini PCs with bigger coolers run toward the top. The same Radeon 8060S can land a full tier apart in two systems.",
+        "Memory is the other half of the story. Ordinary integrated graphics, such as the Radeon 890M, share a 128-bit memory bus with the CPU, and that bandwidth caps them near a GTX 1650 however many compute units they have. Strix Halo uses a 256-bit LPDDR5X-8000 bus, which AMD puts at 256 GB/s, plus 32 MB of Infinity Cache on the GPU side. That is why the 8060S reaches dedicated GPU territory.",
+        "The matches below are for a system running the chip at a high power limit, unless the row says otherwise. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/), and for dedicated laptop graphics the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ]
+    },
+    {
+      "h": "Radeon 8060S GPU Equivalents: Desktop and Laptop",
+      "body": [
+        "The closest desktop card and laptop GPU for each Strix Halo graphics version and power level, in games, estimated. All Ryzen AI Max chips use RDNA 3.5 graphics; the compute unit count and memory bus are from AMD's spec pages."
+      ],
+      "table": {
+        "caption": "Strix Halo integrated graphics to desktop and laptop GPUs, gaming, estimated",
+        "head": ["GPU and setting", "Compute units / bus", "Closest desktop card", "Closest laptop GPU"],
+        "rows": [
+          ["Radeon 8060S, high power (larger laptops, mini PCs)", "40 CUs / 256-bit", "RTX 4060 class; RX 7600 on the AMD side", "Between RTX 4060 Laptop and RTX 4070 Laptop"],
+          ["Radeon 8060S, low power (tablets, thin laptops)", "40 CUs / 256-bit", "About a tier lower, near RTX 3060 12GB or below", "Around RTX 4060 Laptop or a little below"],
+          ["Radeon 8050S", "32 CUs / 256-bit", "A step below the 8060S", "Below the 8060S at the same power"],
+          ["Radeon 8040S", "16 CUs / 128-bit", "Near GTX 1650 class on paper", "Close to Radeon 890M on paper"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 8060S Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the Radeon 8060S at a high power limit is roughly a desktop RTX 4060, or a laptop GPU between the RTX 4060 Laptop and the RTX 4070 Laptop. That is the same class our [RTX 4070 Laptop GPU equivalent](/rtx-4070-laptop-gpu-equivalent/) page gives a full-power RTX 4070 Laptop, and close to a full-power RTX 5060 Laptop.",
+        "AMD's own claim is a little higher. AMD says the Radeon 8060S averages 14 percent more performance than the RTX 4070 Laptop GPU in the previous generation ROG Flow Z13. That is a vendor comparison against one specific, power-limited tablet, not against a full-power RTX 4070 Laptop in a thick gaming laptop, so treat it as a best case.",
+        "Where NVIDIA keeps a lead is features. DLSS upscaling and frame generation, and stronger ray tracing hardware, favor RTX cards of the same raster class. In ray traced games, expect the 8060S to fall behind an RTX 4060 or RTX 4070 Laptop."
+      ]
+    },
+    {
+      "h": "Radeon 8060S Specs",
+      "body": [
+        "AMD's spec page for the Ryzen AI Max+ 395 lists the Radeon 8060S with 40 graphics cores (compute units) at up to 2,900 MHz, RDNA 3.5 architecture, DirectX 12, DisplayPort 2.1 with UHBR20 and HDMI 2.1, and up to four displays. The media engine decodes and encodes AV1 and HEVC. There is no separate video memory: the GPU uses part of the system's LPDDR5X."
+      ],
+      "table": {
+        "caption": "Radeon 8060S and Ryzen AI Max+ 395 specifications, from AMD",
+        "head": ["Spec", "Radeon 8060S (Ryzen AI Max+ 395)"],
+        "rows": [
+          ["Architecture", "RDNA 3.5"],
+          ["Compute units", "40"],
+          ["Graphics clock", "Up to 2,900 MHz"],
+          ["Memory", "256-bit LPDDR5X-8000, shared with CPU, up to 128 GB"],
+          ["Memory bandwidth", "256 GB/s (AMD figure)"],
+          ["Infinity Cache", "Up to 32 MB"],
+          ["Dedicated graphics memory", "Up to 96 GB on 128 GB systems (Variable Graphics Memory)"],
+          ["CPU", "16 Zen 5 cores, 32 threads, up to 5.1 GHz"],
+          ["TDP", "55 W default, 45 to 120 W configurable"],
+          ["Display outputs", "DisplayPort 2.1 (UHBR20), HDMI 2.1, up to 4 displays"]
+        ]
+      }
+    },
+    {
+      "h": "Which Chips and Laptops Use the Radeon 8060S?",
+      "body": [
+        "The Radeon 8060S is in every Ryzen AI Max+ chip, not only the 395. AMD's spec pages list the full 40 CU, 2,900 MHz version in the Ryzen AI Max+ 395 and Max+ PRO 395 with 16 cores, the Max+ 392 with 12 cores and the Max+ 388 with 8 cores. The non-plus Ryzen AI Max 390 and Max 385 use the cut-down Radeon 8050S, and the Max PRO 380 uses the much smaller Radeon 8040S.",
+        "So the plus sign is the quick tell: Ryzen AI Max+ means the full 8060S, and plain Ryzen AI Max means a smaller GPU. For gaming, a Max+ 388 or 392 gets the same GPU as the 395 with fewer CPU cores.",
+        "Systems AMD itself names include the ASUS ROG Flow Z13 (2025), a 13-inch gaming tablet, and the HP ZBook Ultra G1a, a 14-inch mobile workstation with the PRO version. AMD lists the chips for both laptops and desktops, so they also ship in small desktops and mini PCs, which usually allow the higher power limits."
+      ],
+      "table": {
+        "caption": "Ryzen AI Max chips and their graphics, from AMD spec pages",
+        "head": ["Chip", "CPU cores / threads", "GPU", "Compute units", "GPU clock", "Max memory"],
+        "rows": [
+          ["Ryzen AI Max+ 395 / Max+ PRO 395", "16 / 32", "Radeon 8060S", "40", "2,900 MHz", "128 GB, 256-bit"],
+          ["Ryzen AI Max+ 392", "12 / 24", "Radeon 8060S", "40", "2,900 MHz", "128 GB, 256-bit"],
+          ["Ryzen AI Max+ 388", "8 / 16", "Radeon 8060S", "40", "2,900 MHz", "128 GB, 256-bit"],
+          ["Ryzen AI Max 390", "12 / 24", "Radeon 8050S", "32", "2,800 MHz", "128 GB, 256-bit"],
+          ["Ryzen AI Max 385", "8 / 16", "Radeon 8050S", "32", "2,800 MHz", "128 GB, 256-bit"],
+          ["Ryzen AI Max PRO 380", "6 / 12", "Radeon 8040S", "16", "2,800 MHz", "64 GB, 128-bit"]
+        ]
+      }
+    },
+    {
+      "h": "How Much VRAM Does the Radeon 8060S Have?",
+      "body": [
+        "As much as the system sets aside for it. The Radeon 8060S has no memory of its own; it uses the system's LPDDR5X. AMD's Variable Graphics Memory feature lets you turn a share of system RAM into dedicated graphics memory: up to 48 GB on a 64 GB system and up to 96 GB on a 128 GB system, according to AMD. You change it in AMD Software: Adrenalin Edition, and it takes a restart.",
+        "AMD separates this from shared graphics memory. By default, Windows lets integrated graphics borrow up to half the system RAM as shared memory, which stays available to the CPU. Dedicated memory set through Variable Graphics Memory is taken away from the CPU. AMD's suggested settings are Default for casual users, Medium for gamers, High for power users and a custom 75 percent for AI work.",
+        "For games, the 8060S rarely needs more than the 8 GB that an RTX 4060, RTX 4070 Laptop or RTX 5060 Laptop carries, but it never runs out the way an 8 GB card can at high texture settings. The huge allocations matter for local AI: AMD says a 128 GB Ryzen AI Max+ 395 can run language models of up to 128 billion parameters at 4-bit in llama.cpp on Windows, far beyond any consumer graphics card's VRAM.",
+        "The catch is that LPDDR5X is soldered. Whatever memory the system ships with is what it keeps, so pick 64 GB or 128 GB at purchase if AI is part of the plan, and check that 32 GB systems leave enough for both the CPU and games."
+      ]
+    },
+    {
+      "h": "Radeon 8060S vs Radeon 890M: How Much Faster?",
+      "body": [
+        "Much faster, roughly two tiers. The Radeon 890M in the Ryzen AI 9 HX 370 has 16 RDNA 3.5 compute units at the same 2,900 MHz, on a 128-bit memory bus, and performs roughly like a GTX 1650. The 8060S has 2.5 times the compute units and twice the memory bus width, which takes it to RTX 4060 class.",
+        "The trade-off is power. AMD rates the HX 370 at a 28 W default TDP with a 15 to 54 W range, against 55 W and 45 to 120 W for the Max+ 395. The 890M suits thin all-day laptops; the 8060S suits larger laptops, gaming tablets and mini PCs that can feed and cool it."
+      ],
+      "table": {
+        "caption": "Radeon 8060S against other AMD integrated graphics, from AMD spec pages",
+        "head": ["iGPU", "Chip", "Compute units", "Memory bus", "Default TDP", "Gaming class (estimate)"],
+        "rows": [
+          ["Radeon 8060S", "Ryzen AI Max+ 395", "40", "256-bit LPDDR5X", "55 W", "RTX 4060 class at high power"],
+          ["Radeon 8050S", "Ryzen AI Max 390, 385", "32", "256-bit LPDDR5X", "55 W", "A step below the 8060S"],
+          ["Radeon 890M", "Ryzen AI 9 HX 370", "16", "Dual-channel (128-bit)", "28 W", "GTX 1650 (roughly)"],
+          ["Radeon 780M", "Ryzen 7 8700G (desktop)", "12", "Dual-channel DDR5", "65 W", "Between GTX 1050 Ti and GTX 1650"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 8060S vs RTX 4060, RTX 4070 and RTX 5060 Laptop",
+      "body": [
+        "The laptop GPUs people cross-shop against Strix Halo all land in the same broad class. A full-power RTX 4060 Laptop is roughly a desktop RTX 3060 12GB, a little below the 8060S at high power. A full-power RTX 4070 Laptop and RTX 5060 Laptop are both roughly a desktop RTX 4060, level with the 8060S at high power. At low power the 8060S slips to RTX 4060 Laptop level or below, just as a low-wattage RTX laptop does.",
+        "NVIDIA lists 3,072 CUDA cores and 8 GB of GDDR6 for the RTX 4060 Laptop, 4,608 CUDA cores and 8 GB of GDDR6 for the RTX 4070 Laptop, and 3,328 CUDA cores and 8 GB of GDDR7 for the RTX 5060 Laptop. Those cards win on DLSS, frame generation and ray tracing. The 8060S wins on memory capacity and usually on size and weight, since there is no second chip to cool. See the [RTX 4060 Laptop](/rtx-4060-laptop-gpu-equivalent/) and [RTX 5060 Laptop](/rtx-5060-laptop-gpu-equivalent/) pages for how each varies with power."
+      ],
+      "table": {
+        "caption": "Radeon 8060S against NVIDIA laptop GPUs, gaming, estimated",
+        "head": ["GPU", "Shaders / memory (official)", "Closest desktop card at full power", "Versus 8060S at high power"],
+        "rows": [
+          ["RTX 4070 Laptop", "4,608 CUDA / 8 GB GDDR6", "RTX 4060 (roughly)", "About level; ahead with ray tracing and DLSS"],
+          ["RTX 5060 Laptop", "3,328 CUDA / 8 GB GDDR7", "RTX 4060 (roughly)", "About level; ahead with ray tracing and DLSS 4"],
+          ["Radeon 8060S", "40 CUs / up to 96 GB shared LPDDR5X", "RTX 4060 class", "Baseline"],
+          ["RTX 4060 Laptop", "3,072 CUDA / 8 GB GDDR6", "RTX 3060 12GB (roughly)", "A little slower in raster"],
+          ["RTX 4050 Laptop", "2,560 CUDA / 6 GB GDDR6", "Just above RTX 3050 8GB", "Clearly slower"]
+        ]
+      }
+    },
+    {
+      "h": "What Games Can the Radeon 8060S Play?",
+      "body": [
+        "At a high power limit, the Radeon 8060S is the only integrated GPU that plays most new games at 1080p high, the way a desktop RTX 4060 does. Esports and older games run at high frame rates, and 1440p is workable in lighter titles or with FSR upscaling. Heavy ray tracing and the most demanding new releases need lower settings and upscaling, as they do on an RTX 4060.",
+        "Because it is an x86 Windows chip with standard AMD Radeon drivers, the whole PC library runs, including games with anti-cheat, unlike Arm laptops. AMD Software: Adrenalin Edition adds driver-level tools: HYPR-RX turns on FSR or Radeon Super Resolution, AMD Fluid Motion Frames frame generation and Radeon Anti-Lag in one click.",
+        "Three things get the most out of it. Plug the system in and pick the highest performance mode, since the power limit is the biggest factor. Keep the AMD graphics driver current; our guide on [how to update AMD drivers](/how-to-update-amd-drivers/) covers the steps. And leave Variable Graphics Memory at AMD's Medium setting for gaming rather than giving the GPU memory the CPU needs."
+      ]
+    },
+    {
+      "h": "Radeon 8050S and 8040S: How Much Slower?",
+      "body": [
+        "The Radeon 8050S in the Ryzen AI Max 390 and Max 385 keeps the 256-bit memory bus but has 32 compute units at up to 2,800 MHz, 20 percent fewer than the 8060S at a slightly lower clock. Expect it a step below the 8060S at the same power, still well above any mainstream integrated GPU.",
+        "The Radeon 8040S in the Ryzen AI Max PRO 380 is a different class: 16 compute units on a 128-bit bus with a 64 GB memory limit. On paper that is the same shape as the Radeon 890M, so expect roughly GTX 1650 class graphics, not RTX 4060 class. If gaming matters, check that a Strix Halo system has a Max+ chip."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Assuming every Ryzen AI Max has the 8060S", "Only the Max+ chips (395, 392, 388) have the full 40 CU Radeon 8060S. The Max 390 and 385 have the 32 CU 8050S, and the Max PRO 380 has the 16 CU 8040S, which is closer to a Radeon 890M than to an RTX 4060."],
+    ["Ignoring the power limit", "AMD allows 45 to 120 W for the same chip. A tablet or thin laptop near the bottom of that range lands about a tier below a mini PC or large laptop near the top. Check the system's power settings and reviews of that model, not just the chip name."],
+    ["Taking AMD's RTX 4070 claim as a general rule", "AMD's 14 percent lead over the RTX 4070 Laptop is against the power-limited GPU in the previous ROG Flow Z13. A full-power RTX 4070 or RTX 5060 Laptop in a thicker gaming laptop is about level with the 8060S, and ahead with ray tracing."],
+    ["Buying too little memory", "LPDDR5X is soldered and the GPU takes its video memory from it. A 32 GB system works for games, but local AI needs 64 or 128 GB, and memory cannot be added later."]
+  ],
+  "bottomLine": "The Radeon 8060S, with 40 RDNA 3.5 compute units on a 256-bit LPDDR5X bus, performs roughly like a desktop RTX 4060 at a high power limit, between an RTX 4060 Laptop and an RTX 4070 Laptop, and close to a full-power RTX 5060 Laptop. At low power it drops about a tier. It is two tiers above a Radeon 890M and can use up to 96 GB as video memory. Only Max+ chips have it; the Max 390 and 385 use the slower 8050S.",
+  "faqs": [
+    {"q": "What GPU is the Radeon 8060S equivalent to?", "a": "At a high power limit, roughly a desktop RTX 4060, or a laptop GPU between the RTX 4060 Laptop and RTX 4070 Laptop. In tablets and thin laptops running at low power, it lands about a tier lower, near an RTX 4060 Laptop or below."},
+    {"q": "Is the Radeon 8060S better than an RTX 4060 Laptop?", "a": "At a high power limit, a little better in raster games. A full-power RTX 4060 Laptop is roughly a desktop RTX 3060 12GB, a step below the 8060S. The RTX 4060 Laptop still has DLSS and stronger ray tracing, and a low-power 8060S system can fall level with it."},
+    {"q": "Is the Radeon 8060S as fast as an RTX 4070 Laptop?", "a": "About level at high power. AMD claims a 14 percent average lead over the RTX 4070 Laptop in the previous ROG Flow Z13, but that GPU was power-limited. A full-power RTX 4070 Laptop lands near a desktop RTX 4060, the same class as the 8060S, and wins with ray tracing."},
+    {"q": "Is the Radeon 8060S better than an RTX 5060 Laptop?", "a": "They are in the same class. A full-power RTX 5060 Laptop performs roughly like a desktop RTX 4060, about level with the 8060S at high power. The RTX 5060 Laptop adds DLSS 4 and better ray tracing; the 8060S adds far more video memory."},
+    {"q": "How much VRAM does the Radeon 8060S have?", "a": "It has no memory of its own. With AMD Variable Graphics Memory, it can take up to 48 GB as dedicated graphics memory on a 64 GB system and up to 96 GB on a 128 GB system, set in AMD Software: Adrenalin Edition."},
+    {"q": "Which processors have the Radeon 8060S?", "a": "The Ryzen AI Max+ chips: the Max+ 395, Max+ PRO 395, Max+ 392 and Max+ 388, all with 40 compute units at up to 2,900 MHz. The Ryzen AI Max 390 and 385 have the 32 CU Radeon 8050S instead."},
+    {"q": "Is the Radeon 8060S faster than the Radeon 890M?", "a": "Yes, by roughly two tiers. The 8060S has 40 compute units and a 256-bit memory bus against the 890M's 16 units and 128-bit bus. The 890M performs roughly like a GTX 1650; the 8060S at high power like an RTX 4060."},
+    {"q": "Can the Radeon 8060S play games at 1440p?", "a": "Lighter and older games, yes, and many newer ones with FSR upscaling at a high power limit. Most new games are a better fit at 1080p high, the same as on a desktop RTX 4060. Heavy ray tracing needs lower settings."}
+  ],
+  "sources": [
+    "AMD Ryzen AI Max+ 395 product specifications (amd.com)",
+    "AMD Ryzen AI Max+ PRO 395, Max+ 392 and Max+ 388 product specifications (amd.com)",
+    "AMD Ryzen AI Max 390, Max 385 and Max PRO 380 product specifications (amd.com)",
+    "AMD Ryzen AI 9 HX 370 (Radeon 890M) product specifications (amd.com)",
+    "AMD blog: Experience Unparalleled Performance with the AMD Ryzen AI Max+ 395 Processor",
+    "AMD blog: FAQs on AMD Variable Graphics Memory, VRAM and AI model sizes",
+    "AMD blog: Exploring the AMD Ryzen AI Max PRO Series and the HP ZBook Ultra G1a",
+    "NVIDIA GeForce RTX 40 Series and RTX 50 Series laptop spec pages, and RTX 4060 desktop specs (nvidia.com)"
+  ],
+  "products": ["rtx-4060", "rtx-5060"],
+  "related": ["integrated-graphics-equivalents", "laptop-gpu-equivalents", "rtx-4070-laptop-gpu-equivalent", "rtx-5060-laptop-gpu-equivalent", "rtx-4060-laptop-gpu-equivalent"]
+}

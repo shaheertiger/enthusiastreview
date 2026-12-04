@@ -206,6 +206,19 @@ with the exact query and "3 Ways", plus FAQs for the NVIDIA App clean-install an
 `/how-to-update-intel-graphics-drivers/`; MSI Dragon Center (3,188) and "msi driver utility installer" (3,037)
 next to `/msi-center/`; "how to reset graphics card" (1,342). Check the NVIDIA drivers rewrite CTR on 10 Dec.
 
+**4 Dec:** ~69 search visits in 24h (Bing 28, DuckDuckGo 26, Brave 10). Bing's latest day (2 Dec) set another
+high: 4,330 impressions / 36 clicks. The `/equivalents` hub led (9 vs 3.9 average), `/how-to-enter-msi-bios` beat
+its average for a 3rd day (4 vs 1.1) and `/how-to-update-asus-bios` rose (3 vs 1.4). The 3 Dec pages got first
+search visits within a day (Safe Mode 1, NVIDIA Control Panel 1). **Learned: the equivalents hub is again the top
+page, so the daily run goes back to single-chip equivalents pages next to it; Bing's keyword tool shows little
+demand for "equivalent" phrasing, so pick chips by the chip name's own Bing volume (GetKeywordStats).**
+Wrote Radeon 780M (871), Radeon 8060S (527), RTX 4050 Laptop (327 + 172) and RTX 5050 Laptop (341; "rtx 5050"
+3,871) equivalents. Rewrote `/how-to-update-amd-drivers/` (493 impr / 2 clicks, pos 6): exact-query title with
+"3 Ways", FAQs for "amd auto detect" (4,031) and "update AMD Software". MSI Dragon Center skipped: `/msi-center/`
+already covers it. **Next targets:** Radeon 890M (373), RTX 5090 Laptop (643; check `/rtx-5080-laptop-gpu-equivalent/`
+first, it covers the 5090 Laptop in its title), Radeon 880M / 760M only with Bing volume; check the NVIDIA and AMD
+driver rewrites' CTR on 10-11 Dec.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

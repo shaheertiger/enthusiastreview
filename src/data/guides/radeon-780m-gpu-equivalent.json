@@ -1,0 +1,420 @@
+{
+  "slug": "radeon-780m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "title": "Radeon 780M GPU Equivalent: GTX 1650 Class, 12 RDNA 3 CUs",
+  "h1": "Radeon 780M GPU Equivalent",
+  "query": "radeon 780m gpu equivalent",
+  "description": "The Radeon 780M's 12 RDNA 3 CUs play games between a GTX 1050 Ti and GTX 1650, near a 1650 with fast dual-channel RAM. See every chip that has it.",
+  "dek": "The closest NVIDIA and AMD graphics cards to the Radeon 780M in Ryzen 7040, 8040 and 8000G chips, with the memory and power settings that move the answer by a full tier.",
+  "quickAnswer": "The Radeon 780M, with 12 RDNA 3 compute units at up to 2.7 to 2.9 GHz, plays games between a desktop GTX 1050 Ti and a GTX 1650. With fast dual-channel memory and 35 W or more, as in a Ryzen 7 8700G desktop or a Ryzen 9 8945HS laptop, it comes close to a GTX 1650. In a thin laptop at 15 to 25 W it lands nearer a GTX 1050 Ti.",
+  "intro": [
+    "The Radeon 780M is AMD's integrated graphics in the Ryzen 7 and Ryzen 9 chips of the Ryzen 7040 and 8040 laptop series and in the Ryzen 7 8700G desktop processor. This page matches it to the desktop and laptop graphics cards that perform most like it in games, lists which chips have it, and compares it with the Radeon 760M, 880M and 890M and Intel's Arc and Iris Xe graphics.",
+    "Matches are estimates from AMD's, NVIDIA's and Intel's published specs and the broad pattern of independent reviews, rounded to the nearest card. We have not bench-tested these chips. Two Radeon 780M machines can differ by a full tier, so read the memory and power section before comparing."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Match, and Why Two 780M Machines Differ",
+      "body": [
+        "The Radeon 780M has no memory of its own. It shares the system RAM with the CPU, so memory bandwidth limits it more than its 12 compute units do. AMD lists two memory channels for every 780M chip, with DDR5-5600 or LPDDR5X-7500 in laptops and DDR5-5200 for two sticks on the Ryzen 7 8700G desktop.",
+        "Power is the second factor. AMD rates the Ryzen 7 8840U at 28 W with a configurable range of 15 to 30 W, the Ryzen 9 8945HS at 45 W (35 to 54 W) and the Ryzen 7 8700G at 65 W. The same 12 compute units run at much lower clocks in a 15 W thin-and-light than in a 54 W laptop or a desktop, and frame rates follow.",
+        "The ranges below run from a low-power, well-configured laptop to a well-cooled machine with fast dual-channel memory. They match the [integrated graphics equivalents chart](/integrated-graphics-equivalents/), which places the 780M against every other iGPU."
+      ]
+    },
+    {
+      "h": "Radeon 780M GPU Equivalents: Desktop and Laptop",
+      "body": [
+        "The closest desktop card, laptop GPU and integrated GPU to the Radeon 780M at each power and memory setting, estimated. Read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/) for laptops with a dedicated GPU."
+      ],
+      "table": {
+        "caption": "Radeon 780M to desktop, laptop and integrated graphics, gaming, estimated",
+        "head": [
+          "Radeon 780M setup",
+          "Closest desktop card",
+          "Closest laptop or integrated GPU"
+        ],
+        "rows": [
+          [
+            "Ryzen 7 8700G desktop, dual-channel DDR5",
+            "A little below a GTX 1650",
+            "Near Radeon 890M at lower power"
+          ],
+          [
+            "Laptop at 35 W or more, LPDDR5X-7500 or DDR5-5600",
+            "Close to a GTX 1650",
+            "Meteor Lake Arc (8 Xe cores)"
+          ],
+          [
+            "Thin laptop at 15 to 25 W",
+            "GTX 1050 Ti (roughly)",
+            "Above Radeon 680M"
+          ],
+          [
+            "Any 780M with one RAM stick (single channel)",
+            "Below a GTX 1050 Ti",
+            "Near Radeon 680M or lower"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 780M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the Radeon 780M sits between a desktop GTX 1050 Ti and a GTX 1650 in games. NVIDIA lists the GTX 1650 with 896 CUDA cores, 4 GB of memory and 75 W of board power, and a well-fed 780M at 35 W or more comes close to it on average. In a thin laptop at low power it lands nearer the GTX 1050 Ti.",
+        "It is not an RTX 3050 or RTX 4050. A laptop RTX 3050 runs from about GTX 1650 level upward depending on its power limit, so it is a step faster than the 780M at its best and adds DLSS. A laptop RTX 4050 or RTX 5050 is several times faster. See the [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page for where that card lands.",
+        "Against older laptop GPUs, a good 780M laptop is faster than an MX450."
+      ]
+    },
+    {
+      "h": "What Is the Radeon 780M Equivalent in AMD?",
+      "body": [
+        "Among AMD desktop cards, the 780M is well below an [RX 6600](/gear/rx-6600/), which is roughly four to five times faster in games by the broad pattern of independent reviews. Among older AMD integrated graphics, the 780M is a clear step over the Radeon 680M (RDNA 2, also 12 compute units), which lands around a GTX 1050 Ti, and roughly two tiers over Vega 8.",
+        "Our [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/) chart places each desktop card against the others: everything from an RX 6600 up is a different class of performance."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 780M Graphics?",
+      "body": [
+        "AMD uses the Radeon 780M in its 8-core Ryzen 7 and Ryzen 9 chips of the 7040 and 8040 laptop series and in one desktop chip, the Ryzen 7 8700G. The Ryzen 5 versions use the smaller Radeon 760M, and the cheaper Ryzen 5 7540U and desktop Ryzen 5 8500G use the Radeon 740M. AMD's spec pages list the following."
+      ],
+      "table": {
+        "caption": "Radeon 780M chips, from AMD's spec pages",
+        "head": [
+          "Processor",
+          "Type",
+          "Graphics clock (up to)",
+          "Default TDP (cTDP range)"
+        ],
+        "rows": [
+          [
+            "Ryzen 7 8700G",
+            "Desktop, socket AM5",
+            "2,900 MHz",
+            "65 W (45 to 65 W)"
+          ],
+          [
+            "Ryzen 9 8945HS",
+            "Laptop",
+            "2,800 MHz",
+            "45 W (35 to 54 W)"
+          ],
+          [
+            "Ryzen 9 7940HS",
+            "Laptop",
+            "2,800 MHz",
+            "35 to 54 W"
+          ],
+          [
+            "Ryzen 7 8845HS",
+            "Laptop",
+            "2,700 MHz",
+            "45 W"
+          ],
+          [
+            "Ryzen 7 7840HS",
+            "Laptop",
+            "2,700 MHz",
+            "35 to 54 W"
+          ],
+          [
+            "Ryzen 7 8840U",
+            "Laptop",
+            "2,700 MHz",
+            "28 W (15 to 30 W)"
+          ],
+          [
+            "Ryzen 7 7840U",
+            "Laptop",
+            "2,700 MHz",
+            "28 W (15 to 30 W)"
+          ]
+        ]
+      },
+      "list": [
+        "Ryzen 7040 laptops launched in 2023, the Ryzen 8040 refresh in early 2024; both use the same 780M.",
+        "The 8700G and many of these laptop chips include an NPU for AI tasks (Ryzen AI); it does not change gaming performance.",
+        "Many handheld PCs, such as the original ROG Ally and Legion Go, use the Ryzen Z1 Extreme, which has 12 RDNA 3 compute units like the 780M. See the [ROG Ally GPU equivalent](/rog-ally-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "Radeon 780M Specs: RDNA 3, 12 Compute Units",
+      "body": [
+        "AMD introduced the Ryzen 7040 series with integrated RDNA 3 graphics, the same generation as its Radeon RX 7000 desktop cards. The 780M has 12 compute units. AMD lists its clock at up to 2,700 MHz in the Ryzen 7 7840U, 8840U and 8845HS, 2,800 MHz in the Ryzen 9 7940HS and 8945HS, and 2,900 MHz in the desktop Ryzen 7 8700G. It supports DirectX 12.",
+        "The clock differences between chips are small next to the effect of power limits and memory. A Ryzen 7 8840U laptop configured at 30 W with LPDDR5X-7500 can outrun a Ryzen 9 8945HS laptop with a single stick of DDR5."
+      ],
+      "table": {
+        "caption": "Radeon 780M and its neighbors, from AMD's spec pages",
+        "head": [
+          "iGPU",
+          "Architecture",
+          "Compute units",
+          "Graphics clock (up to)",
+          "Example chip"
+        ],
+        "rows": [
+          [
+            "Radeon 890M",
+            "RDNA 3.5",
+            "16",
+            "2,900 MHz",
+            "Ryzen AI 9 HX 370"
+          ],
+          [
+            "Radeon 880M",
+            "RDNA 3.5",
+            "12",
+            "2,900 MHz",
+            "Ryzen AI 9 365"
+          ],
+          [
+            "Radeon 780M",
+            "RDNA 3",
+            "12",
+            "2,700 to 2,900 MHz",
+            "Ryzen 7 8840U, Ryzen 7 8700G"
+          ],
+          [
+            "Radeon 760M",
+            "RDNA 3",
+            "8",
+            "2,600 to 2,800 MHz",
+            "Ryzen 5 8640U, Ryzen 5 8600G"
+          ],
+          [
+            "Radeon 740M",
+            "RDNA 3",
+            "4",
+            "2,800 MHz",
+            "Ryzen 5 8500G"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Much Does RAM Speed and Dual Channel Matter for the 780M?",
+      "body": [
+        "More than anything else you can change. The 780M reads all its textures and frame data from system memory, so two memory channels and fast RAM are the difference between GTX 1650-class and GTX 1050 Ti-class results.",
+        "Single channel is the big loss. A laptop with one SO-DIMM installed, or a desktop with one stick, halves the bandwidth available to the GPU and can cut gaming performance by roughly a third or more. If your 780M laptop has two slots and one stick, adding a matching second stick is the cheapest upgrade it can get. Laptops with soldered LPDDR5X are always dual channel.",
+        "Speed matters next. AMD rates laptop 780M chips for DDR5-5600 or LPDDR5X-7500; LPDDR5X laptops generally give the iGPU more bandwidth than DDR5-5600 SO-DIMM laptops. On the Ryzen 7 8700G, AMD's rated speed is DDR5-5200 with two sticks (DDR5-3600 with four). Many builders run a DDR5-6000 EXPO kit, which counts as memory overclocking but is where independent 8700G reviews show the 780M at its best. Use two sticks, not four.",
+        "Memory size matters less, but the GPU takes its share from it. With 16 GB, games and Windows compete for the same pool; 32 GB leaves more headroom. Some laptops and many AM5 boards let you set how much memory is reserved for graphics; games can also use shared memory beyond that reserve."
+      ]
+    },
+    {
+      "h": "Radeon 780M vs Radeon 760M, 880M and 890M",
+      "body": [
+        "The Radeon 760M in Ryzen 5 chips has 8 compute units instead of 12 and lands about 20 to 30 percent below the 780M, around a GTX 1050 to GTX 1050 Ti. The 880M in Ryzen AI 300 chips has the same 12 compute units on the newer RDNA 3.5 design and performs close to the 780M; it is not a meaningful gaming upgrade.",
+        "The Radeon 890M adds four compute units (16 in all) and is usually 10 to 25 percent faster at higher power, roughly GTX 1650 level. That is a modest step rather than a full tier, because the 890M is held back by the same dual-channel memory bandwidth."
+      ],
+      "table": {
+        "caption": "Radeon 780M against other AMD integrated graphics, gaming, estimated",
+        "head": [
+          "iGPU",
+          "Closest desktop card",
+          "Versus Radeon 780M"
+        ],
+        "rows": [
+          [
+            "Radeon 890M",
+            "GTX 1650 (roughly)",
+            "10 to 25 percent faster at higher power"
+          ],
+          [
+            "Radeon 880M",
+            "Between GTX 1050 Ti and GTX 1650",
+            "Close"
+          ],
+          [
+            "Radeon 780M",
+            "Between GTX 1050 Ti and GTX 1650",
+            "Baseline"
+          ],
+          [
+            "Radeon 760M",
+            "GTX 1050 to GTX 1050 Ti",
+            "About 20 to 30 percent slower"
+          ],
+          [
+            "Radeon 680M",
+            "GTX 1050 Ti (roughly)",
+            "A step slower"
+          ],
+          [
+            "Radeon 740M",
+            "Below GTX 1050; above GT 1030",
+            "Much slower"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 780M vs Intel Arc and Iris Xe: Which Is Faster?",
+      "body": [
+        "Against Intel's current integrated graphics, the 780M is level with Meteor Lake Arc and usually a little behind the Arc 140V. Intel lists the Arc 140V in the Core Ultra 7 258V with 8 Xe cores at up to 1.95 GHz and LPDDR5X-8533 built into the chip package, which is a large part of why it does well at 15 to 20 W. The Meteor Lake Arc graphics in the Core Ultra 7 155H, with 8 Xe cores, lands close to the 780M when it has dual-channel memory.",
+        "Against Intel Iris Xe, the 780M is much faster, about double or more in games. Iris Xe with 96 execution units plays roughly like a GT 1030; see the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page for the breakdown by generation. Qualcomm's Snapdragon X Elite is a step behind the 780M in games, as the [Snapdragon X GPU equivalent](/snapdragon-x-gpu-equivalent/) page explains."
+      ],
+      "table": {
+        "caption": "Radeon 780M against Intel and Qualcomm integrated graphics, gaming, estimated",
+        "head": [
+          "Integrated GPU",
+          "Typical chip",
+          "Closest desktop card",
+          "Versus Radeon 780M"
+        ],
+        "rows": [
+          [
+            "Intel Arc 140V",
+            "Core Ultra 7 258V",
+            "GTX 1650 (roughly)",
+            "Usually a little faster"
+          ],
+          [
+            "Intel Arc (Meteor Lake, 8 Xe cores)",
+            "Core Ultra 7 155H",
+            "Between GTX 1050 Ti and GTX 1650",
+            "About level"
+          ],
+          [
+            "Intel Arc 140T",
+            "Core Ultra 200H",
+            "Between GTX 1050 Ti and GTX 1650",
+            "About level"
+          ],
+          [
+            "Adreno X1-85",
+            "Snapdragon X Elite",
+            "GTX 1050 to GTX 1050 Ti",
+            "Slower in games"
+          ],
+          [
+            "Intel Iris Xe (96 EU)",
+            "Core i7-1255U",
+            "GT 1030 (roughly)",
+            "Much slower"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Games Can the Radeon 780M Play?",
+      "body": [
+        "The 780M is enough for esports games, older titles and lighter recent games at 1080p low or medium, and many demanding new games at 1080p low with upscaling or at 720p. Valorant, League of Legends, Counter-Strike 2, Fortnite on performance settings, Rocket League and Minecraft run well on a well-configured 780M machine. Demanding 2024 to 2026 releases are a struggle and often need FSR upscaling and the lowest settings to hold 30 fps.",
+        "AMD's driver features help. FSR upscaling, in many games, and AMD Fluid Motion Frames in AMD's Adrenalin software raise frame rates at some cost in image quality and responsiveness. Set the laptop to its highest performance power mode while gaming, and plug it in."
+      ]
+    },
+    {
+      "h": "Graphics Card to Radeon 780M: What Beats It?",
+      "body": [
+        "The reverse lookup. For a desktop, any current entry graphics card is a large upgrade over a Ryzen 7 8700G's 780M: an [RX 6600](/gear/rx-6600/) is roughly four to five times faster, and an [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/) faster still. Our [best budget graphics card](/best-budget-graphics-card/) guide covers the options. For a laptop, any RTX 4050 or RTX 5050 machine is several times faster."
+      ],
+      "table": {
+        "caption": "What beats the Radeon 780M in games",
+        "head": [
+          "Option",
+          "Versus Radeon 780M"
+        ],
+        "rows": [
+          [
+            "Iris Xe, Radeon 760M, Snapdragon X Elite",
+            "Slower"
+          ],
+          [
+            "GTX 1050 Ti, Radeon 880M, Meteor Lake Arc",
+            "About level"
+          ],
+          [
+            "GTX 1650, Radeon 890M, Arc 140V",
+            "A little faster"
+          ],
+          [
+            "Laptop RTX 3050 at higher power",
+            "A step faster"
+          ],
+          [
+            "Laptop RTX 4050 or RTX 5050",
+            "Several times faster"
+          ],
+          [
+            "Desktop RX 6600, RTX 5060, Arc B580",
+            "Several times faster"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Comparing a 15 W laptop with an 8700G",
+      "The same Radeon 780M is much faster in a Ryzen 7 8700G desktop or a 54 W laptop than in a thin laptop set to 15 W. When you compare benchmarks, match the power limit and memory, not just the iGPU name."
+    ],
+    [
+      "Running one stick of RAM",
+      "Single-channel memory can cut the 780M's gaming performance by a third or more. Check Task Manager or the laptop's spec sheet; if it has one SO-DIMM and a free slot, add a matching second stick before blaming the GPU."
+    ],
+    [
+      "Paying more for an 880M laptop for games",
+      "The Radeon 880M has the same 12 compute units as the 780M and performs close to it. For more gaming speed in integrated graphics, the 890M or Arc 140V is the step up, and a dedicated GPU is the real one."
+    ],
+    [
+      "Buying an 8700G build for demanding games",
+      "The 8700G's 780M is the fastest graphics AMD puts in a desktop chip, but an RX 6600 is still several times faster. For a gaming desktop, a cheaper CPU plus an entry graphics card wins."
+    ]
+  ],
+  "bottomLine": "The Radeon 780M, with 12 RDNA 3 compute units at up to 2.7 to 2.9 GHz, plays games between a desktop GTX 1050 Ti and a GTX 1650, close to a GTX 1650 with fast dual-channel memory and 35 W or more, as in a Ryzen 7 8700G. It is about level with Meteor Lake Arc and the Radeon 880M, a little behind the 890M and Arc 140V, and roughly double Iris Xe. Dual-channel memory matters more than which 780M chip you buy.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 780M equivalent to?",
+      "a": "Between a desktop GTX 1050 Ti and a GTX 1650 in games. With fast dual-channel DDR5 or LPDDR5X and a power limit of 35 W or more, as in the Ryzen 7 8700G, it comes close to a GTX 1650. In thin laptops at 15 to 25 W it lands nearer a GTX 1050 Ti."
+    },
+    {
+      "q": "Is the Radeon 780M better than a GTX 1650?",
+      "a": "Not quite. At its best, with fast dual-channel memory and a high power limit, the 780M comes close to a desktop GTX 1650 on average but usually stays a little below it. In thin laptops at low power it is clearly slower, nearer a GTX 1050 Ti."
+    },
+    {
+      "q": "Is the Radeon 780M as good as an RTX 3050?",
+      "a": "No. A desktop RTX 3050 is far faster, and a laptop RTX 3050 is a step faster than the 780M at its best and adds DLSS. Laptop RTX 4050 and RTX 5050 GPUs are several times faster."
+    },
+    {
+      "q": "How many compute units does the Radeon 780M have?",
+      "a": "Twelve RDNA 3 compute units. AMD lists its graphics clock at up to 2,700 MHz in the Ryzen 7 8840U and 7840U, 2,800 MHz in the Ryzen 9 8945HS and 7940HS, and 2,900 MHz in the desktop Ryzen 7 8700G."
+    },
+    {
+      "q": "Is the Radeon 880M better than the 780M?",
+      "a": "Only slightly, if at all, in games. The 880M uses the newer RDNA 3.5 design with the same 12 compute units, and performs close to the 780M. The Radeon 890M, with 16 compute units, is the faster step up, by about 10 to 25 percent at higher power."
+    },
+    {
+      "q": "Does RAM speed affect the Radeon 780M?",
+      "a": "Yes, a lot. The 780M uses system memory, so dual-channel RAM is essential and faster RAM helps directly. AMD rates laptop chips for DDR5-5600 or LPDDR5X-7500. One stick of RAM can cut gaming performance by a third or more."
+    },
+    {
+      "q": "Is the Radeon 780M better than Intel Iris Xe?",
+      "a": "Yes, much better. The 780M is roughly double the gaming performance of 96 EU Iris Xe or more, which lands around a GT 1030. Intel's newer Meteor Lake Arc is about level with the 780M, and the Arc 140V usually a little ahead."
+    },
+    {
+      "q": "Can the Radeon 780M run Cyberpunk 2077 or GTA 5?",
+      "a": "GTA 5 runs well at 1080p on normal settings. Cyberpunk 2077 is a struggle: expect 1080p low with FSR upscaling on a well-configured 780M machine at higher power, and lower resolutions on thin laptops at 15 W."
+    }
+  ],
+  "sources": [
+    "AMD Ryzen 7 8700G, Ryzen 5 8600G and Ryzen 5 8500G spec pages (amd.com)",
+    "AMD Ryzen 7 8840U, 8845HS, Ryzen 9 8945HS and Ryzen 5 8640U spec pages (amd.com)",
+    "AMD Ryzen 7 7840U, 7840HS and Ryzen 9 7940HS spec pages (amd.com)",
+    "AMD Ryzen AI 9 HX 370 and Ryzen AI 9 365 spec pages (amd.com)",
+    "AMD press releases: Ryzen 7040HS launch (Jan 2023), Ryzen 8000G launch (Jan 2024), Ryzen AI 300 launch (Jun 2024)",
+    "Intel Core Ultra 7 258V specifications (Intel ARK)",
+    "NVIDIA GeForce GTX 16 series spec comparison (nvidia.com)"
+  ],
+  "products": [
+    "rx-6600",
+    "rtx-5060",
+    "arc-b580"
+  ],
+  "related": [
+    "integrated-graphics-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "laptop-gpu-equivalents",
+    "rog-ally-gpu-equivalent",
+    "rtx-3050-laptop-gpu-equivalent",
+    "snapdragon-x-gpu-equivalent"
+  ]
+}

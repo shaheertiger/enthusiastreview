@@ -3,10 +3,10 @@
   "type": "article",
   "kind": "howto",
   "category": "graphics-cards",
-  "title": "How to Update AMD Drivers: Adrenalin or Auto-Detect Tool",
+  "title": "How to Update AMD Drivers: 3 Ways (+ Auto-Detect Tool)",
   "h1": "How to Update AMD Drivers",
   "query": "how to update amd drivers",
-  "description": "Update AMD drivers in 3 ways: in AMD Software: Adrenalin Edition (gear icon, System, check for updates), with AMD's Auto-Detect and Install tool, or manually.",
+  "description": "How to update AMD drivers in 3 ways: AMD Software: Adrenalin (about 5 to 10 minutes), AMD's Auto-Detect and Install tool, or a manual download.",
   "dek": "Radeon graphics drivers, Ryzen chipset drivers and the fixes for installs that go wrong.",
   "quickAnswer": "If AMD Software: Adrenalin Edition is installed, open it, check for updates, then download and install the new driver; it takes about 5 to 10 minutes. If it is not installed, run AMD's Auto-Detect and Install tool from amd.com, or download the full driver for your exact Radeon card from AMD's driver page. Ryzen chipset drivers are a separate download.",
   "intro": [
@@ -136,6 +136,14 @@
   ],
   "bottomLine": "Most Radeon owners only need AMD Software: Adrenalin Edition: open it, check for updates, install and restart, about 5 to 10 minutes. On a new build or after a broken install, use the Auto-Detect and Install tool or the full manual download for your exact card. Choose recommended drivers for stability and optional ones for new games. Keep Factory Reset for big version jumps and the Cleanup Utility for installs that keep failing, and remember Ryzen chipset drivers are a separate download.",
   "faqs": [
+    {
+      "q": "What is the AMD Auto-Detect and Install tool?",
+      "a": "It is a small free download on AMD's drivers and support page. Run it and it detects your Radeon graphics and Windows version, then offers the matching AMD Software: Adrenalin Edition driver to install. Use it on a new build, after a broken install, or when you are not sure of your exact GPU model."
+    },
+    {
+      "q": "How do I update AMD Software to the latest version?",
+      "a": "Open AMD Software: Adrenalin Edition, select the gear icon, go to System and check for updates. If a newer version is listed, download and install it; the driver and the AMD Software app update together. If the app will not open or update, run the Auto-Detect and Install tool from amd.com instead."
+    },
     {
       "q": "How often does AMD release new graphics drivers?",
       "a": "AMD usually ships at least one Adrenalin release a month, mixing optional drivers timed to game launches with less frequent recommended WHQL releases. You do not need every one. Update when a new game you play is supported, when release notes list a fix you need, or every couple of months to stay current."
