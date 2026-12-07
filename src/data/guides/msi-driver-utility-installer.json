@@ -1,0 +1,220 @@
+{
+  "slug": "msi-driver-utility-installer",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "MSI Driver Utility Installer: What It Is, 3 Ways to Handle It",
+  "h1": "MSI Driver Utility Installer",
+  "query": "msi driver utility installer",
+  "description": "The MSI Driver Utility Installer pops up 1 time after a clean Windows install to add your board's drivers and MSI Center. Use it, skip it or turn it off.",
+  "dek": "What the MSI Driver Utility Installer is, what it installs, why it appears after a Windows reinstall, how to turn it on or off in the BIOS, and how to get the same drivers without it.",
+  "quickAnswer": "The MSI Driver Utility Installer is a BIOS option on recent MSI motherboards. When it is enabled, Windows Update fetches MSI's installer after the first Windows installation, and it pops up once to offer your board's drivers and MSI Center. You can install everything, untick what you do not want, or set MSI Driver Utility Installer to Disabled in the BIOS Advanced menu so it never appears.",
+  "intro": [
+    "If a window titled MSI Driver Utility Installer appeared on a fresh Windows install you never downloaded anything for, this is why: your MSI board asked for it. The feature lives in the BIOS, and MSI's BIOS manuals describe it in one line: if enabled, platform drivers are downloaded automatically through Windows Update after the first OS installation.",
+    "This page covers what the installer is and what it offers, the 6 steps MSI's manuals give for using it, where the BIOS option sits on older and newer MSI BIOS layouts, why it comes back after a Windows reinstall, what to do if you closed it, how it relates to [MSI Center](/msi-center/), and how to get the same drivers by hand from your board's support page. Everything here comes from MSI's motherboard and BIOS user guides."
+  ],
+  "stepsHeading": "How to Install Drivers with the MSI Driver Utility Installer",
+  "steps": [
+    {
+      "h": "Make sure Windows has a working internet connection",
+      "body": [
+        "The installer is delivered over the internet, so it cannot run offline. MSI's manuals warn that some new network chips are not natively supported by Windows 11 and recommend installing the LAN driver before using the MSI Driver Utility Installer. If Windows shows no network, download the LAN (or Wi-Fi) driver for your board from msi.com on another PC, copy it over on a USB drive and install it first."
+      ]
+    },
+    {
+      "h": "Check for updates in Windows Update",
+      "body": [
+        "Start the PC in Windows 11, then select Start, Settings, Windows Update, and click Check for updates. This is the step MSI's manuals give for triggering the installer, because the BIOS option works through Windows Update rather than through a disc or a hidden drive partition."
+      ]
+    },
+    {
+      "h": "Wait for the installer to pop up",
+      "body": [
+        "MSI Driver Utility Installer appears on its own once Windows Update has fetched it. On a new install Windows may be downloading many of its own updates at the same time, so give it a little while. If nothing appears, check that the BIOS option is enabled (see below) and that you are on a fresh Windows installation."
+      ]
+    },
+    {
+      "h": "Accept the MSI Terms of Use",
+      "body": [
+        "Select the I have read and agree to the MSI Terms of Use check box, then click Next. The next screen lists what MSI offers for your board."
+      ]
+    },
+    {
+      "h": "Choose what to install",
+      "body": [
+        "MSI's manuals say to check the Select All box in the lower-left corner and click Install, which installs MSI Center and the drivers. You do not have to take everything: leave Select All unticked and tick only the drivers if you do not want MSI Center. The installation progress shows at the bottom of the window."
+      ]
+    },
+    {
+      "h": "Click Finish and restart",
+      "body": [
+        "When the progress completes, click Finish. Restart the PC so the new drivers load cleanly, then check Device Manager for any device still showing a yellow warning icon. Anything left over can be installed from your board's support page on msi.com."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the MSI Driver Utility Installer?",
+      "body": [
+        "It is a feature built into the BIOS of recent MSI motherboards that gets your board's drivers onto a new Windows installation with almost no effort. MSI's Intel 800 series BIOS guide describes the setting this way: it enables or disables the MSI driver utility support, and if enabled, platform drivers will be downloaded automatically through Windows Update after the first OS installation.",
+        "In practice, the first time you check for updates on a clean Windows install, Windows Update pulls down MSI's installer and a window titled MSI Driver Utility Installer opens. It lists the drivers MSI provides for your board plus MSI Center, and installs whatever you select. It is not a program you download or keep; MSI's manuals say it pops up once.",
+        "It replaces the driver DVD that used to come in the motherboard box. Instead of reading a disc, it uses your internet connection, which is why MSI's manuals say it needs to be installed over the internet."
+      ]
+    },
+    {
+      "h": "What Does the MSI Driver Utility Installer Install?",
+      "body": [
+        "Two kinds of things: your board's drivers and MSI Center. MSI's installation steps say that checking Select All and clicking Install installs MSI Center and drivers, and the BIOS guide calls the drivers platform drivers. The exact list depends on your board's chipset, network, audio and other onboard parts, so the window shows each item for your specific model.",
+        "MSI Center is the larger and more optional part. It is MSI's Windows hub for Mystic Light RGB, Live Update, monitoring and performance profiles; our [MSI Center guide](/msi-center/) covers its modules. The drivers are the part most builds actually need, especially the network driver on boards whose LAN or Wi-Fi chip Windows does not support out of the box.",
+        "Nothing is installed until you accept the MSI Terms of Use and click Install, so you always see the list first."
+      ]
+    },
+    {
+      "h": "Do You Need the MSI Driver Utility Installer?",
+      "body": [
+        "No. It is a convenience, not a requirement. Every driver it offers is also on your motherboard's support page on msi.com, and MSI Center can be downloaded there too. The PC boots and runs Windows without it.",
+        "It is most useful on a brand-new build: one click installs the drivers MSI lists for your board, which saves hunting through the support page. It is least useful if you prefer to choose each driver yourself, if you do not want MSI Center, or if you reinstall Windows often and are tired of the prompt.",
+        "A middle path works well: let it run, but untick MSI Center and install only the drivers. You can add MSI Center later if you decide you want Mystic Light lighting control or MSI's monitoring tools."
+      ]
+    },
+    {
+      "h": "How Do You Turn the MSI Driver Utility Installer On or Off in the BIOS?",
+      "body": [
+        "The option is called MSI Driver Utility Installer, and you set it to Enabled or Disabled. Where it sits depends on which generation of MSI BIOS your board uses. First [enter the MSI BIOS](/how-to-enter-msi-bios/) by tapping Delete at startup, then press F7 to switch from EZ Mode to Advanced Mode.",
+        "On the Click BIOS 5 layout used by many AM5 boards, MSI's AMD AM5 series BIOS guide lists MSI Driver Utility Installer at the end of the SETTINGS, Advanced menu. On the newer layout in MSI's Intel 800 series and AMD 800 series BIOS guides, the left side of the screen has System Status, Advanced, Overclocking, Security, Boot and Save & Exit, and MSI Driver Utility Installer sits in the Advanced menu, after Secure Erase+. The Intel 800 series guide also lists MSI Driver Utility Installer as one of the EZ On/Off switches in EZ Mode, so you can flip it without leaving the front page.",
+        "Change the setting, press F10 and confirm to save and restart. If your BIOS has no such item at all, your board or BIOS version does not offer the feature; check your board's manual, which is the reference for the exact menu."
+      ],
+      "table": {
+        "caption": "Where MSI's BIOS guides place the MSI Driver Utility Installer option",
+        "head": ["MSI BIOS guide", "Menu path", "Shortcut"],
+        "rows": [
+          ["AMD AM5 series (Click BIOS 5 layout)", "SETTINGS, Advanced, MSI Driver Utility Installer", "None listed"],
+          ["AMD 800 series", "Advanced, MSI Driver Utility Installer", "None listed in EZ On/Off"],
+          ["Intel 800 series", "Advanced, MSI Driver Utility Installer", "EZ On/Off switch in EZ Mode"]
+        ]
+      }
+    },
+    {
+      "h": "Why Does the MSI Driver Utility Installer Keep Popping Up After a Windows Reinstall?",
+      "body": [
+        "Because the BIOS option is still enabled. MSI's BIOS guide ties the feature to the first OS installation, and the setting is stored in the BIOS, not in Windows. Wiping the drive and installing Windows again gives the board a new first installation, so the next time Windows Update runs, the offer comes back.",
+        "Within one Windows installation it should not repeat: MSI's manuals say it will only pop up once. If you want it gone for good, set MSI Driver Utility Installer to Disabled in the BIOS before you reinstall Windows.",
+        "Check the setting again after you [update the MSI BIOS](/how-to-update-msi-bios/), clear the CMOS or load the BIOS defaults. Each of those can put settings back to MSI's defaults, and you may find the option enabled again."
+      ]
+    },
+    {
+      "h": "What If You Closed the Installer or It Never Appeared?",
+      "body": [
+        "MSI's manuals are direct about this: the installer only pops up once, and if you cancel or close it during the process, use the Live Update section of MSI Center to install the drivers, or go to msi.com, search your motherboard and download them there.",
+        "If it never appeared at all, work through the likely reasons in order. Windows may have no network connection, usually because the LAN or Wi-Fi chip needs a driver first. Windows Update may not have run yet, so open Settings, Windows Update and click Check for updates. The BIOS option may be set to Disabled. Or the board or BIOS version may not have the feature; MSI's older BIOS guides do not list it.",
+        "There is no MSI-documented way to summon the window again on demand. For a single Windows installation, Live Update or the support page is the way to finish the job."
+      ]
+    },
+    {
+      "h": "How Does the MSI Driver Utility Installer Relate to MSI Center?",
+      "body": [
+        "The installer is a one-time delivery tool; MSI Center is the app it can deliver. The installer appears once, installs what you select and is done. MSI Center stays on the PC, runs background services and offers modules such as Mystic Light, Live Update and Hardware Monitoring.",
+        "That is why many people meet MSI Center without ever downloading it: they clicked Select All in the installer, which MSI's own steps suggest. If you do not want it, untick it in the installer, or uninstall it afterwards from Windows Settings, Apps. Disabling the BIOS option stops future offers, but it does not remove an MSI Center that is already installed.",
+        "After the first run, MSI Center's Live Update is MSI's own route for later driver updates. MSI's manuals point to it as the fallback if you closed the installer. For RGB, see our [Mystic Light guide](/msi-mystic-light-rgb-software/); for BIOS updates, MSI's manuals list M-FLASH inside the BIOS and the Flash BIOS Button alongside Live Update."
+      ]
+    },
+    {
+      "h": "How Do You Install MSI Drivers Manually Instead?",
+      "body": [
+        "Use your board's support page on msi.com. This is the alternative MSI's manuals name, and it gives you full control over what goes on the PC."
+      ],
+      "list": [
+        "Find your exact board model, including suffixes such as MAX, WIFI or II. It is printed on the board, shown on the BIOS main screen, and listed in Windows System Information as BaseBoard Product.",
+        "On msi.com, search the model, open its Support page and choose the driver section for your Windows version.",
+        "If Windows has no network, start with the LAN or Wi-Fi driver, which MSI's manuals recommend installing first on boards with new network chips. Copy it over on a USB drive if needed.",
+        "Then install the chipset driver and the rest of the drivers listed for your board, such as audio and Bluetooth, restarting when an installer asks.",
+        "Download MSI Center from the same page's utility section only if you want it.",
+        "Finish with Device Manager: no yellow warning icons means every device has a driver."
+      ]
+    },
+    {
+      "h": "Is the MSI Driver Utility Installer Safe?",
+      "body": [
+        "Yes. It is MSI's own feature, switched on in your board's BIOS and delivered through Windows Update rather than from a third-party site. The window comes from MSI, asks you to accept the MSI Terms of Use, and shows what it will install before it installs anything.",
+        "The usual complaint is not safety but surprise: it appears on a fresh Windows install and, with Select All ticked, adds MSI Center and its services. Untick what you do not need, or disable the option in the BIOS. For Intel parts outside the motherboard, such as Arc graphics or Intel Wi-Fi cards, Intel's own tool is covered in our [Intel Driver and Support Assistant guide](/intel-driver-and-support-assistant/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Running it with no network driver",
+      "The installer needs the internet, and some new network chips have no built-in Windows 11 driver. Install the LAN or Wi-Fi driver from msi.com first, from a USB drive if needed, or the installer may never appear."
+    ],
+    [
+      "Clicking Select All without looking",
+      "Select All installs MSI Center along with the drivers. If you only want drivers, leave MSI Center unticked. You can always add MSI Center later from your board's support page."
+    ],
+    [
+      "Closing it and waiting for it to return",
+      "It pops up once per installation. If you closed or cancelled it, install the drivers with Live Update in MSI Center or from msi.com instead of waiting for the window to reappear."
+    ],
+    [
+      "Disabling it and expecting MSI Center to vanish",
+      "The BIOS switch only stops future offers. An MSI Center that is already installed stays until you uninstall it from Windows Settings, Apps, removing its modules first."
+    ],
+    [
+      "Forgetting the setting after a BIOS update",
+      "Flashing a new BIOS, clearing the CMOS or loading defaults can reset settings. If you disabled the installer, check the option again before your next Windows install."
+    ]
+  ],
+  "bottomLine": "The MSI Driver Utility Installer is a BIOS option, not a program you download. When enabled, Windows Update fetches MSI's installer after a clean Windows install, and it pops up once to offer your board's drivers and MSI Center. Install the network driver first if Windows has none, check for updates, accept the terms, and untick MSI Center if you do not want it. To stop it, set MSI Driver Utility Installer to Disabled in the BIOS Advanced menu. If you closed it, use MSI Center's Live Update or your board's support page.",
+  "faqs": [
+    {
+      "q": "What is the MSI Driver Utility Installer?",
+      "a": "A BIOS feature on recent MSI motherboards. When enabled, Windows Update downloads MSI's installer after the first Windows installation, and it pops up once to install your board's drivers and, if you leave it selected, MSI Center."
+    },
+    {
+      "q": "How do I disable the MSI Driver Utility Installer?",
+      "a": "Enter the BIOS with Delete, press F7 for Advanced Mode, and set MSI Driver Utility Installer to Disabled. On Click BIOS 5 it is under SETTINGS, Advanced; on newer BIOS layouts it is in the Advanced menu. Save with F10."
+    },
+    {
+      "q": "Why does the MSI Driver Utility Installer keep popping up?",
+      "a": "Because the BIOS option is enabled and each clean Windows install is a new first installation. Within one installation it pops up once. Disable the option in the BIOS before reinstalling Windows if you do not want it."
+    },
+    {
+      "q": "Should I enable the MSI Driver Utility Installer?",
+      "a": "Enable it if you want the easiest driver setup on a new build. Leave it off if you prefer to download drivers from your board's support page or do not want MSI Center offered. Either way works."
+    },
+    {
+      "q": "How do I run the MSI Driver Utility Installer again?",
+      "a": "MSI documents no way to reopen it; it pops up once. If you closed it, install drivers with Live Update in MSI Center, or search your board on msi.com and download the drivers from its support page."
+    },
+    {
+      "q": "Does the MSI Driver Utility Installer install MSI Center?",
+      "a": "Yes, if it is selected. MSI's steps say Select All installs MSI Center and the drivers. Untick MSI Center to install only the drivers."
+    },
+    {
+      "q": "Does the MSI Driver Utility Installer work without internet?",
+      "a": "No. MSI's manuals say it needs to be installed over the internet, through Windows Update. If Windows has no network driver, install the LAN or Wi-Fi driver from msi.com first."
+    },
+    {
+      "q": "Does disabling it uninstall MSI Center or my drivers?",
+      "a": "No. The BIOS switch only controls whether the installer is offered. Drivers and MSI Center that are already installed stay until you remove them in Windows."
+    }
+  ],
+  "sources": [
+    "MSI Intel 800 series BIOS user guide (download-2.msi.com/archive/mnu_exe/mb/Intel800BIOS_English.pdf): MSI Driver Utility Installer option, EZ On/Off switches, Advanced menu",
+    "MSI AMD 800 series BIOS user guide (download-2.msi.com/archive/mnu_exe/mb/AMDAM5800BIOS_English.pdf): Advanced menu, MSI Driver Utility Installer",
+    "MSI AMD AM5 series BIOS user guide (download.msi.com/archive/mnu_exe/mb/AMDAM5BIOS.pdf): SETTINGS, Advanced menu",
+    "MSI MAG B850 GAMING PLUS MAX WIFI user guide: Installing Drivers with MSI Driver Utility Installer, Updating BIOS with MSI Center",
+    "MSI MAG B850 TOMAHAWK MAX WIFI and MAG X870 TOMAHAWK WIFI user guides: driver installer steps and notes",
+    "MSI PRO B850M-G and PRO B860M-B user guides: driver installer steps and notes",
+    "MSI support answer: how to find and use your motherboard's product manual and BIOS menus (ccc.msi.com)"
+  ],
+  "products": [
+    "msi-mag-b850-tomahawk-max-wifi",
+    "msi-mag-x870-tomahawk-wifi",
+    "msi-pro-b650m-a-wifi"
+  ],
+  "related": [
+    "msi-center",
+    "how-to-enter-msi-bios",
+    "how-to-update-msi-bios"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "slug": "omen-gaming-hub",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "OMEN Gaming Hub: 6 Key Features, Setup, Uninstall and Fixes",
+  "h1": "OMEN Gaming Hub: Download, Setup and Fixes",
+  "query": "omen gaming hub",
+  "description": "OMEN Gaming Hub has 6 key tools for HP OMEN and Victus PCs: performance modes, lighting, Network Booster and more. Download, uninstall and HP's fixes.",
+  "dek": "What HP's gaming app does, which OMEN and Victus PCs get which features, how to install it from the Microsoft Store, change performance modes and lighting, remove it, and fix it with HP's documented steps.",
+  "quickAnswer": "OMEN Gaming Hub is HP's free Windows app for OMEN and Victus gaming PCs. Its 6 key tools are Performance Control (power and thermal modes), System Vitals, Network Booster, lighting with OMEN Light Studio, Graphics Switcher, and undervolting or overclocking on supported models. It comes preinstalled; HP says to install or reinstall it from the Microsoft Store by searching for OMEN Gaming Hub and selecting Get, then Install.",
+  "intro": [
+    "OMEN Gaming Hub is the control app HP preinstalls on its OMEN and Victus gaming desktops and laptops, and on older Pavilion Gaming models. It sets the performance or power mode, shows live hardware stats, prioritizes network traffic for games, controls lighting, and on supported models switches graphics modes and tunes voltages and clocks. It can be installed on any Windows 10 or 11 PC, but HP says the features you get depend on the HP OMEN computer or accessory.",
+    "This page covers what each feature does, which OMEN and Victus models support what, the Microsoft Store download, how to change performance mode and lighting, how it differs from HP Support Assistant, a clean uninstall, and the fixes HP documents when the app will not open or a feature is blocked. Everything here comes from HP's support documents, HP's OMEN Gaming Hub page and the Microsoft Store listing. Menu names vary by model and app version, so where HP's wording differs we say so."
+  ],
+  "stepsHeading": "How to Install or Reinstall OMEN Gaming Hub, Step by Step",
+  "steps": [
+    {
+      "h": "Check whether it is already installed",
+      "body": [
+        "OMEN Gaming Hub comes preinstalled on OMEN and Victus PCs. Search for it from the Start menu, or press the OMEN key on keyboards that have one. If it opens, skip to the update step instead of reinstalling."
+      ]
+    },
+    {
+      "h": "Open the Microsoft Store and search",
+      "body": [
+        "HP's install steps use the Microsoft Store, not a download from a third-party site. Open the Microsoft Store app, search for OMEN Gaming Hub and open the listing published by HP Inc. The hp.com OMEN Gaming Hub page's download button links to the same Store listing."
+      ]
+    },
+    {
+      "h": "Select Get, then Install",
+      "body": [
+        "Select Get, then Install. HP notes that installing apps from the Microsoft Store needs a stable network connection for the download to complete correctly, so avoid a weak Wi-Fi signal or a metered connection during setup."
+      ]
+    },
+    {
+      "h": "Install the extra HP components it asks for",
+      "body": [
+        "On first launch the app may say it needs an updated version of the HP System Event Utility (HPSEU). HP says to click Install to complete that update. Some features also rely on an OMEN SDK package that the app installs or updates when you click Update on that feature."
+      ]
+    },
+    {
+      "h": "Run Windows Update and sign in if you want OMEN Services",
+      "body": [
+        "HP says the newest OMEN Gaming Hub features need a current app version plus HP, Intel, AMD and Realtek drivers from Windows Update, so run Windows Update after installing. Local hardware controls work without an account, but HP's OMEN Services in the app require signing in with an HP, Google or Microsoft account."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is OMEN Gaming Hub?",
+      "body": [
+        "OMEN Gaming Hub is HP's free Windows app for its gaming PCs and OMEN accessories. HP's product page groups it into three areas: the Performance Toolkit for system settings, Light Studio for lighting across HP gaming hardware and compatible peripherals, and Games for launching titles and HP's rewards and giveaways. The Microsoft Store listing also names System Vitals, My Games, the Optimizer, Network Booster, Light Studio and advanced overclocking on supported OMEN platforms.",
+        "The app replaced OMEN Command Center, the name HP used earlier for the same software, and the Microsoft Store still uses the same product listing. HP's hp.com page lists Windows 10 version 18362.0 or higher as the requirement and notes the app is not available in the Netherlands or Belgium.",
+        "It is the HP counterpart of Dell's [Alienware Command Center](/alienware-command-center/) and ASUS's [Armoury Crate](/armoury-crate/): one app for performance modes, lighting and monitoring, separate from the support app that handles drivers and BIOS."
+      ],
+      "table": {
+        "caption": "OMEN Gaming Hub's 6 key features, as HP describes them",
+        "head": [
+          "Feature",
+          "What it does",
+          "Where it is available"
+        ],
+        "rows": [
+          [
+            "Performance Control",
+            "Switches power and thermal modes; some models add custom fan control",
+            "OMEN and Victus desktops and laptops; modes vary by model"
+          ],
+          [
+            "System Vitals",
+            "Shows CPU and GPU usage and temperature, RAM, storage, network and top processes, plus an in-game overlay",
+            "Enabled by default"
+          ],
+          [
+            "Network Booster",
+            "Gives the foreground app high network priority and others low priority",
+            "Most OMEN and Victus models in HP's table"
+          ],
+          [
+            "Lighting and OMEN Light Studio",
+            "Keyboard, case and accessory lighting; Light Studio also supports some third-party devices",
+            "Models with RGB lighting"
+          ],
+          [
+            "Graphics Switcher",
+            "Sets how the integrated and discrete GPUs are used on switchable-graphics laptops",
+            "Select laptops"
+          ],
+          [
+            "Undervolting and overclocking",
+            "CPU undervolting, CPU or memory overclocking, AMD Precision Boost Overdrive",
+            "Select models only; off by default"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which HP PCs Support OMEN Gaming Hub?",
+      "body": [
+        "Any Windows 10 or 11 PC can install the app, but the hardware controls only appear on HP gaming systems: OMEN desktops and laptops, Victus laptops and desktops, and older Pavilion Gaming models. The Microsoft Store listing says non-HP PCs get a reduced feature set. HP keeps a support document, HP Gaming PCs - Compatibility with OMEN Gaming Hub features, with a model-by-model table.",
+        "HP's table shows how much the feature set varies. Victus laptops generally list Performance Control and Network Booster. A Victus 16 such as the 16-s0xxx (AMD) adds custom fan control, Precision Boost Overdrive on Ryzen 5 and 7, one-zone RGB keyboard lighting, Light Studio and Graphics Switcher, while the Intel 16-r0xxx lists undervolting only on its HX-series CPUs. Victus 15 models in the 15-fa and 15-fb series do not list Graphics Switcher or keyboard lighting, and no Victus laptop in the table lists CPU or memory overclocking.",
+        "On desktops, Extreme mode is limited to HP's most powerful OMEN models. The table lists it for some OMEN 45L configurations with K-series Intel CPUs only, and not for the OMEN 25L or 30L. Find your exact model number on the label or in [HP Support Assistant](/hp-support-assistant/) and check it against HP's table before expecting a feature."
+      ]
+    },
+    {
+      "h": "How Do You Change the Performance Mode?",
+      "body": [
+        "Open OMEN Gaming Hub and select Performance Control. On OMEN desktops HP says the default is Balanced, and depending on the model you can switch to Performance or Extreme. On older OMEN and Victus laptops HP lists Balanced, Performance and ECO.",
+        "Newer OMEN systems use different names. HP's article on optimal game settings lists two gaming modes: Performance, which balances CPU and GPU power automatically and suits most games as a set-and-forget choice, and Unleashed, which lets you set CPU and GPU power limits yourself. HP says the defaults work well and that the exact options and ranges vary by system.",
+        "Extreme mode on supported desktops removes power limits for the highest performance and is for advanced users. HP says it is locked by default until it is unlocked in the BIOS, and that selecting it shows a warning about risks and warranty you must accept. Our [HP BIOS guide](/how-to-update-hp-bios/) covers getting into HP's firmware; check your desktop's own support documents for the exact setting."
+      ]
+    },
+    {
+      "h": "Can You Undervolt or Overclock With OMEN Gaming Hub?",
+      "body": [
+        "Only on supported models, and every option is off by default. HP describes Undervolting as lowering CPU core voltage without cutting performance, with Intelligent and Custom modes, and warns that changing voltage can cause system instability. HP's compatibility table lists it on specific Intel models, for example the HX-series Victus 16-r0xxx.",
+        "Overclocking options depend on the platform. HP lists CPU overclocking on select OMEN desktops, memory overclocking that works only with HP-certified XMP memory, and Precision Boost Overdrive for AMD Ryzen CPUs on supported AMD models, also off by default. If a system becomes unstable after a change, set the option back to default in the app before troubleshooting anything else.",
+        "If you want GPU clock and fan tuning on a model that does not offer it in OMEN Gaming Hub, [MSI Afterburner](/msi-afterburner/) works with most NVIDIA and AMD graphics. Do not run two tuning tools that change the same settings at the same time."
+      ]
+    },
+    {
+      "h": "How Do You Change the Lighting?",
+      "body": [
+        "Lighting lives in OMEN Gaming Hub on models with RGB keyboards or case lighting, and in OMEN Light Studio for more advanced effects. HP describes Light Studio as a separate app that requires OMEN Gaming Hub, and says it can sync lighting with some third-party devices such as HyperX, Twinkly and Philips Hue products.",
+        "What you can set depends on the hardware. HP's table lists, for example, a one-zone RGB keyboard on some Victus 16 models, while several Victus 15 models list no keyboard lighting control at all. System Vitals can also tie OMEN LED colors to usage and temperature on supported products.",
+        "If another lighting app such as [SignalRGB](/signalrgb/) is installed, close or remove it so only one program controls the lights. Two apps fighting over the same controller is a common cause of flicker and lost settings on every brand."
+      ]
+    },
+    {
+      "h": "What Do Network Booster and Graphics Switcher Do?",
+      "body": [
+        "Network Booster manages how network bandwidth is shared between apps. In Auto mode HP says the app in the foreground gets high priority and other apps get low priority, while low-priority apps can still use bandwidth the higher-priority apps are not using. It runs on top of the network adapter driver, which is why HP's fixes for it involve the Realtek SDK and Windows Update.",
+        "Graphics Switcher is for laptops with switchable graphics: an integrated GPU that saves power and a discrete GPU for performance. On select NVIDIA and AMD systems HP lets you configure how the two are used from the app. For how the laptop's discrete GPU compares with desktop cards, see our [laptop GPU equivalents](/laptop-gpu-equivalents/) chart."
+      ]
+    },
+    {
+      "h": "OMEN Gaming Hub vs HP Support Assistant: Which Does What?",
+      "body": [
+        "They do different jobs, and most OMEN and Victus PCs ship with both. OMEN Gaming Hub sets performance modes, lighting, network priority and tuning. [HP Support Assistant](/hp-support-assistant/) finds and installs driver, software and BIOS updates for your exact model, shows warranty and device details and runs HP's automated fixes.",
+        "Keep HP Support Assistant, or check HP's Software and Driver Downloads page by serial number, for driver and BIOS updates; see [how to update HP BIOS](/how-to-update-hp-bios/). OMEN Gaming Hub updates itself through the Microsoft Store, and HP says its newest features also need current HP, Intel, AMD and Realtek drivers from Windows Update."
+      ],
+      "table": {
+        "head": [
+          "Task",
+          "OMEN Gaming Hub",
+          "HP Support Assistant"
+        ],
+        "rows": [
+          [
+            "Performance and thermal modes",
+            "Yes",
+            "No"
+          ],
+          [
+            "Lighting",
+            "Yes, plus OMEN Light Studio",
+            "No"
+          ],
+          [
+            "Driver and BIOS updates",
+            "No (uses Windows Update for its drivers)",
+            "Yes"
+          ],
+          [
+            "Warranty and device details",
+            "No",
+            "Yes"
+          ],
+          [
+            "Where to get it",
+            "Microsoft Store",
+            "HP's HP Support Assistant page"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Won't OMEN Gaming Hub Open When I Press the OMEN Key?",
+      "body": [
+        "HP says the usual cause is an out-of-date version of the app. Open the Microsoft Store, search for OMEN Gaming Hub and install any update. If it still does not open, or shows an error on launch, HP's fix is to uninstall it and reinstall it from the Store.",
+        "If the app opens but says it needs an updated version of the HP System Event Utility, click Install so it can update that component."
+      ]
+    },
+    {
+      "h": "Why Does a Feature Say an Update Is Needed or Fail After Clicking Update?",
+      "body": [
+        "HP documents an error that appears after you click Update on Performance Control, Network Booster, Overclocking, Undervolting, Lighting or Graphics Switcher. HP says it comes from a failed OMEN SDK (Software Development Kit) update, often after driver updates.",
+        "HP's fix, in order: update OMEN Gaming Hub from the Microsoft Store, run Windows Update to install the latest drivers, then download and install the OMEN Gaming Hub SDK package from HP's support article for that error. Close other apps first, because HP says the PC restarts during the SDK install.",
+        "A separate HP article covers a Realtek SDK error in the Network Booster tab. HP's steps are to select Update to reinstall the SDK package and to make sure Windows Update has installed the latest drivers."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall OMEN Gaming Hub?",
+      "body": [
+        "HP gives two ways. Search for OMEN Gaming Hub in Windows, right-click it and select Uninstall. Or open Settings, Apps, Installed apps, select the three dots next to OMEN Gaming Hub and choose Uninstall. Restart when it finishes.",
+        "HP's guidance notes that removing the app resets custom power, lighting and thermal profiles, so you will need to set them again if you reinstall. Without the app you lose the performance mode and lighting controls, but the PC still runs normally and keeps getting drivers through HP Support Assistant or Windows Update.",
+        "To reinstall, follow the Microsoft Store steps above. HP's own fix list for launch errors is exactly that sequence: uninstall, then install the current version from the Store."
+      ]
+    },
+    {
+      "h": "Is OMEN Gaming Hub Safe, and Should You Keep It?",
+      "body": [
+        "Yes, it is HP's own software, published by HP Inc. in the Microsoft Store. Like any app with low-level hardware access it gets security fixes: HP has issued a security bulletin for an escalation-of-privilege and denial-of-service issue in OMEN Gaming Hub on certain OMEN PCs, which is one more reason to keep Microsoft Store app updates on.",
+        "HP's own advice is to keep it if you use the performance, lighting or network features, and to try updating, adjusting startup behavior and turning off unused features before removing it. If you never change modes or lighting, uninstalling it is safe."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Downloading from a third-party site",
+      "HP installs and updates OMEN Gaming Hub through the Microsoft Store, and the hp.com download button links to the Store listing. Mirror sites can host old or bundled copies; outdated versions are HP's first suspect when the app misbehaves."
+    ],
+    [
+      "Skipping Windows Update",
+      "HP says the newest OMEN Gaming Hub features need current HP, Intel, AMD and Realtek drivers from Windows Update. An app update on its own can leave features blocked, and HP's SDK error fix starts with Windows Update."
+    ],
+    [
+      "Expecting every feature on every model",
+      "Undervolting, overclocking, Extreme mode, Graphics Switcher and keyboard lighting are model-specific. Check HP's compatibility table for your exact model number before assuming a missing option is a bug."
+    ],
+    [
+      "Turning on Extreme or undervolting without a plan",
+      "HP marks Extreme mode for advanced users and warns that voltage changes can make the system unstable. Change one setting at a time and go back to default if crashes start."
+    ],
+    [
+      "Running two lighting or tuning apps",
+      "Light Studio, other RGB apps and third-party tuning tools can fight over the same hardware. Keep one program in charge of lighting and one in charge of clocks."
+    ]
+  ],
+  "bottomLine": "OMEN Gaming Hub is HP's free app for OMEN and Victus PCs, with 6 key tools: Performance Control, System Vitals, Network Booster, lighting with Light Studio, Graphics Switcher, and undervolting or overclocking on supported models. Install and update it from the Microsoft Store, run Windows Update for its drivers, and use HP Support Assistant for BIOS and driver updates. If it will not open, update or reinstall it from the Store; if a feature fails after Update, follow HP's SDK package fix.",
+  "faqs": [
+    {
+      "q": "What is OMEN Gaming Hub?",
+      "a": "It is HP's free Windows app for OMEN and Victus gaming PCs. It sets performance modes, shows hardware stats in System Vitals, prioritizes game traffic with Network Booster, controls lighting, and on supported models switches graphics modes and offers undervolting or overclocking."
+    },
+    {
+      "q": "Where do I download OMEN Gaming Hub?",
+      "a": "From the Microsoft Store. HP's steps are to open the Store, search for OMEN Gaming Hub, and select Get, then Install. The download button on HP's OMEN Gaming Hub page links to the same Store listing, published by HP Inc."
+    },
+    {
+      "q": "Is OMEN Gaming Hub free?",
+      "a": "Yes. It comes preinstalled on OMEN and Victus PCs and is a free download from the Microsoft Store. Some online OMEN Services in the app require an HP, Google or Microsoft account."
+    },
+    {
+      "q": "Can I use OMEN Gaming Hub on a non-HP PC?",
+      "a": "You can install it on Windows 10 or 11, but the Microsoft Store listing says non-HP PCs get a reduced feature set. Performance Control, lighting, undervolting and overclocking need supported HP hardware and drivers."
+    },
+    {
+      "q": "Does OMEN Gaming Hub control fan speed?",
+      "a": "Through Performance Control. The power mode sets how hard the fans run, and some models, such as certain Victus 16 laptops in HP's compatibility table, add custom fan control. Check your model's entry in HP's table."
+    },
+    {
+      "q": "Why can't I select Extreme mode?",
+      "a": "HP offers Extreme mode only on its most powerful OMEN desktops, and it is locked by default until unlocked in the BIOS. HP's table lists it for some OMEN 45L configurations with K-series CPUs, not for the OMEN 25L or 30L or for laptops."
+    },
+    {
+      "q": "Can I uninstall OMEN Gaming Hub?",
+      "a": "Yes. Right-click it in Windows search and select Uninstall, or remove it from Settings, Apps. You lose the mode and lighting controls and your custom profiles, but drivers still arrive through HP Support Assistant and Windows Update."
+    },
+    {
+      "q": "Do I need both OMEN Gaming Hub and HP Support Assistant?",
+      "a": "They do different jobs. OMEN Gaming Hub handles performance modes, lighting and network priority. HP Support Assistant handles driver and BIOS updates, warranty details and HP's automated fixes. Keep HP Support Assistant or check HP's driver page by serial number."
+    }
+  ],
+  "sources": [
+    "HP: OMEN Gaming Hub product page (Performance Toolkit, Light Studio, Games, requirements): https://www.hp.com/us-en/gaming-pc/omen-gaming-hub.html",
+    "HP support: HP PCs - OMEN Gaming Hub (install, update, sign-in, features, OMEN key and HPSEU fixes, uninstall): https://support.hp.com/us-en/document/ish_3912817-3737596-16",
+    "HP support: HP Gaming PCs - Compatibility with OMEN Gaming Hub features: https://support.hp.com/us-en/document/ish_9237683-9237735-16",
+    "HP support: HP Gaming Computers - Driver Updates Block Access to Features in OMEN Gaming Hub: https://support.hp.com/us-en/document/ish_8109309-8032390-16",
+    "HP support: Realtek SDK Error Occurs in the Network Booster Tab when Selecting Update Option: https://support.hp.com/ie-en/document/ish_11520377-11520449-16",
+    "HP support: What are the optimal settings for game play? (Performance and Unleashed modes): https://support.hp.com/ca-en/document/ish_12164944-12165395-16",
+    "HP Tech Takes: OMEN Gaming Hub: Keep It or Remove It? (uninstall steps, profile reset): https://www.hp.com/us-en/tech-takes/gaming/use-cases/omen-gaming-hub-benefits-gamers.html",
+    "Microsoft Store: OMEN Gaming Hub listing by HP Inc.: https://apps.microsoft.com/detail/9nqdw009t0t5"
+  ],
+  "related": [
+    "hp-support-assistant",
+    "how-to-update-hp-bios",
+    "alienware-command-center",
+    "armoury-crate",
+    "msi-center",
+    "boot-menu-key",
+    "lenovo-vantage"
+  ]
+}
