@@ -238,11 +238,11 @@ check `/dell-supportassist/` CTR (691 / 1 at pos 8-10) on 11 Dec before any rewr
 Brave 11). Same winners as the morning run; Bing's latest day is still 5 Dec. This morning's Dec 7 pages started
 earning within 5 hours (`/dell-command-update/` 4 visitors, 1 from search; `/alienware-command-center/` 3).
 **Learned: OEM and gaming-PC brand apps are now the fastest pages to earn visits; keep filling this cluster by
-the app name's own Bing volume.** Wrote OMEN Gaming Hub (26,846 ~6 months), Acer Care Center (16,299),
+the app name's own Bing volume.** Wrote OMEN Gaming Hub (26,846 ~6 months), Dell Display Manager (17,214),
 PredatorSense (6,960) and MSI Driver Utility Installer (6,079). Rewrote `/msi-mystic-light-rgb-software/` (523 impr
 / 2 clicks, pos 7.6): title now leads with "MSI Mystic Light" (the query Bing shows most) and "5 Steps".
 **Next targets:** peripheral apps with very large Bing demand, only if the owner wants peripherals on a PC-hardware
-site: Logitech G Hub (339,979), Razer Synapse (260,853); otherwise Dell Display Manager (17,214), NitroSense,
+site: Logitech G Hub (339,979), Razer Synapse (260,853); otherwise NitroSense, Acer Care Center (16,299; acer.com and community.acer.com block automated reads, so it cannot be sourced yet),
 Lenovo Legion Space (619). Check the 7 Dec pages on 14 Dec.
 
 ## Double down (what the daily run writes)
