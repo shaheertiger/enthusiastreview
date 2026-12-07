@@ -219,6 +219,21 @@ already covers it. **Next targets:** Radeon 890M (373), RTX 5090 Laptop (643; ch
 first, it covers the 5090 Laptop in its title), Radeon 880M / 760M only with Bing volume; check the NVIDIA and AMD
 driver rewrites' CTR on 10-11 Dec.
 
+**7 Dec (5 and 6 Dec runs missed: the 5 Dec run stopped after its data pull, and the 6 Dec run reached the session
+19h late):** ~73 search visits in 24h (Bing 33, DuckDuckGo 22, Brave 10, Yahoo 4). Bing: 4 Dec new high 4,921
+impressions / 39 clicks; latest day 5 Dec 4,682 / 23. Beating 7-day average: `/how-to-update-gigabyte-bios` (6 vs
+3.1), `/how-to-update-dell-bios` (3 vs 1.3), `/how-to-roll-back-nvidia-drivers` (3 vs 1.4), `/nvidia-control-panel`
+(2 vs 0.4), `/how-to-update-hp-bios` (2). Bing 30 days: the 1-3 Dec OEM pages already have impressions
+(`/dell-supportassist/` 691, `/how-to-update-dell-bios/` 661, `/gigabyte-control-center/` 530,
+`/how-to-enter-bios/` 325 with 3 clicks, `/nvidia-control-panel/` 284) and `/how-to-enter-msi-bios/` has the best
+CTR of the cluster (306 / 8). **Learned: OEM BIOS and brand-software pages earn Bing impressions within 4-6 days;
+the OEM updater apps have the biggest Bing demand on the site so far.** Wrote Dell Command Update (491,774 ~6 months),
+Lenovo System Update (112,821), Alienware Command Center (38,349) and MyASUS (33,793). Rewrote
+`/how-to-update-dell-bios/` (661 impr / 2 clicks, "dell bios update" 83 impr pos 7, 0 clicks): title and
+description now lead with the exact query plus "3 Ways". **Next targets:** Armoury Crate is covered; Acer Care
+Center (16,299), "msi driver utility installer" (6,079), HP BIOS update CTR (9,651 searches, page at pos ~10);
+check `/dell-supportassist/` CTR (691 / 1 at pos 8-10) on 11 Dec before any rewrite.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

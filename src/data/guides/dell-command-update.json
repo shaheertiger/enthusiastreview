@@ -1,0 +1,216 @@
+{
+  "slug": "dell-command-update",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Command Update: 5 Steps to Update Drivers and BIOS",
+  "h1": "Dell Command Update",
+  "query": "dell command update",
+  "description": "Dell Command | Update installs 4 kinds of updates on Dell business PCs: BIOS, firmware, drivers and apps. Download, use, CLI, BitLocker and error fixes.",
+  "dek": "What Dell Command | Update is, which Dell PCs it is for, how it differs from SupportAssist, where to download the current version, how to check and install updates, how it handles BIOS updates and BitLocker, the dcu-cli.exe basics for IT, and the fixes Dell documents for its common errors.",
+  "quickAnswer": "Dell Command | Update (DCU) is Dell's own updater for its commercial PCs, such as Latitude, OptiPlex, Precision and Dell Pro. It installs BIOS, firmware, driver and Dell application updates matched to your exact model. Open it from the Start menu, click Check, keep the Recommended Updates selected, tick Automatically restart system (when required) and click Install. Expect one or more restarts.",
+  "intro": [
+    "Dell Command | Update is the update tool Dell builds for business computers. Dell calls it a standalone application that installs BIOS, firmware, driver and application updates based on the computer's identity, and the current release is DCU 5.7.2 for Intel and AMD systems (September 2026) and DCU 5.7.1 for ARM systems (August 2026).",
+    "This guide covers which Dell PCs it supports, when to use it instead of SupportAssist, the Universal Windows and Classic versions, installing it, the 5-step update routine, BIOS updates with BitLocker on, the dcu-cli.exe command line, and Dell's fixes for its common errors. Menu labels follow Dell's own support articles."
+  ],
+  "stepsHeading": "How to Use Dell Command Update, Step by Step",
+  "steps": [
+    {
+      "h": "Open Dell Command | Update from the Start menu",
+      "body": [
+        "Search for Dell Command Update in the Start menu and open it. On the first launch it asks how it should run. Dell recommends choosing Yes, run automatically with the default settings, then clicking OK. If it is not installed, download it first (see the download section below)."
+      ]
+    },
+    {
+      "h": "Click Check",
+      "body": [
+        "Click Check. Dell Command | Update compares your PC with the updates Dell's support site offers for its model and lists what is missing: BIOS, firmware, drivers and Dell applications."
+      ]
+    },
+    {
+      "h": "Select the updates",
+      "body": [
+        "Keep the Recommended Updates selected, or tick the individual items you want. Also select Automatically restart system (when required), so updates that need a reboot can finish on their own. If a BIOS update is in the list, plug a laptop into its AC adapter and save your work before the next step."
+      ]
+    },
+    {
+      "h": "Click Install",
+      "body": [
+        "Click Install. Dell Command | Update downloads and installs each update in turn. Dell notes that multiple reboots may occur while the updates are installed. A BIOS update is written during a restart, behind a Dell logo and progress bar; do not turn the PC off or close the lid until Windows loads again."
+      ]
+    },
+    {
+      "h": "Close and check Update History",
+      "body": [
+        "When it finishes, click Close. To confirm what was installed, click Update History on the left. To have it check on a schedule, click the gear icon in the upper-right corner and set the automatic update options."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Dell Command | Update?",
+      "body": [
+        "Dell Command | Update (DCU) is Dell's update utility for its commercial client computers. Dell's support article describes it as a utility that lets you automate driver, BIOS and firmware updates, and its product page adds Dell applications to that list. It reads the PC's identity, compares it with Dell's catalog for that model and installs only the matching files, so you do not have to pick BIOS or driver downloads by hand.",
+        "It has two faces. The app window is for checking, selecting and scheduling updates on one PC. The command-line tool, dcu-cli.exe, lets IT departments script the same jobs across many PCs. Since version 5.1 it supports both Intel and ARM processors, which is why Dell now ships separate builds: DCU 5.7.2 for Intel or AMD systems and DCU 5.7.1 for ARM systems.",
+        "Dell's knowledge base groups it with two sibling updaters, Dell Update and Alienware Update, for some errors, covered in the fixes section below."
+      ]
+    },
+    {
+      "h": "Which Dell Computers Does Dell Command Update Support?",
+      "body": [
+        "Dell's article on using Dell Command | Update lists these supported systems:"
+      ],
+      "list": [
+        "Latitude laptops, E-Series and newer.",
+        "OptiPlex desktops, 745 and newer.",
+        "Precision workstations, 390 and newer, and Precision mobile workstations, M2400 and newer.",
+        "The newest Dell All-in-One desktops, Dell Plus laptops, Dell Pro laptops, Dell Pro desktops, Dell Slim desktops and Dell Tower desktops."
+      ]
+    },
+    {
+      "h": "Dell Command Update vs SupportAssist: Which Should You Use?",
+      "body": [
+        "Use Dell Command | Update on a Latitude, OptiPlex, Precision or Dell Pro PC, and on any work PC let your IT department decide, since company policy may hold BIOS or driver versions back on purpose. Use [Dell SupportAssist](/dell-supportassist/) on an Inspiron, XPS, Alienware or other home Dell PC: SupportAssist for Home PCs adds hardware scans, tune-ups and support-plan features that DCU does not try to offer.",
+        "The difference is focus. SupportAssist is a support app that also updates drivers. Dell Command | Update is only an updater, built for administrators: it adds a command line, scheduled automatic updates, update history, driver version reports and a full driver restore after a Windows reinstall. Running both on one PC does no harm in itself, but they can list different updates at the same moment, so pick one as the tool you act on.",
+        "You do not need either tool to get Dell updates. Dell's Drivers & Downloads page lists every driver, BIOS and utility for your model once you enter the Service Tag, and our [Dell BIOS update](/how-to-update-dell-bios/) guide covers the manual BIOS routes."
+      ],
+      "table": {
+        "caption": "Dell Command | Update and SupportAssist at a glance (from Dell's support articles)",
+        "head": ["", "Dell Command | Update", "SupportAssist for Home PCs"],
+        "rows": [
+          ["Made for", "Commercial PCs: Latitude, OptiPlex, Precision, Dell Pro", "Home PCs: Inspiron, XPS, Alienware and similar"],
+          ["Updates", "BIOS, firmware, drivers, Dell apps", "Drivers, BIOS, Dell apps"],
+          ["Extras", "Command line (dcu-cli.exe), scheduling, update history, Advanced Driver Restore", "Hardware scans, Boost performance, Optimize network, plan-based support"]
+        ]
+      }
+    },
+    {
+      "h": "Where Do You Download Dell Command Update?",
+      "body": [
+        "From Dell's support site. Dell's steps are: go to Drivers & Downloads, identify your product with SupportAssist, the Service Tag, Express Service Code or serial number, or by browsing the product list, then search for Dell Command | Update or filter by your operating system and the System Management category. Download the version you need and run the .exe file. Dell says to use the most current version, and to apply new DCU releases in your next scheduled update cycle because they include reliability and availability improvements.",
+        "To install it, double-click the file and click INSTALL, click Yes at the User Account Control prompt, then Next. Accept the license agreement, click Next, then Install. Click Finish when the wizard completes and Close in the Update Package window. You need administrator rights.",
+        "DCU 5.7.2 needs .NET Desktop Runtime 10.0, version 10.0.8 or later. Dell warns that if the runtime is missing you get an error and the installation, including a silent install, can abort, so install the runtime first if the installer stops."
+      ]
+    },
+    {
+      "h": "Universal Windows Platform vs Classic: Which Version Do You Have?",
+      "body": [
+        "Dell Command | Update comes in two variants. The Universal Windows Platform (UWP) variant installs as Dell Command | Update Windows Universal Application. The Classic, or Win32, variant installs as Dell Command | Update. Both do the same job; they differ in how they are packaged and deployed.",
+        "To see which one a PC has, open Control Panel, Programs, Programs and Features and look at the name in the list. On the Drivers & Downloads page, pick the download whose name matches the variant you want, and keep a fleet on one variant so your deployment scripts and settings stay the same."
+      ]
+    },
+    {
+      "h": "How Does Dell Command Update Handle BIOS Updates and BitLocker?",
+      "body": [
+        "Dell Command | Update can install a BIOS update on a PC with BitLocker turned on. Dell says Dell Command Update and Dell Update contain integrated logic that automatically suspends BitLocker for the update, which Windows Update lacks with some BitLocker setups. Dell's user guide describes how it works:"
+      ],
+      "list": [
+        "The app's BIOS settings include an Automatically suspend BitLocker check box, with a warning that it must be used in a secure environment.",
+        "With it ticked, BitLocker is suspended while the BIOS update installs, the PC restarts to finish the update, and BitLocker is turned back on.",
+        "A BitLocker icon appears next to the BIOS update in the list of selected updates when BitLocker is on.",
+        "If you untick the option, the BIOS update is unchecked and blocked; hovering over the icon explains why.",
+        "The command line has the same switch: -autoSuspendBitLocker=enable. With it disabled, dcu-cli.exe skips BIOS updates on a BitLocker drive and installs the rest."
+      ],
+      "table": {
+        "caption": "Suspend BitLocker by hand (Dell's commands, elevated PowerShell)",
+        "head": ["Step", "Command"],
+        "rows": [
+          ["Before the BIOS update", "Suspend-BitLocker -MountPoint \"C:\" -RebootCount 0"],
+          ["After the update succeeds", "Resume-BitLocker -MountPoint \"C:\""]
+        ]
+      }
+    },
+    {
+      "h": "Suspending BitLocker Yourself and Other BIOS Precautions",
+      "body": [
+        "If you install a BIOS file outside Dell Command | Update, or want to be sure, suspend BitLocker yourself with the commands above. A reboot count of 0 keeps it suspended until you resume it, so do not forget the second command. Keep your BitLocker recovery key somewhere other than the PC.",
+        "Dell's guide also notes that some updates cannot be installed unless the power adapter is plugged in, so connect a laptop to AC power before any BIOS item. Do not interrupt a BIOS update once the PC restarts into it. Our [how to update BIOS](/how-to-update-bios/) guide explains why, and [how to enter BIOS](/how-to-enter-bios/) shows how to confirm the new version afterward."
+      ]
+    },
+    {
+      "h": "How Do You Use dcu-cli.exe?",
+      "body": [
+        "dcu-cli.exe is the command-line version of Dell Command | Update, built for scripts and remote deployment with no prompts. Open Command Prompt as an administrator, change to the Dell\\CommandUpdate folder inside Program Files, and run dcu-cli.exe /help to see every command and option your installed version supports. The syntax is /command -option=value, with no space after the forward slash.",
+        "The commands in Dell's guide are:"
+      ],
+      "list": [
+        "dcu-cli.exe /version: shows the installed version.",
+        "dcu-cli.exe /scan: checks the PC and lists the updates that apply. Add -report=C:\\Temp\\UpdatesReport.xml to save the list as XML.",
+        "dcu-cli.exe /applyUpdates: installs all applicable updates. Options such as -reboot=enable (restart automatically if required), -updateType=bios, -silent and -outputLog=C:\\Temp\\dcu.log apply to that run only.",
+        "dcu-cli.exe /configure: saves settings, such as -autoSuspendBitLocker=enable, -scheduleWeekly=Mon,23:45 or -exportSettings and -importSettings for an XML settings file.",
+        "dcu-cli.exe /driverInstall: installs the base drivers for the PC, for example after a fresh Windows install."
+      ],
+      "table": {
+        "caption": "Common dcu-cli.exe return codes (Dell Command | Update user guide)",
+        "head": ["Code", "Meaning", "What to do"],
+        "rows": [
+          ["0", "Command ran successfully", "Nothing"],
+          ["1", "A reboot is required to finish", "Restart the PC"],
+          ["2", "Unknown application error", "Check the -outputLog file"],
+          ["3", "The PC is not made by Dell", "DCU only runs on Dell systems"],
+          ["4", "Not run with administrative privileges", "Open Command Prompt as administrator"],
+          ["5", "A reboot is pending from a previous operation", "Restart, then run it again"],
+          ["6", "Another copy of DCU (app or CLI) is running", "Close it and retry"],
+          ["7", "The PC model is not in the catalog", "Ask your administrator"]
+        ]
+      }
+    },
+    {
+      "h": "What If Dell Command Update Is Not Working?",
+      "body": [
+        "Dell documents these problems and fixes:"
+      ],
+      "list": [
+        "\"Unable to retrieve system inventory information\" after clicking Check: Dell says a core component failed to finish scanning the PC. Install and run the Dell Update Recovery Utility from Dell's support site on each affected PC. The same fix applies to Dell Update and Alienware Update.",
+        "Installer stops or the app will not start: install .NET Desktop Runtime 10.0.8 or later, then run the DCU installer again.",
+        "It does not install apps after a clean Windows install: this is by design. Dell Command | Update only updates applications that are already installed, such as the Intel Graphics Control Panel, Intel Thunderbolt Controller Application or Dell Optimizer. Install those by hand. For drivers, use Advanced Driver Restore.",
+        "Notifications fail or the DellClientManagement Service stops and is disabled: Dell lists this as a known issue when Dell Client Device Manager 1.1 runs next to a manually installed DCU 5.7.2. Uninstall both, then reinstall DCU 5.7.2.",
+        "The BIOS update is greyed out: BitLocker is on and Automatically suspend BitLocker is off. Turn the option on in the BIOS settings, or suspend BitLocker yourself.",
+        "Nothing helps: Dell's article points to SupportAssist or a manual download from Drivers & Downloads as the fallback."
+      ]
+    },
+    {
+      "h": "How Do You Reinstall All Drivers After Reinstalling Windows?",
+      "body": [
+        "Use Advanced Driver Restore. In Dell Command | Update, click the link to download and install a complete driver library for your PC. Wait while it prepares the restore, or extract the driver CAB file for your model to a USB drive and point the tool at that location. After the reboot, open Dell Command | Update again and run Check to pick up anything newer.",
+        "For an inventory of what is installed, click System Information on the left, then Export. The file is XML; Dell notes you can open it in Excel and choose As an XML Table, clicking OK if Excel says the XML source does not refer to a schema."
+      ]
+    },
+    {
+      "h": "Is Dell Command Update Safe and Free?",
+      "body": [
+        "Yes, when you get it from Dell. It is Dell's own software, offered as a regular download on Dell's Drivers & Downloads page, and it installs files from Dell's catalog for your exact model. Like any updater that runs with administrator rights, keep it current: Dell asks customers to apply each new DCU release in their next update cycle.",
+        "Avoid third-party download sites and driver-updater tools, which can carry old or repackaged copies. On a work PC, do not install or remove it without asking IT, since many companies push updates through it. If you uninstall it, Windows and your drivers stay as they are; you just lose automatic Dell updates and get them from Drivers & Downloads or SupportAssist instead."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Turning off Automatically suspend BitLocker", "With the option off, Dell Command | Update blocks BIOS updates on a BitLocker drive, and a BIOS flashed another way with BitLocker active can end at a recovery-key prompt. Leave the option on, or suspend BitLocker yourself, and keep the recovery key off the PC."],
+    ["Installing a BIOS update on battery", "Dell notes some updates will not install unless the power adapter is connected. Plug a laptop into AC power before you click Install, and do not close the lid or power off while the BIOS writes during the restart."],
+    ["Skipping the .NET runtime", "DCU 5.7.2 needs .NET Desktop Runtime 10.0.8 or later. Without it the installer shows an error and can abort, which in a silent deployment can look like DCU simply never installed. Deploy the runtime first."],
+    ["Expecting DCU to add missing apps", "After a clean Windows install, Dell Command | Update will not install Dell Optimizer or Intel control panels from scratch; it only updates apps already present. Install those manually and use Advanced Driver Restore for the driver baseline."],
+    ["Running two update tools on a work PC", "Installing SupportAssist next to a managed Dell Command | Update setup can show conflicting update lists and break company policy on BIOS versions. On a managed Latitude, OptiPlex or Precision, ask IT before adding or removing either tool."]
+  ],
+  "bottomLine": "Dell Command | Update is the right updater for Dell business PCs such as Latitude, OptiPlex, Precision and Dell Pro: open it, click Check, keep the Recommended Updates, tick automatic restart and click Install. It handles BIOS updates on BitLocker drives by suspending BitLocker for you when Automatically suspend BitLocker is on. Download the current version (5.7.2, or 5.7.1 for ARM) from Dell's Drivers & Downloads page with .NET Desktop Runtime 10.0.8 installed. IT teams can script it with dcu-cli.exe. Home Dell PCs should use SupportAssist instead.",
+  "faqs": [
+    {"q": "What does Dell Command Update do?", "a": "It finds and installs BIOS, firmware, driver and Dell application updates for your exact Dell business PC. Click Check, select the updates and click Install. It can also schedule automatic updates, export a driver version report, restore all drivers after a Windows reinstall and run from the command line with dcu-cli.exe."},
+    {"q": "Is Dell Command Update the same as SupportAssist?", "a": "No. Dell Command | Update is an update-only tool for commercial PCs such as Latitude, OptiPlex and Precision, with a command line for IT. SupportAssist for Home PCs is the support app on home PCs such as Inspiron and XPS, with hardware scans and tune-ups as well as updates. See our [Dell SupportAssist guide](/dell-supportassist/)."},
+    {"q": "What is the latest version of Dell Command Update?", "a": "DCU 5.7.2 for computers with Intel or AMD processors, released in September 2026, and DCU 5.7.1 for computers with ARM processors, released in August 2026. Version 5.7.2 needs .NET Desktop Runtime 10.0.8 or later. Get it from Dell's Drivers & Downloads page under System Management."},
+    {"q": "Can I use Dell Command Update on an Inspiron or XPS?", "a": "Dell's supported list for Dell Command | Update covers Latitude, OptiPlex, Precision and the newest Dell Pro, Dell Plus, All-in-One, Slim and Tower systems. For Inspiron, XPS and other home PCs, Dell's tool is SupportAssist, or download drivers and BIOS from Drivers & Downloads with your Service Tag."},
+    {"q": "Does Dell Command Update update the BIOS?", "a": "Yes. BIOS updates appear in the same list as drivers after you click Check. With BitLocker on, keep Automatically suspend BitLocker enabled in its BIOS settings, or the BIOS update is blocked. Plug in the AC adapter and let the PC restart without interruption. Our [Dell BIOS update](/how-to-update-dell-bios/) guide covers the other methods."},
+    {"q": "Where is dcu-cli.exe located?", "a": "In the Dell\\CommandUpdate folder under Program Files. Open Command Prompt as an administrator, change to that folder and run dcu-cli.exe /help to list the commands. Common ones are /scan to list updates and /applyUpdates to install them, with -reboot=enable to restart automatically when needed."},
+    {"q": "How do I fix Unable to retrieve system inventory information?", "a": "Install and run the Dell Update Recovery Utility from Dell's support site on the affected PC. Dell says the error means a core component failed to finish scanning the computer. The same fix applies to Dell Update and Alienware Update, and must be run on every PC that shows the message."},
+    {"q": "Should I uninstall Dell Command Update?", "a": "Not on a work PC without asking IT, since many companies push BIOS and driver updates through it. On your own Dell business PC you can remove it in Settings, Apps; Windows and installed drivers are not affected. You then get updates from Dell's Drivers & Downloads page instead."}
+  ],
+  "sources": [
+    "Dell support: Dell Command | Update (article 000177325: latest versions, UWP and Classic variants, .NET requirement, download steps, known issues)",
+    "Dell support: How to Use Dell Command Update to Update All Drivers, BIOS, and Firmware For Your Computer (article 000108963: install and update steps, supported systems, Advanced Driver Restore)",
+    "Dell: Dell Command | Update Version 5.x Reference Guide (overview, Intel and ARM support)",
+    "Dell: Dell Command | Update Version 3.1 User's Guide (Suspend BitLocker, command line interface reference and return codes)",
+    "Dell support: BIOS Update Through Windows Update Fails on Computers with a Discrete GPU (article 000216539: BitLocker suspension logic and manual commands)",
+    "Dell support: Alienware Update, Dell Update, and Dell Command Update Cannot Check for Updates (article 000185515)",
+    "Dell support: Dell Command Update Cannot Install a Baseline of Applications (article 000186909)"
+  ],
+  "related": ["dell-supportassist", "how-to-update-dell-bios", "how-to-update-bios"]
+}

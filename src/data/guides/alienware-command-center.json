@@ -1,0 +1,222 @@
+{
+  "slug": "alienware-command-center",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Alienware Command Center: 3 Modules, Setup and 5 Fixes",
+  "h1": "Alienware Command Center (AWCC): Download, Setup and Fixes",
+  "query": "alienware command center",
+  "description": "Alienware Command Center 6 has 3 modules: Performance, AlienFX and Game Library. Download, thermal modes, lighting and Dell's fixes when AWCC will not open.",
+  "dek": "What AWCC does, which Alienware and Dell G-series PCs use it, where to download or reinstall it, how to change thermal modes and lighting, how it differs from SupportAssist, and Dell's documented fixes.",
+  "quickAnswer": "Alienware Command Center (AWCC) is Dell's free Windows 10 and 11 app for Alienware and Dell G-series PCs. Version 6.x has 3 modules: Performance (thermal modes, overclocking, overlay), AlienFX (lighting and key binding) and Game Library (per-game presets). It comes preinstalled. To reinstall, enter your Service Tag on Dell Support, open Drivers & Downloads, set the category to Application and download the latest Alienware Command Center package.",
+  "intro": [
+    "Alienware Command Center, usually shortened to AWCC, is the control app Dell ships on every Alienware desktop and laptop and on Dell G-series gaming PCs. It sets the thermal or performance mode, lighting, game profiles and, on supported configurations, overclocking. It can also drive Alienware keyboards, mice, headsets and monitors on other PCs.",
+    "This page covers what AWCC does in version 6.x and the older 5.x, which systems get which version, the safe download and the Microsoft Store update route, changing thermal modes and lighting, AWCC versus SupportAssist, and the fixes Dell documents when AWCC will not open or shows no AlienFX devices. Everything here comes from Dell's AWCC user guides, driver pages and support articles. Menu names vary by model and version, so where Dell's wording differs between models we say so."
+  ],
+  "stepsHeading": "How to Download and Reinstall Alienware Command Center, Step by Step",
+  "steps": [
+    {
+      "h": "Find your Service Tag",
+      "body": [
+        "The Service Tag is on the label under a laptop or on the back or side of a desktop. Dell Support can also detect it for you. AWCC downloads are listed per model, so identify the PC before you download anything."
+      ]
+    },
+    {
+      "h": "Open Drivers & Downloads on Dell Support",
+      "body": [
+        "Go to Dell Support, enter the Service Tag, Express Service Code or serial number and click Search. On the product page click Drivers & Downloads, choose your Windows version from the Operating system list and set the Category to Application."
+      ]
+    },
+    {
+      "h": "Download the latest AWCC package",
+      "body": [
+        "Find the latest Alienware Command Center application package and click Download. On 6.x systems this is the Alienware Command Center Package Manager, which then downloads the core app, the overclocking controls and peripheral packages your PC needs. If the Package Manager will not download or install, Dell also lists a Full Installer that carries all components in one file."
+      ]
+    },
+    {
+      "h": "Install on power and online",
+      "body": [
+        "Double-click the file, read the dialog and install any prerequisites it lists, then click Install and follow the prompts. Dell asks you to keep the PC on AC power and connected to the internet during download and install. If the PC shuts down mid-install, Dell says the install resumes where it stopped at the next start."
+      ]
+    },
+    {
+      "h": "Restart and let AWCC finish",
+      "body": [
+        "Restart Windows. On first launch AWCC may say additional components are required; they download on their own, and Dell notes you may need another restart. A message that no AlienFX devices are detected can appear while that happens, so give it a few minutes before troubleshooting."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Alienware Command Center?",
+      "body": [
+        "Alienware Command Center is Dell's one-window control app for Alienware computers. Dell preinstalls it, and each model gets a version with its own feature set, so two Alienware PCs can show different options. In version 6.x, Dell's driver pages describe three modules:"
+      ],
+      "list": [
+        "Performance: thermal control, overclocking and the in-game performance overlay (FPS, CPU and GPU utilization, and temperature).",
+        "AlienFX: lighting for the system and Alienware peripherals, key binding, and device settings such as DPI and polling rate on supported mice.",
+        "Game Library: configuration presets assigned to each game, so a performance mode and lighting load when you launch it."
+      ]
+    },
+    {
+      "h": "AWCC 6.x vs 5.x: What Changed?",
+      "body": [
+        "Version 5.x used a Home tab, a Library, an FX tab (Themes, Lighting, Macros and device settings) and a Fusion tab for overclock, thermal, power and audio profiles. Version 6.x replaced that layout with a Dashboard, a Game Library, a Performance page and an AlienFX page, and added a Stealth mode, an Alienware Arena tab and automated experiences.",
+        "Both versions use a Package Manager that installs the core app, overclocking controls and peripheral packages for you. Dell's 6.x FAQ says AWCC 5.5.x installs are blocked while 6.0 is installed, so you cannot roll a 6.x system back to 5.x. Older systems stay on 5.x: Dell's 5.x Full Installer page lists models such as the Aurora R8 to R15, m15 and m17 R2 to R5, x15 and x17 R1 and R2, and G-series laptops like the G15 5510 to 5525 and G16 7620."
+      ]
+    },
+    {
+      "h": "Which Computers Use Alienware Command Center?",
+      "body": [
+        "Dell's quick guide says AWCC runs on all Alienware desktops and laptops and all Dell G-series desktops and laptops, plus Alienware peripherals on any PC that meets its requirements. Which version you get depends on the model. Dell's 6.x user guide says 6.x is for the latest models it lists and that older models are still being evaluated.",
+        "If your Dell is not an Alienware or G-series model, AWCC will not change its fans or power modes. Use Windows power modes there, and see our [Dell SupportAssist guide](/dell-supportassist/) for driver and BIOS updates."
+      ],
+      "table": {
+        "caption": "Alienware Command Center version by system (from Dell's user guide and driver pages)",
+        "head": ["System family", "Models Dell lists", "AWCC version"],
+        "rows": [
+          ["Current Alienware laptops", "Alienware 16 Aurora AC16250, 16X Aurora AC16251, 16 Area-51 AA16250, 18 Area-51 AA18250, 15 DA15260", "6.x"],
+          ["Current Alienware desktops", "Alienware Area-51 AAT2250, Aurora ACT1250", "6.x"],
+          ["Recent Alienware laptops", "x14 R1 and R2, x15 R1 and R2, x16 and x16 R2, x17 R1 and R2, m16 and m16 R2, m18 and m18 R2, m15 R4 and R7, m17 R4 and R5", "6.x"],
+          ["Recent Alienware desktops", "Aurora R12, R13, R15, R16, Aurora Ryzen Edition and Ryzen Edition R14", "6.x"],
+          ["Older Alienware PCs", "Aurora R8 to R11, Area-51 R4 and R5, Area-51m and m R2, 15 R4, 17 R5", "5.x"],
+          ["Dell G-series", "G15, G16, G3, G5 and G7 models; check your model's Drivers & Downloads page", "5.x or 6.x by model"],
+          ["Any other Windows PC", "Alienware keyboards, mice, headsets and monitors", "Peripheral or third-party version"]
+        ]
+      }
+    },
+    {
+      "h": "Is Alienware Command Center in the Microsoft Store?",
+      "body": [
+        "Partly. Dell's 6.x FAQ lists four install routes: Task Scheduler, Microsoft Store, Alienware Update and manual install. Dell's guides also say AWCC keeps itself current through Microsoft Store updates, so the Store's App updates setting must be on. To check it, open the Microsoft Store, click your profile icon at the top right, choose App settings and turn on App updates. Dell's manual update steps for 6.0 ask you to turn this on first.",
+        "For a fresh install or a reinstall, every Dell support article points to Dell Support, not the Store: the Drivers & Downloads page for your Service Tag lists the package made for your model. Download it from there even if the Store shows AWCC, because the Store listing is not tied to your exact system."
+      ]
+    },
+    {
+      "h": "How Do You Change the Thermal or Performance Mode?",
+      "body": [
+        "In AWCC 6.x, Dell's steps are: open AWCC, select the Dashboard tab, then pick the operating mode from the Performance or Thermal menu. The Performance page also has a carousel of predefined presets you can scroll left and right, a switch between performance and thermal real-time views, and options to create a custom preset or an overclocking thermal preset. On 5.x, the same modes sit in the Thermal or Performance area of the Home tab.",
+        "Dell lists these modes for recent Alienware laptops. Preset names vary slightly by model, and some models show Max instead of Overdrive:"
+      ],
+      "table": {
+        "caption": "AWCC operating modes as Dell describes them",
+        "head": ["Mode", "What Dell says it does", "Use it for"],
+        "rows": [
+          ["Overdrive (formerly Full Speed)", "Fans at full speed so the CPU holds turbo frequency longest", "Heavy gaming or rendering on AC power"],
+          ["Performance", "Fans spin aggressively to sustain turbo", "Gaming on AC power"],
+          ["Balanced", "Moderate fan speed, less noise, shorter turbo periods", "Everyday use"],
+          ["Quiet", "Quieter than Balanced, less turbo time", "Light work where noise matters"],
+          ["Battery Saver", "Moderate fans with the GPU limited for battery life and a cooler chassis", "Unplugged laptop use"]
+        ]
+      }
+    },
+    {
+      "h": "What Is G-Key Mode on Dell G-Series Laptops?",
+      "body": [
+        "Some Dell G-series laptops have a physical G-key. Dell says pressing it turns on G-key mode, which sets performance to turbo, and while it is on all predefined performance presets in AWCC are unavailable. Press it again to return to normal presets. AWCC's Performance page has a separate G-key mode view for these laptops."
+      ]
+    },
+    {
+      "h": "Can You Overclock With Alienware Command Center?",
+      "body": [
+        "Only on configurations built for it. Dell says it supports overclocking only on Alienware and G-series computers, and only when the factory configuration has an overclockable CPU. On those systems AWCC's Performance module holds the overclocking presets, and Dell does not recommend overclocking outside AWCC or the BIOS options. Dell warns that overclocking increases heat and power draw and can shorten the life of the CPU or graphics card.",
+        "Undervolting is narrower still: Dell's 6.x FAQ says it arrived in AWCC 6.3 for the Alienware x17 R2 and m18 R2 only, and other models do not support it for security reasons. AWCC's Settings also hold an Enable third party overclocking switch and a Synchronize TCC Offset value option. Dell explains that a higher TCC offset makes the CPU start throttling at a lower temperature and recommends leaving it at the default unless you are comfortable with thermal tuning. If you also use a GPU tool like [MSI Afterburner](/msi-afterburner/), keep CPU and system tuning in AWCC, as Dell advises."
+      ]
+    },
+    {
+      "h": "How Do You Change the Lighting in Alienware Command Center?",
+      "body": [
+        "Lighting lives in the AlienFX module (the FX tab on 5.x). From there you can apply or create an AlienFX preset or a device preset, set colors on the Lighting page, select several keys or zones at once, bind keys and remap mouse and keyboard buttons, and save presets to supported devices. AWCC 6.2 added up to five lighting and keyboard profiles.",
+        "Two shortcuts are worth knowing:"
+      ],
+      "list": [
+        "Stealth mode turns lighting off. Dell says AWCC does not turn Stealth mode off when you open a game; you have to turn it off yourself to switch to a performance mode with lights.",
+        "The Game Library has Go Light, Go Dark and Go Dim options for lighting while a game runs."
+      ]
+    },
+    {
+      "h": "How Does the Game Library Work?",
+      "body": [
+        "AWCC scans for installed games and lets you assign a preset to each, so its performance mode and lighting apply when you launch it from the Game Library. Dell lists Xbox Game Pass, EA Play, Epic Games, Battle.net, Ubisoft (Uplay) and Steam as supported stores; Steam games must be added by hand. You can hide games you do not want listed and unhide them later. The performance overlay shows FPS, CPU and GPU utilization and temperature while you play."
+      ]
+    },
+    {
+      "h": "Alienware Command Center vs Dell SupportAssist: Which Does What?",
+      "body": [
+        "They do different jobs. AWCC controls the hardware's behavior: thermal and performance modes, overclocking, lighting and game presets. SupportAssist keeps the system updated and healthy: Dell drivers, BIOS and firmware updates, hardware scans and support requests. Dell recommends SupportAssist to keep drivers current on its gaming PCs, and SupportAssist can also install or update AWCC through Update software.",
+        "For BIOS updates, use SupportAssist or the Drivers & Downloads page, and see [how to update a Dell BIOS](/how-to-update-dell-bios/) for the safe steps. Other brands split these jobs differently: [Armoury Crate](/armoury-crate/) and [Gigabyte Control Center](/gigabyte-control-center/) combine lighting and updates in one app."
+      ]
+    },
+    {
+      "h": "Can You Install Alienware Command Center on a Non-Alienware PC?",
+      "body": [
+        "Yes, for Alienware peripherals. Dell's 6.x FAQ says to download the third-party version of AWCC 6.x from Dell Support's Drivers & Downloads page, and Dell lists a 6.x Full Installer for non-Alienware and non-G-series systems. For an Alienware keyboard or mouse, open the accessory's page on Dell Support, choose your Windows version and download the Alienware Command Center Full Installer. It controls lighting, buttons, DPI and firmware on the peripherals, not the PC's fans or power modes."
+      ]
+    },
+    {
+      "h": "Why Is Alienware Command Center Not Opening or Showing No AlienFX Devices?",
+      "body": [
+        "Dell's documented fixes, in order:"
+      ],
+      "list": [
+        "Wait a few minutes after launch, then open the FX (AlienFX) tab again: AWCC may still be downloading components.",
+        "Restart the computer.",
+        "Repair or reset the app: open Add or remove programs, find Alienware Command Center, click the three dots, choose Advanced options and select Repair or Reset if offered. On 6.x you can also open Apps and features, select Alienware Command Center Package Manager, click Modify, then Repair, and pick the features to reinstall.",
+        "Set the service to start on its own: press Windows + R, type services.msc, open AWCCService, set Startup type to Automatic on the General tab, then click Apply and OK.",
+        "Do a clean uninstall and reinstall (next section)."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall and Reinstall AWCC Cleanly?",
+      "body": [
+        "Sign in with an administrator account. In Add or remove programs, uninstall Alienware Command Center Package Manager (on 6.x) or Alienware Command Center (on older versions): on Windows 11, click the three dots next to it and choose Uninstall. Dell says removing the Package Manager also removes AWCC and its related packages, including the overclocking controls.",
+        "Then delete the leftovers Dell lists and restart:"
+      ],
+      "list": [
+        "Press Windows + R, type %appdata% and delete any Alienware folder.",
+        "Press Windows + R, type %programdata% and delete any Alienware folder.",
+        "In C:\\Program Files\\Alienware, delete only the Command Center folder; older versions may be under C:\\Program Files (x86).",
+        "In Documents, delete the AlienFX and Alienware TactX folders.",
+        "Restart, then download and install the latest package from Drivers & Downloads as in the steps above, and restart again."
+      ]
+    },
+    {
+      "h": "Why Are Features Missing From Alienware Command Center?",
+      "body": [
+        "Usually because the model does not support them. Dell builds each AWCC version per model: overclocking appears only on factory configurations with an overclockable CPU, undervolting only on two laptops, and touchpad backlight and G-key mode only on hardware that has them. Alienware Pro mouse and keyboard features in 6.x work only on systems Dell lists as supported platforms.",
+        "If a feature your model should have is missing, the overclocking or peripheral package may not have installed. Run Repair from the Package Manager, or reinstall with the Full Installer for your model, then restart. Also check that the Microsoft Store's App updates setting is on, since AWCC updates its components through it."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading AWCC for the wrong model", "Dell builds a version per model, and 6.x refuses to downgrade to 5.5.x. Always download from Drivers & Downloads after entering your own Service Tag, not from a page for another Alienware model or a third-party download site."],
+    ["Turning off Microsoft Store updates", "AWCC updates itself and its components through the Microsoft Store. With App updates off, components can stay out of date and features can go missing. Dell's 6.0 manual update steps ask you to turn App updates on first."],
+    ["Gaming in Quiet or Battery Saver", "Dell says to avoid battery-focused presets while gaming on AC power. Pick Performance or Overdrive (Max on some models) and plug the laptop in."],
+    ["Uninstalling only Command Center", "On 6.x, remove the Alienware Command Center Package Manager, which takes the core app and its packages with it. Then delete the Alienware leftovers Dell lists before reinstalling."],
+    ["Running other tuning tools alongside AWCC", "Dell recommends overclocking only through AWCC or the BIOS. Keep fan, thermal and CPU tuning in one place so you know which app set what."]
+  ],
+  "bottomLine": "Alienware Command Center is the free app that sets thermal modes, lighting, game presets and supported overclocking on Alienware and Dell G-series PCs. Version 6.x splits it into Performance, AlienFX and Game Library modules. Reinstall it from Drivers & Downloads with your Service Tag, keep Microsoft Store app updates on, and use SupportAssist for drivers and BIOS. If it will not open, wait, restart, repair or reset it, set AWCCService to Automatic, and do a clean reinstall as a last step.",
+  "faqs": [
+    {"q": "What is Alienware Command Center?", "a": "Alienware Command Center (AWCC) is Dell's free Windows app for Alienware and Dell G-series PCs. Version 6.x has three modules: Performance for thermal modes, overclocking and the overlay; AlienFX for lighting and key binding; and Game Library for per-game presets."},
+    {"q": "Where do I download Alienware Command Center?", "a": "From Dell Support. Enter your Service Tag, open Drivers & Downloads, choose your Windows version, set the category to Application and download the latest Alienware Command Center package. If the Package Manager fails, use the Full Installer Dell lists for your model."},
+    {"q": "Is Alienware Command Center free?", "a": "Yes. Dell preinstalls it on Alienware and G-series PCs and offers it free on Dell Support, including a version for Alienware peripherals on other Windows PCs."},
+    {"q": "Does Alienware Command Center work on Windows 11?", "a": "Yes. Dell's 6.x user guide lists Windows 10 and Windows 11 as supported. Some 6.x packages for newer systems are listed for Windows 11 only, so check your model's driver page."},
+    {"q": "Can I go back to Alienware Command Center 5?", "a": "Not on a system running 6.x. Dell's FAQ says AWCC 5.5.x installs are blocked while 6.0 is installed. Systems that ship with 5.x stay on 5.x until Dell adds them to the 6.x list."},
+    {"q": "What does AWCCService do?", "a": "It is the Windows service AWCC needs in the background. If AWCC will not open or shows no AlienFX devices, Dell says to open services.msc, set AWCCService's Startup type to Automatic, and click Apply and OK."},
+    {"q": "Do I need Alienware Command Center and SupportAssist?", "a": "Yes, for different jobs. AWCC sets thermal modes, lighting and game presets. SupportAssist installs Dell driver, BIOS and firmware updates and runs hardware scans. It can also install or update AWCC."},
+    {"q": "Does Alienware Command Center control fan speed?", "a": "Through operating modes. Each mode, such as Overdrive, Performance, Balanced, Quiet or Battery Saver, sets how hard the fans spin. On supported models you can also create a custom or overclocking thermal preset on the Performance page."}
+  ],
+  "sources": [
+    "Dell KB 000179513, Alienware Command Center Application Quick Guide: https://www.dell.com/support/kbdoc/en-us/000179513/alienware-command-center-quick-guide",
+    "Dell KB 000178439, How to Uninstall and Reinstall the Alienware Command Center: https://www.dell.com/support/kbdoc/en-us/000178439/how-to-remove-and-reinstall-the-alienware-command-center",
+    "Dell KB 000127708, Installing and Configuring AWCC for Alienware Gaming Keyboards and Mice: https://www.dell.com/support/kbdoc/en-us/000127708/installing-and-configuring-the-alienware-command-center-software-for-your-alienware-gaming-keyboards-and-mice",
+    "Dell KB 000214549, Alienware x14 R2, x16 R1 and x16 R2 CPU Performance Behavior (AWCC operating modes): https://www.dell.com/support/kbdoc/en-us/000214549/alienware-x14-r2-and-x16-r1-cpu-performance-behavior",
+    "Dell KB 000123108, How to Improve Gaming Performance on Dell Gaming and Alienware PCs: https://www.dell.com/support/kbdoc/en-us/000123108/maximizing-your-gaming-performance",
+    "Alienware Command Center 6.x User's Guide (FAQ, supported computers, supported OS, download, manual update, repair, uninstall): https://www.dell.com/support/manuals/en-us/alienware-command-center/awcc_ug_6.x/frequently-asked-questions?guid=guid-9aa20eb8-477b-462b-9116-bb29ed095fc5&lang=en-us",
+    "Alienware Command Center 5.x User's Guide (FAQ and Updating AWCC from Microsoft Store): https://www.dell.com/support/manuals/en-us/alienware-keyboard-aw510k/awcc_ug_5.x/updating-alienware-command-center-from-microsoft-store?guid=guid-88a50d9e-d04e-4e65-89aa-a3bd2a995885&lang=en-us",
+    "Dell driver pages: AWCC 6.x Full Installer (38TNK and 0WK77) and AWCC 5.x Full Installer (RK19X): https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=38tnk"
+  ],
+  "products": ["alienware-aurora-rtx-5080"],
+  "related": ["dell-supportassist", "how-to-update-dell-bios", "armoury-crate", "gigabyte-control-center", "msi-center"]
+}

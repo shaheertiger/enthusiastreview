@@ -1,0 +1,164 @@
+{
+  "slug": "lenovo-system-update",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Lenovo System Update: 5 Steps to Use It, and Its End of Life",
+  "h1": "Lenovo System Update",
+  "query": "lenovo system update",
+  "description": "Lenovo System Update installs drivers and BIOS in 5 steps, but Lenovo ends it on March 31, 2027 and points ThinkPads to Commercial Vantage. How to use it.",
+  "dek": "What Lenovo System Update does, how it differs from Lenovo Vantage and Commercial Vantage, what Lenovo says about its end of life, how to run it, how to handle BIOS updates and BitLocker, and what to check when it fails.",
+  "quickAnswer": "Lenovo System Update is Lenovo's free Windows tool that finds and installs drivers, BIOS, firmware and Lenovo apps for business PCs such as ThinkPad, ThinkCentre and ThinkStation. Open it, click Next, accept the license, keep the Critical updates checked, pick any Recommended or Optional ones, click Next and Download. Lenovo says it reaches end of life on March 31, 2027 and recommends moving to Lenovo Commercial Vantage.",
+  "intro": [
+    "Lenovo System Update, formerly ThinkVantage System Update, is the small updater that has shipped on ThinkPad, ThinkCentre and ThinkStation PCs for years. It checks your machine type and model against Lenovo's catalog and installs the drivers, BIOS, firmware and Lenovo software that apply to that exact PC. It has no settings pages for battery, power or warranty; it only does updates.",
+    "This guide covers what it is, how it compares with [Lenovo Vantage](/lenovo-vantage/) and Lenovo Commercial Vantage, what Lenovo has announced about its retirement, the download, the update steps, BIOS updates and BitLocker, and the problems people hit most. The facts come from Lenovo's own System Update deployment guide, the Commercial Vantage deployment guide and Lenovo support material."
+  ],
+  "stepsHeading": "How to Use Lenovo System Update, Step by Step",
+  "steps": [
+    {
+      "h": "Run Windows Update first",
+      "body": [
+        "Lenovo's guide notes that some updates depend on Windows components, so open Settings, Windows Update and install what is pending before you start. Restart if Windows asks you to."
+      ]
+    },
+    {
+      "h": "Open System Update and search for updates",
+      "body": [
+        "Type System Update in the Windows search box and open Lenovo System Update. It checks for a newer version of itself at each launch, so accept that update if it is offered. On the Welcome screen, click Next in the bottom-left corner and it searches Lenovo's servers for updates for your machine type. The first time, accept the license notice; you only see it once."
+      ]
+    },
+    {
+      "h": "Review Critical, Recommended and Optional updates",
+      "body": [
+        "Results appear in three groups: Critical, Recommended and Optional. Critical updates are checked for you; Recommended and Optional ones you tick yourself. Click the arrow next to a package, or Expand all, to see its version and download size, and View details to read its readme. If a BIOS or UEFI package is listed, leave it for a separate pass (see the BIOS section below)."
+      ]
+    },
+    {
+      "h": "Click Next, then Download",
+      "body": [
+        "Click Next to review your choices. This is the last point to untick or defer a package. Click Download, and System Update downloads and installs each package in turn."
+      ]
+    },
+    {
+      "h": "Let it restart, then search again",
+      "body": [
+        "If a package needs a restart, a message lists which ones. Lenovo's guide says to let the machine reboot and finish installing, and not to shut it down or put it to sleep. If one update forces a reboot partway through, System Update carries on with the next one afterwards. When Windows is back, open System Update and search again until nothing new appears, because some updates only show up once earlier ones are installed."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Lenovo System Update?",
+      "body": [
+        "Lenovo describes System Update as a utility that keeps the software on a system up to date: it identifies the update packages that apply, checks the machine type and model, and installs applications, device drivers, BIOS and firmware, and other Lenovo software. It is a free Windows program, and it is the tool most ThinkPad, ThinkCentre and ThinkStation owners mean when they search for the Lenovo update utility or Lenovo system update tool.",
+        "It can pull updates from three places: the Lenovo Support website, which is what a home user gets, or a repository folder on the local PC or a network share that an IT department builds with Lenovo's Update Retriever. Administrators can also schedule installs and force deferrals; a home user just picks packages from the list. Lenovo's current deployment guide lists Windows 10 64-bit and Windows 11 64-bit with .NET Framework 4.5.2 or later, and says System Update is no longer qualified or supported on Windows 7, 8 or 8.1.",
+        "Consumer IdeaPad, Yoga, Legion and LOQ PCs do not need it. They get the same driver and BIOS updates from the System Update page inside [Lenovo Vantage](/lenovo-vantage/)."
+      ]
+    },
+    {
+      "h": "Is Lenovo System Update Being Discontinued?",
+      "body": [
+        "Yes. Lenovo's System Update deployment guide carries a notice that Lenovo System Update maintenance will end on October 31, 2026, and that the product reaches End of Life (EOL) on March 31, 2027. After that, Lenovo says it will no longer be supported or available for download, and it recommends migrating to Lenovo Commercial Vantage before March 31, 2027.",
+        "In practice, a copy that is already installed keeps running, but maintenance has ended and Lenovo plans no new versions. On a ThinkPad, ThinkCentre or ThinkStation you own yourself, the replacement is Commercial Vantage, whose System Update section does the same job. On a work PC, ask IT: companies that use System Update with their own repository have to move their setup to Commercial Vantage too."
+      ]
+    },
+    {
+      "h": "Lenovo System Update vs Lenovo Vantage vs Commercial Vantage",
+      "body": [
+        "All three install Lenovo drivers and BIOS updates for your exact model. The difference is which PCs they are for and how much else they do:"
+      ],
+      "table": {
+        "caption": "Lenovo's update tools compared",
+        "head": ["Tool", "Made for", "What it does", "Status"],
+        "rows": [
+          ["Lenovo System Update", "ThinkPad, ThinkCentre, ThinkStation and other business PCs", "Drivers, BIOS, firmware and Lenovo apps only", "Maintenance ended Oct 31, 2026; end of life Mar 31, 2027"],
+          ["Lenovo Commercial Vantage", "ThinkPad, ThinkCentre, ThinkStation, ThinkBook, often managed by IT", "System Update plus device settings, health checks, warranty and IT policies", "Current; Lenovo's named replacement"],
+          ["Lenovo Vantage", "Consumer IdeaPad, Yoga, Legion and LOQ PCs", "System Update plus battery, power and GPU settings, warranty and hardware scans", "Current"]
+        ]
+      },
+      "list": [
+        "Commercial Vantage has an install option Lenovo calls Commercial Vantage Lite, which installs System Update only. That is the closest match for anyone who liked System Update because it does nothing else.",
+        "By default, Commercial Vantage's System Update feature installs updates automatically on a weekly schedule. IT can turn that off or limit it, for example to driver and software updates without BIOS or firmware.",
+        "Lenovo Vantage and Commercial Vantage come from the Microsoft Store; System Update was always a separate download from Lenovo Support."
+      ]
+    },
+    {
+      "h": "Where Do You Download Lenovo System Update?",
+      "body": [
+        "Only from Lenovo Support. Search the support site for Lenovo System Update, or open your ThinkPad or ThinkCentre's product page, go to Drivers & Software and look for it in the software list. Run the installer, accept the prompts and it installs to the Lenovo folder under Program Files. Installing a newer version over an older one removes the old version and keeps your settings, so you do not need to uninstall first.",
+        "Because Lenovo says System Update will no longer be available for download after March 31, 2027, a new install today only makes sense as a stop-gap. For a ThinkPad you will keep, install Lenovo Commercial Vantage from the Microsoft Store instead, or Lenovo Vantage if your IT department is not involved and you only want updates and basic settings; Lenovo's Commercial Vantage listing is aimed at IT-managed PCs. Avoid copies of System Update on third-party download sites."
+      ]
+    },
+    {
+      "h": "What Do Critical, Recommended and Optional Updates Mean?",
+      "body": [
+        "System Update sorts every package by severity. Critical updates are pre-selected when the list appears; Recommended and Optional updates stay unticked until you choose them. A sensible default is to install every Critical item, look through the Recommended list for your model's drivers and firmware, and leave Optional apps you do not use.",
+        "Other tabs in the left menu manage the rest of the workflow:"
+      ],
+      "list": [
+        "Get new updates (Ctrl+U): the main search and install screen.",
+        "Install deferred updates (Ctrl+D): packages you ticked the defer box for earlier.",
+        "Restore hidden updates (Ctrl+R): packages you hid with Do not show this update, which you can bring back here.",
+        "Schedule updates (Ctrl+S): a weekly automatic search on a day you pick, either Critical only or Critical plus recommended drivers, set to notify you or to download and install. You can choose whether automatic installs may include updates that restart the PC.",
+        "View installation history (Ctrl+H): every update with its name, version, date and whether it succeeded or failed."
+      ]
+    },
+    {
+      "h": "How Do You Update the BIOS With Lenovo System Update?",
+      "body": [
+        "Lenovo's guide says BIOS updates need user attention and cannot run unattended, so System Update stops and asks you before it flashes one. Before you start, connect the AC adapter on a laptop, save your work and close other programs.",
+        "Suspend BitLocker first: search for BitLocker in Windows, open Manage BitLocker and choose Suspend protection. A BIOS update can change what the TPM measures, and without suspending protection Windows may ask for the recovery key at the next start. Make sure you know where that key is saved.",
+        "Install the BIOS or UEFI package on its own, not in the same batch as drivers. Accept the restart, and do not press the power button or close the lid while the firmware is written; the PC may restart more than once. Then check the new version in msinfo32 and resume BitLocker if Windows has not done so. Our [Lenovo BIOS update](/how-to-update-lenovo-bios/) guide covers the manual download, the bootable CD image for ThinkPads and recovery after a failed flash, and [how to update BIOS](/how-to-update-bios/) explains when an update is worth doing at all."
+      ]
+    },
+    {
+      "h": "Why Is Lenovo System Update Not Working?",
+      "body": [
+        "Most failures come down to the connection to Lenovo's servers, an update that does not apply to your exact model, or a pending restart. Work through these:"
+      ],
+      "list": [
+        "It finds no updates, or cannot connect: System Update needs HTTPS access to download.lenovo.com. A company firewall, proxy or VPN that blocks that host stops the search. On a work PC, IT may also point it at an internal repository that is out of date.",
+        "An update you expect is missing: System Update only shows packages whose rules match your machine type, model and installed versions. If it is not listed, it is either already installed or not marked for your PC. Download it from your product page on Lenovo Support if you are sure it applies.",
+        "An update keeps failing: restart, run Windows Update, then try again on its own. Check View installation history for which package failed.",
+        "It hangs during a restart: wait. Lenovo's guide warns against shutting down or sleeping the PC while updates finish after a reboot.",
+        "You need a log: from the 2024 versions on, logging is off by default. Lenovo's guide explains how to turn it on with a registry value; logs then go to C:\\ProgramData\\Lenovo\\SystemUpdate\\logs.",
+        "It will not install on an old PC: current versions support only 64-bit Windows 10 and 11.",
+        "Nothing helps: since Lenovo is retiring the tool, install Commercial Vantage and use its System Update section, or download drivers and BIOS manually from Lenovo Support."
+      ]
+    },
+    {
+      "h": "Is Lenovo System Update Free and Safe?",
+      "body": [
+        "It is free, and the copy from Lenovo Support is Lenovo's official tool. It runs with administrator rights, so keep it current: in 2015 Lenovo published a fix after security researchers reported flaws in System Update, and installed copies prompted users to update. That is why it checks for a newer version of itself at each launch.",
+        "The bigger safety point now is the retirement. A tool that is no longer maintained will not get security fixes, and Lenovo says it will no longer be supported after March 31, 2027. Moving to Commercial Vantage, which updates through the Microsoft Store, avoids that. You can uninstall System Update from Settings, Apps, Installed apps; drivers and BIOS versions already installed stay as they are."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Installing System Update on a new PC", "Lenovo ended maintenance on October 31, 2026 and says System Update will not be supported or downloadable after March 31, 2027. On a ThinkPad, ThinkCentre or ThinkStation, set up Commercial Vantage now (or Lenovo Vantage on a PC no IT department manages) rather than a tool that is about to go away."],
+    ["Flashing the BIOS without suspending BitLocker", "A BIOS update can trigger a BitLocker recovery prompt at the next boot. Suspend protection under Manage BitLocker first and know where your recovery key is stored, usually in your Microsoft account or with your IT department."],
+    ["Bundling the BIOS with driver updates", "Lenovo says BIOS updates need user attention and cannot run unattended. Install drivers first, restart, then install the BIOS on its own with the AC adapter connected, and let every restart finish."],
+    ["Stopping after one search", "Some packages only appear once earlier ones are installed, and Lenovo recommends running Windows Update first. Search again after each restart until the Critical and Recommended lists are empty."],
+    ["Trying it on an old 32-bit or Windows 7 PC", "Lenovo's current deployment guide supports only 64-bit Windows 10 and 11 and says System Update is no longer qualified or supported on Windows 7, 8 or 8.1. On older systems, download drivers and BIOS manually from Lenovo Support instead."]
+  ],
+  "bottomLine": "Lenovo System Update is Lenovo's free, update-only tool for ThinkPad, ThinkCentre and ThinkStation PCs: open it, click Next, install the Critical and chosen Recommended updates, and restart. Do the BIOS on its own with the charger connected and BitLocker suspended. Lenovo ended its maintenance on October 31, 2026 and says it reaches end of life on March 31, 2027, so the long-term answer is Lenovo Commercial Vantage, which has the same System Update feature, or Lenovo Vantage on consumer PCs.",
+  "faqs": [
+    {"q": "What is Lenovo System Update?", "a": "It is Lenovo's free Windows tool for business PCs such as ThinkPad, ThinkCentre and ThinkStation. It checks your machine type and model and installs the matching drivers, BIOS, firmware and Lenovo applications. It has no device settings; it only handles updates."},
+    {"q": "Is Lenovo System Update end of life?", "a": "Yes. Lenovo's deployment guide says maintenance ended on October 31, 2026 and that the product reaches End of Life on March 31, 2027, after which it will no longer be supported or available for download. Lenovo recommends migrating to Lenovo Commercial Vantage."},
+    {"q": "What replaces Lenovo System Update?", "a": "Lenovo Commercial Vantage. Its System Update section checks for and installs the same drivers, BIOS and firmware, and by default installs updates automatically each week. Lenovo also offers Commercial Vantage Lite, an install option that contains System Update only."},
+    {"q": "Is Lenovo System Update the same as Lenovo Vantage?", "a": "No. System Update is a stand-alone updater for business PCs. Lenovo Vantage is the consumer app for IdeaPad, Yoga, Legion and LOQ, with a System Update page plus battery, power and warranty features. Both install Lenovo drivers and BIOS for your exact model."},
+    {"q": "Is Lenovo System Update free?", "a": "Yes. It is a free download from Lenovo Support, as are Lenovo Vantage and Lenovo Commercial Vantage from the Microsoft Store. Lenovo does not charge for driver or BIOS updates."},
+    {"q": "Does Lenovo System Update work on Windows 11?", "a": "Yes. Lenovo's current deployment guide lists Windows 10 and Windows 11, 64-bit only, with .NET Framework 4.5.2 or later. It says System Update is no longer qualified or supported on Windows 7, 8 or 8.1."},
+    {"q": "Why does Lenovo System Update say no updates are available?", "a": "Either your PC is already up to date or the tool cannot reach Lenovo's servers. It needs HTTPS access to download.lenovo.com, so a firewall, proxy or VPN can block it. An update also only appears if its rules match your machine type and installed versions."},
+    {"q": "Can I uninstall Lenovo System Update?", "a": "Yes. Remove it in Settings, Apps, Installed apps. Drivers and the BIOS already installed stay in place. Install Commercial Vantage or Lenovo Vantage afterwards, or download updates manually from Lenovo Support, so you keep getting fixes."}
+  ],
+  "sources": [
+    "Lenovo CDRT: Deployment Guide, Lenovo System Update Suite, including the end of life notice (docs.lenovocdrt.com)",
+    "Lenovo CDRT: System Update deployment guide, Chapter 1 Overview, Chapter 2 Installation, Chapter 3 General Usage and Chapter 4 Troubleshooting",
+    "Lenovo CDRT: Lenovo Commercial Vantage guide (docs.lenovocdrt.com)",
+    "Lenovo Commercial Vantage deployment guide (download.lenovo.com)",
+    "Lenovo news: Lenovo System Update vulnerability mitigation, May 2015"
+  ],
+  "related": ["lenovo-vantage", "how-to-update-lenovo-bios", "how-to-update-bios"]
+}
