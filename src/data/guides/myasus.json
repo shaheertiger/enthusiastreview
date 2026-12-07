@@ -1,0 +1,227 @@
+{
+  "slug": "myasus",
+  "published": "2026-12-07",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "MyASUS: 5 Key Features, BIOS Updates, Battery Modes and Fixes",
+  "h1": "MyASUS: What It Does and How to Use It",
+  "query": "myasus",
+  "description": "MyASUS does 5 jobs on ASUS laptops and desktops: updates, diagnosis, battery and device settings, support. How to download, update BIOS, uninstall and fix it.",
+  "dek": "What ASUS's support app does, which devices get the full feature set, how it differs from Armoury Crate, and how to use it for BIOS updates, battery charging limits and troubleshooting.",
+  "quickAnswer": "MyASUS is ASUS's free support app for its laptops, desktops, all-in-ones and gaming handhelds. It does five main jobs: System Update for BIOS, drivers and firmware, System Diagnosis, Device Settings such as battery charging limits, customer support and warranty, and control of ASUS monitors and routers. It comes preinstalled on supported ASUS PCs; if it is missing, install it from the Microsoft Store. Full features need the ASUS System Control Interface driver.",
+  "intro": [
+    "MyASUS is the app with the blue ASUS icon that ships on most ASUS laptops. It is where ASUS puts system updates, hardware checks, battery charging limits, fan and display settings, warranty registration and repair requests. Many owners only meet it when it offers a BIOS update.",
+    "This guide covers what MyASUS does, which devices get the full app, how it differs from Armoury Crate, where to download it, how to update BIOS and drivers with it, the battery charging modes, how to uninstall or disable it, and fixes for the common problems. Facts come from ASUS's own support FAQs and the Microsoft Store listing. Menus change between versions, so where a label varies we describe what to look for."
+  ],
+  "stepsHeading": "How to Update BIOS and Drivers with MyASUS, Step by Step",
+  "steps": [
+    {
+      "h": "Prepare the laptop",
+      "body": [
+        "Plug in the AC adapter and keep it connected until the update is done. ASUS says some models will not start a BIOS update until the battery is above 20% on charger power. Back up your files, and either save your BitLocker recovery key or suspend BitLocker or Device Encryption first, because ASUS warns Windows may ask for the key after a BIOS update."
+      ]
+    },
+    {
+      "h": "Open MyASUS and go to System Update",
+      "body": [
+        "Type MyASUS in the Windows search bar and open it, then click System Update in the left menu. If the app is not installed, get it from the Microsoft Store first. If there is no System Update tab, your PC does not support this feature in MyASUS (usually because the ASUS System Control Interface driver is missing); download updates from your model's support page instead."
+      ]
+    },
+    {
+      "h": "Review the list of updates",
+      "body": [
+        "MyASUS checks your system and lists only packages newer than what is installed, grouped as Critical, Recommended and Optional updates. An empty list means the system is already up to date. For the BIOS, look for an item called BIOS Update for Windows or BIOS Installer for Windows. If it is not there, your model may not support BIOS updates from Windows, and ASUS points you to EZ Flash in the BIOS instead."
+      ]
+    },
+    {
+      "h": "Select items and click Update selected items",
+      "body": [
+        "Tick the packages you want and click Update selected items. For a BIOS update, read the details and click Confirm to download the file. Driver and software packages install in Windows; finished updates appear under Update History."
+      ]
+    },
+    {
+      "h": "Restart and let the BIOS flash finish",
+      "body": [
+        "When the BIOS download finishes, click Restart. The laptop reboots into a BIOS update screen, which looks different by model: a UEFI screen asks you to click Yes, the newer MyASUS in UEFI screen asks you to click Confirm, and on 2025 designs the update may start on its own. Do not force a shutdown. The PC may restart several times before it returns to Windows."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is MyASUS?",
+      "body": [
+        "MyASUS is ASUS's support and settings hub for its own PCs. The Microsoft Store listing, published by ASUSTeK Computer Inc., describes it as the portal for ASUS software services: system updates, hardware adjustment controls, system diagnosis, customer support and membership services, plus control of ASUS displays and routers. It is free.",
+        "The main sections, as ASUS names them in the app's left menu, are:"
+      ],
+      "list": [
+        "Home: shortcuts, System Info (OS, CPU, graphics, memory and storage details) and a One-click diagnosis button.",
+        "Device Settings: Power and Performance (battery charging, fan modes), Audio and Visual, Connectivity, Input Device Settings and Privacy and Security. Which items appear depends on the model.",
+        "System Diagnosis: hardware checks and scenario tests for blue screens, slow boots, battery and Wi-Fi problems.",
+        "System Update: BIOS, driver and firmware updates for your exact model.",
+        "My ASUS Devices: settings and firmware updates for a connected ASUS monitor or router.",
+        "ASUS Apps and Deals: shortcuts to ASUS apps such as ScreenXpert, GlideX and ASUS Smart Input, plus ASUS Switch for moving files and settings from an old PC.",
+        "Customer Support and User Center: FAQs, contacting ASUS, repair status and repair centers, product registration, warranty status and warranty extension purchases."
+      ]
+    },
+    {
+      "h": "Which ASUS Devices Support MyASUS?",
+      "body": [
+        "ASUS lists MyASUS for notebooks, desktops, all-in-one PCs and gaming handhelds, and ASUS says it comes preinstalled on every ASUS computer that is compatible with it. The Store version needs Windows 10 version 1709 (build 16299) or later.",
+        "How much of the app you see depends on one driver: ASUS System Control Interface. Open Device Manager and expand System devices. If ASUS System Control Interface is listed, the PC supports the full app; it comes in a V1 or V3 generation depending on the model, and V3 unlocks the most options. If it is not there and your model's support page does not offer it, ASUS says the PC is an older model that only gets limited features such as Customer Support and announcements. System Diagnosis, System Update and Device Settings all need the driver.",
+        "Two other limits: System Diagnosis and System Update are not available in Windows S mode, and the Windows BIOS update steps above are for x86 and x64 PCs. ASUS has a separate BIOS update method for ARM laptops with Qualcomm processors. Check which you have under Settings, System, About, System type.",
+        "Some ASUS desktop motherboards support a reduced MyASUS too. ASUS says to check the board's technical specifications for MyASUS under software features; the ROG MAXIMUS Z790 HERO is the example ASUS uses. On those boards it covers support contacts, system information, the TaskFirst bandwidth tool and Wi-Fi diagnosis, not BIOS updates. Flash a retail board's BIOS with EZ Flash 3 as our [ASUS BIOS update](/how-to-update-asus-bios/) guide explains."
+      ]
+    },
+    {
+      "h": "What Is the Difference Between MyASUS and Armoury Crate?",
+      "body": [
+        "MyASUS is the support and maintenance app for ASUS PCs: updates, diagnosis, warranty and everyday device settings. [Armoury Crate](/armoury-crate/) is ASUS's control app for ROG and TUF gaming laptops, ASUS motherboards, graphics cards and peripherals, covering Aura Sync lighting, performance modes and device settings. ASUS notes that gaming notebooks support only some of MyASUS's Device Settings.",
+        "Many ROG and TUF laptops carry both. Use MyASUS for System Update, System Diagnosis, warranty and repair requests, and Armoury Crate for lighting and gaming performance profiles. On a custom-built desktop with an ASUS board, Armoury Crate is the app you are more likely to want, and lighting lives in its [Aura Sync](/asus-aura-sync-rgb-software/) section."
+      ],
+      "table": {
+        "caption": "MyASUS and Armoury Crate compared",
+        "head": ["", "MyASUS", "Armoury Crate"],
+        "rows": [
+          ["Main job", "Support: updates, diagnosis, warranty, device settings", "Control: lighting, performance modes, peripherals"],
+          ["Typical devices", "ASUS laptops, desktops, all-in-ones, handhelds; reduced set on some motherboards", "ROG and TUF laptops, ASUS motherboards, graphics cards, peripherals"],
+          ["BIOS updates", "Yes, through System Update on supported PCs", "Can check for them on supported boards; flash in the UEFI instead"],
+          ["Where to get it", "Preinstalled, or Microsoft Store", "ASUS support or Armoury Crate page"]
+        ]
+      }
+    },
+    {
+      "h": "Where Do You Download MyASUS?",
+      "body": [
+        "On a supported ASUS PC, MyASUS is already installed; search for it in the Start menu first. If it is missing, ASUS's own instructions are to install it from the Microsoft Store: open Microsoft Store, search MyASUS and click Get (or Install). The listing is published by ASUSTeK Computer Inc. and the app is free.",
+        "Install the driver before the app. Open Device Manager and check System devices for ASUS System Control Interface. If it is not there, go to your model's page on the ASUS support site, open Drivers and Tools, choose your Windows version and download ASUS System Control Interface from the Software and Utility category. Run the installer, restart, then install MyASUS from the Store. ASUS gives one more check: if Device Manager shows an unknown device with the hardware ID ASUS1000, it needs ASUS System Control Interface; ASUS2018 needs ASUS System Control Interface V3.",
+        "On ASUS desktop motherboards that support MyASUS, the BIOS can install it for you. Enter the BIOS with Delete or F2, press F7 for Advanced Mode, open the Tool menu and enable Download and Install MyASUS Service and app. Windows then installs the app and its drivers on the next boot, with a network connection. Our guide on [how to enter ASUS BIOS](/how-to-enter-asus-bios/) covers the keys.",
+        "ASUS also has a MyASUS phone app for Android (Google Play) and iOS (App Store). It is for product registration, contacting ASUS and repair status, not for updating a PC."
+      ]
+    },
+    {
+      "h": "What Are the MyASUS Battery Charging Modes?",
+      "body": [
+        "Battery charging limits live in Device Settings, Power and Performance, under Battery Care Mode, which ASUS also calls Battery Health Charging. The old standalone ASUS Battery Health Charging app is on ASUS's list of discontinued software, so MyASUS is where the setting is now. ASUS's reason for it: keeping a laptop at full charge all the time can shorten battery life and, in the worst case, lead to swelling.",
+        "Which modes you see depends on the processor generation:"
+      ],
+      "table": {
+        "caption": "MyASUS battery charging modes, per ASUS",
+        "head": ["Mode", "Charge limit", "Use it when"],
+        "rows": [
+          ["Full Capacity mode (older models)", "100%", "You use the laptop on battery regularly"],
+          ["Balanced mode (older models)", "80%", "Mixed use, such as plugged in at a desk with trips to meetings"],
+          ["Maximum Lifespan mode (older models)", "60%", "The charger is almost always connected"],
+          ["Battery Care Mode on (newer models)", "80%, with a smart recharge point", "The laptop stays plugged in most of the time"],
+          ["Instant Full-Charge Mode (newer models)", "100% once, then back to the limit after 24 hours", "You need a full battery for a trip"]
+        ]
+      },
+      "list": [
+        "The three-mode choice applies to models with processors before Intel Alder Lake or AMD Rembrandt; newer models use Battery Care Mode plus Instant Full-Charge Mode.",
+        "If the battery stops at 60% or 80%, it is almost always this setting, not a fault. ASUS's own troubleshooting says to check the charging mode first.",
+        "On newer models, unplugging and replugging the charger makes it charge to 80% straight away if it is sitting below the recharge point."
+      ]
+    },
+    {
+      "h": "What Other Settings Does MyASUS Control?",
+      "body": [
+        "Device Settings varies by model, and gaming notebooks show only some of it. ASUS's list includes:"
+      ],
+      "list": [
+        "Fan Profile (Standard, Whisper, Performance) on slim models, or ASUS Intelligent Performance Technology (AIPT) with Performance, Balanced and Whisper modes on models with more cooling headroom. ASUS says 2024 Intel Meteor Lake and AMD Hawk Point or Strix Point models add a Full-speed mode.",
+        "MUX Switch or GPU mode on supported models: MSHybrid switches between integrated and discrete graphics to save battery; Discrete GPU sends frames straight from the dedicated GPU for lower latency. ASUS advises turning off BitLocker before changing it.",
+        "Memory Allocated to GPU on supported models, to give integrated graphics more system memory.",
+        "AI Noise-Canceling Microphone and Speaker on Intel Tiger Lake, AMD Lucienne and newer models, plus sound modes and Volume Booster.",
+        "Splendid display color modes (Normal, Vivid, Manual, Eye Care) and color gamut switching on supported screens.",
+        "Function Key Lock, to choose whether F1 to F12 act as function keys or hotkeys without holding Fn, plus touchpad and AdaptiveLock options on models that have them.",
+        "Hibernate Helper, which ASUS turns on by default to stop a laptop draining its battery and heating up when it fails to enter Modern Standby."
+      ]
+    },
+    {
+      "h": "How Do You Run System Diagnosis in MyASUS?",
+      "body": [
+        "Open MyASUS and click System Diagnosis. ASUS offers three ways in: One-click diagnosis runs a full hardware check (adapter, memory, Wi-Fi, Bluetooth, hard disk, SSD, battery, fan and a system check), Customized diagnosis lets you tick only the items you want, and Diagnosis by scenario runs a set of tests for one problem: blue screen errors, slow system, wireless connectivity, driver errors, system not responding, slow boot time or battery problems.",
+        "Click Checkup, wait (some tests take several minutes) and open Result. Failed items come with suggested fixes. If MyASUS finds a hardware error, you can start a Repair Request from the same page, and with your consent it fills in the serial number for you. Diagnostic History keeps past results and offers Reset my PC and Create a recovery drive if the problem remains.",
+        "Everything except the Wi-Fi and Bluetooth checks runs in airplane mode. ASUS warns that some suggested fixes run Windows Update, which can trigger BitLocker recovery, so save the recovery key before you start."
+      ]
+    },
+    {
+      "h": "Is MyASUS Safe, and Should You Keep It?",
+      "body": [
+        "Yes, it is ASUS's own software, published by ASUSTeK Computer Inc. in the Microsoft Store. It is worth keeping on an ASUS laptop because it is the easiest way to get BIOS, driver and firmware updates matched to your exact model, and because the battery charging limit is set there.",
+        "Know what it does by default. The Store license terms say MyASUS (and the older ASUS Live Update) are activated by default and check for and install updates automatically once you consent, and that an updated ASUS program cannot be rolled back to the old version. ASUS's laptop BIOS FAQ also says a BIOS cannot be downgraded. If you would rather update by hand, leave automatic installs off and use System Update, or the support page, when you choose."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall or Disable MyASUS?",
+      "body": [
+        "To uninstall it, open Settings, Apps, Installed apps (Apps and features on Windows 10), find MyASUS and choose Uninstall. You can put it back at any time from the Microsoft Store. The ASUS System Control Interface driver is a separate device driver and stays in Device Manager.",
+        "Two side effects to know before you remove it. A MUX Switch or GPU mode set in MyASUS does not reset to the default if you delete the app, so set it back to MSHybrid first; otherwise reinstall MyASUS to change it. And battery charging limits, fan modes and other Device Settings are managed through the app, so pick the settings you want to keep before uninstalling.",
+        "To stop MyASUS without removing it, ASUS's Store terms point to Windows Settings, Apps, or Device Manager, System devices for more options. On a desktop board that installs MyASUS from the BIOS, the Download and Install MyASUS Service and app option in the Tool menu is the switch that controls that install."
+      ]
+    },
+    {
+      "h": "How Do You Update MyASUS Itself?",
+      "body": [
+        "MyASUS updates through the Microsoft Store. When a new version is out, the app shows a notice; click OK to go to its Store page. You can also open the Store's Downloads and Updates page and click Get Updates. The ASUS System Control Interface driver updates separately, through Windows Update or from your model's support page.",
+        "To check versions, open MyASUS, click Settings in the left menu, then About. It shows the current version of MyASUS and of ASUS System Control Interface. Some features need minimum versions of both; for example ASUS lists MyASUS 3.1.22.0 with ASUS System Control Interface 3.1.16.0 or later for Hibernate Helper."
+      ]
+    },
+    {
+      "h": "Why Is MyASUS Not Working or Missing Features?",
+      "body": [
+        "ASUS says most MyASUS problems are solved by updating or reinstalling the driver or the app. Work through these in order:"
+      ],
+      "list": [
+        "Only Customer Support, or no System Update, Diagnosis or Device Settings: the ASUS System Control Interface driver is missing or too old. Install it from your model's support page and restart.",
+        "System Update or System Diagnosis missing on a new laptop: check whether Windows is in S mode. Those two features are not available in S mode.",
+        "A BIOS update in System Update fails: click Update to retry, or Report issue. ASUS's fix for a failed BIOS update is to open Device Manager, Firmware, right-click the System Firmware entry, choose Uninstall device with Delete the driver software ticked, click Scan for hardware changes, then run System Update again.",
+        "The app will not open or crashes: update Windows, update MyASUS from the Store, then uninstall and reinstall it.",
+        "Battery stops at 60% or 80%: Battery Care Mode or Battery Health Charging is set to a limit. Switch to Full Capacity, or use Instant Full-Charge Mode once.",
+        "TaskFirst missing on a supported desktop board: ASUS says it is unavailable when GameFirst or CreationFirst is installed. If MyASUS does not work at all on such a board, check that the BIOS option to install it is enabled."
+      ]
+    },
+    {
+      "h": "Do You Need MyASUS to Update an ASUS BIOS?",
+      "body": [
+        "No. ASUS documents two other routes for laptops, all-in-ones and handhelds: download the BIOS from the model's support page and run the Windows installer, or flash it from the BIOS with ASUS Firmware Update or EZ Flash. For EZ Flash, extract the BIOS download, copy it to a FAT32 USB drive, hold F2 while pressing the power button to enter the BIOS, and pick the file. ASUS says some models can only update this way, because they do not support BIOS updates from Windows.",
+        "The older ASUS Live Update and Winflash tools are on ASUS's discontinued software list, so guides that tell you to use them are out of date. For a retail ASUS motherboard, use EZ Flash 3 or USB BIOS FlashBack from our [ASUS BIOS update](/how-to-update-asus-bios/) guide. For other brands, the general guide to [how to update BIOS](/how-to-update-bios/) applies."
+      ]
+    },
+    {
+      "h": "What Happened to Link to MyASUS?",
+      "body": [
+        "Link to MyASUS is on ASUS's list of discontinued software. ASUS says all of its features moved to GlideX, which you can open or download from the apps section inside MyASUS. ASUS has also discontinued the separate MyASUS-Service Center Store app and ASUS GIFTBOX; the latter became the AppDeals tab inside MyASUS.",
+        "HP and Dell have their own versions of this kind of app, with the same idea and different menus: see [HP Support Assistant](/hp-support-assistant/) and [Dell SupportAssist](/dell-supportassist/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Updating the BIOS on battery", "Keep the charger connected for the whole BIOS update. ASUS says some models will not start until the battery is above 20% on AC power, and a forced shutdown during the flash can leave the laptop unable to boot."],
+    ["Forgetting the BitLocker recovery key", "ASUS warns that Windows may ask for the BitLocker recovery key after a BIOS update or a fix that runs Windows Update. Save the key first, or suspend BitLocker or Device Encryption and turn it back on afterwards."],
+    ["Installing MyASUS without its driver", "The Store app on its own shows only a few sections. Install ASUS System Control Interface from your model's support page first, restart, then install MyASUS, or System Update and Device Settings will stay missing."],
+    ["Thinking a 60% or 80% stop is a dead battery", "A battery that will not charge past 60% or 80% is usually Battery Care Mode or Battery Health Charging doing its job. Check Device Settings, Power and Performance before you book a repair."],
+    ["Deleting MyASUS with the GPU in Discrete mode", "A MUX Switch setting stays where it is when MyASUS is removed. Set it back to MSHybrid before you uninstall, or reinstall MyASUS later to change it."]
+  ],
+  "bottomLine": "MyASUS is ASUS's free support app for its laptops, desktops, all-in-ones and handhelds, and it is worth keeping. Use System Update for BIOS, drivers and firmware matched to your model, System Diagnosis before you call ASUS, and Battery Care Mode to cap charging at 80% or 60% if the laptop lives on its charger. If features are missing, install ASUS System Control Interface. On ROG and TUF laptops, keep Armoury Crate for lighting and performance modes; on a retail ASUS motherboard, update the BIOS with EZ Flash 3 instead.",
+  "faqs": [
+    {"q": "What is MyASUS?", "a": "MyASUS is ASUS's free support app for ASUS laptops, desktops, all-in-ones and gaming handhelds. It handles BIOS, driver and firmware updates, hardware diagnosis, battery and device settings, warranty registration and repair requests, and settings for connected ASUS monitors and routers."},
+    {"q": "Do I need MyASUS?", "a": "Not to run Windows, but it is the simplest way to get updates matched to an ASUS laptop and to set battery charging limits. Without it, download updates from your model's support page and use Windows Update for the ASUS System Control Interface driver."},
+    {"q": "How do I update my BIOS with MyASUS?", "a": "Plug in the charger, open MyASUS, click System Update, select BIOS Update for Windows or BIOS Installer for Windows, click Update selected items, then Confirm. When the download finishes, click Restart and let the BIOS update screen finish without turning the PC off."},
+    {"q": "Why is there no System Update in MyASUS?", "a": "Usually the ASUS System Control Interface driver is missing or outdated, so MyASUS shows only partial features. Install it from your model's support page. System Update is also unavailable in Windows S mode, and very old models do not support it."},
+    {"q": "Where do I download MyASUS?", "a": "From the Microsoft Store: search MyASUS and click Get. It is published by ASUSTeK Computer Inc. and needs Windows 10 version 1709 or later. On supported ASUS PCs it is already preinstalled. Install ASUS System Control Interface first for the full app."},
+    {"q": "Can I uninstall MyASUS?", "a": "Yes. Open Settings, Apps, Installed apps, find MyASUS and choose Uninstall. Set any MUX Switch or GPU mode back to MSHybrid first, because it does not reset when the app is removed. You can reinstall MyASUS from the Microsoft Store later."},
+    {"q": "Why does my ASUS laptop stop charging at 80% or 60%?", "a": "Battery Care Mode or Battery Health Charging in MyASUS is limiting the charge. Balanced mode stops at 80% and Maximum Lifespan at 60% on older models; newer models cap at 80% and offer Instant Full-Charge Mode for one full charge."},
+    {"q": "Does MyASUS work on ASUS motherboards?", "a": "Only on some boards, and with fewer features: support contacts, system information, TaskFirst and Wi-Fi diagnosis. Check the board's specifications for MyASUS. It does not update a retail board's BIOS; use EZ Flash 3 or USB BIOS FlashBack."}
+  ],
+  "sources": [
+    "ASUS support: MyASUS Frequently Asked Question (FAQ) hub, including MyASUS - Introduction, Device Settings, System Diagnosis, ASUS One, User Center, How to install MyASUS, How to update MyASUS and Why can I only see the partial features",
+    "ASUS support: [Motherboard] MyASUS introduction",
+    "ASUS support: MyASUS - System Update",
+    "ASUS support: How to update BIOS in Windows",
+    "ASUS support: How to Update BIOS with ASUS Firmware Update/EZ Flash",
+    "ASUS support: Announcement of ASUS software support end",
+    "Microsoft Store: MyASUS listing by ASUSTeK Computer Inc. (description, system requirements and license terms)"
+  ],
+  "related": ["armoury-crate", "how-to-update-asus-bios", "how-to-enter-asus-bios"]
+}
