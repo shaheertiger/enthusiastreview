@@ -81,7 +81,7 @@
       "h": "Can You Still Download GeForce Experience?",
       "body": [
         "Not from NVIDIA's GeForce Experience pages. Both the GeForce Experience product page and its download page on nvidia.com now redirect to the NVIDIA App page, which offers only the NVIDIA App for Windows and Windows on ARM. NVIDIA's upgrade notice also points GeForce Experience users to the NVIDIA App download or the latest Game Ready Driver, not to a new GeForce Experience build.",
-        "Copies of old GeForce Experience installers still circulate on third-party download sites. Skip them: the app runs with high privileges, gets no new versions, and NVIDIA says the web servers it relies on are being switched off."
+        "Copies of old GeForce Experience installers still circulate on third-party download sites. Skip them: they get no new versions, they are not from NVIDIA, and NVIDIA says the web servers it relies on are being switched off."
       ]
     },
     {
@@ -164,7 +164,7 @@
   ],
   "mistakes": [
     ["Downloading GeForce Experience from a mirror site", "NVIDIA's own GeForce Experience pages redirect to the NVIDIA App, so any GFE installer you find is an old copy from a third party. It gets no updates and relies on web servers NVIDIA says it is switching off. Install the NVIDIA App from nvidia.com instead."],
-    ["Uninstalling the graphics driver with GeForce Experience", "GeForce Experience and the NVIDIA graphics driver are separate entries in Installed apps. Remove only NVIDIA GeForce Experience. Taking the driver out by mistake drops you to Windows' basic display driver until you reinstall it."],
+    ["Uninstalling the graphics driver with GeForce Experience", "GeForce Experience and the NVIDIA graphics driver are separate entries in Installed apps. Remove only NVIDIA GeForce Experience. If you remove the driver by mistake, reinstall it from NVIDIA's driver download page."],
     ["Assuming your capture settings came across", "NVIDIA does not say the NVIDIA App imports GeForce Experience preferences. Open Alt+Z, then the Settings cog, and check hotkeys, recording quality, Instant Replay length and the save folder before you rely on a clip being saved."],
     ["Looking for Twitch or YouTube streaming in the new overlay", "NVIDIA discontinued Broadcast to Twitch and YouTube, and sharing to Facebook and YouTube. They are not hidden in a menu; use dedicated streaming software, and share clips from the Gallery's files yourself."]
   ],
