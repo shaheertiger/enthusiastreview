@@ -190,7 +190,7 @@
       "h": "Should You Use FSR or Radeon Super Resolution?",
       "body": [
         "Use FSR when the game has it. AMD says RSR and FSR live alongside each other, that RSR helps most in games without native FSR, and that an in-game FSR implementation will typically give better results. AMD also recommends keeping RSR disabled in any game where you use FSR, because running both upscalers doubles the work and can degrade image quality.",
-        "To use RSR, AMD's steps are: enable Radeon Super Resolution in AMD Software, then lower the in-game resolution; RSR upscales back to your display's native resolution. The game must run in exclusive full screen mode. A sharpening slider sits next to the toggle."
+        "To use RSR, AMD's steps are: enable Radeon Super Resolution in AMD Software, then lower the in-game resolution; RSR upscales back to your display's native resolution. The game must run in exclusive full screen mode. AMD also added a sharpen effect slider to customize the RSR effect."
       ]
     },
     {
@@ -265,7 +265,7 @@
   "faqs": [
     {
       "q": "Is AMD Adrenalin free?",
-      "a": "Yes. AMD Software: Adrenalin Edition is a free download from AMD's Drivers and Support page, and it installs together with the Radeon driver. You do not need an account to download it; you only accept AMD's license terms in the installer."
+      "a": "Yes. AMD Software: Adrenalin Edition is a free download from AMD's Drivers and Support page, and it installs together with the Radeon driver. You accept AMD's license terms in the installer before it runs."
     },
     {
       "q": "Is AMD Adrenalin the same as the AMD driver?",
@@ -293,7 +293,7 @@
     },
     {
       "q": "How do I reset AMD Adrenalin to default settings?",
-      "a": "For tuning, set Performance Tuning back to Default. For graphics, the settings pages in the app have reset options. To start over completely, reinstall with Factory Reset ticked, which AMD says removes all prior versions of the AMD Software package before installing."
+      "a": "For tuning, set Performance Tuning back to Default, which AMD says applies the default profile settings. To start over completely, reinstall with Factory Reset ticked, which AMD says removes all prior versions of the AMD Software package before installing."
     }
   ],
   "sources": [
