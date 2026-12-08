@@ -245,6 +245,17 @@ PredatorSense (6,960) and MSI Driver Utility Installer (6,079). Rewrote `/msi-my
 site: Logitech G Hub (339,979), Razer Synapse (260,853); otherwise NitroSense, Acer Care Center (16,299; acer.com and community.acer.com block automated reads, so it cannot be sourced yet),
 Lenovo Legion Space (619). Check the 7 Dec pages on 14 Dec.
 
+**8 Dec:** ~65 search visits in 24h (Bing 26, DuckDuckGo 25, Brave 11). Bing latest day 6 Dec: 4,624 impressions
+/ 27 clicks. Rising vs 7-day average: `/nvidia-control-panel` (3 vs 0.7, third day up), `/how-to-update-nvidia-drivers`
+(2 vs 0.3: first search visits since the 3 Dec rewrite), `/how-to-enter-asrock-bios` (4 vs 1.9). 7 Dec pages:
+`/predator-sense` 3 visitors and `/dell-command-update` 3 on day 1. **Learned: GPU software pages (NVIDIA Control
+Panel, drivers) are the fastest-rising cluster, and the exact-query + "3 Ways" retitle of the NVIDIA drivers page
+is starting to earn search visits.** Wrote NVIDIA App (505,709 ~6 months), GeForce Experience (166,256), AMD
+Adrenalin (101,760) and NVIDIA Broadcast (27,938). Rewrote `/gigabyte-control-center/` (530 Bing impr / 1 click;
+"gigabyte control center download" 42 impr at pos 9): title now "Download and Install in 5 Steps".
+**Next targets:** NVIDIA ShadowPlay (6,514), DLSS (5,428), Resizable BAR (2,569), NVIDIA Studio driver (2,511);
+check the 1-2 Dec pages at 7 days (Dell BIOS update and boot menu key are earning; HP/Lenovo BIOS 1-2 visits a day).
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

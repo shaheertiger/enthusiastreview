@@ -1,0 +1,192 @@
+{
+  "slug": "geforce-experience",
+  "published": "2026-12-08",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GeForce Experience: Replaced by NVIDIA App, 5 Steps to Switch",
+  "h1": "GeForce Experience: What Happened to It and How to Switch",
+  "query": "geforce experience",
+  "description": "GeForce Experience was replaced by the NVIDIA App on November 12, 2024, and its download page now redirects there. Switch in 5 steps and uninstall GFE.",
+  "dek": "What GeForce Experience was, what NVIDIA says about its status and its web servers, whether you can still download or use it, how to move to the NVIDIA App, which features carried over and which were dropped, and how to uninstall it.",
+  "quickAnswer": "GeForce Experience has been replaced by the NVIDIA App. When NVIDIA released the app on November 12, 2024, it said migration of GeForce Experience features was complete, and NVIDIA's GeForce Experience pages now redirect to the NVIDIA App download. NVIDIA tells remaining users it will be switching off critical GeForce Experience web servers in the near future, so install the NVIDIA App and uninstall GeForce Experience.",
+  "intro": [
+    "GeForce Experience, often shortened to GFE, was NVIDIA's companion app for GeForce graphics cards for over a decade. It downloaded Game Ready drivers, set game options with Optimal Playable Settings, and ran the in-game overlay with ShadowPlay recording, screenshots and filters. Its job now belongs to the [NVIDIA App](/nvidia-app/).",
+    "This page covers what NVIDIA has said about GeForce Experience, in NVIDIA's own words and with dates, whether you can still download or keep using it, the 5 steps to switch, a feature-by-feature map from GeForce Experience to the NVIDIA App, the features NVIDIA dropped, and how to uninstall GFE. Every fact comes from NVIDIA's announcements and support pages."
+  ],
+  "stepsHeading": "How to Move From GeForce Experience to the NVIDIA App, Step by Step",
+  "steps": [
+    {
+      "h": "Check that your PC can run the NVIDIA App",
+      "body": [
+        "NVIDIA's system requirements page lists Windows 10 or Windows 11, 2 GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. For graphics cards it lists GeForce RTX 20, 30, 40 and 50 Series GPUs. If your card is older than that, read the GTX section below before you remove anything."
+      ]
+    },
+    {
+      "h": "Download the NVIDIA App from NVIDIA",
+      "body": [
+        "Go to nvidia.com and open the NVIDIA App page; the old GeForce Experience and GeForce Experience download addresses now redirect there. Click Download Now and pick Windows, or Windows on ARM for an ARM laptop. NVIDIA also says you can get the app by installing its latest Game Ready Driver. Run the installer and follow the prompts. Avoid copies of either app on third-party download sites."
+      ]
+    },
+    {
+      "h": "Open the Drivers tab and update",
+      "body": [
+        "Open the NVIDIA App from Start. A sign-in is not needed: NVIDIA says an NVIDIA account is required only to claim rewards, and all other parts of the app work without a login or account. Go to Drivers, click Download, then Install. Under Settings, Drivers you can turn on automatic driver downloads. Our guide to [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) covers the other methods."
+      ]
+    },
+    {
+      "h": "Set up the overlay, recording and game settings again",
+      "body": [
+        "Press Alt+Z to open the NVIDIA Overlay, then click the Settings cog at the top of its panel. There you can change hotkeys, recording quality, Instant Replay length, sound sources, notifications, the disk space limit and the folder captures are saved to. NVIDIA's announcements do not say that GeForce Experience preferences are imported, so check each one rather than assume. For game settings, open the Graphics tab, pick a game and click Optimize."
+      ]
+    },
+    {
+      "h": "Uninstall GeForce Experience if it is still listed",
+      "body": [
+        "Open Settings, Apps, Installed apps. If NVIDIA GeForce Experience is still in the list, click the More icon (three dots) next to it and choose Uninstall. Leave the NVIDIA graphics driver entry alone. Then restart and check that Alt+Z opens the NVIDIA App overlay."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Was GeForce Experience?",
+      "body": [
+        "GeForce Experience was NVIDIA's free Windows app for GeForce GPU owners. It sat next to the driver and the [NVIDIA Control Panel](/nvidia-control-panel/) and handled the parts of the GeForce software that were not driver settings:"
+      ],
+      "list": [
+        "Driver updates: it notified you of new Game Ready drivers and downloaded and installed them.",
+        "Optimal Playable Settings (OPS): NVIDIA says OPS helped millions of gamers set a game's options with one Optimize click for a balance of image quality and performance, and that it was created over a decade ago.",
+        "The in-game overlay on Alt+Z: ShadowPlay recording and Instant Replay, screenshots, Photo Mode, NVIDIA Highlights and Freestyle game filters.",
+        "Sharing and streaming: Broadcast to Twitch and YouTube and sharing images and video to Facebook and YouTube, features NVIDIA chose not to carry over."
+      ]
+    },
+    {
+      "h": "Is GeForce Experience Discontinued?",
+      "body": [
+        "In practice, yes. NVIDIA has replaced it with the NVIDIA App and tells the users left on it to upgrade. In the pages we read, NVIDIA has not published a single end-of-life date for GeForce Experience the way it did for the Control Panel. The timeline in NVIDIA's own words:"
+      ],
+      "table": {
+        "caption": "GeForce Experience to NVIDIA App: what NVIDIA said and when",
+        "head": ["Date", "What NVIDIA said"],
+        "rows": [
+          ["February 22, 2024", "The NVIDIA App beta launched as \"a first step in our journey to modernize and unify the NVIDIA Control Panel, GeForce Experience, and RTX Experience apps.\" NVIDIA added: \"During the NVIDIA app beta, GeForce Experience and the NVIDIA Control Panel will continue to be available.\""],
+          ["November 12, 2024", "The NVIDIA App was officially released: \"With the official launch of NVIDIA app today, migration of GeForce Experience and NVIDIA RTX Experience features is complete.\""],
+          ["Notice to remaining users (undated)", "\"If you're seeing this, you're one of our few remaining GeForce Experience users. And the version of GeForce Experience you're using is unable to automatically update to the NVIDIA app.\" And: \"In the near future, we will be switching off critical GeForce Experience web servers.\""],
+          ["May 26, 2026", "With Game Ready Driver 610.47, NVIDIA said the classic NVIDIA Control Panel \"is officially retiring for Game Ready and Studio Drivers\", leaving the NVIDIA App as the one settings app for GeForce users."],
+          ["Now", "NVIDIA's GeForce Experience product and download pages redirect to the NVIDIA App page."]
+        ]
+      }
+    },
+    {
+      "h": "Can You Still Download GeForce Experience?",
+      "body": [
+        "Not from NVIDIA's GeForce Experience pages. Both the GeForce Experience product page and its download page on nvidia.com now redirect to the NVIDIA App page, which offers only the NVIDIA App for Windows and Windows on ARM. NVIDIA's upgrade notice also points GeForce Experience users to the NVIDIA App download or the latest Game Ready Driver, not to a new GeForce Experience build.",
+        "Copies of old GeForce Experience installers still circulate on third-party download sites. Skip them: they get no new versions, they are not from NVIDIA, and NVIDIA says the web servers it relies on are being switched off."
+      ]
+    },
+    {
+      "h": "Can You Still Use GeForce Experience?",
+      "body": [
+        "A copy that is already installed may still open, but NVIDIA is clear that it is on borrowed time. Its notice to remaining users says: \"We don't want you to lose access to popular features like ShadowPlay, Optimal Playable Settings, and the NVIDIA Overlay, so please update now to the NVIDIA app.\" It also says that in the near future NVIDIA will be \"switching off critical GeForce Experience web servers, so if you want to continue enhancing your games, apps and experiences please upgrade to the NVIDIA app.\"",
+        "So expect anything that talks to NVIDIA's servers, such as driver checks and optimal settings, to stop working. Your graphics driver is a separate program and keeps working whatever happens to GeForce Experience."
+      ]
+    },
+    {
+      "h": "GeForce Experience vs NVIDIA App: Where Did Each Feature Go?",
+      "body": [
+        "NVIDIA says the NVIDIA App \"incorporates many of the top features from GeForce Experience and RTX Experience\" and that, compared with GeForce Experience, it installs in half the time and has a UI that is 50% more responsive. Here is where each GeForce Experience feature lives now:"
+      ],
+      "table": {
+        "caption": "GeForce Experience features and their NVIDIA App equivalents",
+        "head": ["GeForce Experience feature", "In the NVIDIA App", "Notes from NVIDIA"],
+        "rows": [
+          ["Driver download and install", "Drivers tab", "Lists what's new and what's fixed; switch between Game Ready and Studio drivers from a dropdown; roll back with the three dots, then Reinstall"],
+          ["Optimal Playable Settings", "Graphics tab, Optimize button", "Recommendations for over 1,200 titles; a slider between Performance and Quality; driver settings for each game on the same page"],
+          ["In-game overlay (Alt+Z)", "NVIDIA Overlay (Alt+Z)", "Redesigned, with a Gallery that sorts captures by game"],
+          ["ShadowPlay Record", "Record (Alt+F9)", "Up to 4K 120 FPS or 8K 60 FPS with AV1, which needs a GeForce RTX 40 Series or newer GPU"],
+          ["Instant Replay", "Instant Replay (Alt+Shift+F10 saves a clip)", "Clip length set in the overlay's Settings cog"],
+          ["Screenshot and Photo Mode", "Screenshot (Alt+F1), Photo Mode (Alt+F2)", "Photo Mode in compatible games only"],
+          ["NVIDIA Highlights", "Highlights", "Automatic clips in compatible games"],
+          ["Freestyle game filters", "Game filters", "Adds RTX HDR and RTX Dynamic Vibrance on GeForce RTX GPUs"],
+          ["Performance overlay", "Statistics (Alt+R)", "Choose which metrics show, and their position, size and color"],
+          ["GPU tuning (from RTX Experience and GFE)", "System, Performance", "One-click automatic tuning that runs for 10-20 minutes and applies a safe overclock"],
+          ["Rewards", "Redeem tab", "The only part of the app that needs an NVIDIA account login"],
+          ["Broadcast to Twitch and YouTube", "Not available", "Discontinued by NVIDIA"],
+          ["Share images and video to Facebook and YouTube", "Not available", "Discontinued by NVIDIA"],
+          ["Photo Mode 360 and Stereo captures", "Not available", "Discontinued by NVIDIA"]
+        ]
+      }
+    },
+    {
+      "h": "Which GeForce Experience Features Did NVIDIA Drop?",
+      "body": [
+        "Three. When the NVIDIA App beta launched, NVIDIA wrote that it had decided \"to discontinue a few features that were underutilized, especially where good alternatives exist.\" The list: \"Broadcast to Twitch and YouTube, Share Images and Video to Facebook and YouTube, and Photo Mode 360 & Stereo captures.\" NVIDIA said trimming them helps the NVIDIA App install in half the time, deliver a 50% more responsive UI and take 17% less disk space than GeForce Experience.",
+        "If you streamed straight from GeForce Experience, you now need separate streaming software. To share clips, open the Gallery in the NVIDIA Overlay, which NVIDIA says lets you open the files on your drive to share them or upload them yourself."
+      ]
+    },
+    {
+      "h": "What Carries Over When You Switch?",
+      "body": [
+        "NVIDIA's announcements describe which features moved to the NVIDIA App, not whether your personal GeForce Experience preferences are copied across. Treat the switch as a fresh setup:"
+      ],
+      "list": [
+        "Login: you do not need your old GeForce Experience sign-in to use the NVIDIA App. NVIDIA says a login is only required to claim rewards; it can be an NVIDIA account created with Google, Discord or an email address.",
+        "ShadowPlay settings: check the overlay's Settings cog for hotkeys, video quality, Instant Replay length, microphone, multi-track audio and the save folder.",
+        "Game optimization: open the Graphics tab, choose each game and press Optimize, or set the slider first. NVIDIA says the Graphics tab brings Optimal Playable Settings and the Control Panel's 3D settings together.",
+        "Your driver: it stays installed. The NVIDIA App only lists drivers it installed itself for roll-back, so for older versions see [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/).",
+        "Control Panel settings: NVIDIA says the NVIDIA App's Graphics, Program Settings screen replaces the Control Panel's Manage 3D Settings page; display options are under System."
+      ]
+    },
+    {
+      "h": "What If You Have a GeForce GTX Card?",
+      "body": [
+        "Check NVIDIA's current requirements first. The NVIDIA App system requirements page lists GeForce RTX 20, 30, 40 and 50 Series GPUs, and no GTX models. NVIDIA does not offer GeForce Experience as the alternative: its GeForce Experience pages redirect to the NVIDIA App.",
+        "If the NVIDIA App does not support your card, you do not need either app to keep your PC working. Download drivers manually from NVIDIA's driver search page, as shown in our guide to [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/), and change graphics settings in the [NVIDIA Control Panel](/nvidia-control-panel/), which NVIDIA says remains downloadable from the Microsoft Store."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall GeForce Experience?",
+      "body": [
+        "The same way as any Windows app. Microsoft gives two routes, and both work on Windows 11 and Windows 10:"
+      ],
+      "list": [
+        "Settings: open Start, Settings, Apps, Installed apps. Find NVIDIA GeForce Experience, click the More icon next to it and select Uninstall.",
+        "Control Panel: search the taskbar for Control Panel, open Programs, then Programs and Features. Right-click NVIDIA GeForce Experience, select Uninstall or Uninstall/Change and follow the prompts. Microsoft notes some apps can only be removed this way."
+      ]
+    },
+    {
+      "h": "Why Does GeForce Experience Show Errors or Fail to Update?",
+      "body": [
+        "Because it is no longer the app NVIDIA maintains. NVIDIA's notice to remaining users says their version of GeForce Experience \"is unable to automatically update to the NVIDIA app\", and that NVIDIA will be switching off critical GeForce Experience web servers. Features that depend on those servers, such as driver checks, optimal settings and sign-in, can fail as a result.",
+        "NVIDIA's fix for all of this is the same: install the NVIDIA App from nvidia.com or with the latest Game Ready Driver. Troubleshooting GeForce Experience itself is not worth the time now. If the problem is with the overlay rather than the app, see [how to turn off the NVIDIA overlay](/how-to-turn-off-nvidia-overlay/) for the NVIDIA App steps."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading GeForce Experience from a mirror site", "NVIDIA's own GeForce Experience pages redirect to the NVIDIA App, so any GFE installer you find is an old copy from a third party. It gets no updates and relies on web servers NVIDIA says it is switching off. Install the NVIDIA App from nvidia.com instead."],
+    ["Uninstalling the graphics driver with GeForce Experience", "GeForce Experience and the NVIDIA graphics driver are separate entries in Installed apps. Remove only NVIDIA GeForce Experience. If you remove the driver by mistake, reinstall it from NVIDIA's driver download page."],
+    ["Assuming your capture settings came across", "NVIDIA does not say the NVIDIA App imports GeForce Experience preferences. Open Alt+Z, then the Settings cog, and check hotkeys, recording quality, Instant Replay length and the save folder before you rely on a clip being saved."],
+    ["Looking for Twitch or YouTube streaming in the new overlay", "NVIDIA discontinued Broadcast to Twitch and YouTube, and sharing to Facebook and YouTube. They are not hidden in a menu; use dedicated streaming software, and share clips from the Gallery's files yourself."]
+  ],
+  "bottomLine": "GeForce Experience is finished as a product: NVIDIA said on November 12, 2024 that migration of its features to the NVIDIA App was complete, its pages now redirect to the NVIDIA App, and NVIDIA warns it will switch off critical GeForce Experience web servers. Install the NVIDIA App, update your driver from its Drivers tab, set up ShadowPlay again under Alt+Z, re-run Optimize for your games and uninstall GeForce Experience. Only Twitch and YouTube broadcasting, social sharing and 360 and Stereo photos did not make the move.",
+  "faqs": [
+    {"q": "Is GeForce Experience still available?", "a": "Not from NVIDIA. The GeForce Experience product and download pages on nvidia.com redirect to the NVIDIA App page, and NVIDIA tells remaining users to upgrade to the NVIDIA App. A copy already on your PC may still open, but it cannot update itself to the NVIDIA App."},
+    {"q": "What replaced GeForce Experience?", "a": "The NVIDIA App. NVIDIA released it officially on November 12, 2024 and said that with the launch, migration of GeForce Experience and NVIDIA RTX Experience features was complete. It handles driver updates, game optimization, the Alt+Z overlay with ShadowPlay recording, filters and GPU tuning."},
+    {"q": "Is GeForce Experience the same as the NVIDIA App?", "a": "No. The NVIDIA App is its successor. It contains most GeForce Experience features plus the Control Panel's modern settings, RTX HDR and automatic GPU tuning. NVIDIA dropped Twitch and YouTube broadcasting, sharing to Facebook and YouTube, and Photo Mode 360 and Stereo captures."},
+    {"q": "When will GeForce Experience stop working?", "a": "NVIDIA has not given a date in the pages we read. Its notice to remaining users says \"In the near future, we will be switching off critical GeForce Experience web servers\", so features that need those servers can stop at any time. Moving to the NVIDIA App now avoids the problem."},
+    {"q": "Do I need to log in to the NVIDIA App like GeForce Experience?", "a": "No. NVIDIA says the login in the NVIDIA App is optional and only needed to claim rewards; all other aspects of the app can be used without a login or account. Driver updates, the overlay and game optimization work without signing in."},
+    {"q": "Should I uninstall GeForce Experience after installing the NVIDIA App?", "a": "Yes. There is no reason to keep both, and GeForce Experience no longer gets updates. Remove NVIDIA GeForce Experience in Settings, Apps, Installed apps, and leave the NVIDIA graphics driver entry in place."},
+    {"q": "Does uninstalling GeForce Experience remove my NVIDIA driver?", "a": "No. The graphics driver is a separate entry in Installed apps and stays in place when you remove GeForce Experience. Your games keep running on the same driver; use the NVIDIA App or a manual download from NVIDIA for future driver updates."},
+    {"q": "Does the NVIDIA App still have ShadowPlay?", "a": "Yes. NVIDIA calls it the latest version of ShadowPlay: Record on Alt+F9 and Instant Replay saved with Alt+Shift+F10, from the Alt+Z overlay. NVIDIA says it captures up to 4K 120 FPS or 8K 60 FPS with AV1 on GeForce RTX 40 Series and newer GPUs."}
+  ],
+  "sources": [
+    "NVIDIA GeForce News: Upgrade to NVIDIA App, notice to remaining GeForce Experience users (nvidia.com/en-us/geforce/news/gfecnt/20265/upgrade-to-nvidia-app/)",
+    "NVIDIA GeForce News: NVIDIA App Officially Released, November 12, 2024 (nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/)",
+    "NVIDIA GeForce News: NVIDIA App beta announcement, February 22, 2024 (nvidia.com/en-us/geforce/news/nvidia-app-beta-download/)",
+    "NVIDIA App product and download page (nvidia.com/en-us/software/nvidia-app/), where the GeForce Experience pages now redirect",
+    "NVIDIA App System Requirements (nvidia.com/en-us/software/nvidia-app/system-requirements/)",
+    "NVIDIA GeForce News: 007 First Light Game Ready Driver 610.47, May 26, 2026, NVIDIA Control Panel retirement",
+    "Microsoft support: Uninstall or remove apps and programs in Windows"
+  ],
+  "related": ["nvidia-app", "how-to-update-nvidia-drivers", "nvidia-control-panel"]
+}

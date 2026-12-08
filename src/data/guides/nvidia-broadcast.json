@@ -1,0 +1,364 @@
+{
+  "slug": "nvidia-broadcast",
+  "published": "2026-12-08",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA Broadcast: 11 AI Effects, Requirements and Setup",
+  "h1": "NVIDIA Broadcast: Effects, Requirements and Setup",
+  "query": "nvidia broadcast",
+  "description": "NVIDIA Broadcast needs an RTX 2060 or newer and driver 572.61: it adds AI noise removal, virtual backgrounds and eye contact to any mic, speaker or webcam.",
+  "dek": "What NVIDIA Broadcast does, which RTX GPUs and drivers it needs, how to download it, how to select it in Discord, Zoom, Teams and OBS, what it costs in GPU load, how it differs from the NVIDIA App, and NVIDIA's fixes for common problems.",
+  "quickAnswer": "NVIDIA Broadcast is NVIDIA's Windows app that uses the Tensor Cores on GeForce RTX GPUs to clean up your microphone, speakers and webcam with AI: noise and room echo removal, Studio Voice, virtual backgrounds, Auto Frame, Eye Contact and more. It needs an RTX 2060, Quadro RTX 3000, TITAN RTX or higher and driver 572.61 or newer. Install it from NVIDIA's Broadcast page, then pick the NVIDIA Broadcast microphone, speaker and camera in your chat or streaming app.",
+  "intro": [
+    "NVIDIA Broadcast creates a virtual microphone, speaker and camera on your PC. Your real devices feed into it, the RTX GPU applies the AI effects you turn on, and apps such as Discord, Zoom, Teams and OBS use the cleaned-up NVIDIA Broadcast devices instead of the raw ones.",
+    "This page covers every effect in version 2.3.0, the GPU and driver requirements (some effects need an RTX 3060 or an RTX 40 Series card), download and setup, the app settings for the main chat and streaming apps, the GPU cost as NVIDIA describes it, how Broadcast differs from the NVIDIA App, and NVIDIA's own fixes for the problems people hit most."
+  ],
+  "stepsHeading": "How to Set Up NVIDIA Broadcast, Step by Step",
+  "steps": [
+    {
+      "h": "Check your GPU and driver",
+      "body": [
+        "You need a GeForce RTX 2060, Quadro RTX 3000, TITAN RTX or higher, 8 GB of RAM and Windows 10 or 11 64-bit (or Windows on Arm). NVIDIA lists a Studio, Game Ready or RTX Enterprise driver 572.61 or higher (617.42 or higher on Windows on Arm). If your driver is older, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) first."
+      ]
+    },
+    {
+      "h": "Download and install it",
+      "body": [
+        "Download the installer from the NVIDIA Broadcast page on nvidia.com; there are separate Windows and Windows on Arm installers. Run it while online: NVIDIA says the installer downloads additional files (the AI models) and needs about 3 GB of free storage."
+      ]
+    },
+    {
+      "h": "Pick your real devices inside Broadcast",
+      "body": [
+        "Open NVIDIA Broadcast. At the top of the Microphone, Speakers and Camera panels, choose your physical device: the headset or desk mic, the headphones or speakers, and the webcam. If you swap audio devices often, NVIDIA suggests choosing (Default device) so Broadcast follows the Windows default."
+      ]
+    },
+    {
+      "h": "Turn on the effects you want",
+      "body": [
+        "Switch on effects per device and set their strength with the slider where one is offered. Each effect adds GPU load, and some cannot be combined: NVIDIA's example is that Studio Voice cannot run with microphone background noise removal. In Settings you can turn on the GPU utilization indicator to watch the load."
+      ]
+    },
+    {
+      "h": "Select the NVIDIA Broadcast devices in your apps",
+      "body": [
+        "In Discord, Zoom, Teams, OBS or Streamlabs, choose Microphone (NVIDIA Broadcast), Speakers (NVIDIA Broadcast) and Camera (NVIDIA Broadcast) as the input, output and camera. Then turn off that app's own noise suppression so the same effect is not applied twice. The app-by-app menus are in the table below."
+      ]
+    },
+    {
+      "h": "Set Windows sound correctly",
+      "body": [
+        "In Windows Settings, System, Sound, keep your real headset or speakers as the output device. NVIDIA says not to make NVIDIA Broadcast Speakers the Windows default, because it would filter all system audio. You can make NVIDIA Broadcast Microphone the default input so you do not have to set it in every app."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is NVIDIA Broadcast?",
+      "body": [
+        "NVIDIA Broadcast is a Windows app from NVIDIA that turns a normal room, mic and webcam into a cleaner streaming and call setup using AI effects that run on an RTX graphics card. NVIDIA says it uses the Tensor Cores on RTX GPUs to accelerate the AI work, which is why it needs an RTX card.",
+        "It works by adding virtual devices. Any app that lets you choose a microphone, speaker or camera can use it, and NVIDIA's FAQ names OBS Studio, Streamlabs, Discord, Zoom, Microsoft Teams and Google Meet among the compatible apps. NVIDIA also says it works with most PC mics, speakers, headsets and webcams, including Logitech, Elgato and Razer devices.",
+        "Version 2.3.0 is the current release on NVIDIA's page. Recent versions added a File Processor mode that applies effects to recorded files, keyboard shortcuts and Elgato Stream Deck support, and a local MCP server that lets an AI agent on the same PC change Broadcast settings."
+      ]
+    },
+    {
+      "h": "What Effects Does NVIDIA Broadcast Have?",
+      "body": [
+        "NVIDIA lists 3 audio effects and 8 camera effects in version 2.3.0. Noise Removal and Room Echo Removal work on both the microphone (what others hear from you) and the speakers (what you hear from others)."
+      ],
+      "table": {
+        "caption": "NVIDIA Broadcast effects in version 2.3.0 and the GPUs NVIDIA lists",
+        "head": [
+          "Effect",
+          "Device",
+          "What it does",
+          "GPU NVIDIA lists"
+        ],
+        "rows": [
+          [
+            "Noise Removal",
+            "Mic and speakers",
+            "Removes unwanted background noise",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Room Echo Removal",
+            "Mic and speakers",
+            "Removes the echo of a hard, reflective room",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Studio Voice",
+            "Mic",
+            "Makes a regular mic sound like a premium studio mic; Default, Bright, Full and Warm profiles since 2.3.0",
+            "RTX 3060 desktop or higher"
+          ],
+          [
+            "Virtual Background",
+            "Camera",
+            "Background Removal, Replacement (image or video) and Blur without a green screen",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Auto Frame",
+            "Camera",
+            "Tracks your movement and crops and zooms to keep you in frame",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Video Noise Removal",
+            "Camera",
+            "Removes visual noise from the webcam image",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Eye Contact",
+            "Camera",
+            "Adjusts your gaze so you appear to look into the camera",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Vignette",
+            "Camera",
+            "Adds a vignette around the edges of the frame",
+            "RTX 2060 or higher"
+          ],
+          [
+            "Virtual Key Light",
+            "Camera",
+            "Relights your face to reduce shadows and keep you evenly lit",
+            "RTX 3060 desktop or higher"
+          ],
+          [
+            "RTX Video Super Resolution (beta)",
+            "Camera and files",
+            "Upscales webcam or file video up to 4K",
+            "RTX 3060 or higher"
+          ],
+          [
+            "RTX Video Frame Generation (beta)",
+            "Camera and files",
+            "Raises webcam video to 60 fps live, or 2x or 4x the frame rate for files",
+            "RTX 40 Series or higher"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which GPUs Does NVIDIA Broadcast Support?",
+      "body": [
+        "Any GeForce RTX 20, 30, 40 or 50 Series card from the RTX 2060 up, plus Quadro RTX 3000, TITAN RTX and RTX Spark devices, desktop or laptop. NVIDIA's page lists the latest GeForce and Quadro RTX graphics cards and laptops as compatible. Three effects ask for more: Studio Voice and Virtual Key Light need an RTX 3060 desktop GPU or higher, RTX Video Super Resolution needs an RTX 3060 or higher, and RTX Video Frame Generation needs an RTX 40 Series GPU or newer.",
+        "GTX cards are not supported. NVIDIA's FAQ answers that question with a plain no, because the app relies on RTX Tensor Cores. AMD and Intel GPUs cannot run it either. If you are choosing a card partly for streaming, our [best NVIDIA graphics card](/best-nvidia-graphics-card/) guide covers the current RTX lineup."
+      ],
+      "table": {
+        "caption": "NVIDIA Broadcast system requirements (NVIDIA Broadcast page and setup guide)",
+        "head": [
+          "Item",
+          "Requirement"
+        ],
+        "rows": [
+          [
+            "GPU",
+            "GeForce RTX 2060, Quadro RTX 3000, TITAN RTX, RTX Spark or higher"
+          ],
+          [
+            "Driver (Windows)",
+            "Studio, Game Ready or RTX Enterprise 572.61 or higher"
+          ],
+          [
+            "Driver (Windows on Arm)",
+            "617.42 or higher"
+          ],
+          [
+            "Operating system",
+            "Windows 10 64-bit, Windows 11 64-bit, Windows 11 on Arm"
+          ],
+          [
+            "RAM",
+            "8 GB or higher"
+          ],
+          [
+            "CPU (recommended)",
+            "Intel Core i5 8600, AMD Ryzen 5 2600 or higher"
+          ],
+          [
+            "Install",
+            "Internet connection during install; about 3 GB of free storage for the downloaded files"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Where Do You Download NVIDIA Broadcast?",
+      "body": [
+        "From the NVIDIA Broadcast app page on nvidia.com, which offers a Windows installer and a Windows on Arm installer for version 2.3.0. The NVIDIA App also lists Broadcast in its Discover NVIDIA Applications section and links to the same page.",
+        "Avoid copies from download mirrors. The installer fetches its AI models from NVIDIA during setup, so an offline or repackaged copy is the wrong place to start. To update Broadcast later, download the newer installer from the same page and run it."
+      ]
+    },
+    {
+      "h": "How Do You Use NVIDIA Broadcast in Discord, Zoom, Teams and OBS?",
+      "body": [
+        "Every app works the same way: select the NVIDIA Broadcast devices where you would normally pick your mic, speakers and webcam, then disable the app's own noise cancellation. These are the menus NVIDIA's setup guide gives. The speaker device may read Speaker or Speakers (NVIDIA Broadcast) depending on the app."
+      ],
+      "table": {
+        "caption": "Where to select NVIDIA Broadcast in each app",
+        "head": [
+          "App",
+          "Microphone and speakers",
+          "Camera",
+          "Then"
+        ],
+        "rows": [
+          [
+            "Discord",
+            "Settings (cog), Voice and Video: NVIDIA Broadcast input and output",
+            "Same page, Camera: NVIDIA Broadcast",
+            "Turn off Discord's noise cancellation"
+          ],
+          [
+            "Zoom",
+            "Settings, Audio: NVIDIA Broadcast as Speaker and Microphone",
+            "Settings, Video: Camera (NVIDIA Broadcast)",
+            "Disable or lower Zoom's noise cancellation"
+          ],
+          [
+            "Microsoft Teams",
+            "Calls, Devices, Custom Setup under Audio devices",
+            "Pick the NVIDIA Broadcast camera",
+            "Disable noise cancellation effects"
+          ],
+          [
+            "OBS Studio",
+            "Settings, Audio, Devices, Mic/Auxiliary Audio: Microphone (NVIDIA Broadcast)",
+            "Add a Video Capture Device source: Camera (NVIDIA Broadcast), default settings",
+            "Do not stack OBS noise filters on top"
+          ],
+          [
+            "Streamlabs",
+            "Settings, Audio, Mic/Auxiliary Device 1: Microphone (NVIDIA Broadcast)",
+            "Add a Video Capture Device source: Camera (NVIDIA Broadcast), default settings",
+            "Leave the camera settings at default"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Much Does NVIDIA Broadcast Affect Gaming Performance?",
+      "body": [
+        "NVIDIA says the effects typically add a small load, measured at between 5% and 10% on a GeForce RTX 5090, and that the real impact depends on the GPU, the game, the webcam resolution and frame rate, and how many effects run at once. Since version 2.0.0, NVIDIA notes that applying more effects has a higher impact on performance.",
+        "Studio Voice is the heavy one: NVIDIA recommends not using it while gaming or running a GPU-intensive application. NVIDIA's own advice for performance problems is to turn off effects you are not using and to lower the camera resolution or frame rate. The GPU utilization indicator in Broadcast's Settings shows what the effects are using, and an option added in 2.0.1 can stop the Windows notifications about high CPU or GPU usage.",
+        "There is no NVIDIA figure for lower-end cards, so expect a larger share of the GPU on an RTX 2060 or 3050 than on an RTX 5090."
+      ]
+    },
+    {
+      "h": "NVIDIA Broadcast vs NVIDIA App: What Is the Difference?",
+      "body": [
+        "They are two separate apps with different jobs. The [NVIDIA App](/nvidia-app/) is NVIDIA's driver and settings app: driver updates, graphics settings per game, the in-game overlay with recording, Instant Replay and performance stats, and RTX filters. NVIDIA Broadcast only processes your microphone, speakers and camera with AI effects.",
+        "The NVIDIA App does not apply noise removal or virtual backgrounds, and Broadcast does not update drivers or record gameplay. The link between them is that the NVIDIA App lists Broadcast under Discover NVIDIA Applications. Many streamers run both: the NVIDIA App or OBS records the game, and Broadcast cleans up the mic and webcam feeding into it. If you want the NVIDIA App installed without its in-game overlay, see [how to turn off NVIDIA Overlay](/how-to-turn-off-nvidia-overlay/); for driver-level graphics settings, see the [NVIDIA Control Panel](/nvidia-control-panel/) guide."
+      ]
+    },
+    {
+      "h": "What Is the NVIDIA Broadcast File Processor?",
+      "body": [
+        "Added in 2.3.0, File Processor mode applies supported Broadcast audio and video effects to files you already recorded, before you upload them. NVIDIA says some effects run at higher quality in file mode than in live mode.",
+        "It accepts .mp4, .m4a, .mp3 and .wav files with h264 (8-bit) video and AAC audio, up to 2 audio channels; NVIDIA notes it does not support fragmented MP4. Live effects and file processing cannot run at the same time, and Broadcast asks you to confirm if you start a file while live effects are on."
+      ]
+    },
+    {
+      "h": "Why Is NVIDIA Broadcast Not Working? NVIDIA's Fixes",
+      "body": [
+        "Most problems come down to device selection, effects applied twice, or GPU load. These are the fixes in NVIDIA's setup guide, FAQ and release notes, in the order to try them:"
+      ],
+      "list": [
+        "Effect does nothing in your app: the app is still using your raw mic or webcam. Select Microphone, Speakers and Camera (NVIDIA Broadcast) in that app, not the physical device.",
+        "All your PC audio sounds processed or muffled: NVIDIA Broadcast Speakers is set as the Windows default output. Set your real headset or speakers as the default in Settings, System, Sound.",
+        "Voice sounds robotic or cut off: the same effect is running twice. Turn off noise cancellation in Discord, Zoom or Teams and in your headset or mic software, as NVIDIA advises.",
+        "Webcam looks wrong or will not start after a resolution change: change camera resolution only in NVIDIA Broadcast, keep the app's camera at default, then turn the camera off and on in the app.",
+        "Stutter in games or high GPU use: turn off unused effects, lower the webcam resolution or frame rate, and do not run Studio Voice while gaming.",
+        "An effect is missing or greyed out: check the GPU tier. Studio Voice and Virtual Key Light need an RTX 3060 desktop GPU or higher and Frame Generation needs an RTX 40 Series card. Some effects also cannot be combined.",
+        "Broadcast will not install or start: update to driver 572.61 or newer, and install while online, since the installer downloads the AI models.",
+        "Virtual camera problems after a Windows or browser update: update Broadcast. NVIDIA shipped a hotfix (1.4.0.39) for virtual camera issues after Windows 11 24H2, and 2.2.0 fixed the virtual camera only showing 30 FPS in Chromium-based apps."
+      ]
+    },
+    {
+      "h": "Does NVIDIA Broadcast Work on Laptops?",
+      "body": [
+        "Yes, on RTX laptops. NVIDIA's Broadcast page lists the latest GeForce and Quadro RTX graphics cards and laptops as compatible, under the same RTX 2060-or-higher rule. A laptop with only integrated graphics, or a GTX laptop GPU, cannot run it. Note that NVIDIA states the RTX 3060 minimum for Studio Voice and Virtual Key Light as an RTX 3060 desktop GPU."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Setting Broadcast Speakers as the Windows default",
+      "NVIDIA warns this filters all system audio, including games and music. Keep your real headset or speakers as the Windows output, and choose Speakers (NVIDIA Broadcast) only inside the chat app where you want other people's noise removed."
+    ],
+    [
+      "Leaving Discord or Zoom noise suppression on",
+      "Running Discord or Zoom noise cancellation, or a headset's own noise removal, on top of Broadcast processes your voice twice. NVIDIA's setup guide says to disable the third-party effect so only Broadcast handles it."
+    ],
+    [
+      "Turning on every camera effect at once",
+      "NVIDIA says more effects mean a higher performance impact. Background blur, Eye Contact, Auto Frame and Key Light together can cost frames in a game. Turn on only what the stream needs and watch the GPU utilization meter."
+    ],
+    [
+      "Running Studio Voice while gaming",
+      "NVIDIA's FAQ says Studio Voice uses more GPU and recommends against it while gaming or running a GPU-intensive app. Use Noise Removal for game streams and save Studio Voice for calls, podcasts and recordings."
+    ],
+    [
+      "Changing webcam resolution in OBS instead of Broadcast",
+      "NVIDIA says to change camera resolution only in NVIDIA Broadcast and leave the streaming app's camera settings at default, then toggle the camera off and on. Setting it in both places is a common cause of a black or wrong-size image."
+    ]
+  ],
+  "bottomLine": "NVIDIA Broadcast is NVIDIA's AI app for mic, speakers and webcam on any GeForce RTX 2060 or newer with driver 572.61 or later. Version 2.3.0 has 11 effects, from Noise Removal and Room Echo Removal to Eye Contact, Auto Frame and beta 4K upscaling; Studio Voice and Virtual Key Light need an RTX 3060 desktop GPU and Frame Generation an RTX 40 Series. Install it from nvidia.com, select the NVIDIA Broadcast devices in each app, switch off the app's own noise suppression, and keep the effect count low while gaming.",
+  "faqs": [
+    {
+      "q": "What does NVIDIA Broadcast do?",
+      "a": "It applies AI effects to your microphone, speakers and webcam using an RTX GPU. Audio effects remove background noise and room echo or make your mic sound like a studio mic; camera effects blur or replace the background, keep you framed, fix eye contact, relight your face and upscale the webcam image. Apps use it through virtual NVIDIA Broadcast devices."
+    },
+    {
+      "q": "Does NVIDIA Broadcast work on GTX cards?",
+      "a": "No. NVIDIA's FAQ says the app uses the Tensor Cores on NVIDIA RTX GPUs for its AI work, so it needs a GeForce RTX 2060, Quadro RTX 3000, TITAN RTX or higher. GTX cards, AMD Radeon and Intel graphics cannot run it."
+    },
+    {
+      "q": "What driver does NVIDIA Broadcast need?",
+      "a": "A Studio, Game Ready or RTX Enterprise driver 572.61 or higher on Windows, and 617.42 or higher on Windows on Arm, per NVIDIA's Broadcast page. If Broadcast will not install or an effect fails to load, updating the driver is the first step."
+    },
+    {
+      "q": "Does NVIDIA Broadcast lower FPS in games?",
+      "a": "Somewhat. NVIDIA says the effects typically add a small load, between 5% and 10% on an RTX 5090, and that the impact grows with more effects, higher webcam resolution and frame rate, and on smaller GPUs. NVIDIA recommends not using Studio Voice while gaming."
+    },
+    {
+      "q": "How do I use NVIDIA Broadcast in Discord?",
+      "a": "Open Discord Settings (the cog), go to Voice and Video, and choose the NVIDIA Broadcast microphone, speaker and camera. Then turn off Discord's own noise cancellation so the voice is not processed twice, which NVIDIA's setup guide recommends."
+    },
+    {
+      "q": "How do I add NVIDIA Broadcast to OBS?",
+      "a": "In OBS Settings, Audio, set Mic/Auxiliary Audio to Microphone (NVIDIA Broadcast). For the webcam, add a Video Capture Device source to your scene and select Camera (NVIDIA Broadcast), leaving its settings at default. Change the camera resolution in Broadcast, not in OBS."
+    },
+    {
+      "q": "Is NVIDIA Broadcast the same as RTX Voice?",
+      "a": "No. They are separate apps. NVIDIA's FAQ mentions RTX Voice only as an older option NVIDIA patched to run on some GTX cards, with results that may vary. NVIDIA Broadcast needs an RTX GPU and adds room echo removal, Studio Voice and all the camera effects."
+    },
+    {
+      "q": "Can I use more than one NVIDIA Broadcast effect at a time?",
+      "a": "Yes. Since version 2.0.0, Broadcast can run several effects at once as far as your GPU allows, but not every pair can be combined: NVIDIA's example is Studio Voice with microphone background noise removal. Each added effect raises GPU load."
+    }
+  ],
+  "sources": [
+    "NVIDIA Broadcast app page (nvidia.com): effects, system requirements, version 2.3.0 downloads",
+    "NVIDIA Broadcast FAQ (nvidia.com): GPU support, GTX answer, performance impact, compatible apps, multiple effects, File Processor",
+    "NVIDIA Broadcast Release Highlights (nvidia.com): versions 1.4 to 2.3.0",
+    "NVIDIA Broadcast Setup Guide (nvidia.com): install, Windows sound settings, Zoom, Discord, Teams, OBS and Streamlabs steps, troubleshooting",
+    "NVIDIA App page (nvidia.com): features and Discover NVIDIA Applications"
+  ],
+  "products": [
+    "rtx-5060",
+    "rtx-5070"
+  ],
+  "related": [
+    "nvidia-control-panel",
+    "how-to-update-nvidia-drivers",
+    "how-to-turn-off-nvidia-overlay"
+  ]
+}

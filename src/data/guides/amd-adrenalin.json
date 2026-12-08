@@ -1,0 +1,319 @@
+{
+  "slug": "amd-adrenalin",
+  "published": "2026-12-08",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "AMD Adrenalin: Download, 3 Install Types and Key Features",
+  "h1": "AMD Adrenalin: Download, Install and Main Features",
+  "query": "amd adrenalin",
+  "description": "AMD Adrenalin installs 3 ways from amd.com: Default, Minimal or Driver Only. What each tab does, HYPR-RX, Anti-Lag, AFMF, uninstalling and common fixes.",
+  "dek": "What AMD Software: Adrenalin Edition is, where to download it, which install type to pick, what its main sections and gaming features do, how it differs from the PRO Edition, and how to remove it cleanly.",
+  "quickAnswer": "AMD Adrenalin (full name AMD Software: Adrenalin Edition) is AMD's free Radeon graphics driver plus its settings app for Windows 10 and 11. Download it from AMD's Drivers and Support page, either with the Auto-Detect and Install tool or by picking your product. The installer offers 3 software types: Default (all features), Minimal (basic controls) and Driver Only (no app). The newest release AMD lists for the RX 9070 XT is 26.11.2 WHQL (Recommended), dated November 18, 2026.",
+  "intro": [
+    "AMD Software: Adrenalin Edition is what most people mean by AMD Adrenalin: the package that installs the Radeon display driver and the app you use to change graphics settings, record gameplay, check performance and update the driver. It covers Radeon RX graphics cards and the Radeon graphics built into Ryzen processors.",
+    "This page explains what the app is, where to get it, which install type to choose, what the main sections and gaming features do as AMD describes them, how it compares with AMD Software: PRO Edition, and how to uninstall it. Routine updates are covered step by step in [how to update AMD drivers](/how-to-update-amd-drivers/), so this page links there rather than repeating them."
+  ],
+  "stepsHeading": "How to Download and Install AMD Adrenalin, Step by Step",
+  "steps": [
+    {
+      "h": "Open AMD's Drivers and Support page",
+      "body": [
+        "Go to amd.com and open Drivers and Support. AMD offers 2 ways to find the package there: the Auto-Detect and Install tool, which checks your PC for compatible Radeon graphics, Ryzen chipsets and your Windows version, or the Product Selector, where you pick Graphics, your Radeon family and your exact model. Not sure which card you have? See [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Download the package for your Windows version",
+      "body": [
+        "With the Product Selector, expand Windows 11 or Windows 10 64-bit and download AMD Software: Adrenalin Edition. AMD's page for the RX 9070 XT lists Adrenalin 26.11.2 WHQL (Recommended) as an 887 MB download. Older versions sit under Previous Drivers near the bottom of the product page. The Auto-Detect tool downloads the right package for you and needs an internet connection."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Close open apps first; AMD also suggests temporarily disabling antivirus, firewall, remote access and streaming services during setup. Double-click the file, click Yes to unpack the setup files to the default location, and AMD Software Installer launches and checks your system for driver and software compatibility."
+      ]
+    },
+    {
+      "h": "Accept the terms and choose Express or Additional Options",
+      "body": [
+        "After the license agreements, Accept & Express Install uses the default settings. Additional Options lets you pick the software type (Default, Minimal or Driver Only, explained below), change the install location, tick Factory Reset, or choose components under Custom Install, including the optional AI Bundle on supported systems from version 26.1.1."
+      ]
+    },
+    {
+      "h": "Finish and restart if asked",
+      "body": [
+        "The screen may flicker while the driver loads; AMD says this is normal. Click Close when it finishes. The last screen also has a box to launch AMD Software and an option to turn automatic updates on or off. Open the app from Start or by right-clicking the desktop to confirm it works."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is AMD Adrenalin?",
+      "body": [
+        "AMD Software: Adrenalin Edition is AMD's consumer graphics software for Windows. It is 2 things in one download: the Radeon display driver that Windows and games use, and an app on top of it where AMD says you can access software features, game stats, driver updates and more. AMD describes the app as designed to give you an easy-to-use interface to all of that in one place.",
+        "It is free and comes from AMD. The driver works without the app, which is what the Driver Only install gives you, but most features on this page live in the app. AMD's release notes list support for Windows 11 version 21H2 and later and Windows 10 64-bit version 21H2 and later.",
+        "Adrenalin is for Radeon graphics. It does not tune or monitor an NVIDIA or Intel GPU, and it is not the Ryzen chipset driver; that is a separate package covered in [how to update AMD chipset drivers](/how-to-update-amd-chipset-drivers/)."
+      ]
+    },
+    {
+      "h": "Which GPUs Does AMD Adrenalin Support?",
+      "body": [
+        "AMD's release notes for Adrenalin 26.11.2 list these products. Check the release notes of the version you download, because the list changes as new products arrive and older ones move to separate packages."
+      ],
+      "list": [
+        "Desktop graphics cards: Radeon RX 9070, 9060 and 9050 series, RX 7900/7800/7700/7650/7600 series, RX 6900 to RX 6400 series and RX 5700 to RX 5300 series.",
+        "Laptop graphics: Radeon RX 7900M to 7600M, RX 6800M to 6300M and RX 5700M to 5300M. AMD calls this a notebook reference driver with limited support for system vendor specific features.",
+        "Processors with Radeon graphics: Ryzen, Ryzen AI, Ryzen PRO and Athlon processors with Radeon graphics.",
+        "Some workstation cards: Radeon AI PRO R9700 and several Radeon PRO W7000, W6000 and W5000 models are also on the list."
+      ]
+    },
+    {
+      "h": "Should Laptop, All-in-One and Handheld Owners Use Adrenalin From amd.com?",
+      "body": [
+        "Try the laptop maker's driver first. AMD's release notes say AMD recommends OEM-provided drivers for laptops and all-in-one PCs, because they are customized and validated for system-specific features, and to install the OEM driver if the amd.com package causes problems. AMD's driver support article adds that custom drivers for some OEM products are only available from the manufacturer.",
+        "Handhelds are a separate case: AMD states that Adrenalin does not include support for handheld gaming devices, and owners should check with the device maker for drivers. If AMD's installer refuses your hardware, the [AMD error 182 and 207 guide](/amd-software-error-182-207/) explains why."
+      ]
+    },
+    {
+      "h": "Default vs Minimal vs Driver Only: Which Install Type Should You Pick?",
+      "body": [
+        "The installer's Additional Options screen has a Software Type setting with 3 choices. AMD's support articles from earlier versions call the first one Full Install, which is why many guides still use that name."
+      ],
+      "table": {
+        "caption": "AMD Adrenalin install types, as AMD's install guide describes them",
+        "head": [
+          "Install type",
+          "What AMD says it includes",
+          "Pick it if"
+        ],
+        "rows": [
+          [
+            "Default",
+            "All AMD Software features and controls for gaming, recording, streaming and tweaking performance",
+            "You want HYPR-RX, recording, tuning and metrics; this is what most gamers need"
+          ],
+          [
+            "Minimal",
+            "Only the basic controls, without advanced features such as performance tweaking or recording and capturing content",
+            "You want display and graphics settings but not recording or tuning"
+          ],
+          [
+            "Driver Only",
+            "No user interface for AMD Software features",
+            "You only need the driver, for example on a work PC or for troubleshooting"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Does Factory Reset Do in the AMD Installer?",
+      "body": [
+        "Factory Reset is an optional box under Additional Options. AMD says it removes all prior versions of the AMD Software package and temporarily pauses Windows Updates, restarts the PC after removing the old versions and continues the installation automatically after the reboot. AMD also warns that you will not be able to roll back to the previously installed drivers afterward.",
+        "Use it when you jump several versions, after crashes or display glitches, or when the app and driver report different versions. For routine monthly updates it is not needed; see [how to update AMD drivers](/how-to-update-amd-drivers/) for when to use it."
+      ]
+    },
+    {
+      "h": "What Are the Main Sections of AMD Adrenalin?",
+      "body": [
+        "AMD has renamed and moved items between releases, and its own support articles navigate with the search box at the top of the app rather than by tab names. Typing a feature name there, such as Metrics, Tuning or Record, is the most reliable way to find it. These are the main areas AMD's current pages refer to:"
+      ],
+      "list": [
+        "Home: the start page. AMD says HYPR-RX profiles are accessed right from the home tab, and it also shows driver update notices.",
+        "Gaming: where AMD says you configure, launch or view your installed games. It has a Graphics sub-tab for global settings and a Games sub-tab for per-game profiles; AMD's AFMF instructions use both.",
+        "Record & Stream: capture, Instant Replay and live streaming. AMD's current product page also groups these as Media and Capture.",
+        "Performance: Performance Metrics (FPS, temperatures, clocks and logging) and Performance Tuning (automatic presets and custom GPU tuning). AMD says both need the full installation.",
+        "AMD Chat: a locally run AI chatbot that AMD says can answer common questions, summarize documents and generate images, on supported systems.",
+        "Settings (gear icon, top right): tabs for preferences, graphics, display, hotkeys and system information, including the installed driver version and update check."
+      ]
+    },
+    {
+      "h": "What Is HYPR-RX?",
+      "body": [
+        "HYPR-RX is AMD's one-click profile in Adrenalin. AMD says it automatically enables and tunes several features at once: Radeon Anti-Lag, AMD Fluid Motion Frames 2.1, Radeon Super Resolution, Radeon Boost and AMD FidelityFX Super Resolution. HYPR-RX Eco is the power-saving profile, which AMD says turns on AMD Fluid Motion Frames 2.1 and Radeon Chill.",
+        "In games AMD lists as HYPR-Tune optimized, AMD says HYPR-RX switches the game's own FSR to Quality mode where the game supports FSR, can use the game's FSR 3 frame generation instead of AFMF in select titles, and can enable Anti-Lag 2 where supported. In games without FSR, it enables RSR in the driver and lowers the in-game resolution one step below native so RSR can upscale.",
+        "AMD lists the requirements as an RDNA 3-based product (Radeon RX 7000 series or newer, or Ryzen 7040 series processors with RDNA 3 graphics and newer), Adrenalin 24.1.1 or later, and Windows 10 or 11. On an RX 6000 card you can still turn on most of the individual features by hand."
+      ]
+    },
+    {
+      "h": "What Do Anti-Lag, Super Resolution, AFMF, Boost and Chill Do?",
+      "body": [
+        "These are the gaming features people most often look for in Adrenalin. The descriptions and requirements below are AMD's own; how much each helps depends on the game and your hardware."
+      ],
+      "table": {
+        "caption": "Key Adrenalin gaming features, as AMD describes them",
+        "head": [
+          "Feature",
+          "What AMD says it does",
+          "AMD requirements and notes"
+        ],
+        "rows": [
+          [
+            "Radeon Anti-Lag",
+            "Reduces lag by controlling the queuing of CPU work ahead of GPU work",
+            "DirectX 9, 11 and 12 games; Anti-Lag 2 is a separate in-game version in games that support it"
+          ],
+          [
+            "Radeon Super Resolution (RSR)",
+            "In-driver upscaling that uses the same algorithm as FSR, for games without FSR",
+            "RX 5000 series and newer, Windows 10 or 11, Adrenalin 22.3.1 or later; the game must run in exclusive full screen at a lower resolution"
+          ],
+          [
+            "AMD FSR",
+            "Upscaling technologies that boost performance in supported games",
+            "Needs game developer integration, so it is switched on in the game's own menu"
+          ],
+          [
+            "AMD Fluid Motion Frames (AFMF)",
+            "Frame generation built into the driver to raise frame rates and smoothness",
+            "AFMF 2.1: RX 7000 and Ryzen 7000 with Radeon 700M graphics or newer (borderless full screen supported); RX 6000 in exclusive full screen only; Adrenalin 25.3.1 or later; V-Sync off in the driver and game; DirectX 11, 12, Vulkan and OpenGL"
+          ],
+          [
+            "Radeon Boost",
+            "Lowers resolution dynamically during camera movement for higher frame rates",
+            "First- and third-person games"
+          ],
+          [
+            "Radeon Chill",
+            "Saves power by regulating frame rate based on in-game movement",
+            "Part of HYPR-RX Eco; AMD says AFMF 2.1 works with Chill"
+          ],
+          [
+            "Frame Rate Target Control (FRTC)",
+            "Sets a target maximum frame rate in full screen, which can reduce GPU power",
+            "Full screen applications"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Should You Use FSR or Radeon Super Resolution?",
+      "body": [
+        "Use FSR when the game has it. AMD says RSR and FSR live alongside each other, that RSR helps most in games without native FSR, and that an in-game FSR implementation will typically give better results. AMD also recommends keeping RSR disabled in any game where you use FSR, because running both upscalers doubles the work and can degrade image quality.",
+        "To use RSR, AMD's steps are: enable Radeon Super Resolution in AMD Software, then lower the in-game resolution; RSR upscales back to your display's native resolution. The game must run in exclusive full screen mode. AMD also added a sharpen effect slider to customize the RSR effect."
+      ]
+    },
+    {
+      "h": "How Do You Turn On AMD Fluid Motion Frames?",
+      "body": [
+        "AMD gives 2 methods. On an RX 7000 series card or newer, select the HYPR-RX profile on the Home tab, which turns AFMF 2.1 on with the other HYPR-RX features. On an RX 6000 series card or newer, open the Gaming section, go to the Graphics sub-tab and switch AFMF on, which applies it to every game; to limit it to one game, select that game in the Games sub-tab and enable it there.",
+        "AMD's requirements matter here: turn V-Sync off in both the driver and the game, and AMD recommends a FreeSync monitor. On RX 6000 cards AFMF works in exclusive full screen only."
+      ]
+    },
+    {
+      "h": "What Else Is in Adrenalin: Recording, Metrics, Tuning and Display Features?",
+      "body": [
+        "Recording: AMD's Record feature captures gameplay in AV1, HEVC or AVC, with a setup wizard under Record & Stream Settings. Instant Replay keeps recording in the background so you can save up to the last 20 minutes, and clips save to Videos, Radeon ReLive by default. AMD says Record needs the full installation.",
+        "Performance Metrics: shows FPS, frame time, GPU use, clocks, temperatures, board power and CPU stats, as an overlay or a log file, with a sampling interval of 0.25 to 5 seconds. To hide the overlay or stop Alt+R, see [how to turn off AMD overlay](/how-to-turn-off-amd-overlay/).",
+        "Performance Tuning: Default, Auto Overclock or Custom controls, set globally or per game. Reset tuning to Default before troubleshooting crashes.",
+        "Display and image features AMD lists: FreeSync, Enhanced Sync, Radeon Image Sharpening 2 (now for desktop apps and video playback too), Integer Scaling for older games, plus AMD Noise Suppression for microphones and Privacy View."
+      ]
+    },
+    {
+      "h": "AMD Adrenalin vs AMD Software: PRO Edition: What Is the Difference?",
+      "body": [
+        "Adrenalin is AMD's consumer software for gaming. AMD Software: PRO Edition is for Radeon PRO workstation cards: AMD says it focuses on performance and reliability through testing, enterprise-grade quality through OEM platform validation and ISV certification testing, and enterprise-grade support. Its feature list is aimed at professional work, such as Image Boost, Viewport Boost, Remote Workstation and power management.",
+        "Pick by card and job. On a Radeon RX card, use Adrenalin. On a Radeon PRO card used with certified professional applications, use the PRO Edition driver for that card. Some Radeon PRO W cards also appear on Adrenalin's compatibility list, which suits a PRO card that mainly plays games."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall AMD Adrenalin?",
+      "body": [
+        "For a normal removal, AMD's steps are: open Start, type Installed apps and open it, select AMD Software in the list and click Uninstall. If several versions appear on a PC with more than one Radeon GPU, select them all. The screen may go blank briefly while components are removed; click Restart to finish.",
+        "If a normal uninstall cannot fix a conflict, AMD points to the AMD Cleanup Utility. AMD says it removes previously installed AMD graphics and audio drivers and software, does not touch AMD chipset drivers, works best in Windows Safe Mode (it offers to reboot into it), can take 15 to 20 minutes, and creates a System Restore point before it starts. AMD's release notes also recommend it when downgrading to an older Adrenalin version.",
+        "Switching from NVIDIA to Radeon? AMD's Cleanup Utility only removes AMD software, so remove the NVIDIA driver first; [how to use DDU](/how-to-use-ddu/) covers that."
+      ]
+    },
+    {
+      "h": "AMD Adrenalin Not Working? Common Problems and Where to Start",
+      "body": [
+        "Most Adrenalin problems fall into a few groups. Start with the one that matches what you see."
+      ],
+      "list": [
+        "Installer stops with an error number: AMD's install guide lists codes such as 182 (unsupported AMD graphics hardware), 183 (third-party graphics drivers installed), 205 (Windows Update may have reverted your driver) and 206 (a pending Windows update needs a restart). The [AMD error 182 and 207 guide](/amd-software-error-182-207/) walks through the most common ones.",
+        "App will not open or says the version does not match the driver: usually Windows Update replaced the driver. Reinstall the full package with Factory Reset, or run the Cleanup Utility first, as covered in [how to update AMD drivers](/how-to-update-amd-drivers/).",
+        "Tabs blank or empty: AMD lists intermittent blank or empty content in the app's tabs as a known issue in 26.11.2. Check the next release's notes for a fix.",
+        "Features missing, such as Record, Tuning or Metrics: you probably have the Minimal or Driver Only install. Reinstall with the Default software type.",
+        "Driver timeouts in games: reset tuning to Default and turn off AFMF or HYPR-RX for that game before anything else; the update guide has the full checklist.",
+        "Alt+R overlay or FPS counter in the way: see [how to turn off AMD overlay](/how-to-turn-off-amd-overlay/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Downloading Adrenalin from a mirror site",
+      "AMD offers it free on its Drivers and Support page, with the Auto-Detect tool or the Product Selector. Copies on third-party sites can be old or repackaged, and there is no reason to use one."
+    ],
+    [
+      "Installing Minimal and expecting every feature",
+      "AMD says Minimal leaves out performance tweaking and recording, and Driver Only has no app at all. If Record, Tuning or Metrics are missing, reinstall with the Default software type."
+    ],
+    [
+      "Running RSR and FSR at the same time",
+      "AMD recommends keeping RSR off in games where you use FSR, since both upscaling at once doubles the work and can lower image quality. Use FSR in games that have it and RSR only where they do not."
+    ],
+    [
+      "Leaving V-Sync on with AFMF",
+      "AMD lists V-Sync disabled in both the driver and the game as an AFMF requirement. A FreeSync monitor is AMD's recommended way to avoid tearing instead."
+    ],
+    [
+      "Replacing a laptop maker's driver without a backup plan",
+      "AMD recommends OEM-provided drivers for laptops and all-in-ones. If you try the amd.com package and features or stability suffer, go back to the OEM driver."
+    ]
+  ],
+  "bottomLine": "AMD Adrenalin is AMD Software: Adrenalin Edition, the free Radeon driver and settings app for Windows 10 and 11. Download it from amd.com with the Auto-Detect tool or the Product Selector, and pick the Default install unless you only want basic controls (Minimal) or no app (Driver Only). HYPR-RX turns on AMD's main performance features in one click on RX 7000 and newer; on older cards, enable Anti-Lag, RSR or AFMF one at a time. Use the PRO Edition on Radeon PRO cards, and the Cleanup Utility when an uninstall or downgrade goes wrong.",
+  "faqs": [
+    {
+      "q": "Is AMD Adrenalin free?",
+      "a": "Yes. AMD Software: Adrenalin Edition is a free download from AMD's Drivers and Support page, and it installs together with the Radeon driver. You accept AMD's license terms in the installer before it runs."
+    },
+    {
+      "q": "Is AMD Adrenalin the same as the AMD driver?",
+      "a": "It is the package that contains both. The download installs the Radeon display driver plus the AMD Software app. The Driver Only install type gives you the driver without the app, and Minimal gives you a reduced app."
+    },
+    {
+      "q": "Do I need AMD Adrenalin installed?",
+      "a": "Not strictly; the driver is what games need. But the app holds HYPR-RX, Anti-Lag, RSR, AFMF, recording, metrics, tuning and in-app driver updates. Without it, those controls are gone, so most gamers keep the Default install."
+    },
+    {
+      "q": "What is the latest version of AMD Adrenalin?",
+      "a": "As of early December 2026, AMD's driver page for the Radeon RX 9070 XT lists Adrenalin 26.11.2 WHQL (Recommended), released November 18, 2026. AMD releases new versions often, so check the drivers page or the update check in the app's System settings for the current one."
+    },
+    {
+      "q": "Does AMD Adrenalin work with NVIDIA or Intel graphics?",
+      "a": "No. It is for AMD Radeon graphics and Ryzen processors with Radeon graphics. AMD's installer stops with an error when it finds no supported AMD graphics, and error 183 appears when third-party graphics drivers are installed."
+    },
+    {
+      "q": "Can I use AMD Adrenalin on a Radeon RX 580?",
+      "a": "Not the current release. The 26.11.2 release notes list desktop support from the RX 5000 series upward, so older cards such as the RX 500 series are not on that list. Use the driver AMD offers on your card's own page on amd.com, and see our error 182 guide if the installer refuses it."
+    },
+    {
+      "q": "Does AMD Adrenalin slow down games?",
+      "a": "The app itself is meant to stay out of the way, and AMD says its Record feature has minimal impact on frame rate. Features that record in the background, such as Instant Replay, are the ones to switch off if you never use them."
+    },
+    {
+      "q": "How do I reset AMD Adrenalin to default settings?",
+      "a": "For tuning, set Performance Tuning back to Default, which AMD says applies the default profile settings. To start over completely, reinstall with Factory Reset ticked, which AMD says removes all prior versions of the AMD Software package before installing."
+    }
+  ],
+  "sources": [
+    "AMD product page: AMD Software: Adrenalin Edition application (features list)",
+    "AMD support article RSX2-INSTALL: Install AMD Software: Adrenalin Edition (install types, Factory Reset, error codes)",
+    "AMD support article GPU-56: How to find drivers for AMD graphics products (Auto-Detect tool, Product Selector)",
+    "AMD Software: Adrenalin Edition 26.11.2 and 26.1.1 release notes (compatibility, OEM and handheld notes, known issues, AI Bundle)",
+    "AMD drivers page for the Radeon RX 9070 XT (current version, release date, file size)",
+    "AMD HYPR-RX, Radeon Super Resolution, AMD Fluid Motion Frames and Record & Stream product pages",
+    "AMD support articles DH3-023 (Record), DH3-038 (Performance Metrics) and DH3-020 (Performance Tuning)",
+    "AMD support articles RSX2-UNINSTALL (uninstall AMD Software) and GPU-601 (AMD Cleanup Utility), and the AMD Software: PRO Edition page"
+  ],
+  "products": [
+    "rx-9070-xt",
+    "rx-9070",
+    "rx-9060-xt-16gb"
+  ],
+  "related": [
+    "how-to-update-amd-drivers",
+    "how-to-turn-off-amd-overlay",
+    "amd-software-error-182-207"
+  ]
+}

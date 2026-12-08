@@ -1,0 +1,274 @@
+{
+  "slug": "nvidia-app",
+  "published": "2026-12-08",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA App: Download, Setup and 7 Key Features Explained",
+  "h1": "NVIDIA App: Download, Setup, Features and Fixes",
+  "query": "nvidia app",
+  "description": "The NVIDIA App needs Windows 10 or 11, 2 GB of RAM and 600 MB of disk. How to download and set it up, its 7 main tabs, login, uninstall and common fixes.",
+  "dek": "What the NVIDIA App is, what it needs, how to install and set it up, what each part does, how it compares with GeForce Experience and the NVIDIA Control Panel, whether you need it, and how to fix or remove it.",
+  "quickAnswer": "The NVIDIA App is NVIDIA's Windows app for GeForce and RTX graphics, released on November 12, 2024 to replace GeForce Experience. It updates drivers, holds per-game and global graphics settings (including DLSS Override), runs the Alt+Z overlay for recording and Instant Replay, and controls displays and GPU tuning. Download it from the NVIDIA App page on nvidia.com. It needs Windows 10 or 11 and driver 551.52 or later, and login is optional.",
+  "intro": [
+    "NVIDIA describes the NVIDIA App as the essential companion for PC gamers and creators. In practice it is three older tools in one window: the driver updates and Optimal Playable Settings from GeForce Experience, the 3D and display settings from the NVIDIA Control Panel, and a redesigned in-game overlay. Since driver 610.47 in May 2026 it is also the only settings app NVIDIA still develops for GeForce cards.",
+    "This page covers what the app does, the system requirements, a first setup, each main tab in order, how it compares with GeForce Experience and the Control Panel, whether you can skip it, how to uninstall it and the fixes NVIDIA lists for common problems. Everything here comes from NVIDIA's own app page, FAQ, release highlights and GeForce News articles."
+  ],
+  "stepsHeading": "How to Download and Set Up the NVIDIA App, Step by Step",
+  "steps": [
+    {
+      "h": "Download it from nvidia.com",
+      "body": [
+        "Go to the NVIDIA App page on nvidia.com (nvidia.com/en-us/software/nvidia-app/) and click Download Now. The page offers a Windows build and a Windows on ARM build; pick the one that matches your PC. Do not use third-party download sites: the installer comes straight from NVIDIA's download server, and mirror copies can be old or repackaged."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Run the downloaded file and accept the Windows administrator prompt. NVIDIA says the app installs in half the time GeForce Experience did. If GeForce Experience is still on the PC, the NVIDIA App upgrades from it; NVIDIA's 11.0.7 release notes say it removed a redundant restart prompt after upgrading from GeForce Experience, so you may not be asked to restart at all."
+      ]
+    },
+    {
+      "h": "Sign in or skip it",
+      "body": [
+        "The app can be used without an NVIDIA account. NVIDIA says login is optional and only needed to redeem GPU bundles and rewards in the Redeem tab; all other parts of the app work without a login or account. You can sign in later with an email address or a login service such as Google or Discord if a game bundle needs it."
+      ]
+    },
+    {
+      "h": "Check the Drivers tab",
+      "body": [
+        "Open Drivers in the left menu. It shows the newest Game Ready or Studio driver for your card, with bullet lists of what is new and what is fixed. Click Download, then Install, if a newer version is listed. The full update walkthrough, including Express versus Custom and clean installs, is in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "Set global graphics settings once",
+      "body": [
+        "Open Graphics, then Global Settings, and set the options you want for every game, such as DLSS Override. NVIDIA says global DLSS overrides apply to all compatible games, including ones detected in the future. Use Program Settings for anything you only want in one game."
+      ]
+    },
+    {
+      "h": "Choose which features stay on",
+      "body": [
+        "Open Settings and look at the Features list. Each optional part, including NVIDIA Overlay and Game Filters and Photo Mode, has its own switch, and you can pick a light or dark theme there. Under Settings, About you can opt into early access betas and choose whether to send usage data and crash data. If you never record or use the overlay, see [how to turn off NVIDIA Overlay](/how-to-turn-off-nvidia-overlay/)."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the NVIDIA App?",
+      "body": [
+        "The NVIDIA App is NVIDIA's settings and update app for NVIDIA graphics on Windows PCs and laptops. NVIDIA released the final version on November 12, 2024, after a public beta that started with version 10.0.0. On launch day NVIDIA said that migration of GeForce Experience and NVIDIA RTX Experience features was complete and that the app would be optionally bundled with Game Ready and Studio drivers.",
+        "NVIDIA's FAQ sums it up this way: it keeps your PC updated with Game Ready and Studio drivers, lets you fine-tune game and driver settings from one place, adds a redesigned in-game overlay for recording, performance monitoring and game filters, and lets you install other NVIDIA apps such as GeForce NOW and [NVIDIA Broadcast](/nvidia-broadcast/). It also includes an optional login for bundles and rewards.",
+        "It is not the driver. The driver does the work; the app downloads it and changes its settings. You can run a GeForce card with the driver alone, which is covered under whether you need the app below."
+      ]
+    },
+    {
+      "h": "What Are the NVIDIA App System Requirements?",
+      "body": [
+        "NVIDIA's system requirements page and FAQ list the same basics. The FAQ's GPU list is longer than the requirements page's, and many features need an RTX card regardless, so check the feature you care about in the next table."
+      ],
+      "table": {
+        "caption": "NVIDIA App requirements, as NVIDIA lists them",
+        "head": ["Item", "Requirement"],
+        "rows": [
+          ["Operating system", "Windows 10 or Windows 11 (a Windows on ARM download is also offered)"],
+          ["System memory", "2 GB"],
+          ["Disk space", "600 MB"],
+          ["Driver", "GeForce 551.52 or later"],
+          ["CPU", "Intel Pentium G series, Core i3, i5, i7 or higher; AMD FX, Ryzen 3, 5, 7, 9, Threadripper or higher"],
+          ["GPU (requirements page)", "GeForce RTX 20, 30, 40 and 50 Series"],
+          ["GPU (FAQ, also listed)", "GeForce GTX 800, 900, 1000 and 1600 Series; GeForce MX100, MX200, MX300, 800M and 900M"]
+        ]
+      }
+    },
+    {
+      "h": "Which NVIDIA App Features Need an RTX Card?",
+      "body": [
+        "Driver updates, the overlay, recording and most graphics settings work across supported GeForce cards. These features, per NVIDIA's release notes and news posts, are tied to specific GPUs:"
+      ],
+      "list": [
+        "DLSS Override for Super Resolution, Ray Reconstruction and DLAA (transformer models, model presets): all GeForce RTX GPUs, in supported games, when the feature is on in-game.",
+        "DLSS Override for Multi Frame Generation, including the 5X, 6X and Dynamic modes added in app 11.0.7: GeForce RTX 50 Series.",
+        "DLSS Frame Generation model upgrade: GeForce RTX 50 and 40 Series.",
+        "NVIDIA Smooth Motion: launched for RTX 50 Series in DirectX 11 and 12 games, extended to all RTX 40 Series GPUs in August 2025 (DirectX 11, DirectX 12 and Vulkan games, with the latest Game Ready driver).",
+        "ShadowPlay 240 FPS recording (app 11.0.8): GeForce RTX 50 and 40 Series. AV1 recording uses the encoder on RTX 40 Series and newer.",
+        "RTX HDR and RTX Dynamic Vibrance filters, RTX Video Super Resolution and RTX Video HDR: GeForce RTX GPUs (Tensor Cores).",
+        "Project G-Assist: GeForce RTX desktops and laptops with more than 6 GB of VRAM."
+      ]
+    },
+    {
+      "h": "What Does Each Part of the NVIDIA App Do?",
+      "body": [
+        "The left menu has seven main areas. In the order NVIDIA lists them:"
+      ],
+      "list": [
+        "Home: your recently opened games and apps, NVIDIA news, and the Discover section, where you can install and uninstall other NVIDIA apps such as GeForce NOW, NVIDIA Broadcast, RTX Remix and Project G-Assist.",
+        "NVIDIA Overlay (Alt+Z, or the button at the top right of the app): recording, Instant Replay, screenshots, Photo Mode, Highlights, game filters, the Gallery and the Statistics overlay.",
+        "Drivers: the newest Game Ready or Studio driver with what is new and fixed, a dropdown to switch between the two, and Reinstall for a driver you installed earlier through the app.",
+        "Graphics: per-game Program Settings and Global Settings, the Optimize button for Optimal Playable Settings, and Driver Settings: DLSS Override, Smooth Motion and the Control Panel 3D settings still relevant to modern games.",
+        "System: Displays (resolution, refresh rate, G-SYNC, Surround, scaling, color, custom resolution), Video (RTX Video Super Resolution and HDR), Performance (monitoring and one-click automatic GPU tuning) and My Rig.",
+        "Redeem: GeForce rewards and bundles, the one part that needs an NVIDIA account.",
+        "Settings: language, theme, notifications, the Features switches and, under About, early access betas and data sharing choices."
+      ]
+    },
+    {
+      "h": "How Do Graphics Settings and DLSS Override Work?",
+      "body": [
+        "The Graphics tab merges GeForce Experience's Optimal Playable Settings with the Control Panel's Manage 3D settings. Pick a game under Program Settings and the top panel shows its in-game settings: click Optimize to apply NVIDIA's recommended settings for your GPU, CPU and display, or move the slider between Performance and Quality first. NVIDIA's app page says optimal settings cover over 1,000 games.",
+        "Scroll down to Driver Settings for the driver-level options. DLSS Override lets you use newer DLSS models and modes in supported games without waiting for a game patch: Model Presets (set to Recommended since app 11.0.6), Super Resolution mode including DLAA, Ultra Performance or a custom input resolution, and Frame Generation mode on cards that support it. NVIDIA notes these overrides take effect when the matching DLSS feature is turned on in the game.",
+        "Since app 11.0.5 you can set DLSS Override once under Graphics, Global Settings, and it applies to every compatible game. To confirm an override is active in a game, press Alt+Z, open Statistics, Statistics View and choose DLSS, then toggle the readout with Alt+R.",
+        "Older 3D options that modern games rarely need, such as anisotropic filtering, FXAA, MFAA, supersampling and PhysX settings, are under Driver Settings, Show Legacy Settings. Anything not in the app at all is still reachable with [NVIDIA Profile Inspector](/nvidia-profile-inspector/), which NVIDIA itself points to for legacy games."
+      ]
+    },
+    {
+      "h": "How Do Recording and Instant Replay Work in the NVIDIA App?",
+      "body": [
+        "Recording runs through the NVIDIA Overlay, the feature GeForce Experience called ShadowPlay. Press Alt+Z in a game or on the desktop to open it. The default shortcuts from NVIDIA's launch article:"
+      ],
+      "list": [
+        "Alt+F9: start and stop a recording of the game, app or desktop.",
+        "Alt+Shift+F10: save an Instant Replay clip. Instant Replay keeps a rolling recording; NVIDIA's app page cites the last 30 seconds, and you set the length under the overlay's Settings cog.",
+        "Alt+F1: screenshot, in SDR or HDR.",
+        "Alt+F2: Photo Mode in compatible games.",
+        "Alt+R: show or hide the Statistics overlay (FPS, GPU and CPU use, latency and more).",
+        "Highlights: automatic clips of key moments in compatible games.",
+        "Settings cog, Video Capture: codec (H.264, HEVC or AV1), resolution, frame rate and bitrate, save folder, disk space limit, microphone and separate audio tracks."
+      ]
+    },
+    {
+      "h": "NVIDIA App vs GeForce Experience vs NVIDIA Control Panel",
+      "body": [
+        "The NVIDIA App replaces both older apps for GeForce users. NVIDIA moved GeForce Experience's features into it at launch in November 2024, then moved the Control Panel's remaining settings over during 2025 and 2026. With driver 610.47 on May 26, 2026, NVIDIA announced that the classic Control Panel is officially retiring for Game Ready and Studio drivers: existing installs stay unless you do a clean install and it can still be downloaded from the Microsoft Store, but it gets no new features or fixes. NVIDIA says the app now contains all the modern Control Panel functions for GeForce RTX GPUs.",
+        "Our [GeForce Experience](/geforce-experience/) page covers the old app, and the [NVIDIA Control Panel guide](/nvidia-control-panel/) maps where each Control Panel setting now lives."
+      ],
+      "table": {
+        "caption": "What each app does",
+        "head": ["Task", "NVIDIA App", "GeForce Experience", "NVIDIA Control Panel"],
+        "rows": [
+          ["Driver updates", "Yes, with rollback via Reinstall", "Yes", "No"],
+          ["Account needed", "No (only for rewards)", "Yes", "No"],
+          ["Per-game and global 3D settings", "Graphics tab", "Optimal settings only", "Manage 3D settings"],
+          ["DLSS Override, Smooth Motion", "Yes", "No", "No"],
+          ["Display, G-SYNC, Surround", "System, Displays", "No", "Display pages"],
+          ["Recording, Instant Replay, overlay", "Yes (Alt+Z)", "Yes (Alt+Z)", "No"],
+          ["Automatic GPU tuning", "System, Performance", "No", "No"],
+          ["Still developed for GeForce", "Yes", "No; features moved to the NVIDIA App", "No; retiring since driver 610.47"]
+        ]
+      }
+    },
+    {
+      "h": "Do You Need the NVIDIA App, or Can You Skip It?",
+      "body": [
+        "You can skip it. Games run on the NVIDIA driver, not the app, and NVIDIA describes the app as optionally bundled with its drivers, so you can install the driver from nvidia.com without it. NVIDIA does recommend the app for downloading drivers.",
+        "Install it if you want any of these: automatic driver checks and one-click rollback, DLSS Override or Smooth Motion, Optimal Playable Settings, recording and Instant Replay, the FPS overlay, RTX HDR and the other AI filters, or display settings now that the Control Panel is retiring.",
+        "Skip it if you only need a driver and set games up yourself. You then update drivers by hand (see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)), and tools such as [NVCleanstall](/nvcleanstall/) can trim the driver package further. A middle path is to keep the app and switch off what you do not use in Settings, Features."
+      ]
+    },
+    {
+      "h": "Do You Need to Log In to the NVIDIA App?",
+      "body": [
+        "No. This is the biggest change from GeForce Experience, which required an account. NVIDIA says users who optionally log in can redeem GPU bundles and rewards, and that all other aspects of the app can be used without a login or account. Driver downloads, graphics settings, the overlay and recording all work signed out.",
+        "Data sharing is separate from login. Under Settings, About, the options Configuration, performance, and usage data and Error and crash data are checkboxes you can leave on or turn off."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back a Driver in the NVIDIA App?",
+      "body": [
+        "Open Drivers, click the three dots beside the driver details and choose Reinstall to go back to a driver previously installed through the app. NVIDIA added rollback in version 10.0.3 and notes it becomes available after the next driver install, so it only works for versions the app itself installed. For older versions or Device Manager rollback, see [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall the NVIDIA App?",
+      "body": [
+        "Open Windows Settings, Apps, Installed apps, find NVIDIA App, click the three dots and choose Uninstall. Removing the app does not remove the graphics driver: the driver is a separate install, so the GPU keeps working, but you lose driver checks, the overlay and the app's settings screens.",
+        "Apps you added from the Discover section can be uninstalled from inside the NVIDIA App before you remove it. If you want to remove the driver as well, for example before switching GPU brands, use DDU as described in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) rather than deleting folders by hand."
+      ]
+    },
+    {
+      "h": "Common NVIDIA App Problems and NVIDIA's Fixes",
+      "body": [
+        "Most app problems NVIDIA has acknowledged were fixed in a later app release, so the first fix is always to update the app to the newest version (download it again from nvidia.com if needed) and install the latest Game Ready driver. These are the problems NVIDIA lists as fixed in its release highlights:"
+      ],
+      "list": [
+        "Statistics or FPS show N/A: fixed after a client update in 11.0.7, and for games with separate executables for campaign and multiplayer in 11.0.5. On laptops, N/A often means the game runs on the integrated GPU; the overlay page covers that fix.",
+        "DLSS Override missing or greyed out: it appears only in supported games and needs the latest Game Ready driver for newer modes. NVIDIA fixed overrides missing for manually added games and certain supported titles in 11.0.4, and the Smooth Motion setting missing from Global Settings in 11.0.7.",
+        "Driver download will not finish: fixed in 11.0.4. If it persists, download the driver from nvidia.com instead.",
+        "App will not install while offline: an intermittent issue fixed in 11.0.7.",
+        "Overlay disappears after a resolution change: fixed in 11.0.6.",
+        "Recording settings not saving, bitrate resetting to 150 Mbps, or the save folder cannot be changed: fixed in 11.0.4 and 11.0.6.",
+        "Unable to retrieve settings message shown incorrectly: fixed in 11.0.3.",
+        "Resolution changes made in the app not applying in-game, or display flicker when changing modes: fixed in 11.0.7."
+      ]
+    },
+    {
+      "h": "What If the Problem Is Still There?",
+      "body": [
+        "Use the app's own feedback tools: NVIDIA added a Report an issue form in 11.0.5, and the feedback button sits next to the NVIDIA Overlay button at the top right. If a new driver started the trouble, roll it back first; if the driver install itself is broken, a clean install or DDU fixes more than reinstalling the app does. For Control Panel-only problems, see [NVIDIA Control Panel not opening](/nvidia-control-panel-not-opening/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Downloading it from a mirror site",
+      "The NVIDIA App installer comes straight from NVIDIA's download server via the NVIDIA App page. Copies on download sites can be outdated or repackaged, and the app then updates drivers on your PC with administrator rights. Use nvidia.com only."
+    ],
+    [
+      "Setting DLSS Override and expecting it in every game",
+      "Overrides only apply to supported games, and only when the matching DLSS feature is turned on in the game's own menu. Multi Frame Generation needs an RTX 50 card. Check the DLSS statistics view in the overlay rather than guessing."
+    ],
+    [
+      "Changing everything under Global Settings",
+      "A global change hits every game. Try a setting in Program Settings for one game first, and use the three dots menu to restore defaults if a change backfires."
+    ],
+    [
+      "Running automatic GPU tuning while using the PC",
+      "NVIDIA says the scan takes 10 to 20 minutes and recommends leaving the system idle, otherwise the results may be affected. Start it when you can step away."
+    ]
+  ],
+  "bottomLine": "The NVIDIA App is the one NVIDIA settings app still in active development for GeForce cards: it replaced GeForce Experience in November 2024 and took over the NVIDIA Control Panel's job when that was retired in May 2026. It needs Windows 10 or 11, 600 MB and driver 551.52 or later, and login is optional. Install it for driver updates, DLSS Override, recording and display settings; skip it if a bare driver is all you want. Switch off features you do not use, and update the app first when something breaks.",
+  "faqs": [
+    {
+      "q": "Is the NVIDIA App the same as GeForce Experience?",
+      "a": "No, it is the replacement. NVIDIA says the NVIDIA App incorporates the top features of GeForce Experience and RTX Experience and that migration was complete at launch on November 12, 2024. It also adds Control Panel settings, DLSS Override and GPU tuning, and it does not require an account."
+    },
+    {
+      "q": "Is the NVIDIA App safe?",
+      "a": "Yes, when downloaded from nvidia.com. It is NVIDIA's own software, served from NVIDIA's download server. Sharing usage and crash data is optional under Settings, About, and login is optional. Avoid copies from third-party download sites."
+    },
+    {
+      "q": "Does the NVIDIA App work on GTX cards?",
+      "a": "The app's FAQ lists GeForce GTX 800, 900, 1000 and 1600 Series and MX GPUs, while the system requirements page lists RTX 20 to 50 Series. Driver updates, recording and the overlay are general features, but DLSS Override, RTX HDR, RTX Video and Smooth Motion need an RTX card."
+    },
+    {
+      "q": "Does the NVIDIA App lower FPS?",
+      "a": "The app itself mostly sits idle. Instant Replay keeps recording in the background, so turn it off if you never save clips. NVIDIA turned game filters off by default in 11.0.1; they can be turned back on under Settings, Features, Overlay. See our overlay guide for details."
+    },
+    {
+      "q": "Do I need the NVIDIA App to play games?",
+      "a": "No. Games use the NVIDIA driver, which can be installed from nvidia.com without the app. You lose automatic driver checks, DLSS Override, recording and the app's display settings, which matters more now that the Control Panel is retiring for GeForce drivers."
+    },
+    {
+      "q": "How do I open the NVIDIA App overlay?",
+      "a": "Press Alt+Z in a game or on the desktop, or click the overlay button at the top right of the app. If nothing happens, check that NVIDIA Overlay is switched on in Settings, Features and that no other program uses Alt+Z."
+    },
+    {
+      "q": "Can I use the NVIDIA App with an AMD or Intel GPU?",
+      "a": "No. It needs a supported NVIDIA GPU and driver 551.52 or later. On a laptop with Intel or AMD integrated graphics plus a GeForce GPU, the app manages the GeForce side, including Advanced Optimus on laptops that support it."
+    },
+    {
+      "q": "What is Project G-Assist in the NVIDIA App?",
+      "a": "An experimental AI assistant NVIDIA offers from the app's Home tab. It runs locally on GeForce RTX desktops and laptops with more than 6 GB of VRAM and takes voice or text commands, opened with Alt+G, to adjust settings, show diagnostics and chart performance."
+    }
+  ],
+  "sources": [
+    "NVIDIA App product page, nvidia.com/en-us/software/nvidia-app/ (features, download options)",
+    "NVIDIA App system requirements, nvidia.com/en-us/software/nvidia-app/system-requirements/",
+    "NVIDIA App FAQ, nvidia.com/en-us/software/nvidia-app/faq/ (login, supported GPUs, benefits)",
+    "NVIDIA App updates and release highlights, versions 10.0.0 to 11.0.8",
+    "NVIDIA GeForce News: NVIDIA App Officially Released (November 12, 2024)",
+    "NVIDIA GeForce News: NVIDIA App Update Adds Global DLSS Overrides, Smooth Motion For GeForce RTX 40 Series GPUs (August 18, 2025)",
+    "NVIDIA GeForce News: 007 First Light GeForce Game Ready Driver (610.47), NVIDIA Control Panel retirement"
+  ],
+  "products": ["rtx-5070", "rtx-5060"],
+  "related": ["nvidia-control-panel", "how-to-update-nvidia-drivers", "how-to-turn-off-nvidia-overlay"]
+}
