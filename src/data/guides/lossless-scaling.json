@@ -114,7 +114,7 @@
       "h": "How do you cap the base frame rate and handle V-Sync and VRR?",
       "body": [
         "The best-settings guide recommends capping the game's base frame rate with RivaTuner Statistics Server (RTSS) using its Reflex frame limiter, applied per game rather than globally. Turn off in-game V-Sync, then either leave Lossless Scaling's Sync Mode on Default or use driver V-Sync from [NVIDIA Control Panel](/nvidia-control-panel/) or [AMD Adrenalin](/amd-adrenalin/) with Lossless Scaling's own V-Sync off.",
-        "If your monitor supports G-Sync or FreeSync, turn on G-Sync Support in the app's Rendering settings. A common way to pick the cap is to divide your refresh rate, minus a small margin, by the multiplier: on a 144Hz screen that is about 70 fps for 2x or about 47 fps for 3x. Turn on NVIDIA Reflex or AMD Anti-Lag in the game or driver where available, as the guide advises, to claw back some latency."
+        "If your monitor supports G-Sync or FreeSync, turn on G-Sync Support in the app's Rendering settings. One simple way to pick the cap is to divide your refresh rate, minus a small margin, by the multiplier: on a 144Hz screen that is about 70 fps for 2x or about 47 fps for 3x. Turn on NVIDIA Reflex or AMD Anti-Lag in the game or driver where available, as the guide advises, to claw back some latency."
       ]
     },
     {
