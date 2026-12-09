@@ -256,6 +256,18 @@ Adrenalin (101,760) and NVIDIA Broadcast (27,938). Rewrote `/gigabyte-control-ce
 **Next targets:** NVIDIA ShadowPlay (6,514), DLSS (5,428), Resizable BAR (2,569), NVIDIA Studio driver (2,511);
 check the 1-2 Dec pages at 7 days (Dell BIOS update and boot menu key are earning; HP/Lenovo BIOS 1-2 visits a day).
 
+**9 Dec:** ~88 search visits in 24h (Bing 43, DuckDuckGo 24, Brave 11). Bing latest day 7 Dec: 8,113 impressions
+/ 26 clicks (a spike, nearly double the 4,600 norm). Rising vs 7-day average: `/nvidia-control-panel` (7 vs 1.1,
+fourth day up, now tied top page), `/how-to-roll-back-nvidia-drivers` (5 vs 2.0), `/how-to-enter-msi-bios` (7 vs 2.4).
+8 Dec pages: `/amd-adrenalin` 3 visitors on day 1; 7 Dec `/predator-sense` 3 more. **Learned: the GPU software
+cluster keeps compounding; NVIDIA Control Panel went from 0.4 to 7 a day in 6 days. Keep feeding it.** Bing
+related keywords: amd cleanup utility 19,966 (3 months), dlss swapper 3,763 + download 2,610 (+ "dlss 5 swapper"
+9,735), lossless scaling 3,670, nvidia shadowplay 2,951. Wrote all four. Light rewrite of
+`/how-to-update-intel-graphics-drivers/` (268 impr / 0 clicks; long-tail queries): "3 Ways" title + Pentium 4 and
+overlay.exe FAQs. "Resizable bar" and "nvidia studio driver" seeds returned only generic terms: skip.
+**Next targets:** AMD chipset drivers (15,195; check `/how-to-update-amd-chipset-drivers/` CTR first), DLSS 5
+manager (4,337), NVIDIA clipping software (1,987); check dell-supportassist CTR on 11 Dec.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
