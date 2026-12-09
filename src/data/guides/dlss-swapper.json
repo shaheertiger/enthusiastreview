@@ -1,0 +1,218 @@
+{
+  "slug": "dlss-swapper",
+  "published": "2026-12-09",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "DLSS Swapper: Download and Swap DLSS Versions in 5 Steps",
+  "h1": "DLSS Swapper: Safe Download, Swapping DLLs and Restoring Them",
+  "query": "dlss swapper",
+  "description": "Get DLSS Swapper only from beeradmoore's GitHub Releases or winget, install it, pick a game, choose a DLSS, FSR or XeSS version and swap. Restore anytime.",
+  "dek": "What the free tool does, the only official download sources, how to swap and restore a DLL, the anti-cheat caution for online games, the NVIDIA App's built-in DLSS override as an alternative, and what is and is not known about DLSS 5.",
+  "quickAnswer": "DLSS Swapper is a free, open-source Windows tool by beeradmoore that downloads, manages and swaps the DLSS, FSR and XeSS DLL files inside your installed games, so you can upgrade or downgrade those versions without waiting for a game patch. The project says the only official places to get it are the Releases page of the beeradmoore/dlss-swapper repository on GitHub and winget. Install it, let it find your games, pick a game, choose a DLL version and swap. You can restore the game's original DLL from inside the tool.",
+  "intro": [
+    "This page is for anyone who searched for DLSS Swapper, a DLSS Swapper download, a DLSS manager or a way to put a newer DLSS version into a game. It covers what the tool is, where the official download lives, a step-by-step first swap, how to restore the original file, the risk with online and anti-cheat games, NVIDIA's own DLSS override in the NVIDIA App, and what can and cannot be said about swapping in DLSS 5.",
+    "Everything here is based on the project's GitHub README, its release notes and its wiki pages on installing, troubleshooting and unsupported games, plus NVIDIA's own announcements. Where the sources do not answer a question, this page says so instead of guessing."
+  ],
+  "stepsHeading": "How to Use DLSS Swapper, Step by Step",
+  "steps": [
+    {
+      "h": "Download it from GitHub Releases or winget",
+      "body": [
+        "Go to github.com/beeradmoore/dlss-swapper and open Releases. The release marked Latest is the current stable build. The project's install guide recommends the installer file, named DLSS.Swapper-{version}-installer.exe, with a portable zip offered as an alternative. If you prefer the command line, the README gives this winget command: winget install --id=beeradmoore.dlss-swapper -e. The README states these are the only official places to get DLSS Swapper."
+      ]
+    },
+    {
+      "h": "Install or extract it and open the app",
+      "body": [
+        "Run the installer like any normal program, or extract the portable zip to a folder you can write to. You do not need to install .NET separately for either version. The README lists Windows 10 64-bit (20H1, build 19041) as the minimum and any GPU as supported. If the app crashes on launch, the install guide suggests trying the build labelled net8, which uses the older .NET 8 runtime."
+      ]
+    },
+    {
+      "h": "Let it find your games",
+      "body": [
+        "DLSS Swapper scans the game libraries it supports: Steam, GOG, Epic Games, Ubisoft Connect, the Xbox App and Battle.net. Anything else can be added by hand with the Add Game button. It detects technologies by looking for specific DLL names in each game folder, such as nvngx_dlss.dll for DLSS Super Resolution, nvngx_dlssg.dll for Frame Generation and nvngx_dlssd.dll for Ray Reconstruction. If a game has none of those files, there is nothing to swap."
+      ]
+    },
+    {
+      "h": "Pick a game and choose a DLL version",
+      "body": [
+        "Select the game, then choose which DLL to change and which version to put in its place. The app downloads the DLLs it offers and keeps them for reuse. Make sure the game is not updating or waiting on an update first: the project's troubleshooting page warns that a pending update may override your change, and suggests refreshing the game and waiting for the not-ready banner to disappear."
+      ]
+    },
+    {
+      "h": "Swap, launch the game and check the result",
+      "body": [
+        "Apply the swap, then start the game and compare it with before. The README is clear that a new DLL is not guaranteed to improve performance, reduce artifacts or run crash-free, and that in some cases a swap stops a game from launching until the original DLL is restored. Test one change at a time so you know what caused any difference."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is DLSS Swapper?",
+      "body": [
+        "DLSS Swapper is a free Windows utility, developed by beeradmoore and published as open source on GitHub, that lets you download, manage and swap DLSS, FSR and XeSS DLL files so you can upgrade or downgrade those versions in a game without the game needing an update. Games that use these upscalers ship a specific version of the DLL in their install folder, and that version can be years old. Replacing it with a newer one is what DLSS Swapper automates.",
+        "The tool works on files only. The README states plainly that it does not add DLSS to games that do not already support it. Its troubleshooting page lists the DLL names it can swap, covering DLSS Super Resolution, DLSS Frame Generation, DLSS Ray Reconstruction, FSR 3.1 for DirectX 12 and Vulkan, XeSS, XeLL and XeSS Frame Generation. FSR 1, FSR 2 and FSR 3.0 are not supported, because those versions are built into games rather than shipped as a swappable DLL.",
+        "People also search for a DLSS manager when they mean this tool. There is no separate official NVIDIA product by that name; NVIDIA's own way to change DLSS behavior per game is the DLSS Override in the [NVIDIA App](/nvidia-app/), covered below."
+      ],
+      "table": {
+        "caption": "DLL files DLSS Swapper detects, per its troubleshooting page",
+        "head": ["DLL file", "Technology"],
+        "rows": [
+          ["nvngx_dlss.dll", "DLSS Super Resolution"],
+          ["nvngx_dlssg.dll", "DLSS Frame Generation"],
+          ["nvngx_dlssd.dll", "DLSS Ray Reconstruction"],
+          ["amd_fidelityfx_dx12.dll", "AMD FSR 3.1, DirectX 12"],
+          ["amd_fidelityfx_vk.dll", "AMD FSR 3.1, Vulkan"],
+          ["libxess.dll", "Intel XeSS"],
+          ["libxell.dll", "Intel XeLL"],
+          ["libxess_fg.dll", "Intel XeSS Frame Generation"]
+        ]
+      }
+    },
+    {
+      "h": "Where is the official DLSS Swapper download?",
+      "body": [
+        "The README carries a warning about malicious sites pretending to be DLSS Swapper and says the GitHub repository is the only place you will find official downloads. Its How do I get it section names two routes: the GitHub Releases page and winget. The project's official links are the GitHub repository, an X (Twitter) account and the r/DLSS_Swapper subreddit; anything else claiming to be DLSS Swapper should be ignored or reported to the project.",
+        "The sources read for this page do not mention a Microsoft Store listing, and the README says the Releases page and winget are the only official places to get it. Treat any store page, file portal or download manager offering DLSS Swapper with suspicion. The README also notes that free code signing for the Windows builds is provided by SignPath, so a genuine copy should come from the GitHub release assets."
+      ],
+      "table": {
+        "caption": "DLSS Swapper download options at a glance",
+        "head": ["Question", "Answer"],
+        "rows": [
+          ["Official source", "github.com/beeradmoore/dlss-swapper, Releases page"],
+          ["Command-line install", "winget install --id=beeradmoore.dlss-swapper -e"],
+          ["Recommended file", "DLSS.Swapper-{version}-installer.exe"],
+          ["Alternative", "Portable zip, which keeps its data in a StoredData folder"],
+          ["Runtime", ".NET included; a net8 build exists for launch crashes"],
+          ["Minimum OS", "Windows 10 64-bit, 20H1 (build 19041)"],
+          ["GPU", "Any, per the README"]
+        ]
+      }
+    },
+    {
+      "h": "Installer or portable: which version should you get?",
+      "body": [
+        "The project's install guide recommends the installer for most people. It installs like a normal program and stores downloaded DLLs in your local app data folder, which is %LOCALAPPDATA%\\DLSS Swapper. The downside it names is that uninstalling the app also removes those downloaded DLLs.",
+        "The portable zip runs from any folder, including a USB drive, and keeps its data inside its own StoredData folder. When a new version comes out, you move only that StoredData folder from the old portable folder to the new one. The guide offers the portable build for people who cannot install apps or want to carry the tool between PCs."
+      ]
+    },
+    {
+      "h": "How do you restore the original DLL?",
+      "body": [
+        "DLSS Swapper keeps a backup of the DLL a game shipped with, and the README says that if a swap stops a game from launching, you can restore the original DLL, which is provided in the tool. Open the game in DLSS Swapper and restore the original file for the technology you changed, then launch the game again.",
+        "Two details from the release notes matter here. When a game update replaces a swapped DLL, the app removes the backup it used to restore that DLL, because the game now has its own new file again. And the app keeps a DLL history for each game that records events such as swaps and restores, which helps you see what was changed. If something still looks wrong, use your launcher's verify or repair files option, which re-downloads the game's original files."
+      ]
+    },
+    {
+      "h": "Is DLSS Swapper safe for online games and anti-cheat?",
+      "body": [
+        "The tool itself, downloaded from the official GitHub page, is open source and code-signed. The risk is what it does: it replaces files inside a game's install folder. Many online games and anti-cheat systems check game files for changes. None of the project pages read for this guide spell out a policy on anti-cheat, so this page cannot say which games allow swapped DLLs and which do not.",
+        "The cautious approach is to avoid swapping DLLs in competitive online games and anything protected by anti-cheat unless the game's developer says it is allowed, or to restore the original DLL before playing online. Single-player games are the lower-risk place to experiment. The project's unsupported games page also lists titles, including Back 4 Blood, Squad and Squad 44, that remove or lock their DLSS options once the DLL has been changed, which is a sign some games actively check the file."
+      ]
+    },
+    {
+      "h": "DLSS presets and developer options in DLSS Swapper",
+      "body": [
+        "Beyond swapping files, newer releases added DLSS presets. The release notes for the 1.2.0 builds announce that DLSS presets are now available, with the caveat that it will not work if the game has no driver profile. Later release notes add newer preset letters as NVIDIA introduces them.",
+        "The settings also expose DLSS developer options such as an on-screen indicator. The project's wiki explains that these come from NVIDIA's DLSS SDK and are enabled in the NVIDIA driver itself; DLSS Swapper simply gives you an easy way to turn them on. If you enable them, turn them off again in the app before uninstalling, because the wiki's instructions for disabling them manually were still marked as a work in progress."
+      ]
+    },
+    {
+      "h": "DLSS Swapper vs the NVIDIA App DLSS Override",
+      "body": [
+        "NVIDIA now offers its own route. The NVIDIA App's DLSS Override settings, found under Graphics, Program settings, in the Driver Settings area for a compatible game, can apply the latest DLSS Super Resolution, Ray Reconstruction and DLAA model, the latest Frame Generation model on RTX 40 and 50 Series cards, and Multi Frame Generation on RTX 50 Series cards. It needs a GeForce RTX GPU, a current Game Ready driver and a game on NVIDIA's supported list, and the related DLSS feature must be turned on in the game.",
+        "The difference is how they work. The NVIDIA App tells the driver to use a newer model without touching the game's files, and only for games NVIDIA has approved. DLSS Swapper replaces the DLL in the game folder, works with any game that ships a supported DLL, lets you pick an exact version, including older ones, and also covers FSR and XeSS. For an NVIDIA RTX card and a game on NVIDIA's list, the app's override is the simpler first step. For other games, specific versions or non-NVIDIA upscalers, DLSS Swapper fills the gap. The [NVIDIA Profile Inspector](/nvidia-profile-inspector/) is a third option that edits the same driver override settings directly."
+      ],
+      "table": {
+        "caption": "DLSS Swapper compared with NVIDIA's own override",
+        "head": ["Question", "DLSS Swapper", "NVIDIA App DLSS Override"],
+        "rows": [
+          ["Who makes it", "beeradmoore, open source", "NVIDIA"],
+          ["How it works", "Replaces DLL files in the game folder", "Driver-level override, game files untouched"],
+          ["Games", "Any game with a supported DLL", "Games on NVIDIA's supported list"],
+          ["Upscalers", "DLSS, FSR 3.1, XeSS", "DLSS only"],
+          ["Choose exact version", "Yes, including older versions", "No, uses NVIDIA's latest model"],
+          ["GPU", "Any, per the README", "GeForce RTX; Multi Frame Generation needs RTX 50 Series"]
+        ]
+      }
+    },
+    {
+      "h": "Can you swap in DLSS 5?",
+      "body": [
+        "Not on the evidence available for this page. NVIDIA announced DLSS 5 on March 16, 2026, describing it as a real-time neural rendering model that adds photoreal lighting and materials, and said it would arrive in the fall. NVIDIA's announcement says games integrate it through the NVIDIA Streamline framework and that developers get controls for intensity, color grading and masking, which points to per-game support rather than a drop-in file.",
+        "The DLSS Swapper release notes read for this page mention adding DLSS 4.5 (v310.5) but say nothing about DLSS 5, and the README states that the tool cannot add a DLSS feature a game does not already support. This page cannot confirm that DLSS Swapper supports DLSS 5 or that DLSS 5 can be swapped into a game at all. Check the project's Releases page and NVIDIA's own DLSS 5 game list before trusting any site that offers a DLSS 5 swapper download."
+      ]
+    },
+    {
+      "h": "Fixes: when a game shows no DLLs or a swap does not stick",
+      "body": [
+        "Most problems come from the game's state, missing files or a game update. Work through these in order."
+      ],
+      "list": [
+        "The game shows no DLLs: it may not ship any of the supported DLL names, or it uses FSR 1, 2 or 3.0, which are not swappable. Search the game folder for the files listed above; if they exist but are not detected, the project asks for a bug report on GitHub.",
+        "The game says it is not ready to play: it is preloading, updating or has a pending update. Let the launcher finish, refresh the game in DLSS Swapper and swap again.",
+        "Your swap disappeared: a game update replaced the DLL. Swap it again after the update finishes.",
+        "DLSS options vanished in the game menu: the game locks DLSS after a DLL change. Restore the original DLL.",
+        "The game will not launch after a swap: restore the original DLL in DLSS Swapper, or verify the game files in its launcher.",
+        "DLSS Swapper crashes on launch: download the net8 build of the same release from GitHub.",
+        "DLLs will not download in the app: the wiki describes a manual workaround using the project's manifest file, intended for when in-app downloads fail.",
+        "Driver problems after experimenting: update or reinstall the driver with [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/), and use [NVIDIA Control Panel](/nvidia-control-panel/) or the NVIDIA App to check per-game settings."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading from a look-alike site", "The README warns about malicious sites claiming to be DLSS Swapper. The only official sources are the beeradmoore/dlss-swapper GitHub Releases page and winget."],
+    ["Swapping in online and anti-cheat games", "DLSS Swapper changes game files, and some games check for that. Keep experiments to single-player games, or restore the original DLL before playing online."],
+    ["Expecting it to add DLSS", "The tool only replaces DLLs a game already has. It cannot add DLSS, FSR or XeSS to a game that does not support it, and it cannot swap FSR 1, 2 or 3.0."],
+    ["Assuming newer is always better", "The project says a new DLL is not guaranteed to improve performance, reduce artifacts or be crash-free. Compare before and after, and restore the original if the result is worse."],
+    ["Swapping while the game is updating", "A pending or running update can overwrite your swap. Let the launcher finish, refresh the game in DLSS Swapper and swap afterward."]
+  ],
+  "bottomLine": "DLSS Swapper is the free, open-source way to put a newer or older DLSS, FSR 3.1 or XeSS DLL into a game without waiting for a patch. Get it only from beeradmoore's GitHub Releases page or winget, install it, let it find your games, choose a version and swap. Restore the original DLL from inside the tool if anything breaks, and keep swaps away from online and anti-cheat games. On an RTX card, try the NVIDIA App's DLSS Override first for supported games. This page cannot confirm any DLSS 5 swapping.",
+  "faqs": [
+    {
+      "q": "Where is the official DLSS Swapper download?",
+      "a": "On the Releases page of the beeradmoore/dlss-swapper repository on GitHub. The project recommends the installer file, with a portable zip as an alternative. You can also install it with winget using winget install --id=beeradmoore.dlss-swapper -e. The README says these are the only official places to get it."
+    },
+    {
+      "q": "Is DLSS Swapper on the Microsoft Store?",
+      "a": "The project's README does not list a Microsoft Store version. It names GitHub Releases and winget as the only official sources, so treat any store page or download site offering DLSS Swapper with caution."
+    },
+    {
+      "q": "Is DLSS Swapper made by NVIDIA?",
+      "a": "No. It is an independent open-source project by beeradmoore on GitHub. It works with NVIDIA's DLSS files and also with AMD FSR 3.1 and Intel XeSS files, but NVIDIA does not make or support it."
+    },
+    {
+      "q": "Does DLSS Swapper work on AMD and Intel GPUs?",
+      "a": "The README lists any GPU in its system requirements, and the tool can swap FSR 3.1 and XeSS DLLs as well as DLSS. DLSS itself still only runs on NVIDIA RTX cards, so swapping DLSS files only matters if you have one."
+    },
+    {
+      "q": "Can DLSS Swapper get me banned?",
+      "a": "The project pages read for this guide do not address anti-cheat. Because the tool replaces files in the game folder, some online games may detect the change. Avoid swapping in competitive or anti-cheat protected games, or restore the original DLL before going online."
+    },
+    {
+      "q": "How do I undo a DLSS Swapper change?",
+      "a": "Open the game in DLSS Swapper and restore the original DLL, which the tool keeps as a backup. If that is not possible, use your launcher's verify or repair files option to download the game's original files again."
+    },
+    {
+      "q": "Is DLSS Swapper better than the NVIDIA App DLSS Override?",
+      "a": "They do different jobs. The NVIDIA App override changes the DLSS model through the driver for games on NVIDIA's list, without touching game files. DLSS Swapper replaces the DLL itself, works with more games, lets you choose an exact version and also handles FSR and XeSS."
+    },
+    {
+      "q": "Can DLSS Swapper add DLSS 5 to a game?",
+      "a": "This page cannot confirm that. NVIDIA describes DLSS 5 as integrated by game developers through its Streamline framework, the DLSS Swapper release notes read here do not mention DLSS 5, and the README says the tool cannot add DLSS features a game does not support."
+    }
+  ],
+  "sources": [
+    "beeradmoore/dlss-swapper GitHub repository README: description, supported libraries, official download sources, winget command, requirements and official links",
+    "beeradmoore/dlss-swapper GitHub Releases pages 1 and 2: release notes on presets, DLL backups, DLL history and DLSS 4.5",
+    "beeradmoore/dlss-swapper wiki: How to install (installer, portable and net8 builds)",
+    "beeradmoore/dlss-swapper wiki: Troubleshooting (supported DLL names, not-ready games)",
+    "beeradmoore/dlss-swapper wiki: Unsupported games",
+    "beeradmoore/dlss-swapper wiki: Manually installing DLLs and DLSS Developer Options",
+    "NVIDIA GeForce News: NVIDIA App update with DLSS overrides",
+    "NVIDIA GeForce News: NVIDIA DLSS 5 Delivers AI-Powered Breakthrough In Visual Fidelity For Games (March 16, 2026)"
+  ],
+  "products": ["rtx-5070"],
+  "related": ["nvidia-app", "nvidia-profile-inspector", "nvidia-control-panel", "how-to-update-nvidia-drivers", "how-to-use-ddu", "how-to-roll-back-nvidia-drivers"]
+}
