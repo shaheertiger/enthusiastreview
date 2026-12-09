@@ -1,0 +1,384 @@
+{
+  "slug": "amd-cleanup-utility",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "AMD Cleanup Utility: How to Use It in 5 Steps (Safe Mode)",
+  "h1": "How to Use the AMD Cleanup Utility",
+  "query": "amd cleanup utility",
+  "description": "Use AMD Cleanup Utility in 5 steps: download it from AMD, click Yes for Safe Mode, let it run, reboot, then reinstall Adrenalin. Removes AMD GPU drivers.",
+  "dek": "What AMD's free driver removal tool deletes, where to get it, the Safe Mode run and reboot, reinstalling Adrenalin afterward, and when DDU is the better pick.",
+  "quickAnswer": "The AMD Cleanup Utility is a free tool from AMD that removes previously installed AMD graphics and audio drivers and software so you can install AMD Software: Adrenalin Edition fresh. Download amdcleanuputility.exe from AMD's support article GPU-601, run it, click Yes to reboot into Safe Mode (AMD's recommended mode), click OK, let it finish, then reboot again and install the latest Adrenalin package. It does not touch AMD chipset drivers, and it creates a System Restore point before it cleans.",
+  "intro": [
+    "This page is for Radeon owners whose AMD driver install keeps failing, who hit error 1604 or a similar installer error, or who just want to wipe AMD Software and start over. It covers what the AMD Cleanup Utility is, the only place to download it, what it removes and leaves alone, the Safe Mode prompt and reboot, reinstalling Adrenalin afterward, how it compares with DDU and AMD's own Factory Reset option, and what to do when it stalls or errors out.",
+    "Everything about the tool's behavior here comes from AMD's own support articles. Where AMD does not say something, this page says so rather than guessing."
+  ],
+  "stepsHeading": "How to Use the AMD Cleanup Utility, Step by Step",
+  "steps": [
+    {
+      "h": "Download the new AMD driver and the Cleanup Utility",
+      "body": [
+        "Save the full AMD Software: Adrenalin Edition installer for your card before you remove anything. After the cleanup the PC runs on Windows' basic display driver, so it is easier to have the installer ready on the desktop. Get it from AMD's Drivers and Support page with the Auto-Detect and Install tool or the Product Selector, as covered in [how to update AMD drivers](/how-to-update-amd-drivers/). Not sure which Radeon you have? See [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/).",
+        "Then open AMD's support article [GPU-601: AMD Cleanup Utility](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html) and click the AMD Cleanup Utility for Windows link. It downloads a single standalone file called amdcleanuputility.exe. There is nothing to install or extract."
+      ]
+    },
+    {
+      "h": "Run amdcleanuputility.exe and click Yes for Safe Mode",
+      "body": [
+        "Close Windows Update first, or let any pending update finish. AMD says the utility terminates if Windows Update is running. Then go to your Downloads folder and double-click amdcleanuputility.exe.",
+        "The first prompt asks whether to reboot into Safe Mode. Click Yes to restart and run the cleanup in Safe Mode, or No to run it in normal Windows. AMD recommends Safe Mode for best results, because Windows loads only basic drivers there. The utility handles the Safe Mode restart for you, so you do not need to boot into it by hand. If you ever do need to, see [how to boot into safe mode](/how-to-boot-into-safe-mode/)."
+      ]
+    },
+    {
+      "h": "Click OK and let the cleanup finish",
+      "body": [
+        "Next comes a short description of the cleanup process. Click OK to start, or Cancel to exit without changing anything. Before it removes anything, the utility creates a Windows System Restore point named AMD Cleanup Utility Restore Point.",
+        "A banner stays on screen while the cleanup runs in the background. AMD says it is normal for the display to flicker or go blank for a moment during this stage. Depending on how much there is to remove, AMD says the process can take up to 15 to 20 minutes. Leave it alone and do not restart the PC while it runs."
+      ]
+    },
+    {
+      "h": "Check the report, click Finish and reboot",
+      "body": [
+        "When the cleanup succeeds, a completion prompt appears. Click View Report if you want the list of components it uninstalled, then click Finish.",
+        "The last prompt asks whether to reboot now. Click Yes. AMD says a reboot is required for the changes to take effect, so choosing No only delays the job. After the restart Windows comes back on its basic display driver, typically at a lower resolution and on one screen, until you install a new AMD package."
+      ]
+    },
+    {
+      "h": "Reinstall AMD Software: Adrenalin Edition",
+      "body": [
+        "Run the installer you saved in step 1. It unpacks its files, launches AMD Software Installer and checks your system. Click Accept and Express Install for the standard install, or Additional Options to choose Default, Minimal or Driver Only. The differences are explained in [AMD Adrenalin](/amd-adrenalin/). There is no need to tick Factory Reset now, since the cleanup has already removed the old package.",
+        "The display can flicker while the driver installs. Click Close when it finishes and restart if asked. If Windows swaps your new driver for an older one soon after, that is the problem AMD's error 205 article describes; the fix is in the errors section below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is the AMD Cleanup Utility?",
+      "body": [
+        "The AMD Cleanup Utility is AMD's own free driver removal tool for Windows. AMD describes it as designed to remove any previously installed AMD graphics and audio drivers and software found on a system, and to prepare it for a new graphics software and driver installation. It is a standalone program for Windows 7 and later.",
+        "In practice it is the deep uninstaller you use when removing AMD Software from Windows' Installed apps list is not enough. AMD's own uninstall article says to try the normal uninstall first and to consider the AMD Cleanup Utility for software conflicts that a normal uninstall cannot resolve. It does not download or install drivers, and it does not change any hardware settings."
+      ]
+    },
+    {
+      "h": "Where do you download the AMD Cleanup Utility?",
+      "body": [
+        "Download it only from AMD. The link is in AMD support article [GPU-601](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html), on AMD's support site, and the file it downloads is named amdcleanuputility.exe and is served from AMD's drivers.amd.com download server. It is free and does not need an account.",
+        "Avoid copies on download portals or any site that bundles the utility inside its own installer. There is no reason to use one, and a repackaged copy could be outdated or carry unwanted software."
+      ]
+    },
+    {
+      "h": "What does the AMD Cleanup Utility remove, and what does it leave?",
+      "body": [
+        "AMD is specific about the scope. The tool targets AMD graphics and audio drivers and software, and it does not remove or modify AMD chipset drivers on AMD-powered systems. That last point matters on a Ryzen PC: your chipset drivers survive, so you do not need to reinstall them afterward. If you do want to update them, see [how to update AMD chipset drivers](/how-to-update-amd-chipset-drivers/).",
+        "AMD's troubleshooting article for error 1604 describes the job as removing conflicting or corrupted graphics driver files and registry entries. The completion screen offers a report listing exactly which components it uninstalled, so you can check what went."
+      ],
+      "table": {
+        "caption": "AMD Cleanup Utility: what is in scope",
+        "head": [
+          "Item",
+          "Removed?",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "AMD graphics (display) drivers",
+            "Yes",
+            "Windows falls back to its basic display driver until you reinstall"
+          ],
+          [
+            "AMD Software: Adrenalin Edition app",
+            "Yes",
+            "Reinstall it from AMD's Drivers and Support page"
+          ],
+          [
+            "AMD audio drivers",
+            "Yes",
+            "AMD lists audio drivers and software in scope"
+          ],
+          [
+            "AMD chipset drivers",
+            "No",
+            "AMD says the tool does not remove or modify them"
+          ],
+          [
+            "NVIDIA or Intel graphics drivers",
+            "Not covered",
+            "AMD describes the tool for AMD software only; use DDU or the vendor's uninstaller"
+          ],
+          [
+            "Your games, documents and other programs",
+            "Not targeted",
+            "AMD describes the tool's scope as AMD drivers and software"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Should you run it in Safe Mode or normal mode?",
+      "body": [
+        "Use Safe Mode. The first prompt gives you the choice: Yes reboots and runs the cleanup in Safe Mode, No runs it in normal Windows. AMD recommends Safe Mode for best results. In Safe Mode Windows does not load the AMD display driver, so fewer files are in use and the cleanup can remove more of them.",
+        "Normal mode is there for when a Safe Mode reboot is awkward, such as on a remote machine, but it is the second choice. Either way the tool asks for a reboot at the end, and the changes only take effect after it."
+      ]
+    },
+    {
+      "h": "When should you use the AMD Cleanup Utility?",
+      "body": [
+        "Most AMD driver updates do not need it. You can normally install a new package over the old one, and the AMD installer has a built-in Factory Reset option for a fresh start. AMD's own guidance is to try a normal uninstall first and reach for the Cleanup Utility when conflicts remain. The table shows where it fits."
+      ],
+      "table": {
+        "caption": "When the AMD Cleanup Utility is worth running",
+        "head": [
+          "Situation",
+          "Use AMD Cleanup Utility?",
+          "Better first step"
+        ],
+        "rows": [
+          [
+            "Routine Adrenalin update",
+            "No",
+            "Install the new package over the old one"
+          ],
+          [
+            "Want a fresh install of the same AMD driver",
+            "Usually not",
+            "Tick Factory Reset in the AMD installer's Additional Options"
+          ],
+          [
+            "Installer shows error 1604",
+            "Yes",
+            "AMD's own fix for 1604 is the Cleanup Utility, then reinstall"
+          ],
+          [
+            "Conflicts a normal uninstall did not fix",
+            "Yes",
+            "AMD's uninstall article points to the Cleanup Utility for these"
+          ],
+          [
+            "Error 1603 with driver conflicts suspected",
+            "Worth trying",
+            "Also update Windows and check antivirus, as AMD's 1603 article lists"
+          ],
+          [
+            "Switching from AMD to NVIDIA",
+            "Partly",
+            "It removes the AMD side; DDU is the usual tool for brand switches"
+          ],
+          [
+            "Switching from NVIDIA to AMD",
+            "No",
+            "Remove NVIDIA software first (error 183 if you do not); DDU handles NVIDIA"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "AMD Cleanup Utility vs Factory Reset vs a normal uninstall",
+      "body": [
+        "AMD gives you three ways to remove its software, and they escalate in depth. Start at the top and move down only if the problem persists.",
+        "Factory Reset is an option inside the AMD Software installer, under Additional Options. AMD says it removes all prior versions of the AMD Software package and temporarily pauses Windows Updates, restarts the system, and continues the install automatically after the reboot. You cannot roll back to the previous driver afterward. Because it happens as part of the install, it is the most convenient clean install for a working system. The Cleanup Utility is for when the installer itself fails or refuses to run."
+      ],
+      "table": {
+        "caption": "AMD's three removal options",
+        "head": [
+          "",
+          "Installed apps uninstall",
+          "Factory Reset",
+          "AMD Cleanup Utility"
+        ],
+        "rows": [
+          [
+            "Where it is",
+            "Windows Settings, Installed apps",
+            "AMD installer, Additional Options",
+            "Separate download, article GPU-601"
+          ],
+          [
+            "Runs in",
+            "Normal Windows",
+            "Normal Windows, then a restart",
+            "Safe Mode (recommended) or normal"
+          ],
+          [
+            "Depth",
+            "Standard uninstall",
+            "Removes all prior AMD Software versions",
+            "Removes leftover driver files and registry entries"
+          ],
+          [
+            "Installs the new driver too",
+            "No",
+            "Yes, continues after reboot",
+            "No, run the installer afterward"
+          ],
+          [
+            "Best for",
+            "First attempt at removal",
+            "Clean install on a working system",
+            "Failed installs, error 1604, stubborn conflicts"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "AMD Cleanup Utility vs DDU: which should you use?",
+      "body": [
+        "DDU (Display Driver Uninstaller) is a free third-party tool from Wagnardsoft that removes AMD, NVIDIA and Intel graphics drivers and packages, trying to remove all leftovers including registry keys, folders, files and the driver store. The AMD Cleanup Utility does a similar job for AMD only, comes from AMD itself and adds a System Restore point before it cleans.",
+        "For an AMD-only problem, the AMD Cleanup Utility is the simpler first choice: it is AMD's own tool, it is the fix AMD names for error 1604, and it leaves chipset drivers alone. For switching graphics brands, or when the AMD tool did not solve the problem, use DDU. The full procedure is in [how to use DDU](/how-to-use-ddu/). Do not run both back to back unless the first one failed; one clean removal is enough."
+      ],
+      "table": {
+        "caption": "AMD Cleanup Utility vs DDU",
+        "head": [
+          "",
+          "AMD Cleanup Utility",
+          "DDU"
+        ],
+        "rows": [
+          [
+            "Made by",
+            "AMD",
+            "Wagnardsoft (third party)"
+          ],
+          [
+            "Download from",
+            "AMD support article GPU-601",
+            "Wagnardsoft's website"
+          ],
+          [
+            "Brands covered",
+            "AMD graphics and audio",
+            "AMD, NVIDIA and Intel graphics"
+          ],
+          [
+            "Safe Mode",
+            "Offers to reboot into it; recommended",
+            "Offers to reboot into it; recommended"
+          ],
+          [
+            "Restore point",
+            "Created automatically before cleanup",
+            "Not mentioned in Wagnardsoft's description"
+          ],
+          [
+            "Chipset drivers",
+            "Left alone, per AMD",
+            "Targets graphics drivers"
+          ],
+          [
+            "Best for",
+            "AMD install failures, error 1604",
+            "Brand switches, problems the AMD tool did not fix"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Reinstalling Adrenalin after the cleanup",
+      "body": [
+        "AMD Software: Adrenalin Edition supports Windows 11 version 21H2 and later and 64-bit Windows 10 version 1809 and later, according to AMD's install article. Get the package from AMD's Drivers and Support page, either with the Auto-Detect and Install tool, which checks your Radeon graphics, Ryzen chipset and Windows version, or by finding your card with the Product Selector.",
+        "Before running the installer, AMD suggests closing open applications and temporarily disabling antivirus, firewall, remote access and streaming software to avoid conflicts. Choose Default for all features, Minimal for basic controls only, or Driver Only for no app at all. If the installer reports an error, AMD's install article lists each code with a link to its fix; the common ones after a cleanup are covered below, and [AMD software error 182 and 207](/amd-software-error-182-207/) covers two more."
+      ]
+    },
+    {
+      "h": "AMD Cleanup Utility errors and fixes",
+      "body": [
+        "Most problems with the tool itself are covered in AMD's own troubleshooting notes. The rest come from the reinstall that follows."
+      ],
+      "list": [
+        "Utility closes with a Windows Update message: AMD says it terminates while Windows Update is running. Exit Windows Update or let the update finish, then run amdcleanuputility.exe again.",
+        "Utility seems stuck: AMD says the cleanup can take up to 15 to 20 minutes depending on how much needs removing, and relaunching it while it runs only shows a prompt that it is already working. Give it time.",
+        "Low resolution or only one screen after the reboot: expected. Windows is on its basic display driver until you install AMD Software again.",
+        "Problems during or after the cleanup: roll the PC back with Windows System Restore and choose the AMD Cleanup Utility Restore Point, which the tool creates before it cleans.",
+        "Error 1604 still appears after the cleanup: AMD's next step is Microsoft's Program Install and Uninstall troubleshooter, used to repair the AMD WVR64, AMD DVR64 and Branding64 components. It may take several runs. Then reinstall AMD Software.",
+        "Error 205 after the reinstall: Windows Update may have replaced your new driver. AMD's fix is to open sysdm.cpl, go to Hardware, Device Installation Settings, choose No, save, restart and reinstall the AMD package.",
+        "Error 183: the installer found third-party graphics drivers. Uninstall the other brand's software and drivers first, using DDU if needed, and remove that card if it is a separate graphics card.",
+        "Still failing: AMD Customer Care asks for the AMD Software Installer log, found under C:\\Program Files\\AMD\\CIM\\Log, attached to an online service request with the error number in the subject."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Running it for every driver update",
+      "The AMD Cleanup Utility is a repair tool. Routine Adrenalin updates install fine over the old version, and the installer's Factory Reset option handles most fresh-start needs without a separate download."
+    ],
+    [
+      "Not saving the new driver first",
+      "After the cleanup you are on Windows' basic display driver. Download the full Adrenalin installer before you start so you can reinstall straight away."
+    ],
+    [
+      "Starting it while Windows Update is busy",
+      "AMD says the utility terminates if Windows Update is running. Let updates finish or exit Windows Update first."
+    ],
+    [
+      "Choosing No at the Safe Mode prompt without a reason",
+      "AMD recommends Safe Mode for best results. Normal mode works but can leave more behind."
+    ],
+    [
+      "Restarting while it looks frozen",
+      "AMD says the cleanup can take up to 15 to 20 minutes. Interrupting it can leave a half-removed driver, which is what you were trying to fix."
+    ],
+    [
+      "Expecting it to remove NVIDIA or Intel drivers",
+      "AMD describes the tool for AMD graphics and audio software. For other brands, or a brand switch, use DDU."
+    ],
+    [
+      "Downloading it from a third-party site",
+      "The only source you need is AMD's support article GPU-601. Repackaged copies have no advantage and add risk."
+    ]
+  ],
+  "bottomLine": "The AMD Cleanup Utility is AMD's free, official way to strip AMD graphics and audio drivers and AMD Software off a Windows PC when a normal uninstall or the installer's Factory Reset is not enough. Download amdcleanuputility.exe from AMD's support article GPU-601, save your new Adrenalin installer first, click Yes to run it in Safe Mode, let it finish even if it takes 15 to 20 minutes, reboot, then reinstall Adrenalin. It leaves chipset drivers alone and makes a restore point first. Reach for DDU instead when you are switching graphics brands or the AMD tool did not fix the problem.",
+  "faqs": [
+    {
+      "q": "What is the AMD Cleanup Utility?",
+      "a": "The AMD Cleanup Utility is a free standalone Windows tool from AMD that removes previously installed AMD graphics and audio drivers and software, so a new AMD Software: Adrenalin Edition install starts clean. AMD says it works on Windows 7 and later and does not remove AMD chipset drivers."
+    },
+    {
+      "q": "Where do I download the AMD Cleanup Utility?",
+      "a": "Download it from AMD's support article GPU-601, titled AMD Cleanup Utility, on amd.com. The link there downloads a file called amdcleanuputility.exe from AMD's own download server. It is free, needs no account, and there is no reason to get it from any other site."
+    },
+    {
+      "q": "Do I have to run the AMD Cleanup Utility in Safe Mode?",
+      "a": "No, but AMD recommends it. When you open the tool it asks whether to reboot into Safe Mode. Yes restarts and runs the cleanup there, No runs it in normal Windows. Safe Mode gives the best results because the AMD display driver is not loaded."
+    },
+    {
+      "q": "How long does the AMD Cleanup Utility take?",
+      "a": "AMD says it can take up to 15 to 20 minutes depending on how much needs to be removed. The screen may flicker or go blank briefly while it runs. Do not restart the PC until the completion prompt appears."
+    },
+    {
+      "q": "Does the AMD Cleanup Utility remove chipset drivers?",
+      "a": "No. AMD states that the utility does not remove or modify AMD chipset drivers on AMD-powered systems. It targets AMD graphics and audio drivers and AMD Software, so a Ryzen PC keeps its chipset drivers after the cleanup."
+    },
+    {
+      "q": "Is the AMD Cleanup Utility better than DDU?",
+      "a": "For AMD-only problems it is the simpler choice: it is AMD's own tool, it creates a restore point, and it is AMD's named fix for installer error 1604. DDU covers AMD, NVIDIA and Intel, so it is the better tool for switching graphics brands or when the AMD utility did not solve the problem."
+    },
+    {
+      "q": "What do I do after running the AMD Cleanup Utility?",
+      "a": "Reboot when it asks, since AMD says a reboot is required, then install AMD Software: Adrenalin Edition from AMD's Drivers and Support page. Until you do, Windows uses its basic display driver, so expect a lower resolution and possibly only one working display."
+    },
+    {
+      "q": "Can I undo the AMD Cleanup Utility?",
+      "a": "Yes. Before it cleans anything, the tool creates a Windows System Restore point named AMD Cleanup Utility Restore Point. If something goes wrong during or after the cleanup, AMD says to restore the system to that point."
+    }
+  ],
+  "sources": [
+    "AMD support article GPU-601: AMD Cleanup Utility (download, Safe Mode prompt, reboot, scope, troubleshooting tips)",
+    "AMD support article RSX2-UNINSTALL: Uninstall AMD Software",
+    "AMD support article RSX2-INSTALL: Install AMD Software: Adrenalin Edition (requirements, install types, Factory Reset, error code list)",
+    "AMD support article GPU-56: Find Drivers for AMD Graphics Products (Auto-Detect tool, Product Selector)",
+    "AMD support articles GPU-KB1604, GPU-KB1603, GPU-KB183 and GPU-KB205 (installer errors and solutions)",
+    "Wagnardsoft Display Driver Uninstaller (DDU) download page"
+  ],
+  "products": [
+    "rx-9070-xt",
+    "rx-9070",
+    "rx-9060-xt-16gb"
+  ],
+  "related": [
+    "amd-adrenalin",
+    "how-to-update-amd-drivers",
+    "how-to-use-ddu",
+    "how-to-boot-into-safe-mode",
+    "amd-software-error-182-207",
+    "how-to-update-amd-chipset-drivers"
+  ]
+}

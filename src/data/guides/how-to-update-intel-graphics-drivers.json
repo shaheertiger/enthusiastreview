@@ -3,7 +3,7 @@
   "type": "article",
   "kind": "howto",
   "category": "graphics-cards",
-  "title": "How to Update Intel Graphics Drivers: Arc and Integrated",
+  "title": "How to Update Intel Graphics Drivers: 3 Ways (Arc and iGPU)",
   "h1": "How to Update Intel Graphics Drivers",
   "query": "how to update intel graphics drivers",
   "description": "Update Intel graphics drivers 3 ways: Intel Driver and Support Assistant, the Intel Graphics Software app or a manual download. For Arc cards and Intel iGPUs.",
@@ -152,6 +152,8 @@
     {"q": "Should I use Intel's driver or my laptop maker's driver?", "a": "Start with the maker's. If it is old and you need a fix or game support, Intel's generic driver usually installs; roll back if brightness, displays or sleep stop working properly."},
     {"q": "How do I check my Intel graphics driver version?", "a": "Open Device Manager, expand Display adapters, open the Intel entry and read the Driver tab. The version is a long number; the last part, such as 101 followed by four digits, is the build Intel quotes in its release notes."},
     {"q": "Does Windows Update install Intel graphics drivers?", "a": "Yes, but often an older version. It is fine for getting a picture after a fresh Windows install. For gaming on Arc, install Intel's current driver instead."},
+    {"q": "Can I get a graphics driver for an old Pentium 4 PC?", "a": "Pentium 4 chips have no graphics of their own; the graphics sit in the motherboard chipset. Intel's drivers for those chipsets are old and were made for Windows XP-era systems, so on a current version of Windows the driver Windows installs itself is usually all you will get. A cheap add-in graphics card is the practical fix."},
+    {"q": "What is IntelGraphicsSoftware.Overlay.exe?", "a": "It belongs to the Intel Graphics Software app that installs with recent Arc and Core Ultra drivers, and runs its in-game overlay. If it causes trouble, turn the overlay off in the app's settings rather than deleting the file, or reinstall the driver package."},
     {"q": "Do I need to uninstall the old Intel driver first?", "a": "No, for routine updates. Use the installer's clean installation option or DDU in Safe Mode only after crashes, a failed install, or when switching from another brand's graphics card."}
   ],
   "sources": [

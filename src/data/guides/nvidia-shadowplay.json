@@ -1,0 +1,214 @@
+{
+  "slug": "nvidia-shadowplay",
+  "published": "2026-12-09",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA ShadowPlay: Turn On Instant Replay in 5 Steps",
+  "h1": "NVIDIA ShadowPlay: Instant Replay, Recording, Settings and Fixes",
+  "query": "nvidia shadowplay",
+  "description": "Turn on ShadowPlay in 5 steps: press Alt+Z for the NVIDIA App overlay, turn on Instant Replay, then press Alt+Shift+F10 to save a clip. Settings and fixes.",
+  "dek": "Where ShadowPlay went after GeForce Experience, how to turn on Instant Replay and save clips, the default shortcuts, recording quality and length settings, how to find your clips, what to check when it will not record, and how it compares with Xbox Game Bar and OBS.",
+  "quickAnswer": "NVIDIA ShadowPlay is the recording part of the NVIDIA App's overlay, the same tool GeForce Experience used to run. Press Alt+Z, click Instant Replay and turn it on; from then on Alt+Shift+F10 saves the last stretch of gameplay as a clip (NVIDIA cites the last 30 seconds, and the length is set under the Settings cog). Alt+F9 starts and stops a normal recording and Alt+F1 takes a screenshot. Clips show up in the overlay's Gallery.",
+  "intro": [
+    "ShadowPlay is NVIDIA's name for the GPU-based game recorder that started in GeForce Experience. It records through the NVENC video encoder on the graphics card instead of the CPU, which is why NVIDIA describes manual recording as having minimal impact to performance. Since GeForce Experience was replaced by the [NVIDIA App](/nvidia-app/) in November 2024, ShadowPlay lives in the app's in-game overlay, opened with Alt+Z. NVIDIA still uses the ShadowPlay name in its release notes, for example for 240 FPS recording in app 11.0.8.",
+    "This page covers turning on Instant Replay, the default hotkeys from NVIDIA's launch article, recording quality, length and folder settings, where clips go, the recording fixes NVIDIA lists in its release highlights, and when Xbox Game Bar or OBS is the better tool. Facts come from NVIDIA's NVIDIA App page, its launch article and its release highlights; where NVIDIA does not document something, such as the default save folder, we say so."
+  ],
+  "stepsHeading": "How to Turn On NVIDIA Instant Replay, Step by Step",
+  "steps": [
+    {
+      "h": "Install or update the NVIDIA App",
+      "body": [
+        "ShadowPlay comes with the NVIDIA App, downloaded from the NVIDIA App page on nvidia.com. If you still have GeForce Experience, move to the app first; our [GeForce Experience](/geforce-experience/) page walks through the switch. Install the latest Game Ready driver too: NVIDIA's 11.0.7 release notes say the latest Game Ready driver is required for optimal image quality and peak performance when using ShadowPlay."
+      ]
+    },
+    {
+      "h": "Make sure NVIDIA Overlay is switched on",
+      "body": [
+        "Open the NVIDIA App, go to Settings and check the Features list: NVIDIA Overlay must be on for recording and Instant Replay to work. If you switched it off earlier, for example after following [how to turn off NVIDIA Overlay](/how-to-turn-off-nvidia-overlay/), turn it back on here."
+      ]
+    },
+    {
+      "h": "Press Alt+Z to open the overlay",
+      "body": [
+        "Press Alt+Z in a game or on the desktop, or click the overlay button at the top right of the NVIDIA App window. The overlay shows Record, Instant Replay, Screenshot, Photo Mode, Highlights, Statistics and the Gallery, plus a Settings cog at the top."
+      ]
+    },
+    {
+      "h": "Turn on Instant Replay and set its length",
+      "body": [
+        "Click Instant Replay and switch it on. NVIDIA's launch article says Instant Replay creates a rolling recording and that you set the clip length with the Settings cog. NVIDIA's app page cites the last 30 seconds as an example. A longer buffer uses more temporary disk space, so pick the shortest length that catches your typical moment."
+      ]
+    },
+    {
+      "h": "Save a clip with Alt+Shift+F10",
+      "body": [
+        "Play as normal. When something worth keeping happens, press Alt+Shift+F10 and the buffer is saved as a clip, without opening the overlay. Open the Gallery from the overlay afterwards to check that the clip saved and to see which folder it went to."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is NVIDIA ShadowPlay?",
+      "body": [
+        "ShadowPlay is NVIDIA's game recorder for GeForce cards. NVIDIA's own description is that it simplifies recording of videos and screenshots, featuring DVR-style Instant Replay, and that you can also manually record with minimal impact to performance. It is not a separate download any more: the old ShadowPlay page on nvidia.com now leads to the NVIDIA App page, and the recording tools sit in the NVIDIA Overlay.",
+        "The overlay has three ways to capture video. Record works like a normal screen recorder that you start and stop. Instant Replay keeps a rolling buffer in the background and only writes a file when you press the save shortcut. Highlights saves clips automatically in compatible games; NVIDIA describes it as capturing key moments, clutch kills and match-winning plays."
+      ]
+    },
+    {
+      "h": "NVIDIA ShadowPlay Shortcuts",
+      "body": [
+        "These are the default shortcuts from NVIDIA's NVIDIA App launch article. Features can be triggered by hotkey without opening the overlay,. If a default clashes with a game or another app, look for the shortcut options in the overlay's Settings cog."
+      ],
+      "table": {
+        "caption": "Default NVIDIA Overlay shortcuts for recording",
+        "head": ["Shortcut", "What it does"],
+        "rows": [
+          ["Alt+Z", "Open or close the NVIDIA Overlay"],
+          ["Alt+Shift+F10", "Save an Instant Replay clip (Instant Replay must be on)"],
+          ["Alt+F9", "Start a recording of the game, app or desktop; press again to stop"],
+          ["Alt+F1", "Take a screenshot, in SDR or HDR"],
+          ["Alt+F2", "Open Photo Mode in compatible games"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Record Gameplay With ShadowPlay?",
+      "body": [
+        "Press Alt+F9 to start recording and Alt+F9 again to stop. NVIDIA's launch article says Record captures your game, app or desktop when you hit the button or the Alt+F9 hotkey, only stopping once pressed again. You can also click Record in the Alt+Z overlay and choose Start.",
+        "Use Record when you know in advance you want a full session, such as a boss fight or a tutorial. Use Instant Replay when you want to keep moments after they happen. Both can be on at the same time.",
+        "The overlay also lets you toggle your microphone for recordings or set a push-to-talk key, and NVIDIA says multi-track audio can put your mic on a separate track, which makes editing easier."
+      ]
+    },
+    {
+      "h": "Which ShadowPlay Quality Settings Should You Use?",
+      "body": [
+        "Press Alt+Z, click the Settings cog and open Video Capture. This is where codec, resolution, frame rate, bitrate, Instant Replay length, the save folder and the disk space limit live. Since app 11.0.2, NVIDIA says default ShadowPlay settings are configured based on your resolution, frame rate and codec, so the defaults are a sensible start."
+      ],
+      "list": [
+        "Codec: H.264 is the most compatible for editors and uploads. HEVC and AV1 give smaller files for the same quality. NVIDIA added AV1 for Record, Instant Replay and Highlights in app 10.0.1; it needs the eighth-generation NVENC encoder on GeForce RTX 40 Series cards and newer.",
+        "Resolution and frame rate: NVIDIA's app page lists manual recording at up to 8K HDR at 30 FPS or 4K HDR at 120 FPS, and its launch article cites up to 4K 120 FPS or 8K 60 FPS using AV1. App 11.0.8 added 240 FPS ShadowPlay recording for GeForce RTX 50 and 40 Series GPUs, set under Alt+Z, Settings, Video Capture.",
+        "Bitrate: higher bitrate means bigger files and fewer artifacts in fast motion. Start with the default and raise it only if fast scenes look blocky.",
+        "Instant Replay length: set it under the same settings. NVIDIA's app page uses 30 seconds as its example; longer buffers take more temporary disk space.",
+        "Disk space and folder: the overlay settings let you limit how much space recordings use and choose where files go. NVIDIA notes that saving footage to a different drive from the one your game loads from can ease input/output stutters."
+      ]
+    },
+    {
+      "h": "Where Does ShadowPlay Save Clips?",
+      "body": [
+        "Open the Gallery in the Alt+Z overlay. NVIDIA says captures appear there sorted per game, and the Gallery appears after your first screenshot or video capture. From a clip in the Gallery you can open its location on disk, which is the reliable way to find the folder on your PC.",
+        "To change the folder, go to Alt+Z, Settings cog and the recording or file settings, and pick a new destination. NVIDIA fixed two folder bugs along the way: Instant Replay temporary recordings not saving to the selected directory (fixed in 11.0.2) and users being unable to change the destination folder for saved recordings (fixed in 11.0.6). If either happens to you, update the app.",
+        "Many guides say the default is your Windows Videos folder, with a subfolder per game. NVIDIA does not state the default on the pages we checked, so confirm it through the Gallery rather than assuming."
+      ]
+    },
+    {
+      "h": "Why Is ShadowPlay or Instant Replay Not Recording?",
+      "body": [
+        "Work through these in order. Most of them come from fixes NVIDIA lists in its NVIDIA App release highlights, so updating the app and driver solves more cases than any setting change."
+      ],
+      "list": [
+        "Update the NVIDIA App and install the latest Game Ready driver. NVIDIA fixed recordings failing when a game title contains a special character (11.0.8), the bitrate setting not saving (11.0.4), bitrate resetting to 150 Mbps after a restart (11.0.6) and HDR colors encoded wrongly for HEVC and AV1 (11.0.4).",
+        "Check that NVIDIA Overlay is on in Settings, Features, and that Instant Replay is switched on in the overlay. Instant Replay does not start by itself after you enable the overlay.",
+        "Check for protected content. Since app 10.0.3 the overlay notifies you if protected content restricts ShadowPlay recording, which can happen with some streaming video and DRM-protected windows.",
+        "Look for shortcut clashes. Another app using Alt+Z, Alt+F9 or Alt+Shift+F10, such as Discord or a game's own keybinds, can swallow the keypress. Change the shortcut in the other app, or in the overlay settings if your app version offers it.",
+        "Free up disk space or raise the disk space limit. If the save drive is full, clips cannot be written.",
+        "On laptops, make sure the game runs on the GeForce GPU, not the integrated graphics, because ShadowPlay records through the NVIDIA encoder. Windows Settings, System, Display, Graphics lets you set a game to High performance.",
+        "If a recent driver started the problem, roll it back or reinstall it as described in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "ShadowPlay vs Xbox Game Bar vs OBS",
+      "body": [
+        "All three are free. ShadowPlay is the easiest choice on a GeForce PC that already has the NVIDIA App. Xbox Game Bar is built into Windows 10 and 11 and works on any GPU; Microsoft's support page lists Windows key+Alt+R to start and stop recording and saves clips as MP4 in a Captures folder inside Videos. OBS Studio is a separate open-source app that takes more setup but gives full control over scenes, sources, overlays and streaming, and it can also use the NVIDIA encoder.",
+        "A simple rule: use ShadowPlay for Instant Replay and quick high-quality clips, Game Bar if you do not have an NVIDIA card or do not want extra software, and OBS when you need multiple sources, a webcam layout or live streaming with custom scenes. For clean mic audio in any of them, NVIDIA's [NVIDIA Broadcast](/nvidia-broadcast/) app can remove background noise on RTX cards."
+      ],
+      "table": {
+        "caption": "Game recorders compared",
+        "head": ["Item", "NVIDIA ShadowPlay", "Xbox Game Bar", "OBS Studio"],
+        "rows": [
+          ["Comes with", "NVIDIA App", "Windows 10 and 11", "Separate download"],
+          ["GPU needed", "NVIDIA GeForce", "Any", "Any"],
+          ["Record shortcut", "Alt+F9", "Windows key+Alt+R", "Set by you"],
+          ["Rolling replay buffer", "Instant Replay (Alt+Shift+F10)", "Yes, background recording", "Replay Buffer, set up by you"],
+          ["Automatic highlights", "Yes, in compatible games", "No", "No"],
+          ["Scenes, webcam, overlays", "No", "No", "Yes"],
+          ["Setup effort", "Low", "Lowest", "Highest"]
+        ]
+      }
+    },
+    {
+      "h": "Does ShadowPlay Lower FPS?",
+      "body": [
+        "A little. Recording uses the GPU's dedicated video encoder rather than the shader cores that render the game, which is why NVIDIA describes the impact as minimal. Instant Replay records all the time in the background, so it also writes to disk constantly while it is on. If you never save clips, turn Instant Replay off; if you want it on, save to a drive other than the one your game loads from, as NVIDIA suggests.",
+        "We have not measured the FPS cost ourselves, and it varies with resolution, frame rate, codec and the game. If you see stutter while recording, lower the recording frame rate or bitrate first."
+      ]
+    },
+    {
+      "h": "Is ShadowPlay Still Called ShadowPlay?",
+      "body": [
+        "Mostly in NVIDIA's release notes. In the app itself you see NVIDIA Overlay, Record and Instant Replay rather than the ShadowPlay name, and searching the app for ShadowPlay will not find a separate tab. NVIDIA's release highlights still say ShadowPlay recording, for example for 240 FPS support in app 11.0.8, so both names refer to the same feature. Our [NVIDIA App](/nvidia-app/) guide covers the rest of the app."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Pressing Alt+Shift+F10 with Instant Replay off",
+      "The save shortcut only works while Instant Replay is running. Turn it on from the Alt+Z overlay first; nothing is buffered before that moment."
+    ],
+    [
+      "Saving clips to a nearly full system drive",
+      "High-bitrate recordings fill a drive fast and the game drive takes the extra disk load. Set a disk space limit and point recordings at a different drive, which NVIDIA also suggests to ease stutter."
+    ],
+    [
+      "Picking AV1 on a card that does not support it",
+      "AV1 recording needs the NVENC encoder on GeForce RTX 40 Series cards or newer. On older cards use H.264 or HEVC."
+    ],
+    [
+      "Keeping an old app version after a recording bug",
+      "Many recording failures NVIDIA has acknowledged, such as bitrate resets, folder changes not sticking and special characters in game titles, were fixed in later app versions. Update before changing settings."
+    ]
+  ],
+  "bottomLine": "ShadowPlay is now the recording part of the NVIDIA App overlay. Press Alt+Z, turn on Instant Replay, and Alt+Shift+F10 saves the last stretch of play; Alt+F9 starts and stops a full recording. Set codec, frame rate, bitrate, length and folder under the Settings cog, find clips in the Gallery, and update the app and driver first if recording breaks. Use Xbox Game Bar without an NVIDIA card and OBS when you need scenes or streaming.",
+  "faqs": [
+    {
+      "q": "How do I turn on NVIDIA ShadowPlay?",
+      "a": "Install the NVIDIA App, make sure NVIDIA Overlay is on in Settings, Features, then press Alt+Z in a game. Click Instant Replay and switch it on for rolling clips, or click Record (or press Alt+F9) for a normal recording."
+    },
+    {
+      "q": "What is the NVIDIA Instant Replay shortcut?",
+      "a": "Alt+Shift+F10 saves an Instant Replay clip by default, according to NVIDIA's NVIDIA App launch article. Instant Replay must be switched on in the Alt+Z overlay first. If it clashes with another app, change that app's shortcut."
+    },
+    {
+      "q": "How long can NVIDIA Instant Replay be?",
+      "a": "You set the length under the Settings cog in the Alt+Z overlay. NVIDIA's app page uses the last 30 seconds as its example. Longer buffers need more temporary disk space, so pick only as much as you need."
+    },
+    {
+      "q": "Is ShadowPlay still in GeForce Experience?",
+      "a": "GeForce Experience has been replaced by the NVIDIA App, which took over its recording features at launch in November 2024. ShadowPlay now runs from the NVIDIA App overlay with the same Alt+Z shortcut."
+    },
+    {
+      "q": "Where are NVIDIA ShadowPlay clips saved?",
+      "a": "Open the Gallery in the Alt+Z overlay, where captures are sorted per game, and open a clip's location from there. You can change the folder under the overlay's Settings cog. NVIDIA does not state a default folder on its main pages, so check through the Gallery."
+    },
+    {
+      "q": "Can ShadowPlay record the desktop?",
+      "a": "Yes. NVIDIA says Record captures your game, app or desktop with Alt+F9. Some protected content, such as DRM video, cannot be recorded, and since app 10.0.3 the overlay tells you when that blocks a recording."
+    },
+    {
+      "q": "Does ShadowPlay work on GTX cards?",
+      "a": "Recording and Instant Replay are general NVIDIA App features. AV1 needs an RTX 40 Series card or newer, and 240 FPS recording needs an RTX 40 or 50 Series card. On older cards, record with H.264 or HEVC at lower frame rates."
+    },
+    {
+      "q": "Is ShadowPlay better than OBS?",
+      "a": "For quick clips, yes: it needs almost no setup and Instant Replay is one shortcut. OBS is better for streaming, webcam layouts and multiple sources. Many players use both: ShadowPlay for replays, OBS for streams."
+    }
+  ],
+  "sources": [
+    "NVIDIA App product page, nvidia.com/en-us/software/nvidia-app/ (ShadowPlay, Instant Replay, 8K30 and 4K120 recording, AV1, Highlights); the old nvidia.com ShadowPlay page leads here",
+    "NVIDIA GeForce News: NVIDIA App Officially Released, nvidia.com/en-us/geforce/news/nvidia-app-download-and-features/ (Alt+Z, Alt+F9, Alt+Shift+F10, Alt+F1, Alt+F2, video capture settings, Gallery)",
+    "NVIDIA App release highlights, nvidia.com/en-us/software/nvidia-app/release-highlights/ (AV1 in 10.0.1, protected content notice in 10.0.3, ShadowPlay fixes through 11.0.8, 240 FPS recording)",
+    "Microsoft support: Record your screen with Xbox Game Bar (Windows key+Alt+R, Captures folder)"
+  ],
+  "products": ["rtx-5070", "rtx-5060"],
+  "related": ["nvidia-app", "geforce-experience", "how-to-turn-off-nvidia-overlay", "nvidia-control-panel", "nvidia-broadcast"]
+}

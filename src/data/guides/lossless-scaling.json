@@ -1,0 +1,234 @@
+{
+  "slug": "lossless-scaling",
+  "published": "2026-12-09",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Lossless Scaling: Setup and Best Settings in 6 Steps",
+  "h1": "Lossless Scaling: Frame Generation Setup and Best Settings",
+  "query": "lossless scaling",
+  "description": "Set up Lossless Scaling in 6 steps: buy it on Steam, run your game windowed, pick a frame generation mode and scaler, then press Scale. Best settings inside.",
+  "dek": "What the Steam app does, where to buy it, how to turn on LSFG frame generation and scaling, why the game must be windowed or borderless, the settings that matter, dual-GPU setups, latency, and how it compares with DLSS and FSR frame generation.",
+  "quickAnswer": "Lossless Scaling is a paid Windows utility on Steam, made by the developer THS, that adds frame generation (LSFG) and spatial upscaling to almost any game, including games with no DLSS or FSR support. Buy it from its Steam store page, run the game in windowed or borderless mode, pick a frame generation mode and multiplier in the app, then click Scale and select the game window within 5 seconds. Aim for a stable base frame rate of at least 40 fps, ideally 60 or more, and keep GPU usage under about 95%.",
+  "intro": [
+    "This page is for anyone who searched for Lossless Scaling after hearing it can double or triple frame rates in any game. It covers what the app is, where to get it, a step-by-step first setup, the settings that make the biggest difference, the dual-GPU trick people talk about, what it does to input latency, and how it compares with the frame generation built into DLSS and FSR.",
+    "Everything here is based on the app's Steam store page and the community-maintained Lossless Scaling Guides documentation, which includes the getting-started guide, the settings reference, the best-settings page and the Official Dual GPU Overview and Guide. Setting names are quoted as those guides list them. Menus can change between app updates, so if a name differs slightly, look for the closest match."
+  ],
+  "stepsHeading": "How to Set Up Lossless Scaling, Step by Step",
+  "steps": [
+    {
+      "h": "Buy and install it from Steam",
+      "body": [
+        "Lossless Scaling is sold on Steam (app 993090) and published by THS. Buy it from the official Steam store page and install it like any game; it then runs from your Steam library. It needs 64-bit Windows 10 version 2004 or newer and a DirectX 11 GPU; the store page recommends Windows 11 24H2 and a GeForce RTX 30, Radeon RX 6000 or Intel Arc series card. Avoid sites that offer it free or as a separate download: the real app comes only through Steam."
+      ]
+    },
+    {
+      "h": "Run Lossless Scaling as administrator",
+      "body": [
+        "The getting-started guide recommends running the app as admin, either by turning on its own admin option in settings and restarting it, or by right-clicking the shortcut or exe and choosing Run as administrator. This helps it capture games that also run with elevated rights."
+      ]
+    },
+    {
+      "h": "Set the game to windowed or borderless",
+      "body": [
+        "In the game's display options, choose borderless fullscreen (sometimes called windowed fullscreen) or windowed mode. The Steam page is explicit: only windowed and borderless fullscreen are supported. Exclusive fullscreen only works if Lossless Scaling's output goes to a second display. Turn off in-game V-Sync while you are there, as the best-settings guide advises."
+      ]
+    },
+    {
+      "h": "Pick frame generation and scaling settings",
+      "body": [
+        "In the app, set Frame Generation to the newest LSFG version and choose a mode: a fixed multiplier such as 2x is the lightest on the GPU, while Adaptive targets a frame rate you choose and gives the smoothest pacing at a higher GPU cost. If you only want frame generation, leave Scaling Type off. If you want upscaling too, lower the game's resolution and pick a scaler such as LS1, FSR or NIS. Turn on Draw FPS so you can see whether it is working."
+      ]
+    },
+    {
+      "h": "Click Scale and select the game",
+      "body": [
+        "Click the Scale button in Lossless Scaling, then switch to the game window within 5 seconds. Alternatively, focus the game and press the Scale hotkey set in the app's settings. Lossless Scaling then takes over the game window and shows its output on top."
+      ]
+    },
+    {
+      "h": "Check the counter and tune",
+      "body": [
+        "With Draw FPS on, the counter in the top-left corner shows the base frame rate and the final frame rate after frame generation. If the base number drops a lot once LSFG is running, the GPU has no headroom left: cap the game's frame rate lower, reduce graphics settings, lower Flow Scale or use a smaller multiplier. The settings section below gives starting values."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is Lossless Scaling?",
+      "body": [
+        "Lossless Scaling is a Windows utility sold on Steam, developed and published by THS, which describes it as an all-in-one gaming utility for frame generation and scaling. It started as a tool for upscaling windowed games and has grown to include its own frame generation, LSFG, which inserts generated frames between the frames a game renders to make motion look smoother.",
+        "Because it works on the captured game window rather than inside the game engine, it runs with almost any game, emulator or even video player, on NVIDIA, AMD and Intel graphics, including integrated graphics. That is the main appeal: games with no DLSS or FSR support, games locked to 30 or 60 fps, and older GPUs that cannot use NVIDIA's or AMD's own frame generation can all get it. The trade-off is that it knows less about the game than built-in frame generation does, which shows up as artifacts and added latency, covered below."
+      ],
+      "table": {
+        "caption": "Lossless Scaling at a glance",
+        "head": ["Question", "Answer"],
+        "rows": [
+          ["Developer and publisher", "THS"],
+          ["Where to buy", "Steam store, app 993090 (paid)"],
+          ["What it does", "LSFG frame generation plus spatial upscaling for any windowed game"],
+          ["Frame generation modes", "Fixed multiplier or Adaptive (targets a chosen frame rate)"],
+          ["Scalers", "LS1, FSR and NIS for games; Integer and XBR for pixel art; Anime4K for anime"],
+          ["Window mode", "Windowed or borderless fullscreen only"],
+          ["Minimum OS", "64-bit Windows 10 version 2004; Windows 11 24H2 recommended"]
+        ]
+      }
+    },
+    {
+      "h": "Where do you buy Lossless Scaling, and how much is it?",
+      "body": [
+        "Only on Steam. Search for Lossless Scaling in the Steam store, or go to store.steampowered.com/app/993090, and check that the developer and publisher are listed as THS. It was a paid app at the time of writing (the US store page listed it at $6.99 when we checked), but Steam prices vary by region and change during sales, so check the store page for your price.",
+        "Steam's normal refund policy applies, so if it does not work well on your PC you can request a refund under Steam's rules. There is no official free version, and copies offered on download sites are not legitimate."
+      ]
+    },
+    {
+      "h": "Why does the game have to be windowed or borderless?",
+      "body": [
+        "Lossless Scaling captures the game's window and draws its own output on top of it. Exclusive fullscreen hands the display directly to the game, so there is nothing for the app to capture and overlay. The Steam page states that only windowed and borderless fullscreen are supported, with one exception: exclusive fullscreen may work if Lossless Scaling's output is sent to a second display.",
+        "Borderless fullscreen is the usual choice because the game still fills the screen. If you plan to upscale, set the game to a lower resolution in windowed mode, or use the game's own render-scale slider, so Lossless Scaling has a smaller image to enlarge."
+      ]
+    },
+    {
+      "h": "What are the best Lossless Scaling settings?",
+      "body": [
+        "The community best-settings guide says there is no single best setting because hardware varies, but it gives clear starting points. The most important rule is headroom: Lossless Scaling runs on the same GPU as the game unless you use a second GPU, so keep GPU usage below about 95% before turning it on. The Steam page makes the same point: free GPU resources are preferred, otherwise the app will lower the game's own frame rate.",
+        "Base frame rate matters more than any slider. The guide puts the minimum at 40 fps and recommends 60 or higher. It also suggests capping the base frame rate a little below what the game reaches on its own: if a game runs at roughly 47 to 50 fps, cap it at 40; if it runs at 67 to 70, cap it at 60. A steady base frame rate gives LSFG an even rhythm to work with."
+      ],
+      "table": {
+        "caption": "Starting settings, from the community Lossless Scaling guides",
+        "head": ["Setting", "Starting value", "Why"],
+        "rows": [
+          ["Frame Generation type", "Newest LSFG version", "The guides recommend the latest version"],
+          ["Mode", "Fixed 2x; Adaptive only with spare GPU headroom", "Fixed integer is lightest; Adaptive paces best but costs most"],
+          ["Flow Scale", "80-100 at 1080p, 65-75 at 1440p, 40-50 at 4K", "Higher looks better but costs much more GPU"],
+          ["Performance toggle", "On for weaker GPUs", "Lower GPU load for slightly lower generated-frame quality"],
+          ["Capture API", "WGC on Windows 11 24H2; DXGI otherwise or on low-end PCs", "WGC handles overlays better; DXGI can be slightly faster"],
+          ["Queue Target", "1", "0 cuts latency but risks stutter; 2 is for very unstable capture"],
+          ["Max Frame Latency", "3 (default); 2 to 5 is the suggested range", "10 can lower latency but uses more VRAM and may crash"],
+          ["Sync Mode", "Default", "No tearing without full V-Sync latency; Off allows tearing for the lowest latency"],
+          ["Scaling factor (if upscaling)", "About 1.20 at 1080p, 1.33 at 1440p, 1.20-1.50 at 4K", "Rough guides from the settings reference"]
+        ]
+      }
+    },
+    {
+      "h": "How do you cap the base frame rate and handle V-Sync and VRR?",
+      "body": [
+        "The best-settings guide recommends capping the game's base frame rate with RivaTuner Statistics Server (RTSS) using its Reflex frame limiter, applied per game rather than globally. Turn off in-game V-Sync, then either leave Lossless Scaling's Sync Mode on Default or use driver V-Sync from [NVIDIA Control Panel](/nvidia-control-panel/) or [AMD Adrenalin](/amd-adrenalin/) with Lossless Scaling's own V-Sync off.",
+        "If your monitor supports G-Sync or FreeSync, turn on G-Sync Support in the app's Rendering settings. One simple way to pick the cap is to divide your refresh rate, minus a small margin, by the multiplier: on a 144Hz screen that is about 70 fps for 2x or about 47 fps for 3x. Turn on NVIDIA Reflex or AMD Anti-Lag in the game or driver where available, as the guide advises, to claw back some latency."
+      ]
+    },
+    {
+      "h": "How does Lossless Scaling dual-GPU setup work?",
+      "body": [
+        "Lossless Scaling can run on a different GPU from the game. The Steam page lists offloading the work to a second GPU, which leaves the game's frame rate untouched because the main card no longer pays for frame generation. The second GPU can be another graphics card or, on some systems, the processor's integrated graphics.",
+        "The community's Official Dual GPU Overview and Guide gives the setup order. The key detail is that your monitor must be plugged into the secondary GPU, not the one rendering the game; otherwise the final frames have to be copied back across PCIe and performance suffers badly."
+      ],
+      "list": [
+        "Install drivers for both GPUs. Mixed brands need both vendors' drivers.",
+        "Connect the monitor to the secondary GPU (the motherboard output if the secondary is integrated graphics).",
+        "On Windows 11, set the render GPU in Settings > System > Display > Graphics > Default graphics settings. Windows 10 needs a registry edit described in the guide.",
+        "In Lossless Scaling, open Settings > GPU & Display and set Preferred GPU to the secondary GPU. This only changes the app's GPU, not the game's.",
+        "Restart the PC, then check that the secondary GPU actually shows load while Lossless Scaling is running."
+      ]
+    },
+    {
+      "h": "What does a dual-GPU setup need?",
+      "body": [
+        "The guide says the slower PCIe slot limits the whole setup, and that physical x16 slots often run with fewer lanes. As a rough guide it rates PCIe 3.0 x4 as good for about 1080p at 360 fps, 1440p at 230 fps or 4K at 60 fps, and PCIe 4.0 x4 as good for about 1080p at 540 fps, 1440p at 320 fps or 4K at 165 fps. It does not recommend anything below PCIe 3.0 x4, and notes Intel Arc cards may need 8 lanes. Check your motherboard manual for how lanes are shared before buying a second card.",
+        "The secondary GPU must be fast enough to generate frames at your resolution and settings, or it becomes the bottleneck; the guide says more than 4GB of VRAM is rarely needed below 4K. Your power supply and case also need room for two cards. The guide lists some caveats: an AMD render GPU paired with an NVIDIA secondary may fail to launch games, mixing brands disables display-side features of the render GPU such as RTX HDR and DLDSR, and OpenGL games may run on the wrong GPU. Copying frames between GPUs can also cost some CPU-limited performance."
+      ]
+    },
+    {
+      "h": "Does Lossless Scaling add input lag?",
+      "body": [
+        "Yes. Like every interpolation-based frame generation, LSFG has to hold back a rendered frame so it can generate the in-between frames, so input latency goes up even though the frame counter goes up too. Responsiveness follows the base frame rate, not the generated one. A game running at 40 fps base and 80 fps after 2x will look smoother but will not feel like a native 80 fps game, and if turning LSFG on drops the base frame rate, it can feel worse than before.",
+        "The settings guides give the levers: keep GPU headroom so the base frame rate does not fall, use a higher base frame rate, keep Queue Target at 1 (0 is lower latency but less stable), use Max Frame Latency in the suggested range, use Sync Mode Default or Off rather than V-Sync, use DXGI capture if you want the lowest latency, and turn on Reflex or Anti-Lag in the game. A dual-GPU setup removes the frame-generation load from the main GPU, which is why the dual-GPU guide describes it as the lowest-latency way to run LSFG. For competitive shooters, most players leave frame generation off."
+      ]
+    },
+    {
+      "h": "Lossless Scaling vs DLSS and FSR frame generation",
+      "body": [
+        "DLSS Frame Generation and AMD's FSR frame generation are built into individual games. The game engine gives them extra information, such as motion vectors and depth, and they can draw the user interface separately, so they generally produce fewer artifacts around fast motion, text and HUD elements. They also tie into Reflex or Anti-Lag to keep latency down. The catch is that the game has to support them, and DLSS Frame Generation needs a recent NVIDIA RTX card.",
+        "Lossless Scaling only sees the finished image in the game window. That is why it works with any game and any GPU, including older cards, integrated graphics and games capped at 30 or 60 fps, but it also means more visible artifacts, especially on HUDs, crosshairs and fast-moving edges, and usually more latency. A simple rule: if a game offers DLSS or FSR frame generation and your GPU supports it, use that first. Use Lossless Scaling for everything else. Its spatial scalers (LS1, FSR, NIS) are also simpler than DLSS Super Resolution or FSR's in-game upscaling, which use temporal data from the engine."
+      ],
+      "table": {
+        "caption": "Lossless Scaling compared with built-in frame generation",
+        "head": ["", "Lossless Scaling (LSFG)", "DLSS / FSR frame generation"],
+        "rows": [
+          ["Game support needed", "No: works on any windowed game", "Yes: the game must implement it"],
+          ["GPU support", "NVIDIA, AMD, Intel, integrated graphics", "Depends on the vendor and GPU generation"],
+          ["Data used", "The captured image only", "Engine data such as motion vectors and depth"],
+          ["HUD and text artifacts", "More likely", "Less likely"],
+          ["Latency", "Higher; offset with headroom, Reflex or Anti-Lag, or a second GPU", "Lower, with integrated latency reduction"],
+          ["Cost", "Paid Steam app", "Included with the game and driver"]
+        ]
+      }
+    },
+    {
+      "h": "Fixes: when Lossless Scaling is not working",
+      "body": [
+        "Most problems come from the window mode, overlays, GPU headroom or capture settings. Work through these in order."
+      ],
+      "list": [
+        "Nothing happens when you press Scale: set the game to borderless or windowed, run Lossless Scaling as administrator, and select the game window within 5 seconds of clicking Scale.",
+        "The base frame rate drops a lot: the GPU is maxed out. Cap the frame rate lower, reduce graphics settings, lower Flow Scale, turn on the Performance toggle or use a fixed 2x multiplier.",
+        "The counter shows a much higher base frame rate than the game really runs at: an overlay is interfering. Disable Discord, NVIDIA and AMD overlays, crosshair tools, wallpaper apps and recorders; see [how to turn off the NVIDIA overlay](/how-to-turn-off-nvidia-overlay/) and [how to turn off the AMD overlay](/how-to-turn-off-amd-overlay/).",
+        "Stutter or uneven pacing: use a steady frame cap, keep Queue Target at 1 and Max Frame Latency in the suggested range, and avoid V-Sync inside the game.",
+        "Heavy ghosting or warping: raise the base frame rate, use a lower fixed multiplier instead of Adaptive, and raise Flow Scale.",
+        "NVIDIA GPU clocks stay low or usage drops: the best-settings guide suggests setting Power Management Mode to Prefer Maximum Performance in [NVIDIA Control Panel](/nvidia-control-panel/) under Manage 3D Settings.",
+        "Dual-GPU setup is slower than one GPU: check the monitor is plugged into the secondary GPU, that Preferred GPU is set to it, that both PCIe slots have enough lanes, and restart the PC."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using exclusive fullscreen", "Lossless Scaling captures the game window, so exclusive fullscreen usually fails unless the output goes to a second display. Switch the game to borderless or windowed first."],
+    ["Starting from a low base frame rate", "Frame generation smooths motion but does not add responsiveness. Below about 40 fps base, artifacts and latency get worse; the guides recommend 60 fps or more."],
+    ["Running the GPU at 100%", "On one GPU, LSFG competes with the game. With no headroom the base frame rate falls and the game can feel worse than without it. Cap the frame rate or lower settings to stay under about 95% usage."],
+    ["Plugging the monitor into the render GPU in a dual-GPU setup", "The final frames then have to be copied back across PCIe, which can make dual-GPU slower than single-GPU. The monitor belongs on the secondary GPU."],
+    ["Choosing it over built-in frame generation", "If a game supports DLSS or FSR frame generation on your GPU, that usually looks better and responds faster. Lossless Scaling is best for games and GPUs that lack it."]
+  ],
+  "bottomLine": "Lossless Scaling is a paid Steam app from THS that adds LSFG frame generation and upscaling to almost any game on any modern GPU. Buy it on Steam, run the game borderless or windowed, start with the newest LSFG version at a fixed 2x multiplier, cap the base frame rate at 40 to 60 fps or higher with GPU headroom to spare, and click Scale. Expect some added latency and HUD artifacts, so prefer DLSS or FSR frame generation where a game offers it. A second GPU driving the monitor removes the performance cost if your motherboard has the PCIe lanes for it.",
+  "faqs": [
+    {
+      "q": "What is Lossless Scaling?",
+      "a": "Lossless Scaling is a paid Windows app on Steam, made by the developer THS, that adds frame generation (LSFG) and spatial upscaling to games and other windowed apps. It works on the captured game window, so the game does not need to support it, and it runs on NVIDIA, AMD and Intel GPUs."
+    },
+    {
+      "q": "Is Lossless Scaling free?",
+      "a": "No. It is a paid app sold on Steam (app 993090). The price depends on your region and on Steam sales, so check the store page. There is no official free version, and Steam's normal refund policy applies."
+    },
+    {
+      "q": "Does Lossless Scaling work in fullscreen?",
+      "a": "Not in exclusive fullscreen. The Steam page says only windowed and borderless fullscreen are supported, although exclusive fullscreen may work if the app's output is sent to a second display. Borderless fullscreen gives you a full-screen picture and works with it."
+    },
+    {
+      "q": "What base frame rate do I need for Lossless Scaling frame generation?",
+      "a": "The community best-settings guide puts the minimum at 40 fps and recommends 60 fps or more. A steady, capped base frame rate with some GPU headroom gives the smoothest result and the least ghosting."
+    },
+    {
+      "q": "Does Lossless Scaling increase input lag?",
+      "a": "Yes. Frame generation holds back a frame to create the in-between ones, so latency rises and responsiveness follows the base frame rate. Keeping GPU headroom, Queue Target at 1, Sync Mode on Default or Off, and Reflex or Anti-Lag turned on keeps it down. A second GPU helps most."
+    },
+    {
+      "q": "Is Lossless Scaling better than DLSS frame generation?",
+      "a": "Usually not in games that support DLSS Frame Generation, because DLSS uses engine data such as motion vectors and handles the HUD separately, giving fewer artifacts and lower latency. Lossless Scaling wins on coverage: it works in any game and on GPUs that cannot run DLSS or FSR frame generation."
+    },
+    {
+      "q": "Can Lossless Scaling use a second GPU?",
+      "a": "Yes. Plug the monitor into the secondary GPU, set the game's render GPU in Windows graphics settings, then set Preferred GPU to the secondary card in Lossless Scaling's GPU & Display settings and restart. Both PCIe slots need enough lanes; the community guide advises at least PCIe 3.0 x4."
+    },
+    {
+      "q": "Does Lossless Scaling work on AMD and Intel graphics?",
+      "a": "Yes. It is not tied to one vendor. The Steam page lists modern integrated graphics as the minimum and recommends a GeForce RTX 30, Radeon RX 6000 or Intel Arc series GPU, with Windows 11 24H2 for the best experience."
+    }
+  ],
+  "sources": [
+    "Lossless Scaling Steam store page (store.steampowered.com/app/993090): developer and publisher, features, scalers, LSFG modes, window-mode support, dual-GPU note, system requirements and listed price",
+    "Lossless Scaling Guides (sageinfinity.github.io): Getting Started guide",
+    "Lossless Scaling Guides (sageinfinity.github.io): LS settings Info reference",
+    "Lossless Scaling Guides (sageinfinity.github.io): Best Settings and Tips",
+    "Lossless Scaling Guides (sageinfinity.github.io): Official Dual GPU Overview and Guide"
+  ],
+  "products": ["rtx-5070"],
+  "related": ["nvidia-app", "amd-adrenalin", "nvidia-control-panel", "nvidia-profile-inspector", "msi-afterburner", "how-to-turn-off-nvidia-overlay", "how-to-turn-off-amd-overlay"]
+}
