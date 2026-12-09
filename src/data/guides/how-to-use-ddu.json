@@ -125,7 +125,7 @@
     {
       "h": "AMD Cleanup Utility: AMD's own alternative to DDU",
       "body": [
-        "The AMD Cleanup Utility is a free tool from AMD's support site that removes AMD display drivers, AMD audio drivers and AMD Software. When you run it, it offers to restart Windows into Safe Mode, cleans out the files, registry entries and driver store copies, and then asks you to restart. Afterward the PC runs on Windows' basic display driver until you install a fresh AMD package.",
+        "The AMD Cleanup Utility is a free tool from AMD's support site that removes AMD display drivers, AMD audio drivers and AMD Software. When you run it, it offers to restart Windows into Safe Mode, cleans out the driver files and registry entries, and then asks you to restart. Afterward the PC runs on Windows' basic display driver until you install a fresh AMD package.",
         "Because it comes from AMD, it is the natural first choice for problems that are purely on the AMD side, such as a Radeon driver that will not install, a mismatch between AMD Software and the installed driver, or the errors covered on our [AMD error 182 and 207](/amd-software-error-182-207/) page. It only removes AMD components, though. If you are moving from NVIDIA to AMD, use DDU for the NVIDIA driver.",
         "The same precautions apply to both tools: download the driver you want to install next, disconnect from the internet, and keep the session short so Windows Update has no chance to install its own version."
       ],
