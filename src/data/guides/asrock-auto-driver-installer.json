@@ -1,0 +1,220 @@
+{
+  "slug": "asrock-auto-driver-installer",
+  "published": "2026-12-10",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "ASRock Auto Driver Installer: Install Drivers in 6 Steps",
+  "h1": "ASRock Auto Driver Installer",
+  "query": "asrock auto driver installer",
+  "description": "ASRock Auto Driver Installer sets up your board's drivers in 6 steps after Windows setup. How to use it, rerun it from the BIOS, turn it off or go manual.",
+  "dek": "What ASRock's Auto Driver Installer (ADI) is, why it pops up after a fresh Windows install, how to use it, how to bring it back or switch it off in the BIOS Tool menu, and how to get the same drivers from ASRock's support pages or APP Shop instead.",
+  "quickAnswer": "ASRock Auto Driver Installer (ADI) is a BIOS feature on ASRock motherboards that replaces the old driver DVD. With the Auto Driver Installer item in the BIOS Tool menu set to Enabled, which is the default, Windows shows a pop-up after installation asking whether to one-step-install the latest drivers. Say Yes, tick the drivers you want and click Update. It removes itself when it finishes; to run it again or stop it, set Auto Driver Installer to Enabled or Disabled under Tool in the BIOS.",
+  "intro": [
+    "If a notification in the corner of a brand-new Windows install asked whether you want to one-step-install the latest drivers from ASRock Auto Driver Installer, your motherboard put it there. ASRock's Software/BIOS Setup Guide describes the idea plainly: an optical drive or driver DVD is no longer needed, the board already has its Ethernet driver prepacked in the BIOS ROM, and once Windows is installed the Auto Driver Installer downloads and installs the rest.",
+    "This page covers what ADI is, the 6 steps ASRock gives for using it, where the BIOS switch sits, why it vanishes after one run, how to get drivers by hand from your board's page on asrock.com, which drivers matter most, and how ASRock Live Update & APP Shop fits in. The steps come from ASRock's own Software/BIOS Setup Guide and motherboard manual; menu wording can differ a little between board generations, so treat your board's guide as the final word."
+  ],
+  "stepsHeading": "How to Install Drivers with ASRock Auto Driver Installer",
+  "steps": [
+    {
+      "h": "Install Windows and connect to the internet",
+      "body": [
+        "ADI downloads every driver, so it needs a working connection. ASRock's guide says to connect the PC to the internet after installing Windows, and notes that if you boot without internet the installer will not appear; connect, wait a few seconds, and it pops up. A wired LAN connection is the safest bet, because ASRock says the Ethernet driver is prepacked in the BIOS ROM."
+      ]
+    },
+    {
+      "h": "Answer Yes to the pop-up notification",
+      "body": [
+        "Boot into Windows and a notification appears in the lower right corner asking: Do you want to one-step-install the latest drivers simply from ASRock Auto Driver Installer? Select Yes to install the tool. Select No only if you plan to install drivers yourself, because ASRock says choosing No removes the Auto Driver Installer."
+      ]
+    },
+    {
+      "h": "Open Auto Driver Installer",
+      "body": [
+        "When the download finishes, an Auto Driver Installer icon appears on the desktop and the installer window opens. If it does not open on its own, double-click the desktop icon."
+      ]
+    },
+    {
+      "h": "Choose the drivers and click Update",
+      "body": [
+        "The panel lists every available driver your motherboard supports. Tick the ones you want, or click Select All to tick everything and Unselect All to clear the list, then click Update to start downloading and installing. If there is nothing to install, click Finish to exit."
+      ]
+    },
+    {
+      "h": "Allow restarts during installation",
+      "body": [
+        "A message warns that during installation your system may reboot and continue installing the remaining items. Click Yes to continue. Save any open work first, and let the PC restart as many times as it needs; ADI picks up where it left off."
+      ]
+    },
+    {
+      "h": "Click OK when installation completes",
+      "body": [
+        "When every driver is in, a message says installation has been successfully completed and points you to ASRock's website for further drivers and utilities. Click OK. ASRock's guide says the Auto Driver Installer then uninstalls itself automatically. Open Device Manager afterwards and check that no device shows a yellow warning icon."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is ASRock Auto Driver Installer?",
+      "body": [
+        "Auto Driver Installer, which ASRock abbreviates to ADI, is ASRock's replacement for the driver disc that used to ship with motherboards. ASRock's Software/BIOS Setup Guide opens the section by saying an optical drive or driver DVD is no longer needed for driver installation. The board keeps its Ethernet driver inside the BIOS ROM, so Windows can get online, and ADI then downloads and installs the other drivers your board needs.",
+        "It is controlled by a BIOS setting, not by anything you download first. The BIOS Tool menu has an item called Auto Driver Installer with two options. ASRock's description of Enabled is that after you enter Windows with internet access, the Auto Driver Installer tool appears automatically. Disabled turns it off.",
+        "It is a one-time helper. It shows up once, installs what you pick and removes itself. For later driver updates ASRock points you to its website or to ASRock Live Update & APP Shop, both covered below."
+      ]
+    },
+    {
+      "h": "Do You Need to Use Auto Driver Installer?",
+      "body": [
+        "No. It saves time, but every driver it offers is also on your motherboard's page on asrock.com, and Windows will boot and run without it. ASRock itself lists a manual route for driver updates in the same guide.",
+        "It makes most sense on a fresh build or a clean Windows install: one Yes, one Select All and one Update gets the drivers ASRock lists for your board, without hunting through a download page. It makes least sense if you prefer to choose each driver and version yourself, or if you have just reinstalled Windows on a PC whose drivers you already keep in a folder.",
+        "If you are unsure, let it run. It installs only what you tick and removes itself afterwards, so there is no ASRock software left running in the background unless you install some yourself."
+      ]
+    },
+    {
+      "h": "How Do You Turn Auto Driver Installer On or Off in the BIOS?",
+      "body": [
+        "The switch is the Auto Driver Installer item in the BIOS Tool menu, set to Enabled or Disabled. ASRock says it is enabled by default, so first-time users do not need to change anything.",
+        "To reach it, [enter the ASRock BIOS](/how-to-enter-asrock-bios/) by pressing F2 or Delete right after powering on. The BIOS opens in EZ Mode; press F6 or click Advanced Mode for the full menus. ASRock's guide lists the top menu bar as Main, OC Tweaker, Advanced, Tool, H/W Monitor, Security, Boot and Exit. Open Tool, find Auto Driver Installer, choose Enabled or Disabled, then press F10 to save and exit.",
+        "The Tool menu also holds Instant Flash, the BIOS's built-in updater, which is covered in our guide to [updating an ASRock BIOS](/how-to-update-asrock-bios/). Menu layouts change between BIOS generations, so if the item is not under Tool on your board, check your board's Software/BIOS Setup Guide on asrock.com."
+      ],
+      "table": {
+        "caption": "Auto Driver Installer BIOS setting, from ASRock's Software/BIOS Setup Guide",
+        "head": ["Setting", "Where", "What it does"],
+        "rows": [
+          ["Enabled (default)", "Tool, Auto Driver Installer", "ADI appears automatically after you enter Windows with internet access"],
+          ["Disabled", "Tool, Auto Driver Installer", "ADI does not appear"],
+          ["Re-enable after a run", "Tool, Auto Driver Installer", "Brings ADI back after it has removed itself or you chose No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Run Auto Driver Installer Again?",
+      "body": [
+        "Go back into the BIOS and set Auto Driver Installer to Enabled. ASRock repeats this three times in its guide: if you select No at the pop-up, if there are no drivers to install and you click Finish, and after a completed installation, the tool is removed, and enabling the BIOS item is how you run it again.",
+        "After you save and restart, boot into Windows with the internet connected and the notification should return. Give it a few seconds after the network comes up."
+      ]
+    },
+    {
+      "h": "Why Doesn't Auto Driver Installer Pop Up?",
+      "body": [
+        "Work through these in order. They follow the conditions ASRock gives for the tool to appear."
+      ],
+      "list": [
+        "No internet. ASRock says the installer will not appear if you boot without internet. Plug in a network cable, wait a few seconds and it should pop up.",
+        "Network driver missing. The Ethernet driver is prepacked in the BIOS ROM, but Wi-Fi is not mentioned. If you rely on Wi-Fi, use a cable for this step or install the LAN or Wi-Fi driver from asrock.com first.",
+        "The BIOS item is Disabled. Check Tool, Auto Driver Installer in the BIOS and set it to Enabled.",
+        "It already ran. ADI removes itself after one run or after you choose No. Re-enable the BIOS item to get it back.",
+        "Settings were reset. Updating the BIOS, clearing the CMOS or loading defaults with F9 puts settings back to ASRock's defaults. Enabled is the default, so this usually brings ADI back rather than hiding it, but check the item if you changed it.",
+        "Your board or BIOS does not list it. If there is no Auto Driver Installer item at all, install drivers from your board's support page."
+      ]
+    },
+    {
+      "h": "How Do You Download ASRock Motherboard Drivers Manually?",
+      "body": [
+        "From your board's own page on asrock.com. ASRock's guide gives two routes: on the website, select Support, then Latest Drivers Update; or go to the product page of your motherboard and select Support, then Download, which is also where ASRock says to get APP Shop and its other utilities."
+      ],
+      "list": [
+        "Find your exact model, including suffixes such as WiFi, Pro-A, R2.0 or White. It is printed on the board, shown on the BIOS Main screen, and listed in Windows System Information as BaseBoard Product.",
+        "Open that model's page on asrock.com and select Support, then Download.",
+        "Make sure each download matches your version of Windows. The B850 Steel Legend WiFi manual, for example, lists Windows 10 64-bit and Windows 11 64-bit as supported operating systems.",
+        "If Windows has no network, start with the LAN or Wi-Fi driver, copied over on a USB drive from another PC.",
+        "Install the chipset driver next, then audio, Wi-Fi and Bluetooth and anything else listed, restarting when an installer asks.",
+        "Finish in Device Manager: no yellow warning icons means every device has a driver."
+      ]
+    },
+    {
+      "h": "Which ASRock Drivers Actually Matter?",
+      "body": [
+        "Network first. Without it, nothing else downloads. On the B850 Steel Legend WiFi, ASRock's manual lists a Dragon RTL8125BG 2.5G LAN chip and an 802.11be Wi-Fi 7 module with Bluetooth 5.4, so that board needs a LAN driver and a Wi-Fi and Bluetooth driver. The same manual notes that Wi-Fi 7's 6GHz band depends on Windows 11 and is activated through Windows Update and software updates where allowed.",
+        "Chipset next. On AMD boards this is AMD's chipset driver package, which handles power management and other platform features; our guide to [updating AMD chipset drivers](/how-to-update-amd-chipset-drivers/) covers it. Intel boards have an equivalent Intel chipset package on the same support page.",
+        "Then audio and anything else your board lists. The B850 Steel Legend WiFi uses a Realtek ALC4082 codec and lists Nahimic Audio, so its audio driver is worth installing for full jack and front-panel support. Graphics drivers come from AMD, Intel or Nvidia for your graphics card, not from ASRock's motherboard page, unless you use the processor's integrated graphics and the page lists a driver for them."
+      ]
+    },
+    {
+      "h": "What Is ASRock Live Update & APP Shop?",
+      "body": [
+        "It is ASRock's Windows app for getting software, BIOS files and drivers after the first setup. ASRock describes it as an online store for downloading software applications for your ASRock computer, with which you can keep your motherboard up to date in a few clicks. You download it from your motherboard's product page under Support, then Download, and it needs an internet connection.",
+        "The part that matters for drivers is the BIOS & Drivers tab, which lists recommended or critical BIOS and driver updates. Tick the items you want and click Update. The Apps tab lists ASRock utilities such as ASRock Motherboard Utility (A-Tuning) for fan curves and system info, and the RGB tool covered in our [Polychrome RGB guide](/asrock-polychrome-rgb-software/). The Setting page changes the language and server location and controls whether APP Shop runs at Windows startup.",
+        "Think of it as the ongoing counterpart to ADI: ADI runs once on a fresh Windows install, while APP Shop stays installed for later updates. Neither is required. If you prefer not to run extra ASRock software, the support page gives you the same drivers."
+      ]
+    },
+    {
+      "h": "Is ASRock Auto Driver Installer Safe?",
+      "body": [
+        "Yes. It is ASRock's own feature, switched on in your board's BIOS, and it shows you the driver list before installing anything. It installs only what you tick and then removes itself.",
+        "The usual complaint is surprise rather than safety: the notification appears on a fresh Windows install before you have downloaded anything. If you would rather manage drivers yourself, choose No or set the BIOS item to Disabled. For where ASRock's software and support stand compared with other brands, see [is ASRock a good brand](/is-asrock-a-good-brand/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Running it on Wi-Fi only",
+      "ASRock says the Ethernet driver is prepacked in the BIOS ROM. If you have no cable, Windows may have no network and ADI will not appear. Use a LAN cable for setup, or install the Wi-Fi driver from asrock.com first."
+    ],
+    [
+      "Clicking No and waiting for it to return",
+      "Choosing No removes the Auto Driver Installer. It will not come back until you set Auto Driver Installer to Enabled under Tool in the BIOS."
+    ],
+    [
+      "Leaving work open during installation",
+      "ASRock warns the system may reboot during installation and continue afterwards. Save and close everything before you click Update."
+    ],
+    [
+      "Expecting ADI for later updates",
+      "ADI is a one-time installer that uninstalls itself. For later driver and BIOS updates use your board's support page or the BIOS & Drivers tab in ASRock Live Update & APP Shop."
+    ],
+    [
+      "Downloading drivers for the wrong board",
+      "ASRock model names differ by one suffix, such as WiFi or R2.0. Check the exact model on the board or in the BIOS before you download anything from asrock.com."
+    ]
+  ],
+  "bottomLine": "ASRock Auto Driver Installer is a BIOS-controlled helper that installs your board's drivers once after a clean Windows install. Connect to the internet, answer Yes to the pop-up, tick the drivers and click Update, and let the PC reboot if it needs to. It removes itself afterwards; to run it again or stop it, set Auto Driver Installer to Enabled or Disabled under Tool in the BIOS. For later updates, use your board's Support, Download page on asrock.com or the BIOS & Drivers tab in ASRock Live Update & APP Shop.",
+  "faqs": [
+    {
+      "q": "What is ASRock Auto Driver Installer?",
+      "a": "A BIOS feature on ASRock motherboards that replaces the driver DVD. After a fresh Windows install with internet access, it pops up, lists the drivers your board supports and downloads and installs the ones you select."
+    },
+    {
+      "q": "How do I disable ASRock Auto Driver Installer?",
+      "a": "Enter the BIOS with F2 or Delete, press F6 for Advanced Mode, open the Tool menu and set Auto Driver Installer to Disabled. Press F10 to save and exit."
+    },
+    {
+      "q": "How do I run ASRock Auto Driver Installer again?",
+      "a": "Set Auto Driver Installer to Enabled under Tool in the BIOS, save, and boot into Windows with the internet connected. The tool removes itself after each run or if you choose No, so re-enabling the BIOS item is how ASRock says to bring it back."
+    },
+    {
+      "q": "Why is ASRock Auto Driver Installer not showing up?",
+      "a": "Usually there is no internet connection, the BIOS item is Disabled, or the tool already ran and removed itself. Connect a LAN cable, check Tool, Auto Driver Installer in the BIOS and set it to Enabled."
+    },
+    {
+      "q": "Does Auto Driver Installer need internet?",
+      "a": "Yes. ASRock says an internet connection is a prerequisite and the installer will not appear without one. The Ethernet driver is prepacked in the BIOS ROM so a wired connection can work before other drivers are installed."
+    },
+    {
+      "q": "Where do I download ASRock motherboard drivers?",
+      "a": "On asrock.com, open your exact motherboard's product page and select Support, then Download. ASRock's guide also points to Support, Latest Drivers Update on its website."
+    },
+    {
+      "q": "Is ASRock APP Shop the same as Auto Driver Installer?",
+      "a": "No. ADI runs once after a fresh Windows install and uninstalls itself. ASRock Live Update & APP Shop is an app you download from your board's support page and keep, with a BIOS & Drivers tab for later updates."
+    },
+    {
+      "q": "Does Auto Driver Installer stay on my PC?",
+      "a": "No. ASRock's guide says the Auto Driver Installer tool is uninstalled automatically once driver installation is completed. The drivers it installed stay."
+    }
+  ],
+  "sources": [
+    "ASRock H510M-H2/M.2 SE Software/BIOS Setup Guide, Version 1.0 (download.asrock.com/Manual/Software/H510M-H2M.2%20SE/Software_BIOS%20Setup%20Guide_English.pdf): Auto Driver Installer steps and notes, ASRock Live Update & APP Shop, A-Tuning, Entering BIOS Setup, UEFI menu bar, Tools screen, Exit screen",
+    "ASRock B850 Steel Legend WiFi motherboard manual (download.asrock.com/Manual/B850%20Steel%20Legend%20WiFi.pdf): specifications (LAN, Wi-Fi 7, audio, supported OS), USB BIOS Flashback"
+  ],
+  "products": [
+    "asrock-b850-steel-legend-wifi"
+  ],
+  "related": [
+    "how-to-update-asrock-bios",
+    "how-to-enter-asrock-bios",
+    "asrock-polychrome-rgb-software",
+    "is-asrock-a-good-brand",
+    "how-to-update-amd-chipset-drivers"
+  ]
+}
