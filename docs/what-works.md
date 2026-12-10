@@ -268,6 +268,21 @@ overlay.exe FAQs. "Resizable bar" and "nvidia studio driver" seeds returned only
 **Next targets:** AMD chipset drivers (15,195; check `/how-to-update-amd-chipset-drivers/` CTR first), DLSS 5
 manager (4,337), NVIDIA clipping software (1,987); check dell-supportassist CTR on 11 Dec.
 
+**10 Dec:** ~80 search visits in 24h (Bing 29, DuckDuckGo 25, Brave 21, Yahoo 5). Bing latest day 8 Dec: 6,819
+impressions / 32 clicks (the 7 Dec jump held: two days at 6,800-8,100 vs ~4,600 before). Beating 7-day average:
+`/nvidia-control-panel` (8 vs 2.1, fifth day up, now the top search page), `/gigabyte-control-center` (4 vs 1.3: first
+gain after the 8 Dec "Download and Install in 5 Steps" retitle), `/how-to-update-asrock-bios` (5 vs 2.7, frozen). 9 Dec
+pages on day 1: `/dlss-swapper` 3 visitors, `/lossless-scaling` 3, `/nvidia-shadowplay` 2. 4 Dec `/rtx-4050-laptop-gpu-equivalent`
+2 search visits. **Learned: the "<Brand> <App>: Download and Install in N Steps" retitle works on board-maker apps
+(Gigabyte Control Center lifted in 2 days); apply it to more board/PC-maker pages. Brand support pages (drivers, legacy
+apps) next to the winning brand-app pages are the next cluster.** Bing related keywords (US, 3 months): msi drivers 6,420
+(+ msi motherboard drivers 2,687), gigabyte drivers 5,243 (+ motherboard 953), msi dragon center 3,157 (+ dragon center
+1,898), g sync enable 1,053 + g-sync 1,060. Wrote all four. Rewrote `/dell-supportassist/` (691 impr / 1 click, pos 8;
+top query "dell support assist" 105 impr): title now "Dell Support Assist: Download and Update Drivers in 5 Steps".
+"Gigabyte easy tune" (86) too small; aura sync and armoury crate uninstall tool already covered.
+**Next targets:** msi support (4,709), asus drivers, nvidia "manage 3d settings" (1,840), gsync test (964); check
+`/dell-supportassist/` CTR on 17 Dec and the 9 Dec pages on 16 Dec.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages
