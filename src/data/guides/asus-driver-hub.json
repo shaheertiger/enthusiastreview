@@ -1,0 +1,184 @@
+{
+  "slug": "asus-driver-hub",
+  "published": "2026-12-10",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "ASUS Driver Hub: Download and Update Drivers in 5 Steps",
+  "h1": "ASUS DriverHub: How to Install It and Update Motherboard Drivers",
+  "query": "asus driver hub",
+  "description": "ASUS DriverHub updates motherboard drivers in 5 steps once you enable it in the BIOS. Manual downloads, DriverHub vs Armoury Crate and MyASUS, removal, fixes.",
+  "dek": "What ASUS's motherboard driver tool does, which boards support it, how the BIOS installs it, how to update drivers with it, and how to get the same drivers by hand from the ASUS support site.",
+  "quickAnswer": "ASUS DriverHub is ASUS's free driver tool for its desktop motherboards. It detects your board model and installed driver versions and lists the updates available. To get it, enter the BIOS, press F7 for Advanced Mode, open Tool, select ASUS DriverHub and set Download & Install ASUS DriverHub APP to Enabled. Windows then offers to install it on the next boot. Without it, download drivers from your board's support page under Driver & Utility.",
+  "intro": [
+    "ASUS DriverHub is the tool ASUS offers for keeping motherboard drivers current: chipset, LAN, Wi-Fi, Bluetooth, audio and the other packages on your board's support page. ASUS describes it as an integrated driver download website that detects the motherboard model and the driver versions on your PC, lists the updates in one place and syncs with the tool page in Armoury Crate. Many owners first meet it as a pop-up in a fresh Windows install, because the BIOS can install it for you.",
+    "This guide covers which boards support DriverHub, how the BIOS option installs it, how to update drivers with it, the manual alternative on the ASUS support site, how DriverHub differs from Armoury Crate and MyASUS, how to remove it, and fixes for the common problems. Facts come from ASUS's own support FAQs. Menu labels change between BIOS and app versions, so where a label varies we describe what to look for."
+  ],
+  "stepsHeading": "How to Install ASUS DriverHub and Update Drivers, Step by Step",
+  "steps": [
+    {
+      "h": "Check that your board supports DriverHub",
+      "body": [
+        "Open your motherboard's product page on asus.com (or rog.asus.com for ROG boards), go to Tech Specs and look in the Software Features section. ASUS says that is where to confirm DriverHub support. If it is not listed, your board does not use DriverHub; download drivers from the support page as explained further down."
+      ]
+    },
+    {
+      "h": "Enable the DriverHub option in the BIOS",
+      "body": [
+        "Restart and press Delete or F2 to enter the BIOS, then press F7 if it opens in EZ Mode. In Advanced Mode, open the Tool menu, select ASUS DriverHub and set Download & Install ASUS DriverHub APP to Enabled. Save and exit. Our guide on [how to enter ASUS BIOS](/how-to-enter-asus-bios/) covers the keys if Delete does not work."
+      ]
+    },
+    {
+      "h": "Accept the install prompt in Windows",
+      "body": [
+        "Boot into Windows with a working internet connection. When the DriverHub installation notification appears, choose Yes, accept the user software authorization and click Finish when the install succeeds. If the prompt does not appear, ASUS's fix is to check the network or connect the board with a wired Ethernet cable first."
+      ]
+    },
+    {
+      "h": "Open DriverHub and install the updates",
+      "body": [
+        "Click ASUS DriverHub on the desktop and go to Available Updates. You can open the drop-down list and install drivers one at a time, or click Install All to take every listed update. Installing one at a time is the safer choice if a particular driver has caused trouble before, because you can see which package changed what."
+      ]
+    },
+    {
+      "h": "Restart and check the history",
+      "body": [
+        "When the installs finish, DriverHub asks whether to Restart now so the new drivers take effect, or Restart later. Save your work and restart. Afterwards, System Installation History lists each item it installed with the date, which is the quickest way to confirm that an update went through."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is ASUS DriverHub?",
+      "body": [
+        "ASUS DriverHub is a driver update tool for ASUS desktop motherboards. In ASUS's words it is an integrated driver download website that can automatically detect the motherboard model and driver version of your computer, shows the available driver updates as a list, and syncs with the tool page in Armoury Crate. It is free, and it is installed through an option in the board's BIOS or downloaded from ASUS.",
+        "ASUS's introduction describes five main pages in the app:"
+      ],
+      "list": [
+        "Available Updates: driver updates newer than what is installed, with a drop-down to pick individual items and an Install All button.",
+        "System Installation History: the items DriverHub installed and the date of each.",
+        "About this computer: the BIOS, motherboard and operating system versions, model and dates.",
+        "Devices and Drivers: the devices in the PC and their current driver versions, with details on click.",
+        "Standalone Packages: packages you can download on their own, outside the update list.",
+        "Settings: how often DriverHub notifies you of updates, and the display language."
+      ]
+    },
+    {
+      "h": "Which ASUS Motherboards Support DriverHub?",
+      "body": [
+        "ASUS does not publish one list in its DriverHub FAQ. Instead it says to check the Software Features section under Tech Specs on your board's product page. The example board in ASUS's own walkthrough is the ROG CROSSHAIR X870E HERO, so recent ROG boards are clearly covered; for any other board, the Tech Specs page is the answer.",
+        "DriverHub is a motherboard tool. ASUS laptops, all-in-ones and gaming handhelds get their driver updates through MyASUS instead, and ASUS's general download FAQ points those products to MyASUS's System Update or the support site. If your board's Tech Specs do not list DriverHub, the BIOS will not have the option and you will update drivers by hand."
+      ]
+    },
+    {
+      "h": "Where Do You Download ASUS DriverHub?",
+      "body": [
+        "There are two routes. The BIOS route is the one ASUS documents step by step: enable Download & Install ASUS DriverHub APP under Tool in Advanced Mode, then accept the prompt that appears in Windows. The board needs a working network connection at that point, so set up Wi-Fi or plug in a LAN cable before the first boot.",
+        "The second route is a direct download. ASUS's DriverHub FAQ answers \"How to download DriverHub?\" with a link to its DriverHub page at driverhub.asus.com. Use that link or your board's support page, not a third-party download site, because a driver tool runs with administrator rights.",
+        "Whichever route you use, DriverHub only offers what ASUS publishes for your board. For a graphics card, get the driver from NVIDIA, AMD or Intel instead; see our guides on [updating NVIDIA drivers](/how-to-update-nvidia-drivers/) and [updating AMD drivers](/how-to-update-amd-drivers/)."
+      ]
+    },
+    {
+      "h": "How Do You Download ASUS Drivers Without DriverHub?",
+      "body": [
+        "Every driver DriverHub installs is also on your board's support page, and many builders prefer to download by hand. ASUS's FAQ on searching and downloading drivers gives these steps:"
+      ],
+      "list": [
+        "Go to the ASUS support site (or use the Download Center link under Service Resources), type your exact model name, such as the one printed on the board, and press Enter.",
+        "In the results, choose the Support category, then Driver & Tools.",
+        "Open the Driver & Utility tab and the Driver & Tools category. If there is a model selector, pick your model.",
+        "Scroll down and choose your operating system version. ASUS only provides drivers and utilities for the operating systems it supports.",
+        "Find the driver and click Download. Show all reveals older versions in a category; EXPAND ALL shows every driver and utility.",
+        "For the BIOS, use the BIOS & FIRMWARE category on the same tab, then flash it as our [ASUS BIOS update](/how-to-update-asus-bios/) guide explains."
+      ],
+      "table": {
+        "caption": "Ways to get ASUS motherboard drivers",
+        "head": ["Method", "Best for", "What you do"],
+        "rows": [
+          ["ASUS DriverHub", "Supported boards, keeping drivers current with little effort", "Enable in BIOS, then use Available Updates"],
+          ["Support page, Driver & Utility", "Any ASUS board, choosing exact versions", "Search model, pick OS, click Download"],
+          ["Armoury Crate", "Boards where you already use it for lighting and fans", "Check its driver and utility update page"],
+          ["Windows Update", "Basic drivers after a clean install", "Settings, Windows Update, Optional updates"]
+        ]
+      }
+    },
+    {
+      "h": "What Order Should You Install Motherboard Drivers In?",
+      "body": [
+        "DriverHub's Install All handles the order for you. When you install by hand, a common order is chipset first, then restart, then the network drivers (LAN, Wi-Fi, Bluetooth) so you stay online, then audio and the rest, and finally any utilities you want. Restart when an installer asks.",
+        "Take the chipset driver from your board's page or the chipset maker. For AMD boards, our guide to [updating AMD chipset drivers](/how-to-update-amd-chipset-drivers/) covers AMD's own installer. On Intel boards, the [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) can check Intel components, though ASUS's page remains the reference for your board."
+      ]
+    },
+    {
+      "h": "DriverHub vs Armoury Crate vs MyASUS: Which ASUS Tool Do You Need?",
+      "body": [
+        "ASUS has three apps that can update drivers, and the right one depends on the device. DriverHub is the lightweight driver tool for motherboards. [Armoury Crate](/armoury-crate/) is the larger control hub for ASUS motherboards, graphics cards and peripherals, covering [Aura Sync](/asus-aura-sync-rgb-software/) lighting, fan settings and device options; ASUS says DriverHub syncs with Armoury Crate's tool page. [MyASUS](/myasus/) is the support app for ASUS laptops, desktops, all-in-ones and handhelds, with System Update for BIOS, drivers and firmware.",
+        "On a custom build with an ASUS board, pick DriverHub if all you want is drivers, and Armoury Crate if you also want lighting control. Some ASUS boards can also install MyASUS from the BIOS, but on motherboards ASUS lists it for system information, TaskFirst bandwidth control, Wi-Fi diagnosis and support contacts, not driver updates."
+      ],
+      "table": {
+        "caption": "ASUS DriverHub, Armoury Crate and MyASUS compared",
+        "head": ["", "DriverHub", "Armoury Crate", "MyASUS"],
+        "rows": [
+          ["Main job", "Motherboard driver updates", "Lighting, fans, device settings, updates", "Support, updates, diagnosis for ASUS PCs"],
+          ["Main devices", "ASUS desktop motherboards", "ASUS boards, GPUs, ROG and TUF laptops, peripherals", "ASUS laptops, desktops, all-in-ones, handhelds"],
+          ["BIOS install option", "Download & Install ASUS DriverHub APP", "Armoury Crate download option under Tool", "Download & Install MyASUS Service & app"],
+          ["Where to get it", "BIOS prompt or ASUS DriverHub page", "BIOS prompt or board support page", "Preinstalled or Microsoft Store"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Stop or Remove ASUS DriverHub?",
+      "body": [
+        "To uninstall it, open Windows Settings, Apps, Installed apps (Apps and features on Windows 10), find ASUS DriverHub and choose Uninstall, then restart. ASUS's DriverHub FAQ does not give its own uninstall steps, so this is the standard Windows method.",
+        "To stop the BIOS offering it again after a reinstall of Windows, go back to Advanced Mode, Tool, ASUS DriverHub and set Download & Install ASUS DriverHub APP to Disabled. The Armoury Crate and MyASUS install options sit in the same Tool menu, so check those too if you want a clean Windows without ASUS apps. Armoury Crate is the one that needs ASUS's dedicated Armoury Crate Uninstall Tool for a full removal.",
+        "If you only want fewer pop-ups, keep DriverHub and lower the notification frequency in its Settings page."
+      ]
+    },
+    {
+      "h": "Is ASUS DriverHub Safe?",
+      "body": [
+        "It is ASUS's own software, offered through the BIOS of supported boards and from ASUS's DriverHub page, and the drivers it installs are the same ones on your board's support page. The two safety rules are the same as for any driver tool: get it only from ASUS, and keep it updated or remove it if you do not use it. Software that installs drivers runs with high privileges, so an old, forgotten copy is worth either updating or uninstalling.",
+        "If you prefer full control, leave the BIOS option disabled and download drivers by hand from Driver & Utility. You lose nothing in terms of driver versions, only the convenience of the update list."
+      ]
+    },
+    {
+      "h": "Why Is ASUS DriverHub Not Working?",
+      "body": [
+        "Work through these in order:"
+      ],
+      "list": [
+        "No install prompt after enabling the BIOS option: ASUS's answer is to confirm the network works, or connect the board with a wired network cable, then restart. A fresh Windows install often lacks the Wi-Fi driver, so Ethernet is the reliable route.",
+        "No DriverHub option in the BIOS: check Software Features under Tech Specs on your board's page. If DriverHub is not listed, the board does not support it. If it is listed but the option is missing, check the board's BIOS & FIRMWARE downloads for a newer BIOS and its release notes.",
+        "The prompt appears every time Windows is reinstalled: that is the BIOS option doing its job. Set it to Disabled if you do not want it.",
+        "A driver install fails: restart and try that one driver again on its own from Available Updates, or download it from the board's support page and run the installer by hand.",
+        "A device misbehaves after an update: download the previous version from the support page (Show all lists older versions) and install it, or roll the driver back in Device Manager.",
+        "DriverHub and Armoury Crate both offer updates: ASUS says they sync, so install from one of them, not both at the same moment."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Enabling the BIOS option with no network", "DriverHub downloads itself on first boot. Without a working connection the prompt never appears, and a new Windows install often has no Wi-Fi driver yet. Plug in an Ethernet cable before that first boot."],
+    ["Downloading DriverHub from a third-party site", "A driver tool runs with administrator rights. Get it only through your board's BIOS option, its support page or ASUS's own DriverHub page."],
+    ["Expecting DriverHub to update the GPU driver", "DriverHub covers what ASUS publishes for your motherboard. Install the graphics driver from NVIDIA, AMD or Intel separately."],
+    ["Picking the wrong operating system on the support page", "ASUS only provides drivers for supported operating systems, and the list changes with the OS you select. Choose your exact Windows version before you download."],
+    ["Running Install All and three other tools at once", "Two updaters installing the same driver can leave a half-installed package. Use DriverHub or Armoury Crate or a manual download for a given driver, then restart."]
+  ],
+  "bottomLine": "ASUS DriverHub is a simple, free way to keep a supported ASUS motherboard's drivers current: check Tech Specs for support, set Download & Install ASUS DriverHub APP to Enabled under Tool in the BIOS, accept the prompt in Windows and use Available Updates. If you would rather choose versions yourself, the board's support page has every driver under Driver & Utility. Use Armoury Crate if you also want lighting control, and MyASUS on ASUS laptops and prebuilt PCs.",
+  "faqs": [
+    {"q": "What is ASUS DriverHub?", "a": "ASUS DriverHub is ASUS's free driver update tool for its motherboards. It detects the board model and installed driver versions, lists available updates, installs them one by one or all at once, and keeps an installation history. ASUS says it syncs with Armoury Crate's tool page."},
+    {"q": "How do I install ASUS DriverHub?", "a": "Enter the BIOS, press F7 for Advanced Mode, open Tool, select ASUS DriverHub and set Download & Install ASUS DriverHub APP to Enabled. Save, boot Windows with a network connection, choose Yes at the prompt, accept the authorization and click Finish."},
+    {"q": "Does my ASUS motherboard support DriverHub?", "a": "Check the Software Features section under Tech Specs on your board's product page. ASUS says that is where DriverHub support is listed. If it is not there, download drivers from the board's support page instead."},
+    {"q": "Why does the DriverHub install prompt not appear?", "a": "Usually the PC is not online yet. ASUS says to check the network connection or connect the motherboard with a wired network cable, then restart. A new Windows install may not have the Wi-Fi driver, so Ethernet is the safer choice."},
+    {"q": "How do I download ASUS motherboard drivers manually?", "a": "Search your model on the ASUS support site, open Support, Driver & Tools, then the Driver & Utility tab. Choose your operating system, find the driver and click Download. The BIOS is in the BIOS & FIRMWARE category."},
+    {"q": "Is DriverHub the same as Armoury Crate?", "a": "No. DriverHub only handles driver updates for motherboards. Armoury Crate also controls Aura Sync lighting, fans and device settings for ASUS boards, graphics cards and peripherals. ASUS says DriverHub syncs with Armoury Crate's tool page."},
+    {"q": "How do I uninstall ASUS DriverHub?", "a": "Open Windows Settings, Apps, Installed apps, find ASUS DriverHub and choose Uninstall, then restart. To stop the BIOS installing it again, set Download & Install ASUS DriverHub APP to Disabled under Tool in Advanced Mode."},
+    {"q": "Does DriverHub work on ASUS laptops?", "a": "DriverHub is a motherboard tool. ASUS laptops, all-in-ones and handhelds get driver, BIOS and firmware updates through MyASUS System Update, or from the model's support page under Driver & Utility."}
+  ],
+  "sources": [
+    "ASUS support: [Motherboard] Introduction to ASUS DriverHub (BIOS settings, installation, function introduction and Q&A)",
+    "ASUS support: How to search and download Drivers, Utilities, BIOS, and User Manuals",
+    "ASUS support: [Motherboard] MyASUS introduction",
+    "ASUS support: [ASUS Armoury Crate] Armoury Crate FAQ"
+  ],
+  "related": ["myasus", "armoury-crate", "how-to-update-asus-bios", "how-to-enter-asus-bios", "asus-aura-sync-rgb-software"]
+}
