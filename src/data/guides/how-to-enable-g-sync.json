@@ -1,0 +1,221 @@
+{
+  "slug": "how-to-enable-g-sync",
+  "published": "2026-12-10",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "How to Enable G-Sync: 5 Steps in NVIDIA Control Panel",
+  "h1": "How to Enable G-Sync on an NVIDIA GPU",
+  "query": "how to enable g-sync",
+  "description": "Enable G-Sync in 5 steps: turn on Adaptive Sync in the monitor menu, then NVIDIA Control Panel, Display, Set up G-SYNC, tick Enable and Apply. Test it too.",
+  "dek": "What G-Sync, G-Sync Compatible and G-Sync Ultimate mean, the GPU and cable you need, the five steps in the NVIDIA Control Panel, the V-Sync settings NVIDIA documents, and how to test it and fix a missing option.",
+  "quickAnswer": "Turn on Adaptive Sync, FreeSync or VRR in your monitor's on-screen menu and connect it to your GeForce card with DisplayPort. Then open the NVIDIA Control Panel, go to Display, Set up G-SYNC, tick Enable G-SYNC/G-SYNC Compatible, choose full screen or windowed and full screen mode, and click Apply. To confirm it works, open the Display menu and turn on the G-SYNC indicator.",
+  "intro": [
+    "This guide is for anyone with a GeForce graphics card and a monitor or TV that supports variable refresh rate, whether it is sold as G-Sync, G-Sync Compatible, FreeSync or Adaptive Sync. It explains what the three G-Sync tiers mean, what hardware NVIDIA says you need, and the exact steps in the NVIDIA Control Panel.",
+    "After the steps, it covers the V-Sync and latency settings NVIDIA recommends alongside G-Sync, how to check that G-Sync is actually running with the on-screen indicator or NVIDIA's Pendulum demo, what is different on gaming laptops, and what to do when the Set up G-SYNC page is missing."
+  ],
+  "stepsHeading": "How to Enable G-Sync, Step by Step",
+  "steps": [
+    {
+      "h": "Turn on variable refresh rate in the monitor menu",
+      "body": [
+        "Open your monitor's on-screen display with the buttons or joystick on the monitor itself and find the option called Adaptive Sync, FreeSync, VRR or G-SYNC, usually under a Gaming or Display menu. Switch it on. NVIDIA's own G-SYNC Compatible instructions start with this step, because the graphics card cannot use a feature the monitor has switched off. Monitors with a built-in NVIDIA G-SYNC processor usually have it on by default."
+      ]
+    },
+    {
+      "h": "Connect the monitor with DisplayPort and update the driver",
+      "body": [
+        "NVIDIA's G-SYNC Compatible instructions tell you to connect the monitor to the graphics card with a DisplayPort cable. HDMI works only for the HDMI 2.1 VRR setups described further down. Then install the latest GeForce Game Ready Driver, through the NVIDIA App or nvidia.com; see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). NVIDIA says monitors it has validated as G-SYNC Compatible get G-Sync switched on automatically by the driver."
+      ]
+    },
+    {
+      "h": "Open Set up G-SYNC in the NVIDIA Control Panel",
+      "body": [
+        "Right-click the desktop (on Windows 11, click Show more options first) and choose NVIDIA Control Panel, or search for it from the Start menu. In the tree on the left, under Display, click Set up G-SYNC. If the Control Panel will not start, see [NVIDIA Control Panel not opening](/nvidia-control-panel-not-opening/)."
+      ]
+    },
+    {
+      "h": "Tick Enable G-SYNC/G-SYNC Compatible and pick a mode",
+      "body": [
+        "Tick the Enable G-SYNC/G-SYNC Compatible box. Then choose Enable for full screen mode or Enable for windowed and full screen mode. NVIDIA's help says full screen mode is the one to use if G-Sync gives you trouble in windowed apps, and windowed and full screen mode is the one to use if you want G-Sync in borderless and windowed games too.",
+        "If your display is G-SYNC Compatible, or is a variable refresh rate monitor NVIDIA has not validated, select the display under Select a display and also tick Enable settings for the selected display model."
+      ]
+    },
+    {
+      "h": "Click Apply and check the refresh rate",
+      "body": [
+        "Click Apply. The screen may flicker or go black for a moment while the driver resets the display. NVIDIA's help says turning on G-SYNC sets the refresh rate to the display's highest available rate. To confirm, open Display, Change resolution and check that the refresh rate shows your monitor's maximum, such as 144Hz or 240Hz, then turn on the G-SYNC indicator as described below and launch a game."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is G-Sync?",
+      "body": [
+        "G-Sync is NVIDIA's name for variable refresh rate (VRR). Normally a monitor refreshes at a fixed rate, such as 144 times a second, whatever the game is doing. When the graphics card finishes frames at a different pace, you get tearing, where parts of two frames show at once. V-Sync removes tearing by making the GPU wait for the monitor, but it adds input lag and can stutter when the frame rate drops.",
+        "With G-Sync, the monitor waits for the graphics card instead: each refresh happens when a new frame is ready. NVIDIA's latency guide describes the result as no tearing while the frame rate is below the refresh rate, without the extra lag of V-Sync. It matters most when your frame rate moves around below the monitor's maximum, which is most of the time in demanding games."
+      ]
+    },
+    {
+      "h": "G-Sync vs G-Sync Compatible vs G-Sync Ultimate",
+      "body": [
+        "NVIDIA sorts displays into three tiers. The difference is mainly whether the monitor has NVIDIA's own G-SYNC processor inside. A FreeSync or Adaptive Sync monitor that NVIDIA has not tested can still often be used through the G-SYNC Compatible setting, but NVIDIA says on unvalidated displays it may work, may work partly or may not work at all."
+      ],
+      "table": {
+        "caption": "G-Sync tiers as NVIDIA describes them",
+        "head": ["Tier", "NVIDIA processor in the monitor", "What NVIDIA says it gets"],
+        "rows": [
+          ["G-SYNC Ultimate", "Yes, NVIDIA's top G-SYNC processors", "Everything in G-SYNC plus high-end HDR, contrast and color, and low-latency play"],
+          ["G-SYNC", "Yes", "No tearing, stutter or added input lag, full VRR range (NVIDIA says 1Hz up to the panel's maximum), variable overdrive"],
+          ["G-SYNC Compatible", "No", "Validated by NVIDIA for a baseline tear-free, stutter-free VRR experience"],
+          ["Unvalidated FreeSync or Adaptive Sync", "No", "Can be enabled manually; NVIDIA does not promise it works"]
+        ]
+      }
+    },
+    {
+      "h": "What do you need for G-Sync?",
+      "body": [
+        "NVIDIA's Control Panel help lists the requirements. The graphics card side is easy to meet today: any GeForce GTX 10 Series card or newer covers both kinds of display. The cable is where most setups go wrong."
+      ],
+      "list": [
+        "Graphics card: NVIDIA's help says monitors with a G-SYNC processor need a GeForce GTX 650 Ti BOOST or higher, and G-SYNC Compatible displays need a Pascal-generation GPU or later, which means GeForce GTX 10 Series or newer. AMD and Intel graphics cannot run G-Sync.",
+        "Operating system: G-SYNC Compatible displays need Windows 10 or later.",
+        "Monitor: a G-SYNC or G-SYNC Ultimate monitor, a G-SYNC Compatible monitor, or a FreeSync or Adaptive Sync monitor you are willing to try unvalidated.",
+        "Connection for monitors: NVIDIA's G-SYNC Compatible steps say to use a DisplayPort cable.",
+        "Connection for TVs: NVIDIA says GeForce RTX 30 and 40 Series cards support HDMI 2.1 VRR for G-SYNC Compatible TVs, using a certified 48Gbps Ultra High Speed HDMI cable.",
+        "Setup: the G-Sync display must be connected, switched on and set as your primary display, and the game must support it, which most full screen games do."
+      ]
+    },
+    {
+      "h": "Does G-Sync work over HDMI?",
+      "body": [
+        "For a G-SYNC Compatible TV, yes, on supported cards. NVIDIA's HDMI 2.1 article says GeForce RTX 30 and 40 Series graphics cards support HDMI 2.1 variable refresh rate and names LG (2019 models on), Samsung (2020 on), Philips UK (2020 on) and Panasonic UK (2023 on) as makers of G-SYNC Compatible HDMI 2.1 TVs, noting some need a firmware update first. You need an HDMI 2.1 48Gbps Ultra High Speed certified cable, and some TVs only support it on one specific HDMI port.",
+        "On the TV, turn on the HDMI 2.1, VRR or G-SYNC Compatible setting, whose name differs by maker; look in the TV's manual. Then set up G-Sync in the NVIDIA Control Panel the same way as for a monitor.",
+        "For a PC monitor, NVIDIA's G-SYNC Compatible steps call for DisplayPort. If a monitor does not offer G-Sync over HDMI on your card, switching to a DisplayPort cable is the first fix to try."
+      ]
+    },
+    {
+      "h": "Should you turn V-Sync on with G-Sync?",
+      "body": [
+        "This is the setting people argue about most. NVIDIA's system latency guide gives a clear recommendation for G-Sync users who want no tearing at all: turn V-Sync on in the NVIDIA Control Panel and enable NVIDIA Reflex in games that have it. NVIDIA says keeping V-Sync on while using Reflex or Ultra Low Latency Mode automatically caps the frame rate below the refresh rate, which keeps G-Sync active and avoids V-Sync's extra lag. It adds that this gives slightly higher latency than letting the frame rate run uncapped with Reflex.",
+        "The latency guide notes two limits. V-Sync set to On in the NVIDIA Control Panel only applies to full screen games, and Microsoft Hybrid laptops do not support it, so in windowed games or on those laptops NVIDIA says to use the game's own V-Sync option instead. If both Reflex and Ultra Low Latency Mode are on, NVIDIA says Reflex overrides Ultra Low Latency.",
+        "If you can live with some tearing above the refresh rate and want the lowest latency, NVIDIA's guide says to turn V-Sync off both in the Control Panel and in game. If your monitor has a G-SYNC Esports mode, the same guide recommends turning it on."
+      ],
+      "table": {
+        "caption": "G-Sync settings from NVIDIA's latency guide",
+        "head": ["Goal", "V-Sync", "Reflex or Low Latency Mode"],
+        "rows": [
+          ["No tearing, full screen game", "On in NVIDIA Control Panel (Manage 3D settings)", "Reflex on if the game has it, otherwise Ultra Low Latency Mode"],
+          ["No tearing, windowed game or MS Hybrid laptop", "On in the game's own settings", "Reflex on if the game has it"],
+          ["Lowest latency, tearing acceptable", "Off in Control Panel and in game", "Reflex on if the game has it"]
+        ]
+      }
+    },
+    {
+      "h": "Do you need a frame rate cap with G-Sync?",
+      "body": [
+        "G-Sync only works while the frame rate is at or below the monitor's maximum refresh rate. Above it, you either get tearing (V-Sync off) or V-Sync behavior and its lag (V-Sync on). That is why frame caps come up so often.",
+        "With Reflex or Ultra Low Latency Mode and V-Sync on, NVIDIA says the driver applies a cap below the refresh rate for you, so most people do not need to set one by hand. For games without Reflex, the NVIDIA Control Panel has a Max Frame Rate option in Manage 3D settings, and many games have their own limiter. NVIDIA's latency guide does not give a specific number to set, so the general aim is a cap a little under your monitor's maximum refresh rate, then check with the indicator that G-Sync stays on."
+      ]
+    },
+    {
+      "h": "How do you test if G-Sync is working?",
+      "body": [
+        "NVIDIA gives you a built-in check. Open the NVIDIA Control Panel, click Display on the menu bar at the top, and select the indicator option. NVIDIA's help says the label depends on your monitor: Show indicator for G-SYNC, Show indicator for G-SYNC Compatible, or Show indicator for G-SYNC/G-SYNC Compatible. If you cannot see it, click Set up G-SYNC in the left-hand tree first and open the Display menu again.",
+        "Launch a game. An on-screen G-SYNC label appears when G-Sync is active. If the label does not appear, or says it is off, go back through the setup steps. Turn the indicator off again from the same menu once you are done.",
+        "For a visual test, NVIDIA's GeForce Tech Demos page offers the G-SYNC Pendulum Demo, a 41.4MB download that NVIDIA says shows how G-SYNC eliminates tearing and minimizes stutter and lag. A swinging pendulum scene makes tearing and stutter easy to spot, so it is a quick way to see the difference G-Sync makes on your monitor. Download it from nvidia.com rather than a mirror site. Some monitors also show the live refresh rate in their own on-screen menu; with G-Sync working, it moves up and down with the game's frame rate."
+      ]
+    },
+    {
+      "h": "How do you enable G-Sync on a laptop?",
+      "body": [
+        "On a gaming laptop, G-Sync on the built-in screen depends on how the laptop is wired. NVIDIA explains that on standard Optimus laptops the integrated graphics always drive the display, and that Advanced Optimus adds a hardware switch that lets the GeForce GPU control the display directly, which is what makes G-SYNC laptop displays possible. So the laptop's screen must support G-Sync and the GeForce GPU must be driving it.",
+        "Check the laptop's specification sheet for G-SYNC or Advanced Optimus. If it has them, open the NVIDIA Control Panel and use Set up G-SYNC as above; on many models it is already on. Some laptops also offer a mode in the maker's own control software that connects the screen straight to the GeForce GPU; check the manual for yours.",
+        "An external G-Sync monitor plugged into a laptop port that is wired to the GeForce GPU works like it does on a desktop. If the Set up G-SYNC page is missing with the external monitor connected, that port may run through the integrated graphics; try another port, often the one on the back or a USB-C port the maker lists as DisplayPort from the GPU."
+      ]
+    },
+    {
+      "h": "Why is Set up G-SYNC missing from the NVIDIA Control Panel?",
+      "body": [
+        "The page only appears when the driver sees a G-Sync or variable refresh rate display connected to the GeForce GPU. Work through these in order and reopen the Control Panel after each one."
+      ],
+      "list": [
+        "Adaptive Sync, FreeSync or VRR is off in the monitor's own menu. Turn it on, then restart the PC or unplug and replug the cable.",
+        "The monitor is connected over HDMI, or through an adapter or dock. Use a direct DisplayPort cable into the graphics card.",
+        "The cable is plugged into the motherboard, so the integrated graphics drive it. Plug it into the ports on the graphics card instead.",
+        "The driver is old or damaged. Install the latest Game Ready Driver, using a clean installation if the problem started after an update.",
+        "The G-Sync monitor is not the primary display. Set it as main display in Windows Settings, System, Display.",
+        "The monitor is not on NVIDIA's validated list. Tick Enable settings for the selected display model. If the option is still missing or not working, NVIDIA says to open Manage 3D settings, Global, set Monitor Technology to G-SYNC Compatible and click Apply.",
+        "The graphics card is too old for G-SYNC Compatible. NVIDIA requires a GTX 10 Series (Pascal) card or newer.",
+        "On a laptop, the screen is driven by the integrated graphics. See the laptop section above."
+      ]
+    },
+    {
+      "h": "Why does the screen flicker with G-Sync on?",
+      "body": [
+        "Brightness flicker in loading screens, menus or when the frame rate swings is a problem owners report on some variable refresh rate monitors. It generally comes from how the panel behaves at changing refresh rates rather than from the graphics card, and NVIDIA's validation process for G-SYNC Compatible is meant to screen out monitors with visible artifacts like this.",
+        "Try a frame rate cap so the game does not swing so far, update the monitor firmware if the maker offers it, and check for a newer GeForce driver. If it only happens on the desktop or in windowed apps, choose Enable for full screen mode on the Set up G-SYNC page, which NVIDIA's help suggests for problems with windowed applications."
+      ]
+    },
+    {
+      "h": "Is G-Sync worth turning on?",
+      "body": [
+        "For almost everyone with a supported monitor, yes. It removes tearing without the full input lag of V-Sync, and it smooths the frame rate dips you get in demanding games, which is when a fixed refresh rate looks worst.",
+        "The cases where people leave it off are narrow: competitive players who run frame rates far above the refresh rate and accept tearing for the lowest latency, and owners of unvalidated monitors that flicker or blank with it on. For other per-game driver tweaks, see our guides to the [NVIDIA Control Panel](/nvidia-control-panel/) and [NVIDIA Profile Inspector](/nvidia-profile-inspector/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Turning it on in the driver only", "The NVIDIA Control Panel cannot use variable refresh rate if the monitor has it switched off. Adaptive Sync, FreeSync or VRR must be on in the monitor's own on-screen menu first; NVIDIA's G-SYNC Compatible steps start there, and it is the most common reason the setting is missing."],
+    ["Using HDMI on a monitor", "NVIDIA's G-SYNC Compatible steps call for DisplayPort. HDMI VRR is documented for HDMI 2.1 TVs on RTX 30 and 40 Series cards. If a monitor shows no G-Sync option, swap to a DisplayPort cable plugged into the graphics card, not the motherboard."],
+    ["Letting the frame rate run past the refresh rate", "G-Sync stops working above your monitor's maximum refresh rate. Use Reflex or Ultra Low Latency Mode with V-Sync on, as NVIDIA's latency guide recommends, or set a frame cap a little below the maximum so the game stays inside the G-Sync range."],
+    ["Never checking it works", "Ticking the box does not prove G-Sync is active in your game. Turn on the G-SYNC indicator from the Display menu once and launch a game. If the label never shows, something in the chain, from the monitor menu to the cable, is still off."]
+  ],
+  "bottomLine": "To enable G-Sync, turn on Adaptive Sync, FreeSync or VRR in the monitor's own menu, connect it to the GeForce card with DisplayPort, update the driver, then open the NVIDIA Control Panel, Display, Set up G-SYNC, tick Enable G-SYNC/G-SYNC Compatible, pick full screen or windowed and full screen mode, and click Apply. For tear-free play, NVIDIA recommends V-Sync on in the Control Panel with Reflex. Confirm it works with the G-SYNC indicator in the Display menu, and if the page is missing, check the monitor menu, cable and port first.",
+  "faqs": [
+    {
+      "q": "How do I turn on G-Sync?",
+      "a": "Turn on Adaptive Sync, FreeSync or VRR in your monitor's on-screen menu and connect it with DisplayPort. Then open the NVIDIA Control Panel, go to Display, Set up G-SYNC, tick Enable G-SYNC/G-SYNC Compatible, choose a mode and click Apply. For an unvalidated monitor, also tick Enable settings for the selected display model."
+    },
+    {
+      "q": "Can I enable G-Sync in the NVIDIA App?",
+      "a": "NVIDIA has been moving settings from the Control Panel into the [NVIDIA App](/nvidia-app/), so newer versions may show display and G-Sync options there too. NVIDIA's setup help and its G-SYNC Compatible instructions still use the NVIDIA Control Panel's Set up G-SYNC page, which is the place to check if the app has no option."
+    },
+    {
+      "q": "Should I use G-Sync full screen or windowed and full screen?",
+      "a": "Choose windowed and full screen mode if you play borderless or windowed games and want G-Sync there too. NVIDIA's help suggests full screen mode if G-Sync causes trouble in windowed applications, such as flicker on the desktop or in browsers. You can switch between them at any time."
+    },
+    {
+      "q": "Does G-Sync work with FreeSync monitors?",
+      "a": "Often, yes. FreeSync and Adaptive Sync monitors can be used through the G-SYNC Compatible setting on a GeForce GTX 10 Series or newer card over DisplayPort. Models NVIDIA has validated work out of the box. On others you enable it manually, and NVIDIA says it may work, work partly or not work at all."
+    },
+    {
+      "q": "Does G-Sync add input lag?",
+      "a": "G-Sync itself avoids the extra lag that V-Sync adds, because the monitor waits for each frame rather than the GPU waiting for the monitor. NVIDIA's latency guide notes that keeping V-Sync on with Reflex adds slightly more latency than running uncapped with Reflex, in exchange for no tearing above the refresh rate."
+    },
+    {
+      "q": "How do I know if G-Sync is on?",
+      "a": "Open the NVIDIA Control Panel, click Display on the menu bar and select Show indicator for G-SYNC (or G-SYNC Compatible). Launch a game: an on-screen G-SYNC label shows when it is active. NVIDIA's G-SYNC Pendulum Demo, a free download from its Tech Demos page, also shows the difference visually."
+    },
+    {
+      "q": "Do I need a G-Sync monitor to use G-Sync?",
+      "a": "No. A monitor with NVIDIA's G-SYNC processor gives the full feature set NVIDIA describes, but G-SYNC Compatible monitors and many FreeSync or Adaptive Sync monitors work too through the G-SYNC Compatible setting. G-SYNC Compatible TVs work over HDMI 2.1 on RTX 30 and 40 Series cards, according to NVIDIA."
+    },
+    {
+      "q": "Why can't I find G-Sync in the NVIDIA Control Panel?",
+      "a": "The Set up G-SYNC page appears only when the driver detects a VRR display on the GeForce GPU. Turn on Adaptive Sync in the monitor menu, use DisplayPort into the graphics card, update the driver and make the monitor your primary display. The [NVIDIA Control Panel guide](/nvidia-control-panel/) covers the rest of its display settings."
+    }
+  ],
+  "sources": [
+    "NVIDIA Control Panel Help: To set up G-SYNC, NVIDIA G-SYNC (requirements) and To know if G-SYNC is enabled for your game (indicator)",
+    "NVIDIA GeForce G-SYNC monitors page (G-SYNC Ultimate, G-SYNC and G-SYNC Compatible tiers)",
+    "NVIDIA GeForce News: New Game Driver Introduces Support For RTX 2060 and G-SYNC Compatible Displays (enable steps, DisplayPort, Monitor Technology fallback)",
+    "NVIDIA GeForce News: HDMI 2.1 Is Supported By GeForce RTX 30 Series and 40 Series GPUs (G-SYNC Compatible TVs, cable and TV settings)",
+    "NVIDIA GeForce News: New G-SYNC Monitors and TVs Coming In 2021 (full 1Hz-to-maximum VRR range, G-SYNC Ultimate)",
+    "NVIDIA guide: How To Reduce Lag, A Guide To Better System Latency (G-SYNC with V-SYNC and Reflex)",
+    "NVIDIA GeForce News: How Advanced Optimus Delivers Max Performance With Optimal Battery Life (G-SYNC on laptops)",
+    "NVIDIA GeForce Tech Demos page (G-SYNC Pendulum Demo)"
+  ],
+  "products": ["rtx-5070", "rtx-5060"],
+  "related": ["nvidia-control-panel", "nvidia-control-panel-not-opening", "how-to-update-nvidia-drivers", "nvidia-app", "nvidia-profile-inspector"]
+}
