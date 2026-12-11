@@ -108,7 +108,7 @@
       "h": "Can HP Image Assistant Update the BIOS?",
       "body": [
         "Yes. The BIOS is one of the recommendation categories, and HPIA lists a BIOS SoftPaq when HP's reference holds a newer version than yours. Its Summary and BIOS Settings tabs also show which BIOS settings differ from HP's reference. Select the BIOS item and install it with the rest, or alone, and the PC restarts to apply it.",
-        "Three limits come from HP's documentation. First, when HP Sure Admin (Enhanced BIOS Authentication Mode) is enabled, HPIA cannot update the BIOS and offers it as a download only. Second, if a BIOS administrator password is set, scripted updates need it supplied with /BIOSPwdFile, /BIOSPwdData or /BIOSPwdEnv; HP's release notes for version 5.3.7 also mention improved BIOS credential checks. Third, the PC must be one HP supports: BIOS recommendations come from the reference file for your platform.",
+        "Three limits come from HP's documentation. First, when HP Sure Admin (Enhanced BIOS Authentication Mode) is enabled, HPIA cannot update the BIOS and offers it as a download only. Second, if a BIOS administrator password is set, scripted updates need it supplied with /BIOSPwdFile, /BIOSPwdData or /BIOSPwdEnv; HP's recent release notes also mention improved BIOS credential checks. Third, the PC must be one HP supports: BIOS recommendations come from the reference file for your platform.",
         "Before any HP BIOS update, connect a laptop to its AC adapter, suspend BitLocker and do not turn the PC off while the update runs. Our [HP BIOS update](/how-to-update-hp-bios/) guide covers that preparation, the manual SoftPaq method and HP's recovery options if an update fails."
       ]
     },
