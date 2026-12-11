@@ -1,0 +1,174 @@
+{
+  "slug": "dell-service-tag-lookup",
+  "published": "2026-12-11",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Service Tag Lookup: 6 Ways to Find It and Check Warranty",
+  "h1": "Dell Service Tag Lookup",
+  "query": "dell service tag lookup",
+  "description": "Dell Service Tag lookup in 6 ways: read the label, press F2, open SupportAssist or run a PowerShell command, then enter the 7-character tag on Dell's site.",
+  "dek": "Where the Service Tag is printed on Dell laptops and desktops, how to read it in Windows when the label is gone, what the Express Service Code is, and how to use the tag for drivers and a Dell warranty check.",
+  "quickAnswer": "The Dell Service Tag is a 7-character code on a label or etching on the bottom of a laptop, or the back of a desktop, marked Service Tag, SVC Tag or ST. In Windows, open PowerShell and run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber; the tag is the SerialNumber. You can also press F2 at the Dell logo or open SupportAssist. Enter the tag at dell.com/support for drivers, or at Dell's Support Services and Warranty page to check your warranty.",
+  "intro": [
+    "Every Dell support task starts with the Service Tag: driver and BIOS downloads, a warranty check, a repair request, an ownership transfer or a call to Dell's phone line. It is Dell's identifier for your exact computer, so the support site can show the drivers, manuals and coverage that belong to that one machine rather than to a whole model line.",
+    "This guide covers where the tag is printed, five ways to read it from the PC itself when the label is worn off, the Express Service Code Dell uses on the phone, looking up drivers and checking the warranty with the tag, how the Service Tag relates to a serial number, and what to do when Dell's site says it cannot find your tag. Everything comes from Dell's own support pages and, for the Windows commands, Microsoft's documentation."
+  ],
+  "stepsHeading": "How to Look Up a Dell Service Tag and Check the Warranty, Step by Step",
+  "steps": [
+    {
+      "h": "Read the label on the PC",
+      "body": [
+        "Turn the computer off and unplug it. On a laptop, flip it over: Dell says the codes are etched into the bottom cover on modern models, or printed on a sticker there. On a desktop the sticker is on the back panel, sometimes on the top; on an all-in-one it is usually on the bottom, sometimes the back. Look for Service Tag, SVC Tag or ST."
+      ]
+    },
+    {
+      "h": "Or read it in Windows",
+      "body": [
+        "If the label is worn or missing, open PowerShell and run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. The seven characters under SerialNumber are the Service Tag. Opening SupportAssist from the Start menu also shows it on the main screen, and pressing F2 at the Dell logo shows it in BIOS setup."
+      ]
+    },
+    {
+      "h": "Enter the tag on Dell's support site",
+      "body": [
+        "Go to dell.com/support and type the seven characters into the search box, with no spaces and no extra words such as ST or Service Tag. Watch for look-alike characters: Dell warns that O and 0, l and 1, and B and 8 get mixed up. On the PC itself you can instead use the option to detect the PC automatically."
+      ]
+    },
+    {
+      "h": "Get drivers from the product page",
+      "body": [
+        "The product page that opens is for your exact computer. Use its Drivers & Downloads section for drivers, BIOS and Dell utilities that match the tag. Our [Dell BIOS update](/how-to-update-dell-bios/) guide covers the BIOS part in detail."
+      ]
+    },
+    {
+      "h": "Check the warranty",
+      "body": [
+        "Go to Dell's Support Services and Warranty page (dell.com/support/contractservices), enter the Service Tag or let the tool detect the PC, and Dell shows your warranty status and expiration date, with options to extend or renew coverage if the device is eligible."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is a Dell Service Tag?",
+      "body": [
+        "The Service Tag is a 7-character alphanumeric code that Dell assigns to each computer. Dell's support site accepts it to identify your exact product, and it is what Dell's support pages, driver downloads, warranty records and repair requests are keyed to. Dell also notes that the tag does not expire and does not contain personal information.",
+        "Dell labels it inconsistently, so do not be thrown by the abbreviations. On the sticker or etching the Service Tag can appear as Service Tag, SVC Tag or ST, and the Express Service Code beside it as Express Service Code, ESC or EX. Dell says these abbreviations mean the same thing."
+      ]
+    },
+    {
+      "h": "Where Is the Service Tag on a Dell Laptop or Desktop?",
+      "body": [
+        "Dell lists these physical locations. Turn the device off and unplug it before you turn it over:"
+      ],
+      "list": [
+        "Laptops (Inspiron, XPS, Latitude, Vostro, Precision, Alienware and others): on the bottom cover. Dell says modern Dell laptops have the codes etched into the cover; older ones use a printed sticker.",
+        "Desktops and towers: on the back panel, and on some models on the top as well.",
+        "All-in-ones: usually on the bottom edge, on some models on the back panel.",
+        "Monitors: on the back panel. If a monitor has no tag, Dell says to use its model number on the support site.",
+        "Docking stations: on the bottom panel.",
+        "Keyboards, mice, headsets and external drives: no Service Tag at all. Dell says to identify these by model on its support site."
+      ]
+    },
+    {
+      "h": "How Do You Find the Service Tag in Windows?",
+      "body": [
+        "Dell stores the Service Tag in the system firmware, which Windows reports as the BIOS serial number. That is why every software method reads a field called SerialNumber. Dell documents these ways to read it:"
+      ],
+      "list": [
+        "PowerShell: open PowerShell and run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. This is the command Microsoft's own PowerShell documentation uses for the BIOS serial number. Dell's articles give the older form, Get-WmiObject win32_bios | Select-Object SerialNumber (or GWMI -Class Win32_Bios | select SerialNumber); it works in the Windows PowerShell 5.1 that ships with Windows, but Microsoft says the WMI cmdlets are not available in PowerShell 6 and later.",
+        "Command Prompt: wmic bios get serialnumber shows the tag under SerialNumber on older Windows builds. Microsoft deprecated WMIC and states it is removed in Windows 11 version 24H2 and later, so on a current Windows 11 PC use PowerShell instead.",
+        "SupportAssist: search for SupportAssist in the Start menu and open it. The Service Tag is shown on the main menu. Our [Dell SupportAssist](/dell-supportassist/) guide covers the app.",
+        "BIOS setup: restart and press F2 repeatedly as the Dell logo appears. The Service Tag field is usually on the Overview or System Information page. Write it down or take a photo, then exit without changing anything. If F2 is hard to catch, see [how to enter BIOS](/how-to-enter-bios/).",
+        "Dell's support site: on the PC itself, use the option next to the search box to detect the PC automatically. Dell says it uses SupportAssist to read the tag for you."
+      ]
+    },
+    {
+      "h": "What About Linux, ChromeOS and Tablets?",
+      "body": [
+        "On Ubuntu or another Linux distribution, Dell's command is sudo dmidecode -s system-serial-number; enter your password and the Service Tag prints on screen. On a Dell Chromebook, press Alt+V on the sign-in screen and the serial number appears in the upper right corner with the ChromeOS version. On a Windows tablet, Dell's PowerShell article has you open Windows PowerShell from All Apps and type the same command with the on-screen keyboard. Dell also notes that a phone camera's barcode or QR scanner can read the code from the label for you."
+      ]
+    },
+    {
+      "h": "What Is the Express Service Code?",
+      "body": [
+        "The Express Service Code is a numeric conversion of the 7-character Service Tag. It exists for Dell's phone support: Dell says entering it in the automated phone system routes your call faster. It identifies the same computer, so if the support site does not recognize your Service Tag, Dell suggests trying the Express Service Code.",
+        "It is printed next to the Service Tag on most labels. If you only have the Service Tag, enter it on Dell's support site, open the product page, and use the More menu next to the Service Tag to see the Express Service Code."
+      ]
+    },
+    {
+      "h": "How Do You Use the Service Tag to Get Dell Drivers?",
+      "body": [
+        "Enter the tag at dell.com/support. The product page that opens belongs to your exact computer, so its Drivers & Downloads list shows the drivers, BIOS and Dell software that apply to it. Choose your Windows version and filter by category, such as BIOS, Chipset, Audio or Network, then download what you need.",
+        "If you would rather not do it by hand, SupportAssist on home PCs and [Dell Command | Update](/dell-command-update/) on business Latitude, OptiPlex and Precision systems read the Service Tag themselves and install the matching updates. Alienware owners can find gaming-specific settings in [Alienware Command Center](/alienware-command-center/), but drivers still come from the same Service Tag lookup."
+      ]
+    },
+    {
+      "h": "How Do You Check a Dell Warranty With the Service Tag?",
+      "body": [
+        "Dell's warranty check lives on its Support Services and Warranty page at dell.com/support/contractservices. Enter the Service Tag, or let the automated tool detect the PC, and Dell shows the warranty status and the expiration date. Dell notes that coverage length depends on the model, so two Dell PCs bought the same day can end on different dates. The product's support page carries the same expiry details.",
+        "What else you can do from there, according to Dell:"
+      ],
+      "list": [
+        "Extend, upgrade or renew support services, if the device's age and model make it eligible. Renewal is not offered in every country, and if you bought through a reseller you may need to go through that reseller.",
+        "See a message when coverage is about to expire or has expired, and manage auto-renewal on a subscription.",
+        "Buy a one-time service for a device whose coverage has expired. Dell's out-of-warranty repair process is covered in its own Knowledge Base article.",
+        "Register a Dell computer bought from a retail store, so Dell can validate its limited hardware warranty.",
+        "Request an ownership transfer if you bought the PC used, moved it to another country, or need a permanent address change for the Service Tag.",
+        "Read what each consumer or commercial service contract covers, in the local language after you select your country."
+      ]
+    },
+    {
+      "h": "Is the Service Tag the Same as the Serial Number?",
+      "body": [
+        "On a Dell PC, yes in practice. Dell states that its devices do not carry a separate, traditional serial number: the Service Tag fills that role. That is why Windows, Linux and ChromeOS all report the Service Tag in the serial number field, and why a form that asks for your Dell serial number wants the Service Tag.",
+        "Two caveats. Dell's support site also accepts other identifiers for some products, such as a serial number or PSNT on servers and storage, so business hardware can differ. And accessories without a Service Tag, such as keyboards, mice and headsets, are looked up by model instead. If an insurer or buyer asks for a serial number, Dell suggests checking with them that the Service Tag or Express Service Code is acceptable."
+      ]
+    },
+    {
+      "h": "What If the Label Is Worn Off or Dell Cannot Find the Tag?",
+      "body": [
+        "A worn or missing sticker is common on older laptops, and Dell's answer is simply to read the tag from the PC with one of the software methods above: PowerShell, SupportAssist or the F2 BIOS screen. They read the code stored in the system firmware, so they work whatever state the label is in, as long as the computer starts.",
+        "If Dell's site returns no results for a tag, its troubleshooting article lists these causes and fixes:"
+      ],
+      "list": [
+        "Typing errors: enter exactly seven characters with no spaces and no prefix such as ST or Service Tag, and double-check O and 0, l and 1, B and 8.",
+        "A brand-new product: Dell says new devices can take one to two days to appear in its systems. Wait 24 to 48 hours and try again.",
+        "An older product that is not fully indexed: use Browse All Products on the support site to find it by category and model.",
+        "Browser trouble: refresh the page, try again a few minutes later, use another browser, or clear the cache and cookies.",
+        "The wrong identifier: a part number will not work where a Service Tag is needed. Use Dell's parts tools for replacement parts.",
+        "Still nothing: try the Express Service Code instead, then contact Dell Support."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Typing the prefix with the tag", "The label says ST or SVC Tag next to the code, but those letters are not part of it. Dell's search wants only the seven characters, with no spaces; extra text is one of the causes Dell lists for a search returning nothing."],
+    ["Mixing up look-alike characters", "Dell specifically warns about O and 0, l and 1, and B and 8. If a tag is not recognized, check those first, or read the tag from PowerShell so you can copy and paste it instead of retyping."],
+    ["Relying on wmic on Windows 11", "Many older guides still give wmic bios get serialnumber. Microsoft has deprecated WMIC and says it is removed in Windows 11 version 24H2 and later. Use the PowerShell command instead."],
+    ["Giving up because the sticker is gone", "The label is only a copy. The Service Tag is stored in the PC's firmware, so the F2 BIOS screen, SupportAssist and PowerShell all show it even when the bottom of the laptop is worn smooth."],
+    ["Assuming a used PC's warranty is yours", "Coverage follows the Service Tag, and Dell has an ownership transfer process for devices bought second-hand or moved abroad. Check the warranty page before you rely on the remaining coverage, and request a transfer so the record is in your name."]
+  ],
+  "bottomLine": "The Dell Service Tag is the seven-character code on the bottom of a laptop or the back of a desktop, and the same code Windows reports as the BIOS serial number. If the label is unreadable, run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber in PowerShell, open SupportAssist, or press F2 at startup. Enter it at dell.com/support for drivers and BIOS, or at Dell's Support Services and Warranty page to see your warranty status and expiry date. The Express Service Code is the numeric version for Dell's phone line.",
+  "faqs": [
+    {"q": "How do I look up my Dell Service Tag?", "a": "Read the label or etching on the bottom of a laptop or the back of a desktop, marked Service Tag, SVC Tag or ST. In Windows, run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber in PowerShell, open SupportAssist, or press F2 at the Dell logo and check the Overview page."},
+    {"q": "How do I check my Dell warranty?", "a": "Go to Dell's Support Services and Warranty page at dell.com/support/contractservices, enter your Service Tag or let Dell detect the PC, and it shows the warranty status and expiration date. From there you can extend or renew coverage if the device is eligible."},
+    {"q": "Can I check a Dell warranty without the Service Tag?", "a": "On the PC itself, yes: use the option on Dell's support site to detect the PC automatically, which reads the tag through SupportAssist. Otherwise you need the tag or the Express Service Code, which you can read from the BIOS or PowerShell even if the label is gone."},
+    {"q": "Is the Dell Service Tag the serial number?", "a": "For Dell computers, yes. Dell says its devices do not have a separate traditional serial number; the Service Tag serves that purpose, and Windows shows it in the BIOS SerialNumber field. Some Dell server and storage products use other identifiers."},
+    {"q": "What is the Dell Express Service Code?", "a": "A numeric version of the 7-character Service Tag, used to route calls faster on Dell's phone support line. It is printed next to the Service Tag, or shown under the More menu beside the Service Tag on your product's support page."},
+    {"q": "What is the command to find a Dell Service Tag?", "a": "In PowerShell: Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. Dell also documents Get-WmiObject win32_bios | Select-Object SerialNumber. The old Command Prompt command, wmic bios get serialnumber, no longer works on Windows 11 version 24H2 and later because Microsoft removed WMIC."},
+    {"q": "Why does Dell say my Service Tag is not found?", "a": "Usually a typo, an added prefix such as ST, or a look-alike character (O and 0, l and 1, B and 8). New products can take one to two days to appear, and older ones may need Browse All Products. Try the Express Service Code, then contact Dell."},
+    {"q": "Does a Dell warranty transfer to a new owner?", "a": "Dell has an ownership transfer request for devices bought used, moved to another country, or needing an address change. Check the warranty on the Service Tag first, then request the transfer from Dell's Support Services and Warranty page."}
+  ],
+  "sources": [
+    "Dell support: Locate Your Laptop's Service Tag",
+    "Dell support: Locate Your Desktop's Service Tag",
+    "Dell support: Find your Service Tag or Serial Number (locate service tag by product type)",
+    "Dell support: How to Locate your System Service Tag Using Windows PowerShell (article 000130711)",
+    "Dell support: How to Find Warranty Status and Information for Your Dell Product (article 000132024)",
+    "Dell support: Service Tag, Product ID Search Error, or Part Number Results (article 000196860)",
+    "Dell: Support Services & Warranty page (dell.com/support/contractservices)",
+    "Microsoft Learn: Working with WMI, PowerShell 101 (Get-CimInstance Win32_BIOS SerialNumber)",
+    "Microsoft Learn: Win32_BIOS class",
+    "Microsoft Learn: Deprecated features in the Windows client (WMIC)"
+  ],
+  "related": ["dell-supportassist", "dell-command-update", "how-to-update-dell-bios", "alienware-command-center", "how-to-enter-bios", "dell-display-manager"]
+}
