@@ -1,0 +1,204 @@
+{
+  "slug": "dell-display-and-peripheral-manager",
+  "published": "2026-12-11",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Display and Peripheral Manager: Setup in 5 Steps",
+  "h1": "Dell Display and Peripheral Manager",
+  "query": "dell display and peripheral manager",
+  "description": "Dell Display and Peripheral Manager installs in under 20 minutes and replaces two older Dell apps for monitors, keyboards, mice and webcams. Download and fixes.",
+  "dek": "What Dell Display and Peripheral Manager (DDPM) is, which Dell monitors, keyboards, mice, webcams and other accessories it supports, where to download it, how Easy Arrange, presets, KVM and firmware updates work, how it compares with Dell Display Manager and Dell Peripheral Manager, how to uninstall it, and Dell's fixes when a device is not detected.",
+  "quickAnswer": "Dell Display and Peripheral Manager (DDPM) is Dell's free app for Dell monitors and accessories on Windows and macOS. Dell's download page says it replaces Dell Display Manager and Dell Peripheral Manager. It sets monitor brightness, presets and inputs, arranges windows with Easy Arrange, runs USB and Network KVM, customizes Dell keyboards, mice, webcams and headsets, and installs firmware updates. Get it from Dell's Drivers & Downloads page and turn on DDC/CI in the monitor menu first.",
+  "intro": [
+    "Dell Display and Peripheral Manager, often shortened to DDPM, is the one app Dell now offers for its monitors and PC accessories. Dell's driver page for DDPM version 2.3.0.17 (released 7 August 2026, marked Critical) says the application replaces Dell Display Manager and Dell Peripheral Manager, so a search for either older app now leads to DDPM.",
+    "This guide covers what DDPM does, the devices Dell lists as supported, the download and 5-step setup, Easy Arrange, presets, KVM and firmware updates, DDPM vs the two apps it replaces, uninstalling, and the fixes Dell documents when a monitor or accessory is not detected. Facts, menu names and numbers come from Dell's own support pages."
+  ],
+  "stepsHeading": "How to Set Up Dell Display and Peripheral Manager, Step by Step",
+  "steps": [
+    {
+      "h": "Check Windows and turn on DDC/CI",
+      "body": [
+        "DDPM for Windows needs Windows 10 build 17763 or later, or Windows 11; on ARM it needs Windows 11 on a Snapdragon X Elite or X Plus. Press Windows key + R, type winver and press Enter to see your build. Then press the monitor's menu button, go to Others or Menu Settings and set DDC/CI to On. Dell says that without DDC/CI only Easy Arrange works."
+      ]
+    },
+    {
+      "h": "Download DDPM from Dell",
+      "body": [
+        "Open Dell Support, enter your monitor, keyboard, mouse or webcam model (or Service Tag), go to Drivers & Downloads and pick Dell Display and Peripheral Manager under Application. Dell also has a direct DDPM download page. The Windows 2.3.0.17 installer is DDPM-Setup_2.3.0.17.exe, about 532 MB, and Dell lists MD5, SHA-1 and SHA-256 checksums on the page."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Run the file and follow the prompts. The installer asks whether to add Network KVM, which is optional; skip it unless you want to share a keyboard, mouse and files between PCs over the network. Dell says installation typically finishes in under 20 minutes, depending on update size, PC and internet speed."
+      ]
+    },
+    {
+      "h": "Open DDPM and let it find your devices",
+      "body": [
+        "Open it from Start, All Apps, Dell Display and Peripheral Manager, or from its system tray icon. Dell says the first launch can take up to 5 minutes. DDPM detects connected Dell devices on its own; click a device to open its settings. Some devices show as line art instead of a photo, which Dell says does not affect how they work."
+      ]
+    },
+    {
+      "h": "Set up each device and check for updates",
+      "body": [
+        "Set monitor brightness, contrast and a color preset, pick an Easy Arrange layout, and map keyboard keys or mouse buttons. Then open Settings (the gear icon) and, under Updates, select Check for updates to get the latest app version and device firmware. Dell labels updates critical, recommended or optional."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Dell Display and Peripheral Manager?",
+      "body": [
+        "Dell Display and Peripheral Manager is a free application that lets you manage and customize Dell monitors and peripherals from one place, in Dell's words. It adjusts display settings, sets up workspace layouts, customizes peripheral functions and handles device updates without the physical buttons on each device. Dell's product page calls it the first application that can customize every category of its accessories.",
+        "It exists for Windows and for macOS. The Windows version covers monitors and the full range of Dell accessories; the macOS version, which Dell says replaces Dell Display Manager for macOS, supports Dell monitors and webcams only.",
+        "Dell's Windows article groups what DDPM does into three areas:"
+      ],
+      "list": [
+        "Monitor management: brightness, contrast, color presets, day and night brightness schedules, ambient light adjustment on supported models, HDR and color management, and syncing settings across monitors.",
+        "Inputs: switching between HDMI, DisplayPort and USB-C, Picture-in-Picture and Picture-by-Picture, input hotkeys and USB upstream port selection.",
+        "Workspace: Easy Arrange window layouts, Easy Memory to save and relaunch app layouts, and Application Window Snap.",
+        "KVM: USB KVM for computers on the same monitor, and Network KVM for up to 4 networked computers with encrypted file transfer.",
+        "PowerNap: lowers brightness or puts the monitor to sleep when the screensaver starts.",
+        "Peripheral settings for Dell keyboards, mice, webcams, headsets, speakerphones, active pens, docks, travel hubs and earbuds.",
+        "System tools: app and firmware updates, notifications for battery, lock keys and mute, diagnostic reports, monitor settings export and import, and one place to assign hotkeys."
+      ]
+    },
+    {
+      "h": "Does DDPM Replace Dell Display Manager and Dell Peripheral Manager?",
+      "body": [
+        "Yes. Dell's driver page for Dell Display and Peripheral Manager 2.3.0.17 states that the application replaces Dell Display Manager and Dell Peripheral Manager. Dell's DDPM product page adds that the transition from the older apps can happen automatically or by installing the DDPM driver yourself.",
+        "Before DDPM, Dell split the job in two: Dell Display Manager (DDM) handled Dell monitors, and Dell Peripheral Manager handled Dell keyboards, mice and other accessories. DDPM brings both into one app and adds features such as Network KVM and webcam, audio and pen settings.",
+        "That is why a search for a Dell Peripheral Manager download now ends at DDPM: on a current Dell keyboard, mouse or webcam support page, the Application download is Dell Display and Peripheral Manager. If you still have DDM or Dell Peripheral Manager installed, move to DDPM so you keep getting app, firmware and security updates."
+      ],
+      "table": {
+        "caption": "DDPM vs the two apps it replaces (from Dell's support pages)",
+        "head": ["", "Dell Display and Peripheral Manager", "Dell Display Manager", "Dell Peripheral Manager"],
+        "rows": [
+          ["Status", "Current (2.3.0.17, August 2026)", "Replaced by DDPM", "Replaced by DDPM"],
+          ["Devices", "Monitors, keyboards, mice, webcams, audio, pens, docks, hubs, earbuds", "Dell and Alienware monitors", "Dell keyboards, mice and accessories"],
+          ["Window layouts", "Easy Arrange, Easy Memory, Application Window Snap", "Easy Arrange", "None"],
+          ["KVM", "USB KVM and Network KVM (up to 4 PCs)", "USB KVM", "None"],
+          ["Firmware updates", "Monitors, docks, hubs and peripherals", "Monitors", "Peripherals"],
+          ["Platforms", "Windows 10/11, Windows 11 on Snapdragon X, macOS", "Windows, macOS", "Windows"]
+        ]
+      }
+    },
+    {
+      "h": "Which Devices Does DDPM Support?",
+      "body": [
+        "Dell-branded devices only. Dell's Windows article and product page both say non-Dell devices and third-party peripherals are not supported. Feature availability varies by model, and the full model lists are on Dell's DDPM article and on the driver page's compatibility list. The categories Dell lists for Windows:"
+      ],
+      "list": [
+        "Monitors: C series (video conferencing), E, P, S, SE, UltraSharp U and UP, G series gaming and Alienware gaming monitors, plus the S2426HS and S2726HS.",
+        "Keyboards and mice: for example the KB500 and KB900 keyboards, KM555 and KM720 combos, and MS300 and MS900 mice.",
+        "Webcams: WB3023, WB5023, WB7022, WB526 and WB726.",
+        "Audio: WH and WL series headsets, SB522A and SB725 soundbars, SL525, SP325 and SP3022 speakerphones, and EB525 earbuds.",
+        "Active pens: PN5122W (Dell says it needs firmware A00-00 or later first), PN7522W, PN9315A and PN526.",
+        "Docks and hubs: docking stations such as the WD19 and WD25TB5, and the DA225 and DA326 travel hubs. Only one dock can be connected at a time, and multiple travel hubs are not supported."
+      ]
+    },
+    {
+      "h": "Where Do You Download Dell Display and Peripheral Manager?",
+      "body": [
+        "Only from Dell. Use Dell's DDPM download page, or enter your device's model on Dell Support, open Drivers & Downloads and download DDPM from the Application category. Dell's driver page also tells you to check the All Driver Versions tab for the newest build.",
+        "For Windows, version 2.3.0.17 is listed for Windows 10 (64-bit), Windows 11 and Windows 11 ARM64, and it addresses Dell Security Advisory DSA-2026-320, which is why Dell marks it Critical. Dell does not support it on Windows SE, Windows IoT Enterprise or LTSC editions.",
+        "For a Mac, download the .dmg, drag DDPM to Applications, launch it and grant the permissions it asks for. Dell's macOS article lists MacBook Pro, MacBook Air, Mac mini, Mac Pro and Mac Studio models launched after 2018, says iMac is not supported, and gives full support on Apple silicon Macs running macOS 14, 15 and 26, with limited support for Intel Macs."
+      ]
+    },
+    {
+      "h": "How Do You Use Easy Arrange and Presets?",
+      "body": [
+        "Easy Arrange splits your monitor into zones so windows snap into place. Pick a preset layout or make a custom one, then drag apps into the zones; Application Window Snap lets you drag an app straight into a layout. Easy Memory saves which apps sit where and relaunches that layout later. Dell's product page says Easy Arrange differs from Windows Snap Layouts by letting you save and customize layouts across multiple monitors.",
+        "Easy Arrange is the one feature Dell says works without DDC/CI, because it moves windows in the operating system instead of changing a monitor setting. On a Mac it needs the Accessibility permission.",
+        "Color presets are the monitor's own picture modes. DDPM lets you choose one, schedule brightness changes from day to night, sync brightness, contrast and presets across several Dell monitors, and export your monitor configuration to import on another PC. Webcam presets work the same way, with brightness, contrast, saturation, HDR, anti-flicker and AI Auto Framing on supported models."
+      ]
+    },
+    {
+      "h": "How Do Keyboard, Mouse and Webcam Settings Work?",
+      "body": [
+        "Select the device in DDPM to open its page. Dell's Windows article lists these options:"
+      ],
+      "list": [
+        "Keyboards: customize function and special keys, set collaboration keys for Zoom or Microsoft Teams, and adjust the backlight on supported models.",
+        "Mice: set button functions globally or per application, change DPI and swap the primary button.",
+        "Webcams: brightness, contrast, saturation, AI Auto Framing, HDR, anti-flicker and presence detection, such as wake on approach and walk-away lock.",
+        "Headsets and speakerphones: Active Noise Cancelling, transparency, automatic actions like pausing music or muting when removed, and audio presets or a custom EQ.",
+        "Active pens: tip and tilt sensitivity and button actions for click, double-click, press and hold.",
+        "Docks and travel hubs: connection status, firmware version and updates, and USB port power alerts on hubs."
+      ]
+    },
+    {
+      "h": "How Do You Update Firmware with DDPM?",
+      "body": [
+        "Dell's monitor firmware article recommends DDPM as the first method. Connect the monitor's USB upstream cable directly to the computer (not through a dock or hub), open DDPM, select Settings (the gear icon), then under Updates select Check for updates. If one is available, select Download and install and follow the prompts. The monitor restarts on its own when the update is done.",
+        "Before you start, Dell says to turn on DDC/CI, turn off sleep on both the monitor and the computer, update one monitor at a time and stay online. A monitor update takes about 10 to 30 minutes, and the screen may go blank near the end. Do not unplug the USB cable or turn off the monitor: Dell warns a forced power-off could leave it in an unrecoverable state.",
+        "For wireless accessories, Dell's DDPM article says to keep the device connected and the battery above 20 percent, press U twice on a wireless keyboard when prompted, or move or left-click twice on a wireless mouse when prompted. Identical models update one device at a time."
+      ]
+    },
+    {
+      "h": "What Is Network KVM in DDPM?",
+      "body": [
+        "Network KVM lets one keyboard and mouse control up to 4 computers in a cluster over your network, with encrypted file transfers between them, on supported Dell monitors. It is an optional part of the install. USB KVM, by contrast, is built into some Dell monitors and shares a keyboard and mouse between computers plugged into that monitor; Dell says it works without DDPM, and DDPM adds setup and shortcuts.",
+        "Network KVM needs DDPM on every computer, all computers on the same network, and the firewall to allow *.dell.com, clientperipherals.dell.com and downloads.dell.com plus ports 5566 (outgoing), 5567 (incoming) and 5568 (file transfers). On macOS 15 and later it also needs the Local Network permission, and Dell suggests turning off Apple Universal Control if it will not connect."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall Dell Display and Peripheral Manager?",
+      "body": [
+        "On Windows, open Settings, Apps, Installed apps, find Dell Display and Peripheral Manager and select Uninstall. On a Mac, right-click the DDPM icon in the menu bar and select Uninstall; Dell notes this needs administrator rights.",
+        "Uninstalling does not stop your devices working. Monitors keep working with the operating system's own driver and on-screen menu, and keyboards and mice keep their basic functions; you lose the custom layouts, button mappings, presets and update notices DDPM manages."
+      ]
+    },
+    {
+      "h": "Why Does DDPM Not Detect My Monitor or Device?",
+      "body": [
+        "Most often because DDC/CI is off, the cable path blocks communication, or the device is not on Dell's list. Dell's documented fixes, in order:"
+      ],
+      "list": [
+        "Check the video and USB cables are firmly connected.",
+        "Turn on DDC/CI in the monitor's menu under Others or Menu Settings.",
+        "Refresh the device list in DDPM, then restart DDPM.",
+        "Remove docks, hubs and adapters from the path; Dell's firmware article names them as a common blocker.",
+        "Confirm it is a Dell device on the supported list; non-Dell devices are not supported.",
+        "For a keyboard, mouse or other accessory that does not respond: try another USB port, update its firmware, unpair and re-pair a wireless device, and restart the computer.",
+        "If DDPM will not open, check the Windows version with winver, restart the PC and reinstall.",
+        "On a Mac, use the USB upstream cable with HDMI connections, switch from Mirror Display to Extended or Main Display, and grant Camera permission for a webcam."
+      ]
+    },
+    {
+      "h": "Is DDPM Safe and Do You Need It?",
+      "body": [
+        "It is safe when you get it from Dell and keep it updated: Dell marked version 2.3.0.17 Critical because it addresses a Dell security advisory. Most features work offline, but downloads, updates and Network KVM need internet access. Dell suggests checking for updates monthly or when notified.",
+        "You do not need it to use a Dell monitor, keyboard or mouse. Install it if you want Easy Arrange layouts, KVM across PCs, custom keys and buttons, webcam tuning or firmware updates without hunting for files. For the older monitor-only app, see our [Dell Display Manager](/dell-display-manager/) guide. Dell PC drivers and BIOS come from a different tool: [Dell SupportAssist](/dell-supportassist/) on home PCs or [Dell Command Update](/dell-command-update/) on business PCs, and Alienware gaming PCs use [Alienware Command Center](/alienware-command-center/) for lighting and performance."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Leaving DDC/CI off", "DDPM talks to the monitor over DDC/CI. With it off, Dell says only Easy Arrange works and firmware updates cannot find the monitor. Turn it on under Others or Menu Settings in the monitor's on-screen menu before you install."],
+    ["Looking for the old Dell Peripheral Manager download", "Dell says DDPM replaces Dell Peripheral Manager and Dell Display Manager. Download Dell Display and Peripheral Manager from your device's Drivers & Downloads page instead of an old installer from a mirror site."],
+    ["Updating firmware through a dock", "Dell's firmware steps need the monitor's USB upstream cable plugged straight into the PC. Docks and hubs can block the update. Update one monitor at a time, with sleep off on both the PC and the monitor."],
+    ["Pulling the cable mid-update", "Dell warns a forced power-off during a monitor firmware update could leave it unrecoverable. Wait the full 10 to 30 minutes, and keep wireless accessories above 20 percent battery while they update."],
+    ["Expecting it to manage non-Dell gear", "DDPM supports Dell-branded devices only. Third-party monitors, keyboards and mice are not recognized; use their own makers' apps or the monitor's on-screen menu."]
+  ],
+  "bottomLine": "Dell Display and Peripheral Manager is Dell's free app for Dell monitors and accessories, and Dell says it replaces both Dell Display Manager and Dell Peripheral Manager. It handles monitor settings and presets, Easy Arrange layouts, USB and Network KVM, keyboard, mouse, webcam and audio settings, and firmware updates. Download it from Dell's Drivers & Downloads page, turn on DDC/CI in the monitor menu first, update firmware over a direct USB cable, and if a device is not detected, check cables, DDC/CI and docks before reinstalling.",
+  "faqs": [
+    {"q": "What is DDPM?", "a": "DDPM is Dell Display and Peripheral Manager, Dell's free app for managing Dell monitors and peripherals from one place. It covers monitor settings, Easy Arrange window layouts, KVM, keyboard, mouse, webcam, audio and pen settings, and firmware updates, on Windows and macOS."},
+    {"q": "Is Dell Peripheral Manager the same as DDPM?", "a": "No, but DDPM replaces it. Dell's DDPM driver page says the application replaces Dell Display Manager and Dell Peripheral Manager, and the move can happen automatically or by installing DDPM yourself. Your keyboard and mouse settings now live in DDPM."},
+    {"q": "Where do I download Dell Peripheral Manager?", "a": "Download Dell Display and Peripheral Manager instead, since Dell says it replaces Dell Peripheral Manager. Enter your keyboard, mouse or webcam model on Dell Support, open Drivers & Downloads and pick DDPM under Application, or use Dell's direct DDPM download page."},
+    {"q": "What is the latest version of Dell Display and Peripheral Manager?", "a": "Dell's Windows driver page lists version 2.3.0.17, released 7 August 2026 and marked Critical because it addresses Dell Security Advisory DSA-2026-320. Check the All Driver Versions tab on Dell's page in case a newer build has been posted."},
+    {"q": "Does DDPM work with non-Dell devices?", "a": "No. Dell says DDPM supports Dell-branded devices only, including displays, docks and PC accessories, and third-party peripherals are not recognized. A monitor's built-in USB KVM does work with any brand of compatible USB keyboard and mouse."},
+    {"q": "Is there a Mac version of DDPM?", "a": "Yes. DDPM for macOS manages Dell monitors and webcams from the menu bar and replaces Dell Display Manager for macOS. Dell lists Macs launched after 2018 except iMac, with full support on Apple silicon running macOS 14, 15 and 26."},
+    {"q": "How long does DDPM take to install?", "a": "Dell says installation typically completes in under 20 minutes, depending on update size, your PC and internet speed, and the first launch can take up to 5 minutes. The Windows 2.3.0.17 installer is about 532 MB."},
+    {"q": "Why can't DDPM find my monitor?", "a": "Check the video and USB cables, turn on DDC/CI in the monitor menu (Others or Menu Settings), refresh the device list and restart DDPM. Remove docks or adapters from the path, and make sure the monitor is a supported Dell model."}
+  ],
+  "sources": [
+    "Dell support: Dell Display and Peripheral Manager for Windows (article 000287285: requirements, DDC/CI, install, features, supported devices, uninstall, troubleshooting, FAQ)",
+    "Dell Drivers & Downloads: Dell Display and Peripheral Manager 2.3.0.17 (driver 7TTM9: replaces Dell Display Manager and Dell Peripheral Manager, release date, file, supported OS, DSA-2026-320)",
+    "Dell: Dell Display and Peripheral Manager product page (dell.com/en-us/lp/ddpm: features, supported devices, transition FAQ, Easy Arrange vs Snap Layouts)",
+    "Dell support: Dell Display and Peripheral Manager for macOS (article 000201067: supported Macs and devices, permissions, install, uninstall, troubleshooting)",
+    "Dell support: How to Update Your Dell Monitor Firmware (article 000131809: DDPM update steps, prerequisites, warnings)"
+  ],
+  "related": ["dell-display-manager", "dell-supportassist", "dell-command-update", "alienware-command-center"]
+}
