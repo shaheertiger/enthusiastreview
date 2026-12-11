@@ -285,6 +285,19 @@ top query "dell support assist" 105 impr): title now "Dell Support Assist: Downl
 **Next targets:** asus download center (3,519, fold into driver hub if it ranks), asus support (10,396), nvidia "manage 3d settings" (1,840), gsync test (964); check
 `/dell-supportassist/` CTR on 17 Dec and the 9 Dec pages on 16 Dec.
 
+**11 Dec:** ~81 search visits in 24h (Bing 34, DuckDuckGo 24, Brave 17, Yahoo 6). Bing latest day 9 Dec: 5,856
+impressions / 29 clicks. Beating 7-day average: `/how-to-update-dell-bios` (5 vs 1.9: the 7 Dec "Dell BIOS Update: 3
+Ways" retitle keeps paying), `/dell-command-update` (2 vs 0.6), `/alienware-command-center` (2 vs 0.6),
+`/how-to-update-gigabyte-bios` (7 vs 3.9, frozen). Cooled: `/nvidia-control-panel` 3 vs 3.3 after 5 days up. 10 Dec
+pages on day 1: `/how-to-enable-g-sync` 2 visitors, `/msi-dragon-center` 2. **Learned: the Dell cluster (BIOS update,
+Command Update, Alienware CC) is now the steadiest earner among PC-maker pages; Dell's support site is readable, so
+widen it.** Bing related keywords (US, 3 months): dell drivers 102,218 (+ drivers and downloads 39,493), dell service
+tag lookup 21,528 (+ dell warranty check 66,407), hpia 69,929, dell display and peripheral manager 6,309 (+ download
+2,626). Rewrote `/compare/rtx-4070-vs-rtx-5070/` (401 impr / 1 click, pos 7; top query "4070vs 5070" 65 impr at pos
+8.5): title now "4070 vs 5070: RTX 5070 Is About 20% Faster for $50 More".
+**Next targets:** dell updates (46,189; check if `/dell-drivers/` ranks first), alienware drivers (1,163), hp drivers
+download (10,624), dell update app (1,190); check `/dell-supportassist/` CTR on 17 Dec, 9 Dec pages on 16 Dec.
+
 ## Double down (what the daily run writes)
 
 1. **Equivalents charts.** Every new run should include at least 3. Next targets: per-device single pages

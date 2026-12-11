@@ -1,0 +1,229 @@
+{
+  "slug": "dell-drivers",
+  "published": "2026-12-11",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Drivers: How to Download and Update Them in 3 Ways",
+  "h1": "Dell Drivers",
+  "query": "dell drivers",
+  "description": "Get Dell drivers 3 ways: SupportAssist, Dell Command Update or a manual download from Drivers & Downloads with your Service Tag. Install order and fixes.",
+  "dek": "Where to get Dell drivers and updates, how the Drivers & Downloads page finds your PC by Service Tag or auto-detect, the 3 routes Dell offers (SupportAssist, Dell Command | Update and manual downloads), which drivers matter, the install order Dell recommends, Windows Update vs Dell drivers, and how to fix a failed install or roll a driver back.",
+  "quickAnswer": "Get Dell drivers only from Dell. The easiest route is SupportAssist, preinstalled on most Dell Windows PCs: open it, choose Update software, click Start and install what it finds. Business PCs (Latitude, OptiPlex, Precision) use Dell Command | Update instead. To download by hand, go to Dell Support, Drivers & Downloads, click Detect This PC or enter your Service Tag, then download and run each driver. Install BIOS first, then chipset, restart, then the rest.",
+  "intro": [
+    "Dell drivers are the small programs that let Windows talk to the hardware inside a Dell laptop or desktop: the chipset, graphics, audio, Wi-Fi, Bluetooth, touchpad and the BIOS firmware itself. Dell publishes the versions it has tested for each model on its Drivers & Downloads page, and its own tools can install them for you. Dell's driver FAQ says it releases updates monthly, alternating functional updates in odd months with security updates in even months, and that they usually appear on Dell's support site on the second Tuesday of the month.",
+    "This guide covers the Drivers & Downloads page and how it identifies your PC, the 3 routes for installing Dell updates (SupportAssist, Dell Command | Update and manual download), which drivers matter most, the install order Dell recommends, where Windows Update fits, how to find your Service Tag, and Dell's fixes for drivers that will not install or that break something. Menu labels follow Dell's own support articles."
+  ],
+  "stepsHeading": "How to Download Dell Drivers Manually, Step by Step",
+  "steps": [
+    {
+      "h": "Open Dell Support, Drivers & Downloads",
+      "body": [
+        "In a web browser, go to Dell's support site and open Drivers & Downloads. Sign in to Windows with an administrator account first: Dell says administrator rights are required to install or update drivers with any method. Dell also suggests updating Windows and your browser before you start, so its tools and the site's scan work properly."
+      ]
+    },
+    {
+      "h": "Identify your PC: Detect This PC or the Service Tag",
+      "body": [
+        "Click Detect This PC to let the site identify the computer, or type its Service Tag, Express Service Code or model number. If you are downloading on another device, for example because the Dell has no working network driver, use the Service Tag from the sticker on the PC. You can also choose Browse all products and pick the model from Dell's catalog."
+      ]
+    },
+    {
+      "h": "Check the operating system and filter by category",
+      "body": [
+        "On the Drivers & Downloads tab, confirm the operating system is the one installed on the PC; use Change OS if it is not. Filter or expand a category such as BIOS, Chipset, Network, Audio or Video. The expanded view shows each driver's version, file name and file size. If your Windows version is not offered under Change OS, Dell does not provide drivers for that version on this model."
+      ]
+    },
+    {
+      "h": "Download and run each driver",
+      "body": [
+        "Click Download, open the file and follow the on-screen prompts. If you need several drivers, install the BIOS update first, then the chipset drivers, and restart before the rest (see the install order section below). Right-click an installer and choose Run as administrator if it refuses to start."
+      ]
+    },
+    {
+      "h": "Restart when prompted",
+      "body": [
+        "Restart when the installer asks. Dell notes restarts are often needed, especially for graphics, network and BIOS updates. Once Windows is back, open Device Manager (press Windows key + X and select Device Manager) and check that no device shows a yellow exclamation mark."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Where Do You Get Dell Drivers?",
+      "body": [
+        "From Dell. Every Dell support article on drivers says the same thing: download drivers and BIOS files only from Dell's official support site or Dell's own tools. Dell warns that drivers from unknown sites or third-party driver tools can cause instability, crashes, boot problems or, in rare cases, malware. Dell's versions are customized and tested for Dell systems, while the chip maker's generic drivers may behave differently on a Dell.",
+        "The one exception is hardware Dell did not make. Dell does not supply drivers for non-Dell printers, webcams, scanners or other add-on devices; get those from the device maker's own website. Plug-and-play devices such as keyboards, mice, built-in webcams and optical drives need no extra drivers.",
+        "Dell gives you 3 practical routes to its drivers, plus Windows Update as a fallback:"
+      ],
+      "list": [
+        "SupportAssist: Dell's free app for home PCs, preinstalled on most Dell Windows computers. It scans for and installs drivers, BIOS and Dell app updates.",
+        "Dell Command | Update: Dell's updater for business PCs such as Latitude, OptiPlex and Precision, with extra features for IT management.",
+        "Manual download: the Drivers & Downloads page on Dell's support site, where you pick and run each driver yourself.",
+        "Windows Update: built into Windows and often installs essential drivers automatically, but it is not tied to your Dell model's driver list."
+      ]
+    },
+    {
+      "h": "How Does the Drivers & Downloads Page Find Your PC?",
+      "body": [
+        "The Drivers & Downloads page needs to know your exact model before it can list drivers. It gives you 3 ways to tell it:",
+        "Detect This PC (also shown as Detect PC) lets the site identify the computer you are using. Dell's article on automatic drivers says the site may ask to download and install SupportAssist so it can identify the device and check for updates. Under Automatic Updates there is also a Check for updates button, which Dell calls SupportAssist on the Web.",
+        "Entering the Service Tag or Express Service Code is the most precise option and works from any device. With a Service Tag entered, the page shows only drivers for components that shipped with that PC. If you have changed a part, such as a Wi-Fi card, and its driver is missing, turn off the Show downloads for only THIS PC toggle to see every driver for the model.",
+        "Browse all products lets you pick the model by name, which is useful when you cannot read the sticker. Always confirm the exact model and operating system before you download, since a driver for the wrong model is the most common reason an install fails."
+      ]
+    },
+    {
+      "h": "Route 1: Update Dell Drivers With SupportAssist",
+      "body": [
+        "SupportAssist is the route Dell recommends for most home users, and the answer to most searches for Dell updates for my computer. It reads the PC's Service Tag, checks Dell's servers and installs the matching drivers, BIOS and Dell apps in the right order, so you do not have to sort out the sequence yourself.",
+        "Dell's steps are: search the Start menu for SupportAssist and open it, select Update software on the Home tab, select Start to check for driver and firmware updates, then follow the prompts and restart if asked. If SupportAssist is not installed, download it from Dell's site first. Our [Dell SupportAssist guide](/dell-supportassist/) covers the download, the hardware scan and what to do when it will not open."
+      ]
+    },
+    {
+      "h": "Route 2: Update Dell Drivers With Dell Command | Update",
+      "body": [
+        "Dell Command | Update is the equivalent tool for Dell's commercial PCs, such as Latitude, OptiPlex and Precision. Search the Start menu for Dell Command | Update, open it, click Check, select the drivers you want, click Install and restart when it finishes. It can also schedule checks and be scripted by IT departments.",
+        "On a work PC managed by an IT department, ask before installing or removing update tools. Our [Dell Command Update guide](/dell-command-update/) covers the download, BitLocker handling for BIOS updates and its command-line tool.",
+        "You may also see Dell Update or Alienware Update on older Inspiron, XPS, G-Series and Alienware PCs. Dell's driver guide says support for Dell/Alienware Update ends at the end of 2024 and recommends installing SupportAssist or using the website's automatic scan instead."
+      ],
+      "table": {
+        "caption": "Which Dell update route fits your PC",
+        "head": ["Route", "Best for", "What it updates"],
+        "rows": [
+          ["SupportAssist", "Home PCs: Inspiron, XPS, Alienware, G-Series and similar", "Drivers, BIOS and firmware, Dell apps"],
+          ["Dell Command | Update", "Business PCs: Latitude, OptiPlex, Precision", "Drivers, BIOS and firmware, Dell apps"],
+          ["Manual download", "Any Dell PC, offline installs, a single specific driver", "Whatever file you choose"],
+          ["Windows Update", "Essential drivers after a Windows install, unknown devices", "Drivers Microsoft distributes for your hardware"]
+        ]
+      }
+    },
+    {
+      "h": "Route 3: Download Dell Drivers Manually",
+      "body": [
+        "Download by hand when the PC has no internet connection, when SupportAssist or Dell Command | Update fails, or when you need one specific file. The steps at the top of this page cover it. Dell's tip for a PC with no working network: download the drivers on another device and copy the files over on a USB drive or external storage.",
+        "Manual installs are also the usual way back after a clean Windows install. Start with the network driver if Windows has not loaded one, so the PC can get online, then follow the install order below."
+      ]
+    },
+    {
+      "h": "Which Dell Drivers Matter Most?",
+      "body": [
+        "Dell sorts the downloads on Drivers & Downloads into categories, and each driver carries an importance level. The categories Dell lists are:"
+      ],
+      "list": [
+        "BIOS: the firmware that starts the computer. It goes first in a manual install; see our [how to update Dell BIOS](/how-to-update-dell-bios/) guide before you flash one.",
+        "Chipset: the drivers for the processor platform, such as Intel Management Engine and Thunderbolt. Install them right after the BIOS.",
+        "Video: graphics drivers for Intel, NVIDIA or AMD graphics.",
+        "Audio: for example Realtek audio drivers.",
+        "Network: Ethernet, Wi-Fi and Bluetooth.",
+        "Applications: Dell utilities and apps.",
+        "System Utilities: operating-system related updates."
+      ],
+      "table": {
+        "caption": "Dell driver importance levels",
+        "head": ["Level", "What Dell says to do"],
+        "rows": [
+          ["Critical", "Install immediately; may include security fixes"],
+          ["Recommended", "Install on your regular update schedule"],
+          ["Optional", "Review whether it is relevant to you"]
+        ]
+      }
+    },
+    {
+      "h": "What Order Should You Install Dell Drivers In?",
+      "body": [
+        "Order matters only at the start of a manual install. Dell's article on installing drivers in the correct order says SupportAssist, Dell Command | Update, Dell/Alienware Update and Windows Update handle the order for you. For manual downloads, Dell's sequence is:"
+      ],
+      "list": [
+        "Download all the drivers you need from Drivers & Downloads.",
+        "Install the BIOS update first.",
+        "Install all chipset drivers, such as Intel ME, Thunderbolt and the free-fall sensor driver.",
+        "Restart.",
+        "Install the rest in any order: memory card reader and accelerometer; Ethernet, Wi-Fi and Bluetooth; audio, video and input devices such as Realtek audio, the touchpad and Intel, NVIDIA or AMD graphics; then security (fingerprint sensor, IR camera), storage, docking and Dell utilities.",
+        "Restart after major sets such as audio or video."
+      ],
+      "table": {
+        "caption": "Dell's manual install order at a glance",
+        "head": ["Order", "Drivers", "Restart after?"],
+        "rows": [
+          ["1", "BIOS", "Yes, the update finishes during a restart"],
+          ["2", "Chipset (Intel ME, Thunderbolt, free-fall sensor)", "Yes"],
+          ["3", "Network, audio, video, input, security, storage, docking, Dell utilities", "After major sets such as audio or video"]
+        ]
+      }
+    },
+    {
+      "h": "Windows Update vs Dell Drivers: Which Should You Use?",
+      "body": [
+        "Both, for different jobs. Dell lists Windows Update as one of its update methods: go to Start, Settings, Windows Update, select Check for updates and install what is offered. Windows Update often installs essential drivers automatically, and Dell recommends it as the first step when Device Manager shows an Unknown Device, or after upgrading to a newer Windows version, where it supplies the native drivers.",
+        "For the Dell-specific parts, Dell's own route is the better source. Dell describes its drivers as customized and tested for Dell systems, while generic drivers may perform differently, and only SupportAssist, Dell Command | Update or the Drivers & Downloads page deliver Dell BIOS updates matched to your Service Tag with Dell's tools. A sensible routine is to let Windows Update run as normal and use SupportAssist or Dell Command | Update every month or two, which matches Dell's suggestion to check every 1 to 2 months or when performance problems appear.",
+        "Windows Update can also find a driver for a single device: open Device Manager, right-click the device, select Update driver, then Search automatically for drivers, and restart if prompted."
+      ]
+    },
+    {
+      "h": "How Do You Find Your Dell Service Tag?",
+      "body": [
+        "The Service Tag is a 7-character code of letters and numbers that identifies your exact Dell PC and its original parts. The Express Service Code is a numeric version of the same tag. Either one tells Drivers & Downloads which drivers to show. Dell lists these ways to find it:"
+      ],
+      "list": [
+        "Sticker or etching: on the bottom cover of a laptop or the back of a desktop, labeled Service Tag, SVC Tag or ST, next to the Express Service Code (ESC or EX).",
+        "SupportAssist: the Service Tag shows on the app's main screen.",
+        "BIOS setup: restart, press F2 repeatedly as the PC boots, and look under Overview or System Information. Exit without changing anything.",
+        "PowerShell: open Windows PowerShell and run GWMI -Class Win32_Bios | select SerialNumber. The Service Tag appears as the serial number.",
+        "Command Prompt: wmic bios get serialnumber still works on some PCs, but Dell notes WMIC is deprecated and disabled by default on Windows 11 24H2 and later, so use PowerShell instead.",
+        "Phone camera: scan the barcode or QR code on the label and enter the code on Dell Support."
+      ]
+    },
+    {
+      "h": "How to Fix a Dell Driver That Will Not Install",
+      "body": [
+        "Dell's troubleshooting articles list these fixes, roughly in the order to try them:"
+      ],
+      "list": [
+        "Restart the PC and run the installer again.",
+        "Right-click the installer and choose Run as administrator.",
+        "Check the driver matches your exact model and your Windows version, and that it is the 64-bit build if Windows is 64-bit (Windows key + X, System, System type). A minimum requirements error, usually from a graphics driver, almost always means the wrong driver for the model or a 32-bit and 64-bit mismatch.",
+        "Free up at least 2 to 3 GB of disk space and download the file again in case it was corrupted.",
+        "Temporarily disable your antivirus, install, and turn it back on straight away.",
+        "If SupportAssist or Dell Command | Update keeps failing, download the driver manually from Drivers & Downloads.",
+        "A chipset package that skips some components is not an error; Dell says some chipset installers skip parts that do not apply to your system."
+      ]
+    },
+    {
+      "h": "How to Roll Back or Remove a Dell Driver",
+      "body": [
+        "If a device misbehaves after an update, roll the driver back. Press Windows key + R, type devmgmt.msc and press Enter to open Device Manager. Expand the category, for example Display adapters or Sound, video and game controllers, right-click the device and select Properties. On the Driver tab, click Roll Back Driver, choose a reason, click Yes and restart.",
+        "If Roll Back Driver is greyed out, Windows has no earlier version saved. In that case, uninstall the driver and install the latest one from Drivers & Downloads. To uninstall cleanly, right-click the device in Device Manager, select Uninstall device, tick Attempt to remove the driver for this device and click Uninstall, then restart. Dell stresses the tick box: without it, Windows removes the device but keeps the driver files.",
+        "Device Manager symbols tell you where to start. A yellow exclamation mark means the driver has a problem: uninstall it and restart so Windows reinstalls it, then get the latest version from Dell if it persists. A red X or a disabled icon means the device is turned off: open Properties and enable it. An Unknown Device means Windows has no driver at all: run Windows Update first, then check Drivers & Downloads."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using a third-party driver updater", "Dell warns that third-party driver tools and download sites can install wrong or tampered drivers, causing crashes, boot problems or malware. Use SupportAssist, Dell Command | Update or the Drivers & Downloads page, and the device maker's site for non-Dell hardware."],
+    ["Downloading for the wrong model or Windows build", "A driver for a similar model, or a 32-bit file on 64-bit Windows, is the usual cause of a failed install or a minimum requirements error. Identify the PC with Detect This PC or the Service Tag and confirm the operating system before you download."],
+    ["Installing chipset and graphics before the BIOS", "In a manual install, Dell's order is BIOS first, then chipset, then a restart, then everything else. Skipping ahead can leave devices half-configured. The automatic tools handle the order for you."],
+    ["Assuming a missing driver is not available", "With a Service Tag entered, Drivers & Downloads hides drivers for parts the PC did not ship with. Turn off Show downloads for only THIS PC before concluding Dell has no driver for a replacement Wi-Fi card or SSD."],
+    ["Uninstalling without removing the driver files", "Uninstalling a device without ticking Attempt to remove the driver for this device leaves the old driver on the PC, so Windows may load it again. Tick the box, restart, then install the fresh driver."]
+  ],
+  "bottomLine": "Get Dell drivers only from Dell. On a home PC, open SupportAssist, choose Update software and click Start; on a Latitude, OptiPlex or Precision, use Dell Command | Update. To download by hand, open Dell Support, Drivers & Downloads, click Detect This PC or enter your Service Tag, confirm the operating system, and install BIOS first, then chipset, restart, then the rest. Let Windows Update handle essential drivers, use Device Manager's Roll Back Driver if an update causes trouble, and get drivers for non-Dell hardware from its maker.",
+  "faqs": [
+    {"q": "Are Dell drivers free?", "a": "Yes. Drivers, BIOS updates and Dell's update tools, SupportAssist and Dell Command | Update, are free downloads from Dell's support site. You do not need a warranty or a support plan to download them."},
+    {"q": "How do I update all Dell drivers at once?", "a": "Use SupportAssist on a home PC (Home tab, Update software, Start) or Dell Command | Update on a business PC (Check, then Install). Both find every missing Dell driver and BIOS update for your model and install them in the right order, with restarts as needed."},
+    {"q": "Do I need my Service Tag to download Dell drivers?", "a": "No, but it helps. Detect This PC can identify the computer you are on, and Browse all products lets you pick the model. The Service Tag gives the most precise list and is the best option when downloading on another device."},
+    {"q": "Why can't I find a driver on Dell's site?", "a": "Dell provides drivers only for the operating system the PC shipped with and others it has tested on that model, and with a Service Tag entered it shows only factory-installed parts. Turn off Show downloads for only THIS PC, check Change OS, and use Windows Update or the device maker's site for non-Dell hardware."},
+    {"q": "Does Windows Update install Dell drivers?", "a": "It often installs essential drivers automatically, and Dell lists it as one update method. For Dell-tested drivers and BIOS updates matched to your Service Tag, use SupportAssist, Dell Command | Update or Drivers & Downloads as well."},
+    {"q": "How often should I update Dell drivers?", "a": "Dell suggests checking every 1 to 2 months, or whenever a device misbehaves, after a Windows reinstall or factory reset, or when Dell marks an update Critical. Dell releases updates monthly, usually on the second Tuesday."},
+    {"q": "Is Dell Update or Alienware Update still supported?", "a": "No. Dell's driver guide says support for Dell/Alienware Update ends at the end of 2024 and recommends SupportAssist or the website's automatic scan instead. On an Alienware PC, settings such as lighting and fan profiles live in [Alienware Command Center](/alienware-command-center/), not in an updater."},
+    {"q": "Where do I get drivers for a Dell monitor?", "a": "Search the monitor's model or Service Tag on Dell's Drivers & Downloads page. Most Dell monitors work without a driver, and Dell's monitor software is covered in our [Dell Display Manager guide](/dell-display-manager/)."}
+  ],
+  "sources": [
+    "Dell support: How to Update Drivers on My Dell Computer (driver guide: preparation, 6 update methods, Dell/Alienware Update end of support, rollback, troubleshooting, FAQs)",
+    "Dell support: How to Download and Install Dell Drivers and Firmware (article 000183911: SupportAssist and website methods, safety guidance)",
+    "Dell support: How to Automatically Download and Install Drivers on a Dell Computer (article 000133088)",
+    "Dell support: Dell Drivers: Quick Answers and Resource Guide (article 000123347: release schedule, categories, importance levels, Show downloads for only THIS PC, uninstall and Device Manager troubleshooting)",
+    "Dell support: How to Install Dell Drivers in the Correct Order (article 000132394)",
+    "Dell support: How to Download Dell Drivers Not Available on Dell Support Website (article 000129450: OS support, Windows Update steps, install troubleshooting)",
+    "Dell support: How to Roll Back a Device Driver on a Dell System Using Windows (article 000148845)",
+    "Dell support: How to Locate your System Service Tag Using Windows PowerShell (article 000130711)",
+    "Dell support: Locate the Service Tag of Your Dell Laptop (Service Tag format, locations, BIOS, SupportAssist, command-line methods)"
+  ],
+  "related": ["dell-supportassist", "dell-command-update", "how-to-update-dell-bios", "alienware-command-center", "dell-display-manager"]
+}
