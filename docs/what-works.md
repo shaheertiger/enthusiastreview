@@ -303,12 +303,12 @@ download (10,624), dell update app (1,190); check `/dell-supportassist/` CTR on 
 3.6, back up). 11 Dec pages on day 1: `/dell-service-tag-lookup` 4 search visits (6 total; the best first day of any
 new page so far), `/dell-drivers` 4 visitors, `/dell-display-and-peripheral-manager` 4, `/hp-image-assistant` 2.
 **Learned: "<Brand> <lookup/tool>: N Ways to ..." pages on PC-maker support tasks (Service Tag, warranty) earn search
-visits on day 1; copy the format to Lenovo and HP.** Bing related keywords (US, 3 months): hp drivers 57,294, lenovo
-warranty check 37,440 (+ lookup 6,003), hp serial number lookup 6,998 (+ hp warranty 3,519), nvidia control panel
+visits on day 1; copy the format to HP (Lenovo blocks reads: lenovo warranty check 37,440 skipped).** Bing related keywords (US, 3
+months): hp drivers 57,294, alienware update 2,917 (+ alienware drivers 1,163), hp serial number lookup 6,998 (+ hp warranty 3,519), nvidia control panel
 settings 1,650 + manage 3d settings 1,840. Light rewrite of `/how-to-update-nvidia-drivers/` (746 impr / 0 clicks, pos
 7; long-tail NVIDIA App queries): 2 FAQs (where to choose Game Ready/Studio in the app, rolling back in the app).
-**Next targets:** alienware update (2,917), lenovo driver update (3,384), lenovo drivers download (2,932), hp warranty
-status variants; check the 11 Dec pages on 18 Dec and `/dell-supportassist/` CTR on 17 Dec.
+**Next targets:** dell warranty check variants, hp warranty status variants, alienware support (574); Lenovo
+support pages stay blocked (403 on pcsupport/support/smartsupport/www); check the 11 Dec pages on 18 Dec and `/dell-supportassist/` CTR on 17 Dec.
 
 ## Double down (what the daily run writes)
 
