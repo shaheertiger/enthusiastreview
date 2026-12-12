@@ -1,0 +1,212 @@
+{
+  "slug": "hp-drivers",
+  "published": "2026-12-12",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "HP Drivers: How to Download and Update Them in 3 Ways",
+  "h1": "HP Drivers",
+  "query": "hp drivers",
+  "description": "Get HP drivers 3 ways: HP Support Assistant, HP Image Assistant or a manual download from Software and Drivers by serial number. Install order and fixes.",
+  "dek": "Where to get HP laptop and desktop drivers, how HP Customer Support's Software and Drivers page finds your PC by serial number, product name or auto-detect, the 3 routes HP offers (HP Support Assistant, HP Image Assistant and manual downloads), which drivers matter, a safe install order, Windows Update vs HP drivers, and how to fix or roll back a bad driver.",
+  "quickAnswer": "Get HP drivers only from HP or Windows Update. The easiest route on a home PC is HP Support Assistant (or the newer HP app): open it, go to its updates section, check for updates and install the recommended drivers and BIOS for your model. IT departments managing HP business PCs use HP Image Assistant. To download by hand, open HP Customer Support, Software and Drivers, enter your serial number or product name (or let the site detect the PC), confirm the operating system and download each driver. Install BIOS and chipset first, restart, then the rest.",
+  "intro": [
+    "HP drivers are the small programs that let Windows talk to the hardware inside an HP laptop or desktop: the chipset, graphics, audio, Wi-Fi, Bluetooth, touchpad and the rest. Alongside them sits firmware, including the BIOS (or UEFI), which lives on a chip on the system board, runs before Windows loads and starts the PC. HP lists the drivers, BIOS and firmware it has tested for each model on HP Customer Support, and its own apps can install them for you.",
+    "This guide covers the Software and Drivers page and how it identifies your PC, the 3 routes for getting HP updates (HP Support Assistant, HP Image Assistant and manual download), which drivers matter most, a sensible install order, where Windows Update fits, how to find your serial number, and HP's fixes for drivers that misbehave. It is about HP PCs only. HP printer drivers and software are a separate topic with their own downloads."
+  ],
+  "stepsHeading": "How to Download HP Drivers Manually, Step by Step",
+  "steps": [
+    {
+      "h": "Open HP Customer Support, Software and Drivers",
+      "body": [
+        "In a web browser, go to HP Customer Support (support.hp.com) and open Software and Drivers. Sign in to Windows with an administrator account, since driver installers need administrator rights. If the PC has no working network driver, do the download on another computer and copy the files over on a USB drive."
+      ]
+    },
+    {
+      "h": "Identify your PC: serial number, product name or detect",
+      "body": [
+        "Select the product type (laptop or desktop), then enter the serial number or the product name or number from the label. The site can also try to detect the computer you are using. The serial number is the most precise option and works from any device; see the section on finding it below."
+      ]
+    },
+    {
+      "h": "Check the operating system and pick a category",
+      "body": [
+        "The results page opens for your model with an operating system already selected. Confirm it matches the Windows version installed on the PC and change it if it does not. Expand a category such as BIOS, chipset, graphics, audio or network to see each download's version and release details."
+      ]
+    },
+    {
+      "h": "Download and run each driver",
+      "body": [
+        "Click Download, open the file and follow the on-screen prompts. If you need several drivers, install the BIOS and chipset drivers first and restart before the rest (see the install order section below). Right-click an installer and choose Run as administrator if it refuses to start."
+      ]
+    },
+    {
+      "h": "Restart and check Device Manager",
+      "body": [
+        "Restart when the installer asks. Once Windows is back, right-click Start and select Device Manager, then check that no device shows a yellow warning icon. If one does, follow the fixes near the end of this guide."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Where Do You Get HP Drivers?",
+      "body": [
+        "From HP, or from Windows Update. HP's own guidance on drivers and firmware lists 4 legitimate sources: Windows Update, HP Support Assistant, HP Customer Support and, for parts such as a graphics card, the component maker's website. It tells you to avoid third-party driver updater programs and unofficial download sites, which can install the wrong or a tampered driver.",
+        "For the BIOS, HP is stricter: use only the update for your exact model, from Windows Update, HP Support Assistant or HP Customer Support. Never flash a BIOS file from another site.",
+        "In practice that gives you 3 routes to HP's drivers, plus Windows Update as the everyday baseline:"
+      ],
+      "list": [
+        "HP Support Assistant: HP's free app for its Windows PCs, which checks your model for HP-recommended drivers, BIOS, firmware and software. HP's newer guides also name the HP app as a place to run the same check.",
+        "HP Image Assistant: HP's tool for IT administrators managing HP business desktops, notebooks and workstations. It analyzes a PC and recommends driver, BIOS and firmware updates.",
+        "Manual download: the Software and Drivers page on HP Customer Support, where you pick and run each download yourself.",
+        "Windows Update: built into Windows; it delivers security updates, many drivers and some firmware."
+      ]
+    },
+    {
+      "h": "How Does the Software and Drivers Page Find Your PC?",
+      "body": [
+        "The Software and Drivers page on HP Customer Support needs your exact model before it can list the right downloads. HP sells many similar models under one family name, such as Pavilion or EliteBook, and drivers differ between them, so a close match is not good enough.",
+        "Entering the serial number is the most reliable option. It identifies your specific unit, so the page opens on the correct model with a default operating system selected, and it works when you are downloading on a different computer. The product name or product number from the label also works, but you may have to pick from a list of close variants.",
+        "Letting the site detect the computer is the quickest option when you are on the HP PC itself. If detection does not work in your browser, fall back to the serial number. Whichever method you use, confirm the model name and the operating system on the results page before downloading anything."
+      ]
+    },
+    {
+      "h": "Route 1: Update HP Drivers With HP Support Assistant",
+      "body": [
+        "HP Support Assistant is the route most home users want, and the answer to most searches for HP support on a laptop or desktop. It checks HP for the drivers, BIOS and firmware HP recommends for your model, so you do not have to work out which downloads apply.",
+        "HP's steps are short: plug in the charger, open HP Support Assistant (or the HP app) and go to its updates or support section, check for updates, and install the recommended driver and BIOS updates for your model. Restart when prompted. Our [HP Support Assistant guide](/hp-support-assistant/) covers the download, the warranty and device details it shows, and what to do when it will not open.",
+        "On a business laptop, HP notes your IT department may control when updates install through its device management tools, so ask before installing or removing update apps on a work PC."
+      ]
+    },
+    {
+      "h": "Route 2: Update HP Business PCs With HP Image Assistant",
+      "body": [
+        "HP Image Assistant (HPIA) is aimed at IT system administrators. HP describes it as a tool that improves the quality and security of HP PCs running Windows by analyzing them, identifying problems and recommending solutions. HP's page for it lists support for Windows 10 and Windows 11 on HP desktops, notebooks and workstations, plus a separate supported platform list.",
+        "Its main features for drivers are Analyze Image, which reviews a PC and recommends updates; Download SoftPaqs, which fetches the HP update packages (SoftPaqs are HP's installer files for drivers, BIOS and software); and Create Driver Pack, which bundles drivers for deployment. HP's Client Management Solutions download library lists HPIA alongside HP Driver Packs for imaging many PCs at once. HPIA can also recommend BIOS updates.",
+        "For a single home PC, HP Support Assistant is simpler. Our [HP Image Assistant guide](/hp-image-assistant/) walks through running an analysis, installing recommendations and the command-line options."
+      ],
+      "table": {
+        "caption": "Which HP update route fits your PC",
+        "head": ["Route", "Best for", "What it updates"],
+        "rows": [
+          ["HP Support Assistant or the HP app", "Home and small-business HP laptops and desktops", "HP-recommended drivers, BIOS, firmware and software"],
+          ["HP Image Assistant", "IT-managed HP business desktops, notebooks and workstations", "Drivers, BIOS and firmware as SoftPaqs, plus driver packs"],
+          ["Manual download", "Any HP PC, offline installs, a single specific driver", "Whatever file you choose"],
+          ["Windows Update", "Everyday updates and essential drivers after a Windows install", "Security updates, many drivers, some firmware"]
+        ]
+      }
+    },
+    {
+      "h": "Route 3: Download HP Drivers Manually",
+      "body": [
+        "Download by hand when the PC has no internet connection, when HP Support Assistant fails or is not installed, or when you need one specific file. The steps at the top of this page cover it. HP Customer Support lists drivers, BIOS and firmware by model, so you can also check what is newer than the version you have.",
+        "Manual installs are also the usual way back after a clean Windows install. HP notes that reinstalling Windows removes drivers but not firmware, and that Windows reinstalls basic drivers automatically. Get the network driver going first if Windows has not loaded one, then use Windows Update and HP's downloads for the rest."
+      ]
+    },
+    {
+      "h": "Which HP Drivers Matter Most?",
+      "body": [
+        "The Software and Drivers page groups downloads by type. These are the ones that make the biggest difference on a laptop or desktop:"
+      ],
+      "list": [
+        "BIOS: the firmware that starts the PC and manages startup, power and fans. HP says BIOS updates usually arrive a few times a year; update only when one fixes a problem you have, adds support you need or patches a security issue. See our [how to update HP BIOS](/how-to-update-hp-bios/) guide before you flash one.",
+        "Chipset: the platform drivers for the processor and system board. Install them early.",
+        "Graphics: Intel, AMD or NVIDIA display drivers. HP's version is tested on your model; the chip maker's site may have something newer.",
+        "Audio: the sound driver and any HP audio software.",
+        "Network: Wi-Fi, Bluetooth and Ethernet. Download this one first, on another PC if necessary, if Windows has no internet connection.",
+        "Input: the touchpad and keyboard drivers on laptops, including hotkeys."
+      ]
+    },
+    {
+      "h": "What Order Should You Install HP Drivers In?",
+      "body": [
+        "Order matters only when you install several drivers by hand, such as after a clean Windows install. HP Support Assistant, HP Image Assistant and Windows Update choose and sequence updates for you. For a manual install, a safe sequence is:"
+      ],
+      "list": [
+        "Download everything you need from Software and Drivers first, including the network driver.",
+        "Install the BIOS update if one is offered and you need it, with the charger plugged in.",
+        "Install the chipset drivers.",
+        "Restart.",
+        "Install network, graphics, audio, input and the remaining drivers and HP software, restarting when an installer asks.",
+        "Run Windows Update, including Optional updates, then open Device Manager and check for warning icons."
+      ],
+      "table": {
+        "caption": "Manual HP driver install order at a glance",
+        "head": ["Order", "Drivers", "Restart after?"],
+        "rows": [
+          ["1", "BIOS (only if needed)", "Yes; it may restart several times on its own"],
+          ["2", "Chipset", "Yes"],
+          ["3", "Network, graphics, audio, input, other drivers and HP software", "When an installer asks"],
+          ["4", "Windows Update, including optional driver updates", "When prompted"]
+        ]
+      }
+    },
+    {
+      "h": "Windows Update vs HP Drivers: Which Should You Use?",
+      "body": [
+        "Both. HP's own guides treat Windows Update as one of the normal sources of drivers and even BIOS updates. On Windows 11, open Settings, select Windows Update, select Check for updates and install what is available. Then select Advanced options, Optional updates to see driver updates that are not installed automatically. Restart when prompted and check again until nothing is left.",
+        "For HP-specific drivers and BIOS, add HP's own route. HP's step after Windows Update is to open HP Support Assistant and check for updates for your device. A sensible routine is to let Windows Update run as normal and run HP Support Assistant every month or two, or whenever a device misbehaves.",
+        "Windows Update can also look for a driver for a single device: right-click Start, select Device Manager, right-click the device, select Update driver, then let Windows search automatically."
+      ]
+    },
+    {
+      "h": "How Do You Find Your HP Serial Number?",
+      "body": [
+        "The serial number identifies your specific HP unit, while the product number identifies the model variant. Either helps Software and Drivers find the right downloads, but the serial number is the most precise. The usual places to find it:"
+      ],
+      "list": [
+        "Keyboard shortcut: press Fn and Esc at the same time on most HP laptops to open the HP System Information window, which typically shows the product name and serial number.",
+        "Product label: on the bottom of most laptops, or on the side, top or back of a desktop. On some models it is inside the battery compartment or behind an access panel.",
+        "Your original packaging or purchase paperwork, if the label is worn and the PC will not start."
+      ]
+    },
+    {
+      "h": "How to Fix an HP Driver Problem",
+      "body": [
+        "HP's troubleshooting steps start in Device Manager. Right-click Start, select Device Manager and expand the category, such as Display adapters or Network adapters. Look for a yellow warning icon, then right-click the device and select Properties for details. Then match the fix to the problem:"
+      ],
+      "list": [
+        "Outdated driver or a warning icon: right-click the device and select Update driver, or download the current version from Software and Drivers.",
+        "Corrupted driver: right-click the device, select Uninstall device and restart so Windows reinstalls it.",
+        "Device missing from the list: select Action, Scan for hardware changes, then check HP Support Assistant for updates.",
+        "Updates fail to install: keep 10 to 20 GB of free storage, plug in the charger, restart and try again.",
+        "Installer refuses to start: confirm it matches your exact model and Windows version, then right-click it and choose Run as administrator.",
+        "Still failing: run HP PC Hardware Diagnostics to check whether the hardware itself has failed."
+      ]
+    },
+    {
+      "h": "How to Roll Back an HP Driver or Update",
+      "body": [
+        "If a device stopped working after a driver update, roll the driver back. In Device Manager, right-click the device, select Properties, open the Driver tab and click Roll Back Driver, then restart. If Roll Back Driver is greyed out, Windows has no earlier version saved; uninstall the device instead (tick the option to remove the driver if Windows offers it), restart and install the version you want from Software and Drivers.",
+        "If the problem started after a Windows Update, restart first. If it continues, HP's advice is to go to Settings, Windows Update, Update history, Uninstall updates and remove the update, or to use System Restore to return to an earlier point.",
+        "BIOS updates are a special case. Do not try to interrupt or undo one partway through: HP warns not to close the lid, unplug the PC or shut it down until it finishes, even if the screen goes blank. If a PC will not start after a BIOS problem, see our [how to update HP BIOS](/how-to-update-hp-bios/) guide for HP's recovery options. Many HP business PCs also include HP Sure Start, which protects the BIOS and can restore it if it is corrupted."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using a third-party driver updater", "HP advises against third-party driver updater programs and unofficial download sites, which can install the wrong or a tampered driver. Use HP Support Assistant, HP Customer Support, Windows Update, or the component maker's site for a part such as a graphics card."],
+    ["Downloading for a similar model", "HP families such as Pavilion or EliteBook contain many variants with different hardware. Identify the PC by serial number and confirm the model and Windows version on the results page before you download."],
+    ["Flashing the BIOS on battery or interrupting it", "HP says BIOS updates need steady power. Plug in the charger, save your work, and do not close the lid, unplug or shut down the PC until the update finishes, even if it restarts several times."],
+    ["Skipping Optional updates in Windows Update", "Some driver updates do not install automatically. Check Settings, Windows Update, Advanced options, Optional updates as well as the main Check for updates button."],
+    ["Assuming every new driver is worth installing", "HP recommends updating the BIOS only when it fixes a problem, adds support you need or patches a security issue. If a driver update breaks a working device, use Roll Back Driver rather than hunting for another version."]
+  ],
+  "bottomLine": "Get HP drivers only from HP or Windows Update. On a home PC, open HP Support Assistant or the HP app, check for updates and install what it recommends; IT departments managing HP business PCs use HP Image Assistant. To download by hand, open HP Customer Support, Software and Drivers, enter your serial number (press Fn + Esc to see it on most laptops), confirm the operating system, install BIOS and chipset first, restart, then the rest. Let Windows Update and its Optional updates handle the everyday drivers, and use Device Manager's Roll Back Driver if an update causes trouble.",
+  "faqs": [
+    {"q": "Are HP drivers free?", "a": "Yes. Drivers, BIOS updates, HP Support Assistant and HP Image Assistant are free downloads from HP."},
+    {"q": "How do I update all HP drivers at once?", "a": "Open HP Support Assistant (or the HP app), check for updates and install the recommended items, restarting when asked. Then run Windows Update, including Advanced options, Optional updates. On managed business PCs, IT can use HP Image Assistant to analyze and update many PCs."},
+    {"q": "Do I need my serial number to download HP drivers?", "a": "No, but it helps. You can search by product name or number, or let the site detect the PC. The serial number gives the most precise match and is the best option when downloading on another computer."},
+    {"q": "What is the HP support website for drivers?", "a": "HP Customer Support at support.hp.com. Its Software and Drivers section lists drivers, BIOS and firmware by model for HP laptops, desktops and other products."},
+    {"q": "Does Windows Update install HP drivers?", "a": "It installs many drivers and some firmware, and HP lists it as a normal update source. Check Optional updates too, and use HP Support Assistant for HP-specific drivers and BIOS updates for your model."},
+    {"q": "What is the difference between HP Support Assistant and HP Image Assistant?", "a": "HP Support Assistant is the app for individual HP PCs: it checks your own model for updates and shows device and warranty details. HP Image Assistant is a tool for IT administrators that analyzes HP business PCs, recommends SoftPaqs and builds driver packs."},
+    {"q": "Should I get graphics drivers from HP or from NVIDIA, AMD or Intel?", "a": "Start with HP's version, which is tested on your model. HP's own guidance says the component maker's site carries the newest drivers for parts such as graphics cards, so use it if you need a newer release for a game or app."},
+    {"q": "Where do I get HP printer drivers?", "a": "Printer drivers and software are a separate download on HP Customer Support, found by searching the printer's model. This guide covers HP laptop and desktop PC drivers only."}
+  ],
+  "sources": [
+    "HP Tech Takes: Drivers and Firmware Explained: BIOS, UEFI and Updates (update sources, Windows 11 driver update steps, safe BIOS updates, Device Manager fixes and rollback, HP PC Hardware Diagnostics, HP Sure Start)",
+    "HP Tech Takes: Laptop Updates: Operating System, Driver, BIOS, and Software Updates Explained (Windows Update and Optional updates, HP app and HP Support Assistant steps, BIOS cautions, free storage, rolling back an update)",
+    "HP Tech Takes: How to Find Your HP Laptop Model Number (product label locations, Fn + Esc HP System Information window)",
+    "HP Client Management Solutions: HP Image Assistant (HPIA) page (purpose, supported Windows versions and product types, Analyze Image, Download SoftPaqs, Create Driver Pack, BIOS recommendations)",
+    "HP Client Management Solutions: Download Library (HP Image Assistant and HP Driver Packs listings)"
+  ],
+  "related": ["hp-support-assistant", "hp-image-assistant", "how-to-update-hp-bios", "dell-drivers"]
+}

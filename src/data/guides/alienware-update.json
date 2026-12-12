@@ -1,0 +1,200 @@
+{
+  "slug": "alienware-update",
+  "published": "2026-12-12",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Alienware Update: 3 Ways to Update Drivers and BIOS",
+  "h1": "Alienware Update",
+  "query": "alienware update",
+  "description": "Alienware Update ended in 2024, so use 3 routes now: SupportAssist, Drivers & Downloads with your Service Tag, or Windows Update. BIOS cautions and fixes.",
+  "dek": "What happened to the Alienware Update and Dell Update apps, the 3 routes Dell now points Alienware owners to (SupportAssist, Drivers & Downloads with your Service Tag, and Windows Update), how to update an Alienware BIOS safely, what Alienware Command Center does and does not update, how to find the Service Tag, and fixes when an update fails.",
+  "quickAnswer": "Dell ended support for the Alienware Update and Dell Update apps on December 31, 2024 and now recommends SupportAssist. To update an Alienware laptop or desktop, open SupportAssist from the Start menu, select Update software, then Start, and install what it finds. To download by hand, go to Dell Support, enter your Service Tag, open Drivers & Downloads and run each file. For a BIOS update, plug in the charger, suspend BitLocker, and do not turn the PC off until it finishes.",
+  "intro": [
+    "Alienware Update was the app Dell preinstalled on Alienware desktops and laptops to install critical fixes and device drivers automatically. Dell has retired it: support for Alienware Update and its sibling Dell Update ended on December 31, 2024, both apps were removed from Dell's support site, and Dell now points owners to SupportAssist instead. If you still see Alienware Update on an older machine, it no longer receives updates.",
+    "This guide covers what Dell says about that change, the 3 routes for keeping an Alienware PC's drivers, BIOS and firmware current today, the extra care a BIOS flash needs, where Alienware Command Center (AWCC) fits, how to find your Service Tag, and Dell's fixes when an update will not install. Menu labels follow Dell's own support articles and Alienware BIOS download pages."
+  ],
+  "stepsHeading": "How to Update an Alienware PC With SupportAssist, Step by Step",
+  "steps": [
+    {
+      "h": "Sign in as an administrator and plug in the charger",
+      "body": [
+        "Use a Windows account with administrator rights, which Dell says are needed to install drivers and BIOS updates. On an Alienware laptop, connect the AC adapter before you start: Dell's BIOS guidance says to stay on AC power for the whole update and never flash a BIOS on battery alone."
+      ]
+    },
+    {
+      "h": "Open SupportAssist",
+      "body": [
+        "Search the Start menu for SupportAssist and open it. On an Alienware PC it may sit in an Alienware folder in the Start menu rather than a Dell one. If it is not installed, download SupportAssist for Home PCs from Dell's support site first."
+      ]
+    },
+    {
+      "h": "Select Update software, then Start",
+      "body": [
+        "On the Home page, select Update software, then Start. SupportAssist reads the PC's Service Tag and checks Dell's servers for driver, BIOS and Dell app updates matched to your exact Alienware model."
+      ]
+    },
+    {
+      "h": "Review and install the updates",
+      "body": [
+        "Select View updates, pick the updates to install and follow the prompts. Dell says SupportAssist typically handles the install order for you, such as installing the integrated graphics driver before the dedicated GPU driver on PCs that have both."
+      ]
+    },
+    {
+      "h": "Restart when prompted",
+      "body": [
+        "Restart when asked, especially after a graphics driver or BIOS update. A BIOS update finishes during the restart, with a progress bar at the startup screen. Do not turn the PC off or unplug it while that bar is showing."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Happened to Alienware Update?",
+      "body": [
+        "Dell retired it. Dell's end-of-life announcement says support for Alienware Update and Dell Update ended effective December 31, 2024, and that Dell removed both apps from the Dell support site on that date. After end of life the apps get no further updates, which Dell warns can leave a system exposed to security vulnerabilities and performance problems.",
+        "Dell names SupportAssist as the replacement, describing it as a more comprehensive tool for system updates and maintenance. It comes in 2 versions, SupportAssist for Home PCs and SupportAssist for Business PCs; Alienware owners use the Home PCs version. Dell also says SupportAssist automatically detects Alienware Update and Dell Update on a system and removes them without prompting, so the old app may simply disappear after SupportAssist is installed.",
+        "Before it was retired, Dell describes Alienware Update as Windows-only software for select Alienware desktops and laptops that automatically installed critical fixes and important device drivers as they became available. Dell Update did the same job on select Inspiron, Vostro and XPS computers. Searches for the Dell Update app lead to the same answer: Dell recommends SupportAssist instead."
+      ],
+      "table": {
+        "caption": "Alienware Update vs SupportAssist",
+        "head": ["", "Alienware Update", "SupportAssist for Home PCs"],
+        "rows": [
+          ["Status", "Support ended December 31, 2024", "Dell's recommended replacement"],
+          ["Available from Dell", "Removed from Dell's support site", "Yes, free download"],
+          ["What it updates", "Critical fixes and device drivers", "Drivers, BIOS and firmware, Dell apps"],
+          ["What happens to the old app", "Removed automatically by SupportAssist", "Not applicable"]
+        ]
+      }
+    },
+    {
+      "h": "The 3 Ways to Update an Alienware PC Today",
+      "body": [
+        "With Alienware Update gone, Dell's support articles leave 3 practical routes for Alienware owners:"
+      ],
+      "list": [
+        "SupportAssist: Dell's free app for home PCs. Dell calls it the fastest and most reliable way to keep drivers up to date on its gaming and Alienware PCs, and it also installs BIOS and Dell app updates.",
+        "Drivers & Downloads: the manual route on Dell's support site, where you enter your Service Tag and download each driver or BIOS file yourself.",
+        "Windows Update: built into Windows. It supplies many essential drivers, and Dell's BIOS guide notes that some systems are offered their BIOS update there as an optional update."
+      ]
+    },
+    {
+      "h": "Does Dell Command Update Work on Alienware?",
+      "body": [
+        "Dell does not list Alienware as a supported system. Dell's Dell Command | Update article says the tool is compatible with Latitude, OptiPlex, Precision, and Dell's newer business-style lines such as Dell Pro, Dell Plus, Dell Slim and Dell Tower, and Alienware is not on that list. Dell's BIOS guide likewise describes Dell Command | Update as designed for business systems.",
+        "For an Alienware PC, stick with SupportAssist or the Drivers & Downloads page. Our [Dell Command Update guide](/dell-command-update/) covers the tool if you also manage business Dell PCs."
+      ]
+    },
+    {
+      "h": "How to Download Alienware Drivers Manually",
+      "body": [
+        "Download by hand when SupportAssist fails, when the PC is offline, or when you want one specific file such as a BIOS or a peripheral firmware update. Dell's Alienware service manual steps are:"
+      ],
+      "list": [
+        "Go to Dell's support site.",
+        "Enter the Service Tag or Express Service Code and click Submit, or use Detect PC to let the site identify the computer. If you cannot find the Service Tag, choose the model from all products instead.",
+        "Open Drivers & Downloads for your model.",
+        "Confirm the operating system, then expand a category such as BIOS, Chipset, Video, Audio or Network.",
+        "Find the latest file, click Download and run it, following the on-screen prompts.",
+        "Restart when prompted."
+      ],
+      "table": {
+        "caption": "Which route to use on an Alienware PC",
+        "head": ["Route", "Best for", "What it updates"],
+        "rows": [
+          ["SupportAssist", "Routine updates on any Alienware laptop or desktop", "Drivers, BIOS and firmware, Dell apps"],
+          ["Drivers & Downloads", "A single file, offline installs, when SupportAssist fails", "Whatever file you choose"],
+          ["Windows Update", "Essential drivers after a Windows install, unknown devices", "Drivers Microsoft distributes, sometimes the BIOS"],
+          ["Alienware Command Center", "Lighting, thermals, overclocking, peripheral settings", "Not a system driver updater"]
+        ]
+      }
+    },
+    {
+      "h": "How to Update an Alienware BIOS Safely",
+      "body": [
+        "A BIOS update rewrites the firmware that starts the computer, so it needs more care than a normal driver. SupportAssist can install it for you, or you can download the file from Drivers & Downloads. Either way, Dell's BIOS guide and its Alienware BIOS download pages list these precautions:"
+      ],
+      "list": [
+        "Keep the laptop plugged in for the whole update. Dell's Alienware service manual says the battery should be fully charged and connected to a power outlet, and the Alienware BIOS pages warn not to turn off the computer or disconnect it from power during the update.",
+        "Suspend BitLocker before you start (search for Manage BitLocker and choose Suspend protection) and resume it afterwards. If you skip this, Dell says Windows asks for the BitLocker recovery key at the next restart, and an unknown key can mean data loss or a Windows reinstall.",
+        "Clear any BIOS admin, system or drive passwords and suspend drive encryption first. Dell calls skipping this one of the most common causes of a failed or hung BIOS update.",
+        "Close programs, back up your data and disconnect docks, external drives and other peripherals.",
+        "Check the file matches your exact model before you run it.",
+        "Do not interrupt the flash. The PC restarts, applies the update at the startup screen with a progress bar, then restarts again."
+      ]
+    },
+    {
+      "h": "Can You Roll Back an Alienware BIOS?",
+      "body": [
+        "Often not. The Alienware Aurora R16 BIOS download page states that once the BIOS is upgraded, you cannot downgrade it to earlier versions. Dell's general BIOS guide says downgrading is sometimes possible but may be blocked once a version includes critical security fixes, and its BitLocker article recommends against installing an older BIOS for any reason. Read the release notes on your model's BIOS page before you flash, and treat a BIOS update as one-way.",
+        "If Windows will not start, Alienware BIOS pages also describe a flash from the boot menu: copy the BIOS file to a USB drive (it does not need to be bootable), press F12 at the Dell logo, choose the BIOS flash update option and select the file. Dell's BIOS guide also covers BIOS Recovery for a PC that will not start after an update. Our [how to update Dell BIOS](/how-to-update-dell-bios/) guide walks through both methods."
+      ]
+    },
+    {
+      "h": "Does Alienware Command Center Update Drivers?",
+      "body": [
+        "No. Alienware Command Center controls how the hardware behaves: thermal and performance modes, overclocking, AlienFX lighting and game profiles. Dell's gaming performance article sends owners to SupportAssist for drivers and does not describe AWCC installing system drivers or BIOS updates.",
+        "AWCC does handle firmware for some connected Alienware peripherals, but not everywhere. Dell says AWCC 5.x has reached end of life and has no firmware update option for connected Alienware peripherals, and that some older Alienware and Dell G-series systems, such as the Aurora R8 to R14 and m15 and m17 laptops, cannot move to AWCC 6.x. On those systems, Dell's fix is to download the peripheral firmware manually from Dell's support site.",
+        "If you reinstall Windows, Dell's gaming performance article says to download the Alienware Command Center Application (and the Alienware OC Controls Application) from Drivers & Downloads with your Service Tag, run each installer and restart. Our [Alienware Command Center guide](/alienware-command-center/) covers setup, versions and fixes."
+      ]
+    },
+    {
+      "h": "How Do You Find Your Alienware Service Tag?",
+      "body": [
+        "The Service Tag is a 7-character code that identifies your exact Alienware PC; the Express Service Code is a numeric version of it. Dell says every Dell or Alienware computer has its own Service Tag, and lists these ways to find it:"
+      ],
+      "list": [
+        "Sticker: on the back panel of a desktop (some models also have one on top) or the bottom cover of a laptop, where it may be printed or etched, labeled Service Tag (ST) next to the Express Service Code (EX).",
+        "SupportAssist: shown on the app's main screen.",
+        "BIOS setup: restart, press F2 repeatedly as the PC boots and look under Overview or System Information, then exit without changing anything.",
+        "PowerShell: run Get-WmiObject win32_bios | Select-Object SerialNumber. The Service Tag appears as the serial number.",
+        "Command Prompt: wmic bios get serialnumber, but Dell notes WMIC is disabled by default in Windows 11 24H2 and newer, so use PowerShell if it fails."
+      ]
+    },
+    {
+      "h": "How to Fix an Alienware Update That Will Not Install",
+      "body": [
+        "These fixes follow Dell's BIOS, driver and Alienware support articles, roughly in the order to try them:"
+      ],
+      "list": [
+        "Restart the PC, check you are signed in with an administrator account, and run the update again.",
+        "Confirm the file is for your exact Alienware model and Windows version; enter the Service Tag rather than picking a similar model.",
+        "For a BIOS update, plug in the charger, suspend BitLocker, clear BIOS and drive passwords and disconnect docks and external drives, then try again.",
+        "If SupportAssist keeps failing, download the driver or BIOS manually from Drivers & Downloads.",
+        "If an old copy of Alienware Update or Dell Update is still on the PC, let SupportAssist remove it or uninstall it yourself, since Dell no longer supports it.",
+        "For peripheral firmware that AWCC cannot update, download it manually from Dell's support site."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Still relying on Alienware Update", "Dell ended support on December 31, 2024 and removed the app from its site. It receives no updates, so switch to SupportAssist or Drivers & Downloads."],
+    ["Using Dell Command Update on an Alienware PC", "Dell's compatibility list for Dell Command | Update covers Latitude, OptiPlex, Precision and Dell Pro-style systems, not Alienware. Use SupportAssist instead."],
+    ["Flashing the BIOS on battery or with BitLocker on", "Dell says to stay on AC power and suspend BitLocker before a BIOS update. Skipping BitLocker means a recovery key prompt at restart; losing power mid-flash can harm the computer."],
+    ["Expecting AWCC to update drivers", "Alienware Command Center handles lighting, thermals and overclocking. System drivers and BIOS come from SupportAssist or Drivers & Downloads."],
+    ["Downloading for a similar model", "Alienware models with similar names use different BIOS and driver files. Enter the Service Tag so Dell shows only files for your exact PC."]
+  ],
+  "bottomLine": "Alienware Update is gone: Dell ended support on December 31, 2024 and recommends SupportAssist. Open SupportAssist, select Update software, then Start, and install what it finds. For a single file, enter your Service Tag on Dell Support and use Drivers & Downloads. Dell does not list Alienware for Dell Command | Update, and Alienware Command Center is not a driver updater. Before any BIOS update, plug in the charger, suspend BitLocker, and do not interrupt the flash, since many Alienware BIOS versions cannot be downgraded.",
+  "faqs": [
+    {"q": "Is Alienware Update still supported?", "a": "No. Dell ended support for Alienware Update and Dell Update on December 31, 2024 and removed both from its support site. Dell recommends SupportAssist instead, and SupportAssist removes the old apps automatically."},
+    {"q": "What replaced Alienware Update?", "a": "SupportAssist for Home PCs. It checks your Service Tag and installs Dell drivers, BIOS and firmware and Dell app updates. Open it, select Update software, then Start."},
+    {"q": "Where do I download Alienware drivers?", "a": "From Dell's support site. Enter your Service Tag or use Detect PC, open Drivers & Downloads, confirm the operating system and download the files you need."},
+    {"q": "Is the Dell Update app the same as Alienware Update?", "a": "They were sibling apps doing the same job: Dell Update on select Inspiron, Vostro and XPS computers, Alienware Update on Alienware systems. Dell ended support for both on December 31, 2024."},
+    {"q": "Can I use Dell Command Update on an Alienware laptop?", "a": "Dell does not list Alienware among Dell Command | Update's compatible systems, which are business lines such as Latitude, OptiPlex and Precision. Use SupportAssist or Drivers & Downloads on an Alienware PC."},
+    {"q": "Does Alienware Command Center update drivers?", "a": "No. AWCC controls thermals, overclocking and lighting. Dell says AWCC 5.x has no firmware update option for connected peripherals; system drivers and BIOS come from SupportAssist or Drivers & Downloads."},
+    {"q": "Can I downgrade an Alienware BIOS?", "a": "Often not. The Alienware Aurora R16 BIOS page says you cannot downgrade after upgrading, and Dell may block downgrades once a version has security fixes. Check your model's BIOS release notes first."},
+    {"q": "Where do I contact Alienware support?", "a": "Through Dell's support site: enter your Service Tag to see your model's drivers, manuals, warranty and contact options. Our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) explains what the tag shows."}
+  ],
+  "sources": [
+    "Dell KB 000255949, Alienware Update and Dell Update End of Life (EoL) Announcement: https://www.dell.com/support/kbdoc/en-us/000255949/alienware-update-and-dell-update-end-of-life-eol-announcement",
+    "Dell KB 000149088, Dell Update and Alienware Update: Overview and Common Questions: https://www.dell.com/support/kbdoc/en-us/000149088/dell-update-overview-and-common-questions",
+    "Dell KB 000187189, Dell Update and Alienware Update: https://www.dell.com/support/kbdoc/en-us/000187189/dell-update-and-alienware-update",
+    "Dell KB 000123108, How to Improve Gaming Performance on Dell Gaming and Alienware PCs: https://www.dell.com/support/kbdoc/en-us/000123108/maximizing-your-gaming-performance",
+    "Dell KB 000108963, How to Use Dell Command Update to Update All Drivers, BIOS, and Firmware (compatibility list): https://www.dell.com/support/kbdoc/en-us/000108963/how-to-use-and-troubleshoot-dell-command-update-to-update-all-drivers-bios-and-firmware-for-your-system",
+    "Dell KB 000124211, Dell BIOS and UEFI Update Download and Installation Guide: https://www.dell.com/support/kbdoc/en-us/000124211/dell-bios-updates",
+    "Dell KB 000134415, Updating the BIOS on Dell Computers With BitLocker Enabled: https://www.dell.com/support/kbdoc/en-us/000134415/updating-the-bios-on-dell-systems-with-bitlocker-enabled",
+    "Alienware Area-51m R2 Service Manual, Updating the BIOS in Windows: https://www.dell.com/support/manuals/en-us/alienware-area51m-r2-laptop/alienware-area-51m-r2-service-manual/updating-the-bios-in-windows?guid=guid-4ccd8b4c-d5e5-464b-adf1-ef776f371d9e",
+    "Dell driver page: Alienware Aurora R16 System BIOS (installation instructions and downgrade note): https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=007xh",
+    "Dell KB 000367845, Alienware Command Center Cannot Update the Firmware on Connected Alienware Peripherals: https://www.dell.com/support/kbdoc/en-us/000367845/alienware-command-center-cannot-update-the-firmware-on-connected-alienware-peripherals",
+    "Dell support: Locate Your Desktop's Service Tag: https://www.dell.com/support/contents/en-us/article/product-support/self-support-knowledgebase/locate-service-tag/desktops"
+  ],
+  "related": ["alienware-command-center", "dell-drivers", "dell-supportassist", "how-to-update-dell-bios", "dell-service-tag-lookup", "dell-command-update"]
+}

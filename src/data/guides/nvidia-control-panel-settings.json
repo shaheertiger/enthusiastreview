@@ -1,0 +1,336 @@
+{
+  "slug": "nvidia-control-panel-settings",
+  "published": "2026-12-12",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA Control Panel Settings: 10 Gamers Should Know",
+  "h1": "NVIDIA Control Panel Settings: What Each One Does and How to Change It",
+  "query": "nvidia control panel settings",
+  "description": "The 10 NVIDIA Control Panel settings that matter for games, from Low Latency Mode to Max Frame Rate and G-SYNC, explained with NVIDIA's own definitions.",
+  "dek": "A setting-by-setting guide to Manage 3D settings and the Display pages: Global vs Program Settings, what Low Latency Mode, Power management mode, Max Frame Rate, V-Sync, Image Scaling and Shader Cache Size do according to NVIDIA, how to set resolution, refresh rate, color and G-SYNC, how to restore defaults, and where the same settings live in the NVIDIA App.",
+  "quickAnswer": "Most game settings are in 3D Settings, Manage 3D settings. Use the Program Settings tab to change one game and the Global Settings tab to change every game. The 10 settings gamers touch most are Low Latency Mode, Power management mode, Max Frame Rate, Vertical sync, Monitor Technology, Texture filtering - Quality, Image Scaling, Shader Cache Size, Preferred refresh rate and, on laptops, Preferred graphics processor. Resolution, refresh rate, color and G-SYNC are under Display. Click Restore to undo changes.",
+  "intro": [
+    "The NVIDIA Control Panel holds dozens of driver settings, but only a handful matter for most games. NVIDIA's own help describes each one, and this page sticks to those descriptions: what a setting does, its options and its default where NVIDIA gives one. It does not promise frame rate gains, because NVIDIA does not publish a single best set of values and the effect depends on the game, GPU and monitor.",
+    "If you still need to open or install the app, start with our main [NVIDIA Control Panel guide](/nvidia-control-panel/). If it will not open, see [NVIDIA Control Panel not opening](/nvidia-control-panel-not-opening/). On Windows 11 the quickest route is to press the Windows key, type NVIDIA Control Panel and press Enter, or right-click the desktop and click Show more options."
+  ],
+  "stepsHeading": "How to Change NVIDIA Control Panel Settings, Step by Step",
+  "steps": [
+    {
+      "h": "Open Manage 3D settings",
+      "body": [
+        "Open the NVIDIA Control Panel. In the navigation pane on the left, under 3D Settings, click Manage 3D settings. This page holds the driver's game settings. Display settings such as resolution and G-SYNC are on separate pages under Display."
+      ]
+    },
+    {
+      "h": "Choose Global Settings or Program Settings",
+      "body": [
+        "The Global Settings tab applies to all 3D games. The Program Settings tab assigns settings to one game, which then uses them every time it launches. For Program Settings, pick the game under Select a program to customize, or click Add and browse to its .exe if it is not listed. NVIDIA notes the driver can still detect a game and apply its settings even if the installed-game filter does not find it."
+      ]
+    },
+    {
+      "h": "Change one setting",
+      "body": [
+        "In the settings list, click the value next to a feature and pick a new one from the drop-down. Which features appear depends on your graphics card and the program, so some options below may be missing on your PC. Change one thing at a time so you know which change made a difference."
+      ]
+    },
+    {
+      "h": "Click Apply, then test",
+      "body": [
+        "Click Apply at the bottom of the page. Then launch the game and check how it looks and feels. If it is worse, go back and click Restore: on the Program Settings tab it resets that game only, and on the Global Settings tab it resets the global defaults."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Global Settings vs Program Settings: Which Should You Use?",
+      "body": [
+        "Program Settings, in most cases. NVIDIA describes the Global Settings tab as settings applied to all 3D games and the Program Settings tab as a set of 3D settings used when a particular game or application runs. A per-game profile overrides the global value for that game only, so you can test a frame cap or power setting on one title without touching the rest.",
+        "Use Global Settings for things you want everywhere, such as a Shader Cache Size that covers all your games or a Background Application Max Frame Rate. On GeForce cards there is no Global Presets list; NVIDIA says that list only appears for its workstation products."
+      ]
+    },
+    {
+      "h": "The 10 Manage 3D Settings Gamers Change, Explained",
+      "body": [
+        "These descriptions follow NVIDIA's Manage 3D Settings reference. Defaults are listed only where NVIDIA states them. The right value depends on your game and display, so treat the last column as context, not a rule."
+      ],
+      "table": {
+        "caption": "What each Manage 3D setting does, according to NVIDIA",
+        "head": [
+          "Setting",
+          "What NVIDIA says it does",
+          "Options and notes"
+        ],
+        "rows": [
+          [
+            "Low Latency Mode",
+            "Reduces latency by limiting the number of frames the CPU can prepare before the GPU processes them.",
+            "Off (default) lets games queue frames; On limits the queue to one frame; Ultra fully minimizes queued frames."
+          ],
+          [
+            "Power management mode",
+            "Sets how the graphics card's performance level changes when running most DirectX or OpenGL 3D applications.",
+            "NVIDIA driver controlled, Adaptive, Prefer maximum performance, Prefer consistent performance."
+          ],
+          [
+            "Max Frame Rate",
+            "Sets the maximum frame rate the GPU will render for a game or application.",
+            "Off (default) or On with a slider from 20 to 1000 fps."
+          ],
+          [
+            "Vertical sync",
+            "Synchronizes the application's frame rate with the display refresh rate to eliminate tearing.",
+            "Use the 3D application setting, Off, On, Adaptive, Adaptive (half refresh rate), Fast."
+          ],
+          [
+            "Monitor Technology",
+            "Selects the technique used to control the refresh policy of the connected monitor.",
+            "G-SYNC (needs a G-SYNC capable display), ULMB or Fixed Refresh Rate."
+          ],
+          [
+            "Texture filtering - Quality",
+            "Lets you prefer performance, quality or a balance; the driver makes the matching image adjustments.",
+            "High performance, Performance, Quality (GeForce default), High quality."
+          ],
+          [
+            "Image Scaling",
+            "Boosts application frame rates and lets you increase sharpness, detail or clarity in games.",
+            "Off (default) or On, with a Sharpen slider (0-100%) and an optional overlay indicator."
+          ],
+          [
+            "Shader Cache Size",
+            "Controls the maximum disk space the driver may use to store compiled shaders.",
+            "Disabled, Unlimited, or 128 MB, 256 MB, 512 MB, 1 GB, 5 GB, 10 GB, 100 GB."
+          ],
+          [
+            "Preferred refresh rate",
+            "Overrides the refresh rate limits a 3D application imposes on the monitor.",
+            "Application-controlled or Highest available; disabled when variable refresh rate is on."
+          ],
+          [
+            "Preferred graphics processor",
+            "On laptops with NVIDIA's power-saving GPU technology, picks which GPU runs a program.",
+            "High-performance NVIDIA processor, Integrated graphics, or Auto-select."
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Low Latency Mode: Off, On or Ultra?",
+      "body": [
+        "Low Latency Mode, added in R435 drivers, limits how many frames the CPU can line up before the GPU renders them. NVIDIA's help says Off (the default) prioritizes render throughput by letting games queue frames, On limits queued frames to one, and Ultra fully minimizes queued frames. NVIDIA's launch article describes Ultra as submitting each frame just in time for the GPU to pick it up.",
+        "The same article says the driver setting applies to DirectX 9 and DirectX 11 games; in DirectX 12 and Vulkan titles the game decides when to queue frames. NVIDIA adds that the low latency modes have the most impact when a game is GPU bound and running between 60 and 100 FPS. In games that support NVIDIA Reflex, NVIDIA's latency guide says Reflex overrides Ultra Low Latency Mode when both are on, so the in-game Reflex option is the one that counts there."
+      ]
+    },
+    {
+      "h": "Power Management Mode: What the Options Mean",
+      "body": [
+        "Power management mode decides how the GPU's performance level changes while a 3D application runs. NVIDIA describes the four options this way:"
+      ],
+      "list": [
+        "NVIDIA driver controlled: lets the driver pick the best settings for performance and image quality. NVIDIA notes the GPU typically runs at maximum performance when using G-SYNC, SDI or Mosaic.",
+        "Adaptive: saves power by letting the driver reduce GPU performance depending on what the 3D application needs.",
+        "Prefer maximum performance: uses the GPU only at maximum performance when running most 3D applications.",
+        "Prefer consistent performance: holds the GPU at a consistent performance state while 3D applications run. NVIDIA says this is often used for reproducible results during software development and tuning."
+      ]
+    },
+    {
+      "h": "Max Frame Rate and Background Application Max Frame Rate",
+      "body": [
+        "Max Frame Rate, added in R440 drivers, caps the frame rate the GPU will render, from 20 to 1000 fps. NVIDIA says limiting the frame rate can help extend battery life or reduce system latency in certain scenarios. Set it under Global Settings for every game, or under Program Settings for one. If you use G-SYNC, a frame cap interacts with V-Sync and NVIDIA Reflex; our [G-SYNC guide](/how-to-enable-g-sync/) covers how those settings fit together.",
+        "Background Application Max Frame Rate is a separate cap that applies only when a game is running in the background, for example when you alt-tab to a browser. NVIDIA says it helps reduce power use or fan noise in that situation, and its range is 20 to 200 fps."
+      ]
+    },
+    {
+      "h": "Vertical Sync Options in the NVIDIA Control Panel",
+      "body": [
+        "Vertical sync locks the game's frame rate to the display refresh rate to remove tearing. NVIDIA notes these values only apply when a display is connected to the NVIDIA GPU, which matters on laptops where the screen is wired to integrated graphics."
+      ],
+      "list": [
+        "Use the 3D application setting: the game's own V-Sync option is in control.",
+        "Off: NVIDIA says this is useful if performance matters more than image quality.",
+        "On: useful for eliminating tearing.",
+        "Adaptive: turns V-Sync on only when the frame rate is faster than the refresh rate, to avoid tearing at high frame rates and stutter at lower ones. Only available when Monitor Technology is ULMB or Fixed Refresh Rate.",
+        "Adaptive (half refresh rate): turns V-Sync on only above half the refresh rate. Same Monitor Technology limit.",
+        "Fast: NVIDIA says it improves latency without introducing tearing. Pascal (GeForce GTX 10 Series) and later GPUs, single-GPU systems only."
+      ]
+    },
+    {
+      "h": "Texture Filtering and Anisotropic Filtering",
+      "body": [
+        "Texture filtering - Quality is a single slider between speed and image quality. NVIDIA's help says High performance offers the highest frame rate possible, Performance blends image quality and performance, Quality is the default for GeForce products, and High quality gives the best image quality but is not necessary for average users who run games. Leaving it on Quality is what the driver ships with.",
+        "Anisotropic filtering sharpens textures seen at a steep angle, such as a road stretching into the distance. NVIDIA says higher values improve image quality while reducing performance, and you can let the application decide, turn it off or force a level. If a game has its own anisotropic filtering option, leaving the driver on application-controlled lets the game's setting apply."
+      ]
+    },
+    {
+      "h": "Image Scaling and Shader Cache Size",
+      "body": [
+        "Image Scaling, introduced in R495 drivers for GeForce GPUs, is NVIDIA's driver-level scaling and sharpening. NVIDIA's help says it boosts application frame rates and adds a Sharpen slider from 0 to 100%. With it on, extra resolutions are added to the Change resolution list and GPU scaling is set on the Adjust desktop size and position page. The optional overlay indicator shows blue text when only sharpening is active and green text when sharpening and upscaling are both active, which is the easy way to confirm it is working in a game.",
+        "Shader Cache Size, introduced in Release 495, sets how much disk space the driver can use to store compiled shaders. NVIDIA explains that shader compiles normally happen each time a game runs and are a common cause of stuttering; the cache stores them so later runs skip that work. Its guidance is to pick a limit large enough for the games you play but not larger than your free disk space, because a limit that is too small makes the driver throw out shaders you still use. NVIDIA also notes that installing a new driver deletes the cache, so the first run of a game after a driver update may stutter."
+      ]
+    },
+    {
+      "h": "Preferred Graphics Processor on Laptops",
+      "body": [
+        "On laptops with both integrated graphics and an NVIDIA GPU, Manage 3D settings shows Preferred graphics processor. NVIDIA lists three options: High-performance NVIDIA processor for maximum performance, Integrated graphics for longer battery life, and Auto-select, which lets the driver choose the most compatible GPU for each program. Programs that are already running keep their GPU until you restart them, and anything on an external display driven by the NVIDIA GPU always uses the NVIDIA GPU.",
+        "There is a catch on current Windows. NVIDIA says that from Windows 10 20H1 on, Windows assigns the GPU for applications and overrides the Control Panel's Preferred graphics processor setting for that app. If a game keeps running on integrated graphics, set its GPU preference in the Windows Graphics settings (Settings, System, Display, Graphics on Windows 11). NVIDIA says the Control Panel setting applies when Windows has no preference for the app.",
+        "Some gaming laptops also show Dynamic Boost, which NVIDIA says shifts power between the GPU and CPU based on usage. It is On by default; NVIDIA says turning it off returns both to their default power levels and could reduce performance."
+      ]
+    },
+    {
+      "h": "Display Settings: Resolution, Refresh Rate and Output Color",
+      "body": [
+        "Under Display, Change resolution, select the monitor at the top, pick a resolution and choose a value in the Refresh rate list, then click Apply. NVIDIA notes that on a display with variable refresh rate enabled, the refresh rate is set automatically to the highest available. If you think your monitor is stuck at 60Hz, this page is the first place to check.",
+        "Lower on the same page are the color settings. NVIDIA explains that since the Windows 10 Creators Update, Windows controls these, and you override it by selecting Use NVIDIA color settings. You then get:"
+      ],
+      "list": [
+        "Desktop color depth: the color quality for the selected display.",
+        "Output color depth: the bits per color (bpc) sent to the display, depending on what it supports. NVIDIA notes bandwidth limits can stop higher values such as 10 bpc from appearing at some resolutions and refresh rates.",
+        "Output color format: the color space sent to the display, such as RGB.",
+        "Output dynamic range: Full (0-255) or Limited (16-235) for RGB on HDMI and DisplayPort displays. NVIDIA says Full preserves black detail and white peaks if the display supports it, and that forcing Full on a display that does not support it can make colors look wrong, in which case revert to the default."
+      ]
+    },
+    {
+      "h": "How to Set Up G-SYNC in the NVIDIA Control Panel",
+      "body": [
+        "Open Display, Set up G-SYNC and tick Enable G-SYNC/G-SYNC Compatible. Choose Full screen mode, or Windowed and full screen mode if you want G-SYNC in windowed games too; NVIDIA suggests Full screen mode if your system has trouble with G-SYNC in windowed applications. For a G-SYNC Compatible display, or a variable refresh rate monitor NVIDIA has not validated, select the display and tick Enable settings for the selected display model, then click Apply.",
+        "NVIDIA's checklist: the G-SYNC or G-SYNC Compatible display must be connected, enabled and set as the primary display, and Monitor Technology on the Manage 3D settings page must be set to G-SYNC/G-SYNC Compatible. Hardware requirements, cables and the V-Sync question are covered in [how to enable G-Sync](/how-to-enable-g-sync/)."
+      ]
+    },
+    {
+      "h": "How to Restore NVIDIA Control Panel Default Settings",
+      "body": [
+        "There are three levels of reset on the Manage 3D settings page, according to NVIDIA's help:"
+      ],
+      "list": [
+        "One game: on the Program Settings tab, select the program and click the Restore button next to the program list.",
+        "All global settings: on the Global Settings tab, click Restore in the bottom corner.",
+        "Everything on the page: click the Restore Defaults link at the top of Manage 3D settings, which NVIDIA says restores all defaults for the entire page.",
+        "Display settings: resolution, color and G-SYNC are not part of these resets; change them back on their own Display pages."
+      ]
+    },
+    {
+      "h": "NVIDIA App vs NVIDIA Control Panel Settings",
+      "body": [
+        "With Game Ready driver 610.47 on May 26, 2026, NVIDIA announced that the classic Control Panel is officially retiring for Game Ready and Studio drivers. Existing installs stay unless you do a clean installation, and you can still download it from the Microsoft Store, but NVIDIA says it will not add features, fixes or other changes. NVIDIA says the NVIDIA App now contains all of the modern Control Panel functionality available for GeForce RTX GPUs.",
+        "In the app, NVIDIA says Graphics, Program Settings replaces Manage 3D settings, and display options are in the System tab. NVIDIA's release notes list settings migrated in stages, including anisotropic filtering, antialiasing, texture filtering and Background Application Max Frame Rate (app version 11.0.5), custom resolutions (11.0.7) and G-SYNC under System, Displays (10.0.3). For a tour of the app itself, see our [NVIDIA App guide](/nvidia-app/)."
+      ],
+      "table": {
+        "caption": "Where the settings on this page live in each app",
+        "head": [
+          "Setting",
+          "NVIDIA Control Panel",
+          "NVIDIA App"
+        ],
+        "rows": [
+          [
+            "Per-game 3D settings",
+            "3D Settings, Manage 3D settings, Program Settings",
+            "Graphics, Program Settings"
+          ],
+          [
+            "Resolution and refresh rate",
+            "Display, Change resolution",
+            "System, Displays"
+          ],
+          [
+            "G-SYNC",
+            "Display, Set up G-SYNC",
+            "System, Displays"
+          ],
+          [
+            "Custom resolutions",
+            "Display, Change resolution, Customize",
+            "System, Displays, Display Properties"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What About Settings the Control Panel Hides?",
+      "body": [
+        "The Control Panel shows only part of the driver's profile settings. Enthusiasts use a third-party tool to read and change the rest; our [NVIDIA Profile Inspector guide](/nvidia-profile-inspector/) explains what it does and the risks. If settings keep reverting or the driver misbehaves after heavy tweaking, a clean reinstall with [DDU](/how-to-use-ddu/) resets everything, but remember NVIDIA says a clean installation removes an existing Control Panel install, so you may need to get it from the Microsoft Store again."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Changing everything under Global Settings",
+      "A global change hits every game, including ones it hurts. Test on one game under Program Settings first, and click Restore on the Global Settings tab if something goes wrong."
+    ],
+    [
+      "Expecting Low Latency Mode to work in every game",
+      "NVIDIA says the driver's Low Latency Mode applies to DirectX 9 and 11 games; DirectX 12 and Vulkan games decide their own frame queueing, and Reflex overrides it where a game supports Reflex."
+    ],
+    [
+      "Setting a tiny Shader Cache Size",
+      "NVIDIA warns that a limit that is too small makes the driver remove shaders you still use, which can bring stutters back. Pick a size that covers the games you play and fits your free disk space."
+    ],
+    [
+      "Fighting Windows over the laptop GPU",
+      "From Windows 10 20H1 on, NVIDIA says Windows overrides the Control Panel's Preferred graphics processor for apps it has a preference for. Set the game's GPU in Windows Graphics settings instead."
+    ],
+    [
+      "Forcing Full RGB on a display that does not support it",
+      "NVIDIA says colors may look wrong if you switch to Full (0-255) on a monitor that cannot show the full range. If blacks or colors look off, set Output dynamic range back to the default."
+    ]
+  ],
+  "bottomLine": "Most NVIDIA Control Panel settings that matter for games are in 3D Settings, Manage 3D settings. Make changes under Program Settings for one game at a time, and use Global Settings only for things you want everywhere, such as a shader cache size. Low Latency Mode, Power management mode, Max Frame Rate, Vertical sync, Monitor Technology, Texture filtering, Image Scaling, Shader Cache Size, Preferred refresh rate and Preferred graphics processor cover nearly every common tweak. Resolution, refresh rate, color and G-SYNC are under Display. Restore puts things back, and on GeForce cards the NVIDIA App now holds the same settings.",
+  "faqs": [
+    {
+      "q": "What are the best NVIDIA Control Panel settings for gaming?",
+      "a": "NVIDIA does not publish one best set of values. The settings gamers usually change are Low Latency Mode, Power management mode, Max Frame Rate, Vertical sync and Monitor Technology for G-SYNC. Change them per game under Program Settings, one at a time, and keep the ones that help in that game."
+    },
+    {
+      "q": "Where is Manage 3D settings in the NVIDIA Control Panel?",
+      "a": "In the navigation pane on the left, under 3D Settings. It has two tabs: Global Settings for every game and Program Settings for one game. In the NVIDIA App, the same page is Graphics, Program Settings."
+    },
+    {
+      "q": "How do I reset NVIDIA Control Panel settings to default?",
+      "a": "In Manage 3D settings, click Restore on the Global Settings tab to reset global settings, or select a game on the Program Settings tab and click Restore to reset that game. The Restore Defaults link at the top resets the whole Manage 3D settings page."
+    },
+    {
+      "q": "Should Low Latency Mode be On or Ultra?",
+      "a": "NVIDIA says On limits queued frames to one and Ultra fully minimizes them, with the most impact when a game is GPU bound at roughly 60 to 100 FPS. It only applies to DirectX 9 and 11 games, and in games with NVIDIA Reflex, Reflex overrides it."
+    },
+    {
+      "q": "What does Prefer maximum performance do?",
+      "a": "NVIDIA says it uses the GPU only at maximum performance when running most 3D applications, while Adaptive lets the driver reduce GPU performance to save power. Setting it per game limits the higher power use to the games you choose."
+    },
+    {
+      "q": "What Shader Cache Size should I use?",
+      "a": "NVIDIA's guideline is a limit large enough to cover the games you normally play but not so large it exceeds your free disk space. Options run from 128 MB to 100 GB, plus Disabled and Unlimited. A new driver deletes the cache, so expect some stutter on the first run afterwards."
+    },
+    {
+      "q": "How do I change the refresh rate in the NVIDIA Control Panel on Windows 11?",
+      "a": "Open Display, Change resolution, select the monitor, choose the highest value in the Refresh rate list and click Apply. NVIDIA notes that with variable refresh rate enabled, the refresh rate is set to the highest available automatically."
+    },
+    {
+      "q": "Are NVIDIA Control Panel settings the same in the NVIDIA App?",
+      "a": "Mostly. NVIDIA says the NVIDIA App contains all modern Control Panel functionality for GeForce RTX GPUs, with Manage 3D settings replaced by Graphics, Program Settings and display options in the System tab. The Control Panel still works but gets no new features or fixes for GeForce."
+    }
+  ],
+  "sources": [
+    "NVIDIA Control Panel Help: Manage 3D Settings (reference), every feature description quoted on this page",
+    "NVIDIA Control Panel Help: To set default 3D settings and To configure unique 3D settings for my applications and games (Global vs Program Settings, Restore, Restore Defaults)",
+    "NVIDIA Control Panel Help: Setting the Preferred Graphics Processor (Windows 10 20H1 override)",
+    "NVIDIA Control Panel Help: Change Resolution (reference), To adjust your screen resolution, To select a screen refresh rate and To change the RGB dynamic range",
+    "NVIDIA Control Panel Help: To set up G-SYNC and NVIDIA G-SYNC",
+    "NVIDIA GeForce News: Gamescom 2019 Game Ready Driver (Low Latency Mode, APIs and when it has most impact)",
+    "NVIDIA guide: How To Reduce Lag, A Guide To Better System Latency (Reflex overrides Ultra Low Latency, V-Sync in the Control Panel)",
+    "NVIDIA GeForce News: 007 First Light GeForce Game Ready Driver (610.47, 26 May 2026), section Control GPU Settings From The NVIDIA App",
+    "NVIDIA App updates and release highlights (settings migrated from the NVIDIA Control Panel)"
+  ],
+  "products": [
+    "rtx-5070",
+    "rtx-5060"
+  ],
+  "related": [
+    "nvidia-control-panel",
+    "how-to-enable-g-sync",
+    "nvidia-profile-inspector",
+    "nvidia-app",
+    "nvidia-control-panel-not-opening",
+    "how-to-update-nvidia-drivers"
+  ]
+}

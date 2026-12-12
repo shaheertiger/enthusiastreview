@@ -1,0 +1,156 @@
+{
+  "slug": "hp-serial-number-lookup",
+  "published": "2026-12-12",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "HP Serial Number Lookup: Find It and Check Warranty in 5 Ways",
+  "h1": "HP Serial Number Lookup",
+  "query": "hp serial number lookup",
+  "description": "HP serial number lookup in 5 ways: read the label, press Fn+Esc, open HP Support Assistant or run a PowerShell command, then check warranty on HP's site.",
+  "dek": "Where HP prints the serial number on laptops, desktops, all-in-ones and Chromebooks, how to read it in Windows when the label is gone, how it differs from the product number, and how to use it for an HP warranty check.",
+  "quickAnswer": "The HP serial number is on a label on the bottom of a laptop (or in the battery compartment if the battery is removable), and on the back, side or top of a desktop. In Windows, press Fn+Esc on a laptop, or Ctrl+Alt+S, to open the HP System Information window, which shows the product name and serial number. HP Support Assistant shows it too, and PowerShell can read it with Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. Enter it on HP's Check Warranty page to see your warranty status.",
+  "intro": [
+    "HP asks for the serial number whenever it needs to know which exact computer you own: a warranty check, a repair, a Care Pack purchase or a call to HP support. It is unique to your unit, unlike the product number and model name, which are shared by many machines, so it is the number that ties warranty coverage to your PC.",
+    "This guide covers where HP prints the serial number, the HP System Information shortcut, HP Support Assistant, the Windows PowerShell command, the difference between serial, product and model numbers, how to run an HP warranty check with the serial, and what to do when you cannot find or use it. The HP facts come from HP's own pages and, for the Windows commands, Microsoft's documentation."
+  ],
+  "stepsHeading": "How to Look Up an HP Serial Number and Check the Warranty, Step by Step",
+  "steps": [
+    {
+      "h": "Read the label on the PC",
+      "body": [
+        "Turn the computer off and unplug it. On a laptop or tablet, HP says to look on the bottom or back, and inside the battery compartment if the battery is removable; some tablets carry it on the kickstand. On a desktop tower the label can be on the front, back, top or a side. On an all-in-one it is usually on the back."
+      ]
+    },
+    {
+      "h": "Or open HP System Information",
+      "body": [
+        "If the label is worn or missing, press Fn and Esc together on an HP laptop, or Ctrl+Alt+S, or type HP System Information in the Windows search box. The window that opens lists the product name and serial number. HP Support Assistant and the PowerShell command below show the same serial."
+      ]
+    },
+    {
+      "h": "Note the product number as well",
+      "body": [
+        "The same label and window also show a product number. HP stresses that the serial number and product number are two different numbers. Write both down: the serial identifies your one unit, the product number identifies the model within a series."
+      ]
+    },
+    {
+      "h": "Open HP's Check Warranty page",
+      "body": [
+        "Go to HP's Check Warranty page on support.hp.com, choose whether you are checking one product or several, select your country or region, enter the serial number and submit. HP calls this the Product Warranty Checker and says it is the easiest route when you have the serial."
+      ]
+    },
+    {
+      "h": "Or check inside HP Support Assistant",
+      "body": [
+        "On the PC itself, open HP Support Assistant (it needs an internet connection), go to My devices, select your computer and open the Warranty and services tab. If the warranty has expired, HP says other service options appear there. Our [HP Support Assistant](/hp-support-assistant/) guide covers the app."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is an HP Serial Number?",
+      "body": [
+        "HP's serial number is unique to each individual device; HP compares it to a fingerprint for your computer. That is why HP uses it to identify your exact unit for warranty status and service, and why its support staff ask for it first.",
+        "HP labels carry several numbers, so it helps to know which is which. HP describes the model number as identifying the components and features of a product, shared by thousands of HP products, and the product number as identifying a product within a particular series, shared by hundreds or thousands. Only the serial number belongs to your machine alone."
+      ]
+    },
+    {
+      "h": "Where Is the Serial Number on an HP Laptop or Desktop?",
+      "body": [
+        "HP lists these physical locations. Turn the device off and unplug it before you turn it over:"
+      ],
+      "list": [
+        "Laptops (notebooks): on a label on the bottom, side, top or back. If the battery is removable, look inside the battery compartment; on some models HP says it may be behind an access panel.",
+        "Tablets: on the bottom or back, and on some models on the kickstand.",
+        "Desktop towers: on a label on the front, back, top or one side.",
+        "All-in-one desktops: usually on the back. On curved models, HP says to pull out a small tab on the bottom edge.",
+        "Chromebooks: on a label on the bottom, or reboot and press Alt+V on the login screen to show it.",
+        "Monitors: on the back.",
+        "Printers: on the back or bottom, near the cartridge access area, or in the HP app under your printer's Printer Information.",
+        "Packaging: HP also lists the box the product was shipped in as a place to find the serial."
+      ]
+    },
+    {
+      "h": "How Do You Find the HP Serial Number in Windows?",
+      "body": [
+        "When the label is unreadable, the PC can tell you itself. These methods work as long as Windows starts:"
+      ],
+      "list": [
+        "HP System Information: press Fn+Esc at the same time on an HP laptop, or Ctrl+Alt+S, or search for HP System Information. HP says the window typically shows the product name and serial number and may look slightly different on some devices. If one shortcut does nothing on your model, try the other or use the search box.",
+        "HP Support Assistant: open it from the taskbar or Start menu and select your computer under My devices (My Dashboard in older versions). HP lists Support Assistant as another way to find the serial when you cannot locate it on the label.",
+        "PowerShell: open PowerShell and run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. This is the command Microsoft's PowerShell documentation uses to read the BIOS serial number. On an HP PC the result normally matches the serial on the label; compare it with HP System Information if you are unsure.",
+        "Command Prompt: older guides give wmic bios get serialnumber. Microsoft deprecated WMIC and says it is removed in Windows 11 version 24H2 and later, so on a current Windows 11 PC use the PowerShell command instead.",
+        "BIOS setup: if Windows will not start, open the BIOS setup (HP uses Esc, then F10; see [how to enter BIOS](/how-to-enter-bios/)) and look on the system information page. Exit without changing anything."
+      ]
+    },
+    {
+      "h": "What About Chromebooks, Printers and Phones?",
+      "body": [
+        "On an HP Chromebook, reboot and press Alt+V on the login screen to show the serial, or read the label on the bottom. For an HP printer, read the label on the back or bottom, or open the HP mobile app, select the printer and tap Printer Information. If your PC is the problem and will not start, HP's Support Assistant mobile app for Android and iOS can check warranty instead, under Warranty and Service Contracts."
+      ]
+    },
+    {
+      "h": "Serial Number vs Product Number: Which Does HP Want?",
+      "body": [
+        "Use the serial number for anything about your specific unit: the warranty check, repairs and support cases. HP's warranty checker asks for the serial, and HP's own warranty article reminds you that the serial number and product number are two different numbers.",
+        "The product number and model name matter when you are working with the model rather than the unit: checking accessory or upgrade compatibility, finding model-specific troubleshooting, or choosing drivers and BIOS updates. For those updates, HP Support Assistant and [HP Image Assistant](/hp-image-assistant/) identify the model for you, and our [HP BIOS update](/how-to-update-hp-bios/) guide covers flashing the firmware."
+      ]
+    },
+    {
+      "h": "How Do You Check an HP Warranty With the Serial Number?",
+      "body": [
+        "HP offers three routes. The Product Warranty Checker on support.hp.com is the easiest if you have the serial: pick single or multiple products, select your country or region, enter the serial number and submit. On the PC, HP Support Assistant shows coverage on the Warranty and services tab under My devices. On a phone, the HP Support Assistant app has a Warranty and Service Contracts section.",
+        "What HP says about coverage itself:"
+      ],
+      "list": [
+        "Length: HP's standard manufacturer's warranty runs 1 to 3 years depending on the product, and HP says most laptops get one year.",
+        "Start date: the warranty period starts at purchase or installation, so keep the sales or delivery receipt in case HP asks for proof.",
+        "Exclusions: the standard warranty does not cover accidents, misuse, abuse or virus contamination, or devices modified or serviced by anyone other than HP or an authorized provider.",
+        "Care Packs: HP's extended service plans add 1 to 3 years of coverage, with optional Accidental Damage Protection for drops and spills, and Next Business Day Onsite Repair.",
+        "Post-warranty plans: these add coverage after the base warranty ends.",
+        "Repairs: some faults are fixed with Customer Self Repair parts that HP ships to you; for a full replacement you may need to return the defective unit within about 5 to 15 days of receiving the replacement."
+      ]
+    },
+    {
+      "h": "What If You Cannot Find or Use the Serial Number?",
+      "body": [
+        "A worn sticker is common on older laptops. Read the serial from the PC instead with HP System Information, HP Support Assistant or PowerShell, then copy and paste it rather than retyping it. If the PC does not start, check the shipping box or your invoice, or try the BIOS setup.",
+        "If the warranty result looks wrong or the serial is not accepted:"
+      ],
+      "list": [
+        "Check that you entered the serial number, not the product number or model name. They are printed side by side and HP treats them as different numbers.",
+        "Read it again from HP System Information, which avoids misreading a faded label.",
+        "Have proof of purchase ready: HP's warranty starts at purchase, so a receipt can matter if the recorded start date is off.",
+        "If Support Assistant reports your Windows version is incompatible, HP suggests trying the legacy version; if the PC is unusable, use the mobile app.",
+        "Still stuck: contact HP support through its virtual agent, phone, live chat or email."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Entering the product number instead of the serial", "The two numbers sit next to each other on HP labels and in HP System Information. HP stresses that they are different: the serial identifies your unit for warranty, the product number identifies the model."],
+    ["Forgetting the receipt", "HP's warranty period starts at purchase or installation, not when the PC was built. Keep the sales or delivery receipt, because HP may ask for it if the warranty check shows a different start date."],
+    ["Relying on wmic on Windows 11", "Many older guides still give wmic bios get serialnumber. Microsoft has deprecated WMIC and says it is removed in Windows 11 version 24H2 and later. Use the PowerShell command instead."],
+    ["Giving up because the sticker is gone", "The label is only one copy. HP System Information, HP Support Assistant and PowerShell all read the serial from the PC itself, and the shipping box often has it too."],
+    ["Assuming accidental damage is covered", "HP's standard warranty excludes accidents such as drops and spills. That needs a Care Pack with Accidental Damage Protection, so check what your warranty result actually lists before you send the PC in."]
+  ],
+  "bottomLine": "The HP serial number is on a label on the bottom of a laptop, in the battery bay on older models, or on the back, side or top of a desktop. If the label is unreadable, press Fn+Esc or Ctrl+Alt+S to open HP System Information, check HP Support Assistant, or run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber in PowerShell. Enter the serial, not the product number, on HP's Check Warranty page, or open the Warranty and services tab in HP Support Assistant, to see your coverage.",
+  "faqs": [
+    {"q": "How do I look up my HP serial number?", "a": "Read the label on the bottom of a laptop (or in the battery compartment) or on the back, side or top of a desktop. In Windows, press Fn+Esc or Ctrl+Alt+S to open HP System Information, open HP Support Assistant, or run Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber in PowerShell."},
+    {"q": "How do I check my HP warranty?", "a": "Go to HP's Check Warranty page on support.hp.com, choose single or multiple products, select your country, enter the serial number and submit. On the PC, HP Support Assistant shows coverage under My devices on the Warranty and services tab."},
+    {"q": "What is the HP serial number shortcut?", "a": "Press Fn and Esc together on an HP laptop's built-in keyboard, or Ctrl+Alt+S, to open the HP System Information window. It lists the product name and serial number. You can also search for HP System Information in Windows."},
+    {"q": "Is the HP serial number the same as the product number?", "a": "No. HP says they are two different numbers. The serial number is unique to your device and is what the warranty check uses; the product number identifies the model within a series and is shared by many machines."},
+    {"q": "Can I check an HP laptop warranty without the serial number?", "a": "On the PC itself, yes: HP Support Assistant reads the device and shows its warranty on the Warranty and services tab. Otherwise you need the serial, which you can read from HP System Information or PowerShell even if the label is gone."},
+    {"q": "What is the command to find an HP serial number?", "a": "In PowerShell: Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber. The old Command Prompt command, wmic bios get serialnumber, no longer works on Windows 11 version 24H2 and later because Microsoft removed WMIC."},
+    {"q": "How long is an HP laptop warranty?", "a": "HP's standard manufacturer's warranty runs 1 to 3 years depending on the product, and HP says most laptops get one year. Care Packs extend coverage by 1 to 3 years and can add accidental damage protection."},
+    {"q": "How do I find the serial number on an HP Chromebook?", "a": "Read the label on the bottom, or reboot and press Alt+V on the login screen to display it."}
+  ],
+  "sources": [
+    "HP Tech Takes: How to Perform an HP Warranty Check (hp.com)",
+    "HP Tech Takes: Understanding HP's Warranty and Support Services (hp.com)",
+    "HP Tech Takes: How to Find Your HP Laptop Model Number (hp.com)",
+    "Microsoft Learn: Working with WMI, PowerShell 101 (Get-CimInstance Win32_BIOS SerialNumber)",
+    "Microsoft Learn: Deprecated features in the Windows client (WMIC)"
+  ],
+  "related": ["hp-support-assistant", "how-to-update-hp-bios", "hp-image-assistant", "dell-service-tag-lookup", "how-to-enter-bios"]
+}
