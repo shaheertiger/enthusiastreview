@@ -194,6 +194,14 @@
     {
       "q": "How do I update NVIDIA drivers on a laptop?",
       "a": "Use the NVIDIA App or download from the Notebooks series on nvidia.com, which covers most GeForce laptops. If NVIDIA's installer says it cannot find compatible hardware, your laptop needs the maker's driver from its support page. Update the integrated Intel or AMD graphics driver too."
+    },
+    {
+      "q": "Where in the NVIDIA App do I choose Game Ready or Studio drivers?",
+      "a": "Open the NVIDIA App, go to the Drivers page and use the driver type option there to switch between Game Ready and Studio. The app then offers the newest driver of the type you picked."
+    },
+    {
+      "q": "Can I roll back to an older driver in the NVIDIA App?",
+      "a": "Not reliably as a one-click option: the Drivers page is built around the newest driver and reinstalling it. To go back, use Roll Back Driver in Device Manager or install an older version from NVIDIA's driver archive; our guide to rolling back NVIDIA drivers covers both."
     }
   ],
   "sources": [
