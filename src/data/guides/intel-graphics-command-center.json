@@ -1,0 +1,299 @@
+{
+  "slug": "intel-graphics-command-center",
+  "published": "2026-12-13",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Graphics Command Center: Download and Open in 4 Steps",
+  "h1": "Intel Graphics Command Center: Download, Open and Set It Up",
+  "query": "intel graphics command center",
+  "description": "Intel Graphics Command Center installs free in 4 steps from the Microsoft Store on 6th Gen Core or newer. How to open it, settings, igcctray and fixes.",
+  "dek": "What the Intel Graphics Command Center is, which Intel graphics it supports compared with the newer Intel Graphics Software app, how to download and open it, what replaced the old Intel HD Graphics Control Panel, the settings worth knowing, the igcctray.exe startup task and what to do when it will not open.",
+  "quickAnswer": "Intel Graphics Command Center is Intel's free Windows settings app for the graphics built into 6th Gen Intel Core processors and newer. It normally installs with the Intel graphics driver; if it is missing, install it from the Microsoft Store. Open it by typing Intel Graphics Command Center in Start. Intel now gives feature and stability updates only through the newer Intel Graphics Software app, so on Arc cards and recent Core processors use that instead.",
+  "intro": [
+    "Intel Graphics Command Center, often shortened to IGCC, is the app Intel built to replace the old Intel HD Graphics Control Panel. It changes display settings such as resolution, refresh rate, color and video settings for Intel processor graphics. Intel released it in the Microsoft Store in November 2018, which is why most people search for a download.",
+    "Intel has since moved on twice: Arc Control arrived in March 2022 and Intel Graphics Software in November 2024. This page covers which app your PC should use, how to install and open the Command Center, the settings people change most, what the igcctray.exe startup task does and the fixes Intel lists when the app will not open. To update the driver underneath it, see [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Open Intel Graphics Command Center, Step by Step",
+  "steps": [
+    {
+      "h": "Check that your PC is supported",
+      "body": [
+        "Intel lists a 6th Gen Intel Core processor or newer, Windows 10 version 1709 or higher or Windows 11 version 21H2 or higher (Windows 11 needs an 8th Gen processor or newer), Intel graphics driver 25.20.100.6618 or newer and an internet connection. If you are not sure which processor you have, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/), which also shows the Intel graphics name."
+      ]
+    },
+    {
+      "h": "Open the Microsoft Store listing",
+      "body": [
+        "Intel says the Command Center normally installs with the Intel graphics driver, so first type Intel Graphics Command Center in Start to see whether it is already there. If not, open the Microsoft Store app and search for Intel Graphics Command Center, or open its Store listing in a browser and click Get in Store app. If Windows asks Open Microsoft Store?, click Open Microsoft Store."
+      ]
+    },
+    {
+      "h": "Click Install",
+      "body": [
+        "In the Store app, click Install. The app is free. Intel explains that it is not inside the driver installer package because of Microsoft's Universal Windows Platform requirements, which is why it comes from the Store. On a work PC that blocks the Store, Intel says to ask your IT administrator; Windows 10 LTSC, which has no Store, has its own Intel install article."
+      ]
+    },
+    {
+      "h": "Open it from Start",
+      "body": [
+        "Press the Windows key, type Intel Graphics Command Center and click the app; this is the route Intel's own support articles use. To get a quicker shortcut, open Preferences in the left menu and turn on the System Tray switch, which puts an Intel icon by the clock. You can also right-click the app in Start and choose Pin to Start or Pin to taskbar."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Intel Graphics Command Center?",
+      "body": [
+        "It is Intel's settings app for its integrated graphics on Windows 10 and 11. Intel describes its job as modifying display settings, including resolution, refresh rate and video settings. It sits on top of the Intel graphics driver; it is not the driver itself and does not update the driver for you.",
+        "Intel says the app was rebuilt from the ground up compared with the old control panel, with a focus on ease of use, easier discovery of settings and built-in explanations of what each setting does. Intel also says it does not collect personal information, only anonymous counts of button clicks. It is not supported on Linux."
+      ]
+    },
+    {
+      "h": "Intel Graphics Command Center vs Intel Graphics Software: Which Do You Need?",
+      "body": [
+        "Intel now has three settings apps, and which one you use depends on your hardware and driver. Intel says Arc Control and the Command Center still work, but it provides feature and stability updates only through Intel Graphics Software, which is in active development. Intel lists Arc Control as end of life and the Command Center as receiving only critical legacy fixes.",
+        "In practice: on a 6th to 10th Gen Intel Core laptop or desktop, the Command Center is the app to use. On an Arc graphics card or a recent Intel processor, the driver installs Intel Graphics Software, which adds driver downloads, performance monitoring and tuning. Intel says Intel Graphics Software installs with graphics driver 32.0.101.6325 for 12th Gen Intel Core processors and Arc graphics. Intel's own details, side by side:"
+      ],
+      "table": {
+        "caption": "Command Center vs Intel Graphics Software, from Intel's support FAQ",
+        "head": [
+          "",
+          "Intel Graphics Command Center",
+          "Intel Graphics Software"
+        ],
+        "rows": [
+          [
+            "Released",
+            "November 2018 (Microsoft Store)",
+            "November 2024"
+          ],
+          [
+            "Hardware",
+            "6th Gen Intel Core or newer",
+            "Intel Xe-class graphics or an Intel Arc graphics card"
+          ],
+          [
+            "Windows",
+            "Windows 10 1709 or higher, Windows 11 21H2 or higher",
+            "Windows 10 22H2 or higher, Windows 11 22H2 or higher"
+          ],
+          [
+            "Minimum driver",
+            "25.20.100.6618",
+            "32.0.101.6325 WHQL"
+          ],
+          [
+            "Where it comes from",
+            "Driver, or the Microsoft Store",
+            "Installed with the graphics driver"
+          ],
+          [
+            "Status",
+            "Critical legacy fixes only",
+            "Active development, new features"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Where Do You Download Intel Graphics Command Center?",
+      "body": [
+        "Only from the Microsoft Store. Intel's install article links straight to the Store listing and the app is free there. Intel says that if you hit an error while installing from the Store, the fix is on Microsoft's side, so contact Microsoft support or run through Microsoft's steps for apps that will not install.",
+        "Intel adds that force-installing the app on an older system is usually unnecessary: install it from the Store and use the latest Intel graphics driver, because some features may not work with older drivers. There is also a beta version in the Store. Intel says it includes some features that moved to Arc Control, such as screen capture, and can be used to check features that are disabled in the main version on 6th to 10th Gen processors, though not all of them.",
+        "Skip copies on third-party download sites. A Store app updates itself, and an old repackaged copy is one of the things that leaves a broken igcctray.exe startup entry behind."
+      ]
+    },
+    {
+      "h": "What Happened to the Intel HD Graphics Control Panel?",
+      "body": [
+        "The Intel HD Graphics Control Panel, also called the Intel Graphics Control Panel, is the older app. Intel removed it from the Microsoft Store on March 16, 2021, and points everyone to the Command Center as the interface for future improvements. The key points from Intel's notices:"
+      ],
+      "list": [
+        "PCs that already had the Graphics Control Panel installed from the Microsoft Store keep it.",
+        "PCs on legacy drivers (15.45, 15.40, 15.36 and 15.33 series) are not affected, because the control panel is bundled with those driver packages. These drivers cover Windows 7, 8.1 and 10.",
+        "The Store page may still show a Redeem Code option. Intel says it is not active and Intel does not give out codes for the app.",
+        "The Command Center and the old control panel can sit on the same PC. Intel encourages uninstalling the old one unless you need a feature only it has.",
+        "There is no way to switch the Command Center to the old control panel layout."
+      ]
+    },
+    {
+      "h": "Which Intel Graphics Command Center Settings Matter?",
+      "body": [
+        "The left menu holds the main sections, including Display, System and Preferences; what you see depends on your processor, display and laptop maker. Intel notes that feature availability depends on your hardware and configuration. These are the settings Intel documents:"
+      ],
+      "table": {
+        "caption": "Intel Graphics Command Center settings Intel documents",
+        "head": [
+          "Setting",
+          "Where",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Resolution and refresh rate",
+            "Display",
+            "Sets the resolution and refresh rate of each display. Older versions could hide refresh rates below the display maximum; Intel fixed that with driver 31.0.101.2114 and a newer app version."
+          ],
+          [
+            "Color",
+            "Display, Color tab",
+            "Brightness, Color, Hue and Saturation sliders. The Default profile is locked, so click Custom first; Restore to Original Colors undoes it."
+          ],
+          [
+            "Dynamic Refresh Rate Switching",
+            "System, Power tab",
+            "Lowers the built-in screen's refresh rate when possible to save battery. Intel says it needs a 10th Gen processor or newer and an embedded DisplayPort (eDP) panel."
+          ],
+          [
+            "System Tray",
+            "Preferences",
+            "Shows or hides the Intel tray icon, a quick way to open the app."
+          ],
+          [
+            "Report a Bug or Issue",
+            "Support",
+            "Sends a ticket to Intel Customer Support, from app build 1.100.2765.0 on."
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Change Color Settings in Intel Graphics Command Center?",
+      "body": [
+        "Open the app from Start, click Display in the left menu and select the Color tab. The Default profile cannot be edited, so click the large Custom button to make your own, then move the Brightness, Color, Hue or Saturation sliders. Click Restore to Original Colors to undo everything.",
+        "Intel points out that these changes apply to everything on screen, so change them only when needed. Many monitors have their own color controls in the on-screen menu, which is often a better place to start on a desktop monitor."
+      ]
+    },
+    {
+      "h": "What Is igcctray.exe and the Intel Graphics Command Center Startup Task?",
+      "body": [
+        "IGCCTray.exe is the Command Center's tray application. It is what shows up in Windows startup lists as the Intel Graphics Command Center startup task, and it runs at sign-in so the tray icon and the app stay in sync. Intel's troubleshooting article notes that when the Command Center updates, the app can fall out of sync with the tray application, and restarting the PC restarts the tray application and fixes it.",
+        "A genuine copy lives inside the Store app's package folder under C:\\Program Files\\WindowsApps, in a folder whose name starts with AppUp.IntelGraphicsExperience, which is the path Intel shows in its error example. A file with the same name in another folder deserves a scan with Windows Security."
+      ]
+    },
+    {
+      "h": "How Do You Disable the igcctray.exe Startup Task?",
+      "body": [
+        "It is safe to turn off if you do not use the tray icon; the Command Center still opens from Start. Two ways, plus one caution:"
+      ],
+      "list": [
+        "Hide the icon from inside the app: open Intel Graphics Command Center, click Preferences and turn off the System Tray switch. This is the method Intel documents.",
+        "Stop it running at sign-in: open Settings, Apps, Startup (the same path on Windows 11 and recent Windows 10) and switch off Intel Graphics Command Center. Task Manager's Startup apps tab does the same job.",
+        "If you switch it off and the app later misbehaves after an update, a restart no longer refreshes the tray process, so turn it back on before troubleshooting."
+      ]
+    },
+    {
+      "h": "How Do You Fix Windows Cannot Find IGCCTray.exe?",
+      "body": [
+        "Intel documents an error at boot saying Windows cannot find IGCCTray.exe, pointing to an AppUp.IntelGraphicsExperience folder under WindowsApps. That means the startup entry points to an app version that is no longer there. Intel's fix:"
+      ],
+      "list": [
+        "Open Settings from Start and go to Apps & features (Installed apps on Windows 11).",
+        "Find Intel Graphics Command Center or Intel Graphics Control Panel and uninstall it.",
+        "Reinstall the latest version from the Microsoft Store.",
+        "If neither app is in the list, install Intel Graphics Command Center from the Store and restart the PC."
+      ]
+    },
+    {
+      "h": "What If Intel Graphics Command Center Will Not Open or Is Missing?",
+      "body": [
+        "Intel's troubleshooting articles give the same short list for an app that will not open or hangs on its loading screen. Work through it in order:"
+      ],
+      "list": [
+        "Check the requirements above. On processors older than 6th Gen, Intel recommends the Intel Graphics Control Panel that installs with the driver instead.",
+        "Install the latest Intel graphics driver; the [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) finds the right one.",
+        "Restart the PC, which restarts the tray application if the two are out of sync.",
+        "Open Settings, Apps, Apps and features, select Intel Graphics Command Center, open Advanced options and click Repair. If that does not help, click Reset.",
+        "Uninstall the app from the same page and reinstall it from the Microsoft Store.",
+        "Still nothing? If you have an Arc card or a recent Core processor, the driver may have installed Intel Graphics Software instead; look for it in Start. A clean driver reinstall with [DDU](/how-to-use-ddu/) is the last resort."
+      ]
+    },
+    {
+      "h": "How Does It Compare With NVIDIA and AMD's Apps?",
+      "body": [
+        "All three GPU makers have moved from a classic control panel to a newer app. NVIDIA is retiring the NVIDIA Control Panel in favor of the NVIDIA App (see our [NVIDIA Control Panel guide](/nvidia-control-panel/)), and AMD folds everything into [AMD Software: Adrenalin Edition](/amd-adrenalin/). On a laptop with Intel graphics plus an NVIDIA or AMD GPU, you may have two settings apps, and display settings for the built-in screen usually live in the Intel one.",
+        "If you want to know how your Intel graphics stack up for games, see [what GPU Intel Iris Xe is equivalent to](/intel-iris-xe-gpu-equivalent/) and our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Downloading it from a mirror site",
+      "Intel's install article links only to the Microsoft Store, where the app is free and updates itself. Old repackaged copies are a common source of a broken igcctray.exe startup entry."
+    ],
+    [
+      "Looking for it on an Arc card or a recent Core processor",
+      "Intel now ships Intel Graphics Software with the driver for 12th Gen Core and Arc graphics, and gives new features only to that app. Use it instead of hunting for the Command Center."
+    ],
+    [
+      "Trying to buy or redeem the old HD Graphics Control Panel",
+      "Intel removed it from the Store on March 16, 2021. The Redeem Code button that may still appear is not active, and Intel does not give out codes."
+    ],
+    [
+      "Disabling the startup task, then blaming the app",
+      "With the tray task off, a restart no longer resyncs the tray application after an app update. Turn it back on before working through the not-opening fixes."
+    ]
+  ],
+  "bottomLine": "Intel Graphics Command Center is Intel's free settings app for the graphics built into 6th Gen Intel Core processors and newer. It usually arrives with the driver; if it is missing, install it from the Microsoft Store and open it from Start. It replaced the Intel HD Graphics Control Panel, which left the Store in 2021, and it now only gets critical fixes, while Intel Graphics Software is the app Intel develops for Arc and recent Core graphics. The igcctray.exe startup task is its tray helper and is safe to switch off. If the app will not open, update the driver, restart, then Repair, Reset or reinstall it.",
+  "faqs": [
+    {
+      "q": "Is Intel Graphics Command Center free?",
+      "a": "Yes. It is a free app in the Microsoft Store and normally installs on its own with the Intel graphics driver. Intel's install article links only to the Store, so avoid third-party download sites."
+    },
+    {
+      "q": "How do I open Intel Graphics Command Center?",
+      "a": "Press the Windows key, type Intel Graphics Command Center and click the app. If you turn on the System Tray switch under Preferences, you can also open it from the Intel icon by the clock. If Start finds nothing, install it from the Microsoft Store."
+    },
+    {
+      "q": "Which Intel processors support Intel Graphics Command Center?",
+      "a": "Intel lists 6th Gen Intel Core processors or newer on Windows 10 version 1709 or higher. On Windows 11 it needs an 8th Gen processor or newer. Older processors use the Intel Graphics Control Panel that comes with the legacy driver."
+    },
+    {
+      "q": "Is Intel Graphics Command Center being replaced?",
+      "a": "Effectively, yes. Intel says the Command Center still works but receives only critical legacy fixes, and feature and stability updates now come only through Intel Graphics Software, released in November 2024 for Arc and recent Intel graphics."
+    },
+    {
+      "q": "What is the Intel Graphics Command Center startup task?",
+      "a": "It is IGCCTray.exe, the app's tray helper, which runs at sign-in so the tray icon works and the app stays in sync after updates. You can turn off the tray icon under Preferences, or switch the task off in Settings, Apps, Startup or Task Manager."
+    },
+    {
+      "q": "Can I still get the Intel HD Graphics Control Panel?",
+      "a": "Only if it is already installed or comes bundled with a legacy driver (15.45 series and older). Intel removed it from the Microsoft Store on March 16, 2021 and says the Command Center replaces it."
+    },
+    {
+      "q": "Why will Intel Graphics Command Center not open?",
+      "a": "Intel's fixes, in order: confirm your PC meets the requirements, install the latest graphics driver, restart, then Repair or Reset the app under Settings, Apps, Advanced options, and finally uninstall and reinstall it from the Store."
+    },
+    {
+      "q": "Does Intel Graphics Command Center work on Linux?",
+      "a": "No. Intel says the Command Center is not supported on Linux; it is a Windows Store app. On Linux, display settings come from the desktop environment instead."
+    }
+  ],
+  "sources": [
+    "Intel support: Differences Between Intel Arc Control, Intel Graphics Command Center, and the Intel Graphics Control Panel (000088086)",
+    "Intel support: Intel Graphics Software frequently asked questions (000100501), comparison with Arc Control and Intel Graphics Command Center",
+    "Intel support: Intel Graphics Command Center frequently asked questions (000032768)",
+    "Intel support: How to Install the Intel Graphics Command Center From the Microsoft Store (000055840)",
+    "Intel support: Discontinuation of the Intel Graphics Control Panel from the Microsoft Store (000058733)",
+    "Intel support: Windows Cannot Find IGCCTray.exe (000056552)",
+    "Intel support: How to enable or disable the Intel Graphics tray icon in Intel Graphics Command Center (000005637)",
+    "Intel support: Basic troubleshooting when Intel Graphics Command Center is not launching or opening (000058133) and Intel Graphics Command Center will not open (000087805)",
+    "Intel support: How to Adjust Color Settings Using the Intel Graphics Command Center (000058395)",
+    "Intel support: How to Enable Dynamic Refresh Rate Switching (000057188) and refresh rates missing in Intel Graphics Command Center (000056816)",
+    "Intel Graphics Command Center listing on the Microsoft Store (free)"
+  ],
+  "products": [
+    "arc-b580"
+  ],
+  "related": [
+    "how-to-update-intel-graphics-drivers",
+    "intel-driver-and-support-assistant",
+    "nvidia-control-panel",
+    "intel-iris-xe-gpu-equivalent",
+    "intel-arc-gpu-equivalents",
+    "how-to-check-what-graphics-card-i-have",
+    "amd-adrenalin",
+    "integrated-graphics-equivalents"
+  ]
+}

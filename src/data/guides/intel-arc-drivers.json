@@ -1,0 +1,182 @@
+{
+  "slug": "intel-arc-drivers",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Arc Drivers: Download & Install in 5 Steps (B580, A770)",
+  "h1": "Intel Arc Drivers: Download, Install and Fix",
+  "query": "intel arc drivers",
+  "description": "Install Intel Arc drivers in 5 steps from Intel's Arc Graphics download page or the Intel Graphics Software app. For B580, A770 and Arc laptop graphics.",
+  "dek": "Arc B-series and A-series graphics cards, Arc laptop graphics and Core Ultra Arc graphics: where the driver lives, how to clean install it, the Resizable BAR setting Intel asks for, and fixes for installs that fail.",
+  "quickAnswer": "Download the Intel Arc Graphics driver for Windows from Intel's Download Center, run the installer, tick Execute a clean installation if you are fixing a problem, and restart. The same package covers Arc B-series cards like the B580, Arc A-series cards like the A770, Arc laptop graphics and Core Ultra processors with Arc graphics. Once it is installed, the Intel Graphics Software app that comes with it can download later drivers for you. Enable Resizable BAR in the BIOS; Intel says Arc needs it for optimal performance.",
+  "intro": [
+    "This page is for Arc owners: a desktop Arc B580, B570, A770, A750, A580, A380 or A310, a laptop with Arc A-series graphics such as the A370M or A770M, or a Core Ultra processor with built-in Arc graphics. It covers which download to pick, the five install steps, the Intel Graphics Software app, clean installs, the Resizable BAR and UEFI settings Intel lists for Arc cards, older DirectX 9 games, and the fixes for black screens and failed installs.",
+    "If you have older Intel integrated graphics, such as Iris Xe or UHD graphics on an 11th to 14th gen Core processor, you need a different package; our [guide to updating Intel graphics drivers](/how-to-update-intel-graphics-drivers/) covers every Intel chip. Intel renames its pages and apps often, so where a label may change we describe what to look for."
+  ],
+  "stepsHeading": "How to Download and Install Intel Arc Drivers",
+  "steps": [
+    {
+      "h": "Open Intel's Arc Graphics driver page",
+      "body": [
+        "On intel.com, open the Download Center and search for Intel Arc Graphics for Windows. The page is titled Intel Arc Graphics - Windows; older links and search results still call it Intel Arc and Iris Xe Graphics, and they lead to the same download ID. Check that your card or processor is in its supported-products list. Owners of Arc Pro workstation cards should use Intel's separate Arc Pro driver instead."
+      ]
+    },
+    {
+      "h": "Download the installer",
+      "body": [
+        "Download the .exe for the newest version, labelled WHQL Certified. It is a large file, recently around 860 MB, and the page lists a SHA512 checksum if you want to verify the download. Intel lists Windows 10 22H2 and Windows 11 as supported; older Windows 10 releases are not."
+      ]
+    },
+    {
+      "h": "Close games and run the installer",
+      "body": [
+        "Close games, launchers and video apps, then run the .exe and accept Intel's license agreement. If you are fixing crashes, glitches or a failed install, tick Execute a clean installation; for a routine update, leave it unticked. Click Start."
+      ]
+    },
+    {
+      "h": "Let the screen flicker",
+      "body": [
+        "The screen will go black or flicker a few times as the display driver reloads. Leave the PC alone and do not shut it down. The installer also installs the Intel Graphics Software app."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Restart when asked. Open Device Manager, expand Display adapters, open your Intel Arc entry and read the driver version on the Driver tab, or open Intel Graphics Software, which shows the installed driver. Then check Resizable BAR, below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Intel Arc driver should you download?",
+      "body": [
+        "Since late 2025, Intel's main Arc driver is for Arc hardware only. Intel moved 11th to 14th gen processor graphics, including Iris Xe, to a separate package on a quarterly, critical-fixes-only schedule, so on most systems the choice comes down to which graphics you have."
+      ],
+      "table": {
+        "caption": "Intel Arc hardware and the driver it uses",
+        "head": ["Graphics", "Examples", "Driver to download"],
+        "rows": [
+          ["Arc B-series desktop cards (Battlemage)", "B580, B570", "Intel Arc Graphics - Windows"],
+          ["Arc A-series desktop cards (Alchemist)", "A770, A750, A580, A380, A310", "Intel Arc Graphics - Windows"],
+          ["Arc A-series laptop graphics", "A370M, A550M, A730M, A770M", "Intel Arc Graphics - Windows, or the laptop maker's driver"],
+          ["Core Ultra with Arc graphics", "Meteor Lake, Lunar Lake (Arc 140V, 130V), Arrow Lake, Panther Lake", "Intel Arc Graphics - Windows, or the laptop maker's driver"],
+          ["Arc Pro workstation cards", "Arc Pro A-series and B-series", "Intel Arc Pro Graphics - Windows"],
+          ["11th to 14th gen Iris Xe and UHD graphics", "Iris Xe, UHD 770, UHD 730", "Intel 11th - 14th Gen Processor Graphics - Windows"]
+        ]
+      }
+    },
+    {
+      "h": "How do you update Intel Arc drivers in Intel Graphics Software?",
+      "body": [
+        "Intel Graphics Software is Intel's current control app for Arc cards and Arc graphics. It installs with the graphics driver from version 32.0.101.6325 onward and needs Windows 10 or 11 version 22H2 or later. Intel describes it as the place to download drivers, tune settings and monitor performance, so after the first manual install you can open it from the Start menu or system tray and update from inside the app.",
+        "Arc Control, the app that shipped with earlier Arc drivers, is end of life: Intel says it gets no further changes, and installing a current driver brings Intel Graphics Software in its place. Intel Graphics Command Center, the older display-settings app, only receives critical legacy fixes."
+      ]
+    },
+    {
+      "h": "Can Intel Driver & Support Assistant update Arc drivers?",
+      "body": [
+        "Yes. [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/), or DSA, scans your PC, lists Intel hardware it supports, and offers the matching graphics driver alongside Wi-Fi, Bluetooth and chipset updates. It is the easiest route if you are not sure which package you need.",
+        "DSA also checks for one Arc-specific problem: if it shows the message that Resizable BAR is required for optimal performance with Intel Arc graphics, it has detected that Resizable BAR is missing or not working, which usually points to a BIOS setting or an outdated motherboard BIOS."
+      ]
+    },
+    {
+      "h": "Do Arc cards need Resizable BAR?",
+      "body": [
+        "Intel's wording is that Resizable BAR, or AMD's Smart Access Memory, must be enabled for optimal performance with Arc A-series and B-series cards. Intel also says an Arc card can still work without it, but expect a large performance loss, so treat it as required for gaming. In the BIOS, enable Above 4G Decoding and Re-Size BAR Support (choose Auto if Enabled is not offered); the option can also be called Smart Access Memory or Clever Access Memory.",
+        "Intel also asks for UEFI boot mode with the Compatibility Support Module (CSM) or Legacy mode disabled, Windows installed on a GPT disk, and the motherboard's latest BIOS that supports Resizable BAR. Our guides show [how to enter the BIOS](/how-to-enter-bios/) and [how to update the BIOS](/how-to-update-bios/)."
+      ],
+      "table": {
+        "caption": "Intel's listed desktop requirements for Arc cards",
+        "head": ["Requirement", "Arc B-series (B580, B570)", "Arc A-series (A770, A750, A580, A380)"],
+        "rows": [
+          ["Processor", "Core Ultra, 10th to 14th gen Core, Ryzen 3000 to 9000 (some exclusions)", "10th to 14th gen Core, Ryzen 3000 to 8000 (some exclusions)"],
+          ["Motherboard", "Intel 400 to 800 series or AMD 500/600 series, PCIe 3.0 or newer x16 slot", "Similar boards; Intel 400 and 500 series need the maker to confirm Resizable BAR support"],
+          ["BIOS settings", "Resizable BAR and Above 4G Decoding on, CSM off, UEFI boot", "Resizable BAR and Above 4G Decoding on, CSM off, UEFI boot"],
+          ["Windows", "Windows 10 64-bit 22H2 or newer, Windows 11 64-bit", "Windows 10 64-bit 20H2 or newer, Windows 11 64-bit (current drivers list 22H2)"],
+          ["Power supply", "600 W minimum with a PCIe 8-pin cable", "600 W minimum for A770 and A750 Limited Edition, with 8-pin and 6-pin connectors"]
+        ]
+      }
+    },
+    {
+      "h": "How do you clean install Intel Arc drivers?",
+      "body": [
+        "Intel's installer has a clean installation checkbox. Intel says it removes old drivers, restores Intel settings to their defaults and clears the shader cache, so games rebuild their shaders the first time you play them. Use it after crashes, glitches or a failed update, not for every routine update."
+      ],
+      "list": [
+        "Light reset: run the Arc installer and tick Execute a clean installation.",
+        "If the checkbox is missing: disconnect from the internet, open Device Manager, right-click the Intel Arc entry, choose Uninstall device, tick the option to delete the driver software, restart, and check the adapter now shows as Microsoft Basic Display Adapter before installing.",
+        "Full reset: use Display Driver Uninstaller (DDU) in Safe Mode, which Intel suggests when the steps above fail. See [how to use DDU](/how-to-use-ddu/) and [how to boot into Safe Mode](/how-to-boot-into-safe-mode/).",
+        "Switching from an NVIDIA or AMD card: run DDU for the old brand's driver before fitting the Arc card, then install the Arc driver offline."
+      ]
+    },
+    {
+      "h": "Intel Arc driver won't install: what to try",
+      "body": [
+        "Check the supported-products list first: an 11th to 14th gen Iris Xe chip will not take the Arc package, and an Arc Pro card needs the Arc Pro driver. If the installer fails or Intel Graphics Software is missing or broken afterward, Intel's own fix is to remove the old driver and app with DDU, confirm Intel Graphics Software is gone, then install the latest driver with Execute a clean installation left unticked.",
+        "On laptops, an installer message that the driver is locked to the manufacturer, or DSA pointing you to the maker, means the laptop uses a customized driver; see the laptop section below. Also make sure Windows 10 is on 22H2 and Windows has finished its own updates, since a pending restart can block the install."
+      ]
+    },
+    {
+      "h": "Black screen or no signal after installing Arc drivers",
+      "body": [
+        "A few seconds of black screen during the install is normal. If the screen stays black after a restart, first check the monitor cable is plugged into the Arc card, not the motherboard, and try another port or cable. A system that only shows a picture before Windows loads often has CSM or Legacy mode still enabled; Intel requires UEFI mode with CSM off for Arc cards.",
+        "If you still have no picture, boot into Safe Mode, run DDU, restart and install the driver again offline. If problems started right after a new release, roll back to the previous version and wait for the next driver."
+      ]
+    },
+    {
+      "h": "How do you roll back an Intel Arc driver?",
+      "body": [
+        "In Device Manager, open Display adapters, right-click the Intel Arc entry, choose Properties, open the Driver tab and click Roll Back Driver. If the button is greyed out, download an older release instead: the Arc driver page lists previous versions, and Intel keeps a separate Historical Intel Arc Graphics Drivers page for older builds.",
+        "If Windows Update replaces your driver with an older one, Intel's advice is to install the newest driver over it without uninstalling the Windows Update version: run the installer, choose Customize, leave Execute a clean installation unticked, and restart when it offers. Intel notes you may need to repeat this after a major Windows upgrade."
+      ]
+    },
+    {
+      "h": "Arc laptops: Intel's driver or the laptop maker's?",
+      "body": [
+        "Laptops with Arc A-series graphics or Core Ultra Arc graphics often ship a driver customized by the maker. Intel warns that installing its generic driver will overwrite that customized driver, and recommends business users stay on the maker's driver. Check the laptop maker's support page first.",
+        "Intel's driver is the way to get newer game fixes and features when the maker's driver is old. If brightness, external displays, sleep or switching between graphics misbehave afterward, reinstall the maker's version. Many Arc laptops also have Intel integrated graphics or another graphics card, so update both."
+      ]
+    },
+    {
+      "h": "Do Arc drivers run older DirectX 9 games?",
+      "body": [
+        "Yes, but not natively. Arc graphics run DirectX 9 games through Microsoft's D3D9On12 layer, which translates them to DirectX 12, rather than with a native DirectX 9 driver. Intel improved DirectX 9 performance substantially through Arc driver updates after launch, so a current driver matters more for old games than for new ones.",
+        "If an old DirectX 9 game crashes or renders badly, update to the newest driver and check the release notes, which list fixed and known issues by game. Our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) chart shows how each Arc card compares with NVIDIA and AMD cards, and the [Arc B580](/gear/arc-b580/) page has its full specs."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading the Arc driver for Iris Xe graphics", "11th to 14th gen Iris Xe and UHD graphics now use Intel's separate 11th - 14th Gen Processor Graphics package. Check the supported-products list against your hardware."],
+    ["Leaving Resizable BAR or CSM at the wrong setting", "Intel says Arc needs Resizable BAR for optimal performance and UEFI mode with CSM disabled. Enable Above 4G Decoding and Re-Size BAR Support in the BIOS."],
+    ["Ticking clean installation to fix Windows Update or app problems", "Intel's fixes for a Windows Update rollback and for a broken Intel Graphics Software install both say to leave Execute a clean installation unticked."],
+    ["Overwriting an Arc laptop's customized driver blindly", "Intel's generic driver replaces the maker's version. Try the maker's latest first and keep it handy to reinstall."],
+    ["Using Arc Control for updates", "Arc Control is end of life. Install a current driver to get Intel Graphics Software, which handles updates now."]
+  ],
+  "bottomLine": "Get Intel Arc drivers from the Intel Arc Graphics - Windows page in Intel's Download Center, run the installer and restart, about 5 to 10 minutes. After that, Intel Graphics Software or DSA can handle updates. One package covers Arc B-series and A-series cards, Arc laptop graphics and Core Ultra Arc graphics on Windows 10 22H2 and Windows 11; Iris Xe now has its own package. Turn on Resizable BAR and Above 4G Decoding with CSM off, use the clean install option or DDU when things go wrong, and roll back from Intel's previous versions list if a new release causes trouble.",
+  "faqs": [
+    {"q": "Where do I download Intel Arc drivers?", "a": "From Intel's Download Center: search for Intel Arc Graphics for Windows. Older links call it Intel Arc and Iris Xe Graphics. You can also get it through Intel Driver & Support Assistant or the Intel Graphics Software app."},
+    {"q": "Which driver does the Intel Arc B580 use?", "a": "The same Intel Arc Graphics - Windows package as every other Arc card. The B580 and B570 are listed in its supported products, along with the A-series cards and Arc laptop graphics."},
+    {"q": "Is the Intel Arc driver the same as the Intel Iris Xe driver?", "a": "Not any more. Intel moved 11th to 14th gen processor graphics, including Iris Xe, to a separate package with quarterly updates for critical fixes and security issues. Arc cards and Core Ultra Arc graphics use the Arc package."},
+    {"q": "Does Intel Arc work without Resizable BAR?", "a": "It works, but Intel says Resizable BAR must be enabled for optimal performance, and performance drops sharply without it. Enable it in the BIOS along with Above 4G Decoding, and update the BIOS if the option is missing."},
+    {"q": "What Windows versions do Intel Arc drivers support?", "a": "Current Arc drivers list Windows 10 version 22H2 and Windows 11. Intel Graphics Software also needs version 22H2 or later."},
+    {"q": "What happened to Arc Control?", "a": "Intel replaced it with Intel Graphics Software, which installs with driver 32.0.101.6325 and later. Intel says Arc Control is end of life and receives no further changes."},
+    {"q": "How do I clean install Intel Arc drivers?", "a": "Run the installer and tick Execute a clean installation, which removes old drivers, resets Intel settings and clears the shader cache. For a deeper reset, run DDU in Safe Mode first, then install offline."},
+    {"q": "Where can I get older Intel Arc drivers?", "a": "The Arc driver page lists previous versions, and Intel's Historical Intel Arc Graphics Drivers page keeps older builds for Arc cards and Core Ultra Arc graphics."}
+  ],
+  "sources": [
+    "Intel Download Center: Intel Arc Graphics - Windows (download ID 785597), supported products, OS support and OEM driver notes",
+    "Intel Download Center: Historical Intel Arc Graphics Drivers (download ID 857252)",
+    "Intel support: Intel Arc Graphics desktop system requirements for B-series and A-series (article 000091128)",
+    "Intel support: What Is Resizable BAR and How Do I Enable It? (article 000090831)",
+    "Intel support: Do You Need a Resizable BAR to Use Intel Arc A-Series Graphics? (article 000092416)",
+    "Intel support: Intel Driver & Support Assistant message on Resizable BAR (article 000090863)",
+    "Intel support: Intel Graphics Software FAQ (article 000100501)",
+    "Intel support: Clean Installation of Intel Graphics Drivers in Windows (article 000057389)",
+    "Intel support: How to Fix Intel Graphics Software Installation/Uninstallation Issues (article 000101782)",
+    "Intel support: Windows Update Rolling Back Graphics Driver to a Previous Version (article 000087834)",
+    "Intel support: Graphics Driver Support Update for 11th Generation through 14th Generation Intel Processor Graphics (article 000101986)",
+    "Intel Driver & Support Assistant page (intel.com/support/detect)"
+  ],
+  "products": ["arc-b580"],
+  "related": ["how-to-update-intel-graphics-drivers", "intel-driver-and-support-assistant", "intel-arc-gpu-equivalents", "how-to-use-ddu", "how-to-enter-bios", "how-to-update-bios", "how-to-boot-into-safe-mode", "intel-iris-xe-gpu-equivalent"]
+}
