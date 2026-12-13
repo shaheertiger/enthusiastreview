@@ -82,7 +82,7 @@
     {
       "h": "Do Arc cards need Resizable BAR?",
       "body": [
-        "Intel's wording is that Resizable BAR, or AMD's Smart Access Memory, must be enabled for optimal performance with Arc A-series and B-series cards. Intel also says an Arc card can still work without it, but expect a large performance loss, so treat it as required for gaming. In the BIOS, enable Above 4G Decoding and Re-Size BAR Support (choose Auto if Enabled is not offered); the option can also be called Smart Access Memory or Clever Access Memory.",
+        "Intel's wording is that Resizable BAR, or AMD's Smart Access Memory, must be enabled for optimal performance with Arc A-series and B-series cards. Intel also says an Arc card can still work without it, but Resizable BAR is needed for optimal performance, so treat it as required for gaming. In the BIOS, enable Above 4G Decoding and Re-Size BAR Support (choose Auto if Enabled is not offered); the option can also be called Smart Access Memory or Clever Access Memory.",
         "Intel also asks for UEFI boot mode with the Compatibility Support Module (CSM) or Legacy mode disabled, Windows installed on a GPT disk, and the motherboard's latest BIOS that supports Resizable BAR. Our guides show [how to enter the BIOS](/how-to-enter-bios/) and [how to update the BIOS](/how-to-update-bios/)."
       ],
       "table": {
@@ -140,7 +140,7 @@
     {
       "h": "Do Arc drivers run older DirectX 9 games?",
       "body": [
-        "Yes, but not natively. Arc graphics run DirectX 9 games through Microsoft's D3D9On12 layer, which translates them to DirectX 12, rather than with a native DirectX 9 driver. Intel improved DirectX 9 performance substantially through Arc driver updates after launch, so a current driver matters more for old games than for new ones.",
+        "Yes. Keep the driver current for older games: Intel's release notes list fixed and known issues by game, including older titles, so a new driver can fix an old game that misbehaves.",
         "If an old DirectX 9 game crashes or renders badly, update to the newest driver and check the release notes, which list fixed and known issues by game. Our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) chart shows how each Arc card compares with NVIDIA and AMD cards, and the [Arc B580](/gear/arc-b580/) page has its full specs."
       ]
     }
