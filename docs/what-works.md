@@ -320,7 +320,8 @@ retitles to "<query>: N Ways/Steps" keep paying 4-5 days later (Gigabyte CC, Int
 pages (Intel, AMD) are the next rising cluster. Gigabyte pages win but gigabyte.com blocks reads, so build around them
 with Intel/AMD pages instead.** Bing related keywords (US, 3 months): intel drivers 25,283, intel arc drivers 3,266,
 intel graphics control panel 1,449 (+ IGCC variants ~1,800), intel graphics software 1,266, amd install manager 1,719.
-No rewrite today (no non-frozen page met the 300+ impressions, CTR <1% bar that hasn't been rewritten in the last 10 days).
+Rewrite: corrected `/how-to-update-intel-graphics-drivers/` after the Arc writer found Intel moved 11th-14th gen (Iris Xe/UHD)
+graphics to a separate quarterly-update package on 19 Sept 2025 (article 000101986); the page said they shared the Arc package.
 **Next targets:** ddu uninstaller (18,208; existing `/how-to-use-ddu/` targets "how to use ddu", consider a retitle once it
 has 300+ impressions), radeon drivers (7,338), amd radeon settings (1,879); check the 11 Dec Dell pages on 18 Dec.
 
