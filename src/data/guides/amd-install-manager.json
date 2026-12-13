@@ -1,0 +1,289 @@
+{
+  "slug": "amd-install-manager",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "AMD Install Manager: What It Is and How to Use It (4 Steps)",
+  "h1": "AMD Install Manager: What It Is and How to Use It",
+  "query": "amd install manager",
+  "description": "AMD Install Manager adds AMD Software components in 4 steps: run the AMD installer, pick Custom Install, click Manage Downloads, then click Install.",
+  "dek": "What AMD's installer and its Install Manager screen actually do, how they tie into the Auto-Detect and Install tool and Adrenalin, removing them, the error codes you may hit, and the full driver download that skips the web installer.",
+  "quickAnswer": "AMD Install Manager is part of AMD's driver installer, the AMD Software Installer that both the Auto-Detect and Install tool and the full AMD Software: Adrenalin Edition package launch. AMD's support articles describe it in one line: when an install finishes, click Manage Downloads to launch the AMD Install Manager, then click Install for each component you want to install or update. AMD notes the Manage Downloads option only appears when Custom Install with AMD Software is selected. It is not a separate download, and AMD does not offer it on its own.",
+  "intro": [
+    "This page is for anyone who saw AMD Install Manager on their PC, in the AMD installer or in a list of programs, and wants to know what it is, whether it is safe, and whether they need it. It also covers the wider question behind most searches for it: how AMD's driver installer works, how to download AMD drivers with it or without it, and what to do when it fails.",
+    "AMD documents Install Manager only briefly, in its articles on the Auto-Detect and Install tool and on installing Adrenalin. Everything about AMD's tools on this page comes from AMD's own support articles. Where AMD does not say something, this page says so rather than guessing."
+  ],
+  "stepsHeading": "How to Use AMD Install Manager, Step by Step",
+  "steps": [
+    {
+      "h": "Download the Auto-Detect and Install tool or the full Adrenalin package",
+      "body": [
+        "Go to AMD's Drivers and Support page on amd.com. You have 2 choices there. The AMD Auto-Detect and Install tool is a small download that runs the AMD Software Installer, checks your PC for compatible Radeon graphics, Ryzen chipsets and your Windows version, and then downloads the latest drivers for you. The Product Selector lets you pick your exact product and download the full AMD Software: Adrenalin Edition package instead. Either route ends up in the same AMD Software Installer.",
+        "Both are for Windows 11 version 21H2 and later, or 64-bit Windows 10 version 1809 and later. AMD says owners of legacy graphics products should use the Product Selector to find the last supported driver rather than the Auto-Detect tool. Not sure which card you have? See [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Run the file and let AMD Software Installer check your PC",
+      "body": [
+        "Close open apps first. AMD suggests also temporarily disabling antivirus, firewall, remote access and streaming software to avoid conflicts. Then double-click the downloaded file and click Install (Auto-Detect tool) or Yes (full package) to unpack the setup files. AMD recommends keeping the default unpack location.",
+        "AMD Software Installer then launches by itself and checks your hardware. With the Auto-Detect tool it also fetches the latest driver versions for the detected devices and lists the Recommended and Optional Adrenalin packages for your GPU. AMD recommends the Recommended package for most users; the Optional one carries the newest game optimizations. You can click Skip to keep your current driver or Cancel to exit."
+      ]
+    },
+    {
+      "h": "Choose Additional Options and Custom Install",
+      "body": [
+        "Accept the license agreements. Accept & Express Install uses the default settings, which suits most people. To reach Install Manager, click Additional Options instead. Here you choose the software type (Default, Minimal or Driver Only), the install location (AMD recommends the default, C:\\Program Files\\AMD), the optional Factory Reset, and Custom Install.",
+        "Custom Install lets you choose the available components and features, such as AMD Software and, on supported systems from Adrenalin 26.1.1, the AI Bundle. AMD says the Manage Downloads button in the next step is only available when Custom Install, AMD Software is selected, so tick it. Click Accept & Install. The display may flicker while the driver installs; AMD says this is normal."
+      ]
+    },
+    {
+      "h": "Click Manage Downloads, then Install for each component",
+      "body": [
+        "When the install finishes, the final screen has a box to launch AMD Software: Adrenalin Edition and an option to turn automatic updates on or off. It also has Manage Downloads. Click it to launch the AMD Install Manager.",
+        "In Install Manager, click the Install button for each component you want to install or update. That is the whole job AMD describes for it: a place to add or update individual parts of the AMD Software package after the main driver is in. When you are done, click Close in the installer and restart if asked."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What is AMD Install Manager?",
+      "body": [
+        "AMD Install Manager is a screen of AMD's driver installer, not a separate product. AMD's install articles say that at the end of an install you can click Manage Downloads to launch the AMD Install Manager, and that you then click the Install button for each component you want to install or update. AMD adds that the option is only available when Custom Install, AMD Software is selected.",
+        "That is all AMD documents about it. AMD has no standalone download for Install Manager and no separate support article for it. If you found an AMD Install Manager entry on your PC, it came with an AMD driver package, either from amd.com or from your PC or laptop maker. If you want to be sure a file is genuine, delete it and download the installer again from AMD's Drivers and Support page rather than from a download portal."
+      ]
+    },
+    {
+      "h": "How it relates to Auto-Detect and Install and Adrenalin",
+      "body": [
+        "AMD's naming makes this look more complicated than it is. There are three names, and they nest inside each other. The table sorts them out."
+      ],
+      "table": {
+        "caption": "AMD's installer pieces and what each one does",
+        "head": [
+          "Name",
+          "What it is",
+          "Where you get it"
+        ],
+        "rows": [
+          [
+            "AMD Auto-Detect and Install tool",
+            "Small download that runs AMD Software Installer, detects Radeon graphics, Ryzen chipsets and Windows version, and downloads the latest drivers",
+            "AMD Drivers and Support page"
+          ],
+          [
+            "AMD Software Installer",
+            "The setup program that checks compatibility, shows install options and installs the driver and software",
+            "Launched by the Auto-Detect tool or by the full Adrenalin package"
+          ],
+          [
+            "AMD Install Manager",
+            "Screen opened from Manage Downloads at the end of an install, for installing or updating individual components",
+            "Inside AMD Software Installer, with Custom Install, AMD Software selected"
+          ],
+          [
+            "AMD Software: Adrenalin Edition",
+            "The Radeon graphics driver plus AMD's settings app",
+            "Installed by AMD Software Installer; full package via the Product Selector"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Using it to install or update AMD drivers",
+      "body": [
+        "For most people, Install Manager is not the part that matters. The driver itself installs from the main AMD Software Installer screens, with Accept & Express Install or Accept & Install. Install Manager only comes into play afterward if you want to add or update individual components.",
+        "Once Adrenalin is installed, you normally update it from inside AMD Software rather than by running the installer again; that route is covered in [how to update AMD drivers](/how-to-update-amd-drivers/). What each install type includes, and what the app's tabs do, is in [AMD Adrenalin](/amd-adrenalin/). The Auto-Detect tool also looks for Ryzen chipset drivers, but those are a separate package with their own installer, explained in [how to update AMD chipset drivers](/how-to-update-amd-chipset-drivers/)."
+      ],
+      "table": {
+        "caption": "Which AMD install route to use",
+        "head": [
+          "Situation",
+          "Best route"
+        ],
+        "rows": [
+          [
+            "First install on a supported Radeon or Ryzen PC",
+            "Auto-Detect and Install tool"
+          ],
+          [
+            "Adrenalin already installed, just want the newest driver",
+            "Update from inside AMD Software"
+          ],
+          [
+            "Want to add or update a single AMD Software component",
+            "Custom Install, then Manage Downloads to open Install Manager"
+          ],
+          [
+            "Legacy Radeon card",
+            "Product Selector, last supported driver"
+          ],
+          [
+            "Auto-Detect tool fails or cannot reach AMD's servers",
+            "Full Adrenalin package from the Product Selector"
+          ],
+          [
+            "Laptop with custom maker drivers",
+            "Driver from the laptop maker; AMD says some OEM drivers come only from the manufacturer"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Can you uninstall AMD Install Manager?",
+      "body": [
+        "AMD does not document removing Install Manager on its own, and there is no reason to. It is part of the AMD Software package. AMD's uninstall article removes everything together: open Installed apps, select AMD Software, click Uninstall and restart. On a PC with multiple Radeon GPUs on different software versions, AMD says to select all the AMD Software entries and uninstall them.",
+        "Removing AMD Software does not take the GPU offline, but Windows falls back to its basic display driver until you install AMD's driver again. If a normal uninstall leaves conflicts behind, AMD's next step is the [AMD Cleanup Utility](/amd-cleanup-utility/), which strips leftover AMD graphics and audio drivers and software. If you only want to stop the installer from updating itself, the final install screen has an option to turn automatic updates on or off."
+      ]
+    },
+    {
+      "h": "Common AMD installer errors and fixes",
+      "body": [
+        "When AMD Software Installer hits a problem it shows a numbered error. AMD's install article lists 24 codes, from Error 98 to Error 1604, each with a support article. These are the ones most likely when the installer or Install Manager needs to download something or finds something in the way. [AMD software error 182 and 207](/amd-software-error-182-207/) covers two more in detail."
+      ],
+      "list": [
+        "Error 195, cannot access required web resources: AMD blames antivirus, firewall settings or AMD's servers being offline for maintenance. Use the latest Auto-Detect tool or the full driver package, update or briefly disable antivirus, allow AMD servers through the firewall, or try again later.",
+        "Error 196, unable to download the driver package: the same connection checks as error 195 apply. The simplest workaround is to download the full Adrenalin package for your product, so the installer has nothing left to fetch.",
+        "Error 202, Windows Update in progress: let the update finish in Windows Update settings, restart, then run the AMD installer again.",
+        "Error 206, pending Windows install or update: restart so the pending changes complete, then rerun AMD Software Installer.",
+        "Error 1603, general installation error: AMD lists driver conflicts, antivirus false positives, missing Windows updates, corrupted Visual C++ Redistributable files and corrupted system files. Update Windows, use the full package, repair with DISM and SFC, and try the AMD Cleanup Utility.",
+        "Error 1604, previous AMD software failed to correctly uninstall: run the AMD Cleanup Utility, then reinstall, as covered in the [AMD Cleanup Utility guide](/amd-cleanup-utility/).",
+        "Error 183, third-party graphics drivers installed: remove the other brand's drivers first.",
+        "Error 182, unsupported AMD graphics hardware detected: see the [error 182 and 207 guide](/amd-software-error-182-207/).",
+        "Still failing: AMD Customer Care asks for the installer log at C:\\Program Files\\AMD\\CIM\\Log\\Install.log, attached to an online service request with the error number in the subject."
+      ]
+    },
+    {
+      "h": "The full (offline) driver package instead of the web installer",
+      "body": [
+        "The Auto-Detect tool is small because it downloads the driver while it runs, so it needs a working connection to AMD's servers. If that fails, or you want the installer saved for later, download the full AMD Software: Adrenalin Edition package. On AMD's Drivers and Support page use the Product Selector: choose Graphics, your Radeon family and model, click Submit, open your Windows version and download the package. Earlier versions are under Previous Drivers near the bottom of the product page.",
+        "AMD itself recommends the full package as a fix: its articles for errors 195 and 1603 both say to use the full driver package. It runs the same AMD Software Installer, with the same install types, Factory Reset and Custom Install options, including Manage Downloads and Install Manager at the end. For unattended installs on many PCs, AMD also publishes a Radeon Software Command Line Installation User Guide."
+      ],
+      "table": {
+        "caption": "Auto-Detect tool vs full Adrenalin package",
+        "head": [
+          "",
+          "Auto-Detect and Install tool",
+          "Full Adrenalin package"
+        ],
+        "rows": [
+          [
+            "How you find it",
+            "One download on Drivers and Support",
+            "Product Selector, your exact product"
+          ],
+          [
+            "Picks the driver for you",
+            "Yes, detects GPU, chipset and Windows",
+            "No, you pick the product and Windows version"
+          ],
+          [
+            "Downloads during install",
+            "Yes, needs AMD's servers",
+            "Driver is already in the package"
+          ],
+          [
+            "Legacy graphics",
+            "Not for legacy products, per AMD",
+            "Last supported driver available"
+          ],
+          [
+            "Install options and Install Manager",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is AMD Install Manager safe?",
+      "body": [
+        "Yes, when it comes from AMD. It is part of AMD's own installer, which you get from AMD's Drivers and Support page, and it only installs or updates components of the AMD Software package. A copy from a download portal or a site that wraps AMD software in its own installer is another matter. There is no reason to use one, because AMD's installer is free and needs no account.",
+        "If your PC has no AMD graphics at all and you find AMD software on it, it may have come with an older card or a preinstalled driver from the PC maker. Removing AMD Software through Installed apps is the clean way to get rid of it."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Looking for a separate Install Manager download",
+      "AMD offers none. Install Manager comes inside AMD Software Installer, which the Auto-Detect tool and the full Adrenalin package both launch."
+    ],
+    [
+      "Expecting Manage Downloads on every install",
+      "AMD says the option is only available when Custom Install, AMD Software is selected under Additional Options."
+    ],
+    [
+      "Using the Auto-Detect tool for a legacy Radeon",
+      "AMD says legacy graphics products should use the Product Selector to download the last supported driver."
+    ],
+    [
+      "Retrying the web installer after error 195 or 196",
+      "Download the full Adrenalin package for your card instead; it does not need to fetch the driver during setup."
+    ],
+    [
+      "Installing while Windows Update is busy",
+      "That produces error 202 or 206. Let updates finish, restart, then run the AMD installer."
+    ],
+    [
+      "Leaving antivirus scanning during setup",
+      "AMD lists antivirus as a cause of errors 195 and 1603 and suggests disabling it temporarily while the installer runs."
+    ],
+    [
+      "Downloading AMD's installer from a third-party site",
+      "Get it from AMD's Drivers and Support page. Repackaged copies add risk and nothing else."
+    ]
+  ],
+  "bottomLine": "AMD Install Manager is a small part of AMD's driver installer: after an install with Custom Install, AMD Software selected, click Manage Downloads and use the Install buttons to add or update individual components. It is not a separate product, AMD offers no standalone download for it, and it is removed along with AMD Software from Installed apps. For most people the Auto-Detect and Install tool or the full Adrenalin package from AMD's Drivers and Support page, plus Accept & Express Install, is all they need. If the web installer fails with error 195 or 196, download the full package for your card instead.",
+  "faqs": [
+    {
+      "q": "What is AMD Install Manager?",
+      "a": "AMD Install Manager is a screen inside AMD Software Installer. AMD says that after an install you click Manage Downloads to launch it, then click Install for each component you want to install or update. The option only appears when Custom Install, AMD Software is selected."
+    },
+    {
+      "q": "Where do I download AMD Install Manager?",
+      "a": "There is no separate download. It comes with AMD Software Installer, which runs when you use the AMD Auto-Detect and Install tool or the full AMD Software: Adrenalin Edition package. Both are free on AMD's Drivers and Support page."
+    },
+    {
+      "q": "Is AMD Install Manager the same as the Auto-Detect and Install tool?",
+      "a": "No. The Auto-Detect and Install tool is the download that runs AMD Software Installer and finds the right driver for your PC. Install Manager is a screen you can open from that installer, via Manage Downloads, once the main install is done."
+    },
+    {
+      "q": "Can I uninstall AMD Install Manager?",
+      "a": "AMD does not document removing it on its own. It is part of the AMD Software package, which you remove from Windows Installed apps by selecting AMD Software and clicking Uninstall, then restarting. Your GPU then runs on Windows' basic display driver until you reinstall."
+    },
+    {
+      "q": "Why don't I see Manage Downloads?",
+      "a": "AMD says Manage Downloads is only available when Custom Install, AMD Software is selected. Choose Additional Options in the installer, tick that component under Custom Install and click Accept & Install. With Accept & Express Install the option may not appear."
+    },
+    {
+      "q": "Does the AMD driver installer need an internet connection?",
+      "a": "The Auto-Detect and Install tool does, because it downloads the latest drivers from AMD while it runs; error 195 or 196 means it could not reach AMD's servers or download the package. The full Adrenalin package from the Product Selector already contains the driver."
+    },
+    {
+      "q": "Does AMD Install Manager install chipset drivers?",
+      "a": "AMD does not say. The Auto-Detect and Install tool checks for Ryzen chipsets as well as Radeon graphics, but AMD documents chipset drivers as a separate package with its own install article. Download them from the Chipsets section of AMD's Drivers and Support page."
+    },
+    {
+      "q": "Where is the AMD installer log?",
+      "a": "AMD says the AMD Software Installer log is at C:\\Program Files\\AMD\\CIM\\Log\\Install.log. Attach it to an online service request to AMD Customer Care, with the error number in the subject, if the installer's own error article does not fix the problem."
+    }
+  ],
+  "sources": [
+    "AMD support article GPU-131: Get Drivers with AMD Auto-Detect and Install Tool (setup, Recommended and Optional packages, install types, Manage Downloads and AMD Install Manager)",
+    "AMD support article RSX2-INSTALL: Install AMD Software: Adrenalin Edition (requirements, install options, Custom Install, Manage Downloads and AMD Install Manager, error code list)",
+    "AMD support article GPU-56: Find Drivers for AMD Graphics Products (Auto-Detect tool, Product Selector, previous drivers, OEM drivers)",
+    "AMD support article RSX2-UNINSTALL: Uninstall AMD Software",
+    "AMD support articles GPU-KB195, GPU-KB202, GPU-KB206 and GPU-KB1603 (installer errors and solutions)"
+  ],
+  "products": [
+    "rx-9070-xt",
+    "rx-9070",
+    "rx-9060-xt-16gb"
+  ],
+  "related": [
+    "amd-adrenalin",
+    "how-to-update-amd-drivers",
+    "amd-cleanup-utility",
+    "amd-software-error-182-207",
+    "how-to-update-amd-chipset-drivers"
+  ]
+}

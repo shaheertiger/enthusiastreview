@@ -1,0 +1,235 @@
+{
+  "slug": "intel-graphics-software",
+  "published": "2026-12-13",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Graphics Software: Setup and Key Settings in 5 Steps",
+  "h1": "Intel Graphics Software: Setup, Settings, Overlay and Fixes",
+  "query": "intel graphics software",
+  "description": "Intel Graphics Software needs an 11th Gen Intel CPU or an Arc GPU and installs with the graphics driver. How to set it up, use the overlay, update and fix it.",
+  "dek": "What Intel Graphics Software is, what it replaced, which Intel graphics it supports, how it installs with the driver, what each group of settings does, how to remove it and the fixes Intel lists for common problems.",
+  "quickAnswer": "Intel Graphics Software is Intel's settings and driver app for Intel Arc and Intel Core graphics on Windows, released in November 2024. It replaces Intel Arc Control, which Intel now calls end of life, and it is where Intel puts all new features instead of the Intel Graphics Command Center. It installs automatically with Intel graphics driver 32.0.101.6325 or later and needs an 11th Gen or newer Intel processor or an Intel Arc graphics card, plus Windows 10 version 2004 or Windows 11 version 21H2 or later.",
+  "intro": [
+    "Intel describes Intel Graphics Software as one hub to optimize, tune and play better: a single window for driver access, per-game settings, display options, live telemetry and, on select Arc cards, overclocking. If you bought an Arc graphics card or a laptop with Intel Core Ultra or Arc graphics, it is the app that appears after you install a current Intel driver.",
+    "This page covers what the app is and what it replaced, the minimum requirements, a five-step first setup, what each group of settings does, the Performance Overlay, recording, how it compares with Arc Control and the Graphics Command Center, how to uninstall or reinstall it and the fixes Intel lists for install and support errors. Everything here comes from Intel's product page and Intel support articles."
+  ],
+  "stepsHeading": "How to Set Up Intel Graphics Software, Step by Step",
+  "steps": [
+    {
+      "h": "Check that your PC is supported",
+      "body": [
+        "Intel's minimum requirements article lists an 11th Gen or newer Intel processor, or a dedicated Intel Arc graphics card, and Windows 10 version 2004 or later or Windows 11 version 21H2 or later. Older Intel graphics, such as 6th to 10th Gen Core processor graphics, stay on the Intel Graphics Command Center. If you are not sure which Intel graphics you have, our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) page lists the current Arc cards and integrated GPUs."
+      ]
+    },
+    {
+      "h": "Install a current Intel graphics driver",
+      "body": [
+        "There is no separate download in the normal case. Intel says that installing graphics driver 32.0.101.6325 WHQL or later also installs Intel Graphics Software on supported systems. Get the driver from the Intel Arc and Iris Xe graphics driver page in the Intel Download Center, or let the [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) find it. On a laptop, Intel recommends checking the manufacturer's driver first, because OEM packages can include customizations Intel's generic driver lacks. The full walkthrough is in [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/)."
+      ]
+    },
+    {
+      "h": "Open the app and check for driver updates",
+      "body": [
+        "Open Intel Graphics Software from the Start menu or the system tray. Intel's product page says the app gives easier access to the latest drivers, and its FAQ lists driver downloads as a core feature, so newer drivers show up inside the app instead of you having to visit the Download Center. Install the newest one before changing settings, since Intel adds features such as the Performance Overlay through app and driver updates."
+      ]
+    },
+    {
+      "h": "Set per-game profiles",
+      "body": [
+        "Intel calls this seamless profile optimization: you save settings for each application, and the app applies the stored settings automatically when you switch to that game or program. Use it for image sharpening, adaptive tessellation and the XeSS frame generation override in the games that need them, rather than changing a global setting that affects everything."
+      ]
+    },
+    {
+      "h": "Set displays, the overlay and privacy once",
+      "body": [
+        "Go through the display settings (variable refresh rate, color, scaling and power saving), turn on the Performance Overlay if your version has it, and decide on data sharing. Intel's FAQ says the app collects anonymous usage data, and you can turn that off under Settings, Preferences, Analytics by switching off Allow Data Collection."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Intel Graphics Software?",
+      "body": [
+        "Intel Graphics Software, often shortened to IGS in Intel's support articles, is Intel's control panel for Intel Arc graphics cards and newer Intel integrated graphics on Windows. Intel's FAQ lists its release as November 2024 and describes it as covering driver downloads, detailed settings tuning, performance monitoring and more, including more detailed overclocking control and a low latency mode.",
+        "It replaced Intel Arc Control, which arrived in March 2022. Intel's FAQ says Arc Control is considered end of life and gets no further changes, that the Intel Graphics Command Center (released in the Microsoft Store in November 2018) only gets critical legacy fixes, and that Intel will only provide feature and stability updates through Intel Graphics Software. You can keep running Arc Control or the Command Center if they are installed, but nothing new will arrive there.",
+        "It is not the driver. The driver does the work; Intel Graphics Software ships inside the driver package and changes the driver's settings. Removing the app leaves the GPU working."
+      ]
+    },
+    {
+      "h": "What Are the Intel Graphics Software Requirements?",
+      "body": [
+        "Intel lists the requirements in two places, and they do not match exactly. The dedicated requirements article, reviewed in July 2026, is the newer and broader one; the FAQ's comparison table, reviewed in April 2025, is stricter on hardware and Windows version. If you meet the FAQ's line you meet both."
+      ],
+      "table": {
+        "caption": "Intel Graphics Software minimum requirements, as Intel lists them",
+        "head": ["Item", "Requirements article (000102230)", "FAQ table (000100501)"],
+        "rows": [
+          ["Graphics", "11th Gen or newer Intel processor, or a dedicated Intel Arc graphics card", "Intel Xe Plus Graphics v11, or an Intel Arc dedicated GPU"],
+          ["Windows", "Windows 10 version 2004 or later; Windows 11 version 21H2 or later", "Windows 10 or 11, version 22H2 or higher"],
+          ["Driver", "32.0.101.6325 WHQL or later (installs the app)", "32.0.101.6325 WHQL or later"],
+          ["Other", "Not listed", "Internet connection"],
+          ["If not met", "The app shows: Your current system configuration is not supported by Intel Graphics Software", "Not listed"]
+        ]
+      }
+    },
+    {
+      "h": "What Does Intel Graphics Software Do?",
+      "body": [
+        "Intel's product page groups the features like this. A footnote says some features depend on the product and platform, so a laptop with integrated graphics will not show everything an Arc desktop card does."
+      ],
+      "list": [
+        "Driver access: easier access to the latest drivers from inside the app.",
+        "Profiles: settings saved per application and applied automatically when you switch to that game or app.",
+        "Image and frame settings: image sharpening and adaptive tessellation, plus frame synchronization and a low latency mode for legacy DirectX 9 and DirectX 11 games.",
+        "XeSS-FG override: adds AI-generated frames to raise FPS, in the games where Intel supports it.",
+        "Display: display information, variable refresh rate, display color, scaling modes and display power-saving features.",
+        "Live telemetry: real-time readouts of FPS, memory usage, clock speed, temperature, voltage and more.",
+        "Performance tuning and overclocking: frequency, voltage, fan control and power and thermal tuning, on select Intel Arc GPU products only.",
+        "Settings: preferences such as the Analytics switch, and a Support page with Contact Intel Support."
+      ]
+    },
+    {
+      "h": "How Do Game Profiles and the XeSS Override Work?",
+      "body": [
+        "Profiles are the heart of the app. Instead of one set of global options, you add a game or program and store settings for it; Intel says the app applies them when you switch to that application, so you do not have to change settings back and forth.",
+        "The XeSS frame generation override is Intel's answer to NVIDIA's DLSS Override in the [NVIDIA App](/nvidia-app/) and AMD's driver-level options in [AMD Adrenalin](/amd-adrenalin/): it adds generated frames to raise the frame rate. As with any frame generation, it raises the displayed FPS but does not make the game respond faster, so it suits single-player games that already run reasonably well more than fast online shooters.",
+        "The low latency mode and frame synchronization options are aimed at older DirectX 9 and DirectX 11 games, per Intel's product page. Newer DirectX 12 games usually handle these through their own in-game options."
+      ]
+    },
+    {
+      "h": "Where Is the Performance Overlay in Intel Graphics Software?",
+      "body": [
+        "Early versions of the app did not have one, which was the most visible gap compared with Arc Control. Intel's support article on the missing overlay says that starting with Intel Graphics Software version 26.18.2353.2, a Performance Overlay feature is available, so the fix is to update the app to that version or newer.",
+        "The overlay draws on the same live telemetry the app shows: FPS, memory usage, clock speed, temperature and voltage. Intel's article does not list a keyboard shortcut for it in Intel Graphics Software. The Alt+I shortcut and the Performance tab telemetry switch you may see in older guides belong to Arc Control, not to the new app."
+      ]
+    },
+    {
+      "h": "Can Intel Graphics Software Record Gameplay?",
+      "body": [
+        "Intel's product page for Intel Graphics Software does not list screen recording, game capture or streaming. Recording has moved around: Intel removed screen recording from the Graphics Command Center because it was added to Arc Control, which supported recording on 11th Gen or newer integrated graphics and Arc cards. Arc Control is now end of life, and recording is not among the features Intel advertises for its replacement.",
+        "If you need to record, use a separate tool. Xbox Game Bar is built into Windows (Win+G), and OBS Studio supports Intel's hardware encoders. Both work regardless of whether Intel Graphics Software is installed."
+      ]
+    },
+    {
+      "h": "Intel Graphics Software vs Arc Control vs Graphics Command Center",
+      "body": [
+        "All three are Intel apps, but only one is still being developed. This table follows Intel's FAQ comparison."
+      ],
+      "table": {
+        "caption": "Intel's three graphics apps",
+        "head": ["Item", "Intel Graphics Software", "Intel Arc Control", "Intel Graphics Command Center"],
+        "rows": [
+          ["Released", "November 2024", "March 2022", "November 2018 (Microsoft Store)"],
+          ["Installs with", "Driver 32.0.101.6325 or later", "DCH driver 30.0.101.1325", "Separate install"],
+          ["Hardware", "11th Gen Intel or newer, or Arc graphics", "11th Gen Intel or newer, or Arc graphics", "6th Gen Intel or newer (8th Gen or newer on Windows 11)"],
+          ["Main jobs", "Driver downloads, settings tuning, performance monitoring, overclocking, low latency mode", "Driver downloads, settings tuning, game streaming", "Display settings such as resolution, refresh rate and video"],
+          ["Status", "Continual updates and new features", "End of life, no further changes", "Critical legacy fixes only"]
+        ]
+      }
+    },
+    {
+      "h": "Do You Need Intel Graphics Software?",
+      "body": [
+        "Games run on the Intel driver, not on the app. You can live without it if you only want a working driver and set games up in their own menus. You then lose the per-game profiles, the XeSS frame generation override, the low latency mode for older games, the Performance Overlay, display options such as variable refresh rate control and, on Arc cards, fan and overclocking controls.",
+        "For most Arc owners it is worth keeping, since it is the only Intel app still getting new features. Driver updates can come from the app itself, from the Intel Driver & Support Assistant or from the Download Center."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall or Reinstall Intel Graphics Software?",
+      "body": [
+        "Intel's clean installation article gives the steps. Open Windows Settings, go to Apps, find Intel Graphics Software and select Uninstall, then follow the prompts. To put it back cleanly, download the latest Intel graphics driver from the Intel Download Center, run the installer, choose Custom Installation, tick the clean installation option if it is offered, finish and restart. Intel also says to make sure Windows is fully updated first.",
+        "Uninstalling the app does not remove the graphics driver. If you want to remove the driver as well, for example before switching to an NVIDIA or AMD card, use Display Driver Uninstaller as described in [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "Common Intel Graphics Software Problems and Intel's Fixes",
+      "body": [
+        "These are the problems Intel has support articles for, with the fixes Intel gives:"
+      ],
+      "list": [
+        "The app was not installed with the driver: Intel says to install driver 32.0.101.6559 or newer. As a workaround, open the driver installer with 7-Zip or a similar archiver, go to the Resources/Extras folder, extract the Intel Graphics Software installer and double-click it.",
+        "Your current system configuration is not supported by Intel Graphics Software: the PC may still be using an older driver. Intel's steps are to update the app, remove the existing driver with DDU, restart, install the latest Arc and Iris Xe driver, and restart again. If the message stays, open Device Manager, Display adapters, your adapter, Driver, Update Driver, browse your computer, pick from a list and select the newest driver.",
+        "The app will not uninstall, or an old copy stays listed in Apps and Features after a driver update: remove the remnants with DDU, check that the app is gone, then install the latest driver without ticking Execute a clean installation, and click Start.",
+        "The app will not open, or a partly removed copy is left behind: extract the Intel Graphics Software installer from the driver package's Resources/Extras folder and run it. If the app is still detected, this uninstalls it; run it again to reinstall.",
+        "No Performance Overlay: update to Intel Graphics Software 26.18.2353.2 or newer.",
+        "A feature is missing: Intel notes that availability depends on hardware and configuration, and overclocking is only on select Arc GPUs."
+      ]
+    },
+    {
+      "h": "What If the Problem Is Still There?",
+      "body": [
+        "Use the app's own route to Intel: Settings, Support, Contact Intel Support. Intel's FAQ also says feature requests go through Intel Support. If a new driver started the trouble, a clean install with DDU fixes more than reinstalling the app alone; see [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) for the full driver process."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Looking for a separate download",
+      "In the normal case Intel Graphics Software comes inside the graphics driver package. Install a current driver from Intel instead of hunting for the app on download sites; if it is missing, Intel's own fix is a newer driver or the installer in the package's Resources/Extras folder."
+    ],
+    [
+      "Following old Arc Control guides",
+      "Alt+I, the Performance tab telemetry switch and screen recording belong to Arc Control, which Intel calls end of life. Intel Graphics Software has a different layout and its own Performance Overlay from version 26.18.2353.2."
+    ],
+    [
+      "Overclocking without reading the warning",
+      "Intel warns that changing clock frequency or voltage may damage components, reduce their life or stability and may void warranties. Tuning is only offered on select Arc GPUs; change one value at a time and test."
+    ],
+    [
+      "Skipping the laptop maker's driver",
+      "Intel recommends checking with your computer manufacturer first, because OEM drivers can include customizations the generic Intel driver lacks. On some laptops the newest Intel driver installs fine; on others the OEM package is safer."
+    ]
+  ],
+  "bottomLine": "Intel Graphics Software is the one Intel graphics app still in active development: released in November 2024, it replaced Arc Control, which Intel calls end of life, and it gets the features the Graphics Command Center no longer will. It needs an 11th Gen or newer Intel processor or an Arc card and installs with driver 32.0.101.6325 or later. Use it for driver updates, per-game profiles, the XeSS frame generation override, display settings and the Performance Overlay; use a separate tool for recording.",
+  "faqs": [
+    {
+      "q": "Is Intel Graphics Software the same as Intel Arc Control?",
+      "a": "No, it is the replacement. Intel's FAQ says Arc Control is end of life with no further changes and that feature and stability updates come only through Intel Graphics Software, which has many of the same features plus more detailed overclocking control and a low latency mode."
+    },
+    {
+      "q": "Does Intel Graphics Software replace the Intel Graphics Command Center?",
+      "a": "For new features, yes. Intel says the Command Center now only receives critical legacy fixes. It remains the app for older Intel graphics, such as 6th to 10th Gen Core processor graphics, that Intel Graphics Software does not support."
+    },
+    {
+      "q": "Does Intel Graphics Software work on Core Ultra laptops?",
+      "a": "Yes. Intel's requirements are an 11th Gen or newer Intel processor or an Arc card, and Intel's support articles list Arc and Intel graphics for Core Ultra processors among the products covered. Some features, such as overclocking, are only on select Arc GPUs."
+    },
+    {
+      "q": "How do I download Intel Graphics Software?",
+      "a": "Install Intel graphics driver 32.0.101.6325 WHQL or later; Intel says the app is installed with it on supported systems. If it is missing after a driver install, install driver 32.0.101.6559 or newer, or extract the installer from the driver package's Resources/Extras folder."
+    },
+    {
+      "q": "Does Intel Graphics Software have an FPS counter?",
+      "a": "Yes. The app shows live telemetry including FPS, and Intel says a Performance Overlay is available starting with version 26.18.2353.2. Update the app if you do not see it."
+    },
+    {
+      "q": "Can I turn off data collection in Intel Graphics Software?",
+      "a": "Yes. Intel's FAQ says the app collects anonymous usage data and that you can opt out under Settings, Preferences, Analytics by turning off Allow Data Collection."
+    },
+    {
+      "q": "Why does it say my system configuration is not supported?",
+      "a": "Either the PC is below Intel's minimum requirements or Windows is still using an older driver. Intel's fix is to update the app, remove the driver with DDU, restart, install the latest Arc and Iris Xe driver and restart again."
+    },
+    {
+      "q": "Can I uninstall Intel Graphics Software and keep the driver?",
+      "a": "Yes. Remove it from Windows Settings, Apps; the graphics driver stays installed and the GPU keeps working. You lose profiles, the overlay, display options and driver checks inside the app until you reinstall it with the driver."
+    }
+  ],
+  "sources": [
+    "Intel Graphics Software product page, intel.com/content/www/us/en/products/details/discrete-gpus/arc/software/graphics-software.html (features, overclocking warning)",
+    "Intel Graphics Software - Frequently Asked Questions (FAQ), Intel support article 000100501 (release dates, requirements, status of Arc Control and IGCC, data collection)",
+    "What are the minimum requirements to install the Intel Graphics Software?, Intel support article 000102230",
+    "Performance Overlay Is Not Available on Intel Graphics Software, Intel support article 000100253",
+    "How can I perform the Clean Installation of Intel Graphics Software?, Intel support article 000100607",
+    "Intel Graphics Software Isn't Being Installed with Driver, Intel support article 000100471",
+    "How to uninstall/Reinstall Intel Graphics Software using executable from Driver Pack, Intel support article 000100650",
+    "How to Fix Intel Graphics Software Installation/Uninstallation Issues, Intel support article 000101782",
+    "Your current system configuration is not supported by Intel Graphics Software, Intel support article 000101524",
+    "Screen Recording Feature to be Removed from the Intel Graphics Command Center, Intel support article 000091812",
+    "How to Enable, Disable, or Customize the Performance Metrics Using Intel Performance Telemetry in Intel Arc Control, Intel support article 000095875",
+    "List of Drivers for Intel Graphics, Intel support article 000090440 (OEM driver advice)"
+  ],
+  "products": ["arc-b580"],
+  "related": ["how-to-update-intel-graphics-drivers", "intel-driver-and-support-assistant", "intel-arc-gpu-equivalents", "nvidia-app", "amd-adrenalin", "intel-graphics-command-center", "intel-arc-drivers"]
+}

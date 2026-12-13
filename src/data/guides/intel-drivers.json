@@ -1,0 +1,226 @@
+{
+  "slug": "intel-drivers",
+  "published": "2026-12-13",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Intel Drivers: How to Download and Update Them in 3 Ways",
+  "h1": "Intel Drivers",
+  "query": "intel drivers",
+  "description": "Get Intel drivers 3 ways: Intel Driver & Support Assistant, the Download Center or your PC maker's site. Which drivers matter, install order and fixes.",
+  "dek": "Where to get Intel drivers and updates for graphics, Wi-Fi, Bluetooth, Ethernet, chipset, Management Engine and Rapid Storage, the 3 routes (Intel Driver & Support Assistant, Intel's Download Center and your PC or motherboard maker), why Intel itself says to prefer your manufacturer's drivers, where Windows Update fits, a sensible install order, and how to fix or roll back a bad update.",
+  "quickAnswer": "Intel drivers come from 3 places. Intel Driver & Support Assistant (Intel DSA) scans your PC and updates Intel graphics, Wi-Fi, Bluetooth, some Ethernet adapters and Rapid Storage software. Intel's Download Center lets you pick a driver by product. Your PC or motherboard maker's support page has versions customized for your system, and Intel recommends those when available. Chipset and Management Engine drivers should come from the maker. Restart after each install.",
+  "intro": [
+    "Intel drivers are the software that lets Windows talk to the Intel parts in your PC: the integrated or Arc graphics, the Wi-Fi and Bluetooth card, the Ethernet controller, the chipset, the Management Engine and the storage controller. Intel's own definition is a software program that tells the operating system how to communicate with a particular piece of hardware. Almost every Windows laptop or desktop with an Intel processor uses several of them, even if the PC was built by Dell, HP, Lenovo, ASUS or a custom builder.",
+    "This guide covers the 3 routes for getting Intel drivers (Intel Driver & Support Assistant, the Intel Download Center and your PC or motherboard maker's support page), which Intel drivers exist and which are worth updating, the difference between Intel's generic drivers and the customized versions your manufacturer ships, where Windows Update fits, a sensible install order after a fresh Windows install, and Intel's own fixes for rollbacks and failed installs. If you only want the scanning tool, our [Intel Driver and Support Assistant guide](/intel-driver-and-support-assistant/) covers it in depth."
+  ],
+  "stepsHeading": "How to Download Intel Drivers From the Download Center, Step by Step",
+  "steps": [
+    {
+      "h": "Check your PC or motherboard maker first",
+      "body": [
+        "Intel's introduction to drivers says that when available, Intel recommends using drivers from your computer manufacturer, because they may be customized or verified for the devices in that system. Intel's Wi-Fi, Bluetooth and chipset download pages repeat the advice: contact your system manufacturer before installing software or drivers. On a branded laptop or prebuilt desktop, open the maker's support page first and use Intel's generic driver only if the maker's version is old or missing."
+      ]
+    },
+    {
+      "h": "Identify the Intel part you need a driver for",
+      "body": [
+        "Press Windows key + X and select Device Manager. Expand Display adapters for graphics, Network adapters for Wi-Fi and Ethernet, and Bluetooth for Bluetooth, and note the exact Intel name, such as Intel Wi-Fi 6E AX211 or Intel UHD Graphics. A device with a yellow mark or listed as Unknown Device has no working driver. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide covers the graphics side in more detail."
+      ]
+    },
+    {
+      "h": "Open the Download Center and pick a category",
+      "body": [
+        "Go to Intel's Download Center (Download Drivers & Software on intel.com). Under Select Your Product, choose Graphics, Wireless, Ethernet Products, Chipsets, Processors, Memory and Storage, Intel NUC or Server Products, or type the product name into the search box. Filter the results to Drivers & Software if the search returns articles as well."
+      ]
+    },
+    {
+      "h": "Choose the package for your Windows version and read the notes",
+      "body": [
+        "Open the driver page, check that your Windows version and your exact product are listed as supported, and read the notes before you download. Intel's Wi-Fi package, for example, supports only 64-bit Windows, and some older adapters have separate download pages or no current driver at all. Intel's newer pages also carry the manufacturer warning on the page itself."
+      ]
+    },
+    {
+      "h": "Run the installer and restart",
+      "body": [
+        "Sign in with an administrator account; Intel's Ethernet article notes administrative rights are required to install its drivers and software. For an .exe download, double-click the file and follow the prompts. For a .zip, extract it and run SETUP.EXE, as Intel's graphics FAQ describes. Restart when asked, then check Device Manager again."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Where Do You Get Intel Drivers?",
+      "body": [
+        "From Intel or from the company that built your PC or motherboard, never from a random driver download site. There are 3 practical routes, plus Windows Update in the background:"
+      ],
+      "list": [
+        "Intel Driver & Support Assistant (Intel DSA): Intel's free scanner. It checks the PC and offers newer Intel graphics, Wi-Fi, Bluetooth, some Ethernet and Rapid Storage software updates.",
+        "Intel Download Center: Intel's driver library, browsed by product category or searched by name. It holds the generic drivers, plus tools such as the Chipset INF Utility and the Processor Identification Utility.",
+        "PC or motherboard maker's support page: Dell, HP, Lenovo, ASUS, MSI, Gigabyte and others publish Intel drivers customized and tested for each model. Intel recommends these when available.",
+        "Windows Update: installs drivers automatically, including Intel drivers your manufacturer publishes through Microsoft. It is a good baseline, but often not the newest version."
+      ]
+    },
+    {
+      "h": "Route 1: Update Intel Drivers With Intel Driver & Support Assistant",
+      "body": [
+        "Intel DSA is the route Intel marks as recommended on its Wi-Fi and Bluetooth download pages, and the answer to most searches for Intel driver update. Install it, run a scan, and it lists the Intel components it recognizes alongside any newer drivers. The Download Center's Automatically update your drivers and software link leads to it.",
+        "Intel's article on what DSA detects lists integrated and discrete Intel graphics, active Intel wireless products (Wi-Fi and Bluetooth), certain add-in Intel Ethernet adapters and Intel Desktop Boards with integrated networking bought from a retailer, all drivers on certain Intel NUC products, and Intel Rapid Storage Technology software. It may miss a part that is older, discontinued, not made by Intel or not in Intel's database.",
+        "Intel also keeps a list of what DSA does not support: chipset drivers, Intel server drivers, Linux drivers, Intel NUC laptop drivers, BIOS files (except for Intel NUCs and Compute Sticks) and most firmware. Those can still appear in a scan as detected components, but you get them from the Download Center or your PC maker instead. Our [Intel Driver and Support Assistant guide](/intel-driver-and-support-assistant/) covers installing it and fixing its scan errors."
+      ]
+    },
+    {
+      "h": "Route 2: Download Intel Drivers by Product From the Download Center",
+      "body": [
+        "The Download Center is the right route when DSA does not detect a part, when you want one specific driver, or when you are preparing an offline install. The steps at the top of this page cover it. It is where Intel publishes new and previously released drivers, support software, BIOS for its own products, utilities, firmware and tools, so it is also where you find an older version to go back to.",
+        "Expect the generic driver. Intel describes a generic driver as one that is not customized for the specific variants of hardware sold by different computer manufacturers. On a custom-built desktop with an Intel Wi-Fi card or Arc graphics card bought at retail, that is exactly what you want. On a laptop, check the next route first."
+      ]
+    },
+    {
+      "h": "Route 3: Get Intel Drivers From Your PC or Motherboard Maker",
+      "body": [
+        "For a laptop, a prebuilt desktop or the onboard parts of a motherboard, the maker's support page is the first stop. Intel says manufacturers may preinstall customized drivers with altered features and may have verified their drivers for the devices in that system, and that is why it recommends their versions when available. For the Management Engine and the chipset, it is effectively the only route Intel points to.",
+        "Each maker has its own tool that installs these Intel drivers in the right order: see our guides to [Dell drivers](/dell-drivers/), [HP drivers](/hp-drivers/) and [Lenovo System Update](/lenovo-system-update/). On a custom PC, the Intel chipset, LAN, Wi-Fi and storage drivers for onboard parts are on your motherboard's support page under its exact model name."
+      ],
+      "table": {
+        "caption": "Which route fits which Intel driver",
+        "head": ["Driver", "Intel DSA", "Download Center", "PC or board maker"],
+        "rows": [
+          ["Graphics (integrated or Arc)", "Yes", "Yes (generic)", "Yes (customized, preferred on laptops)"],
+          ["Wi-Fi and Bluetooth", "Yes, active products", "Yes", "Yes"],
+          ["Ethernet", "Certain add-in adapters only", "Yes", "Yes, for onboard LAN"],
+          ["Chipset INF", "No", "Yes", "Yes"],
+          ["Management Engine", "No", "Generic package exists", "Yes, Intel's recommended source"],
+          ["Rapid Storage Technology", "Software updates", "Yes (generic)", "Yes, Intel's recommended source"]
+        ]
+      }
+    },
+    {
+      "h": "Generic Intel Drivers vs Manufacturer Drivers: What Intel Says",
+      "body": [
+        "Intel is unusually direct about this. When DSA offers a generic graphics driver on a PC that has a manufacturer-customized one, it shows a warning that installing the graphics driver from Intel may overwrite customizations from your computer manufacturer. Intel's article on that warning says the generic driver has not been validated for your specific PC, and that if a newer driver is available from your manufacturer, you should install that one instead.",
+        "Intel also gives the other side. On 6th Gen Intel Core platforms and later, it says manufacturer customizations remain intact with each upgrade, since manufacturers can maintain them separately through Windows Update, and the generic driver brings newer features, game improvements and bug fixes. If something goes wrong, Intel's fix is to reinstall the latest graphics driver from your manufacturer, or roll back in Device Manager.",
+        "For storage, Intel is stricter. Its Rapid Storage Technology download page says Intel recommends end users use driver updates from their system manufacturer or Windows Update, that manufacturers regularly customize Intel generic drivers for their system designs, and that in such cases use of the Intel generic driver update is not recommended."
+      ]
+    },
+    {
+      "h": "Which Intel Drivers Exist, and Which Matter?",
+      "body": [
+        "A typical Intel PC uses up to 7 kinds of Intel driver. They are not equally important to keep updated:"
+      ],
+      "list": [
+        "Graphics: the driver for Intel integrated graphics or an Arc card. It matters most for gaming and video. Intel's FAQ says you do not need to update it unless you have a graphics problem, your manufacturer recommends it or Intel support advises it, though Arc owners gain from new game fixes. See [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/).",
+        "Wi-Fi: Intel's PROSet/Wireless Software and Wi-Fi Drivers package, covering Wi-Fi 7 (BE200 series), Wi-Fi 6E (AX210, AX211, AX411), Wi-Fi 6 (AX201 and others) and Wireless-AC 9260, 9461, 9462 and 9560 adapters on 64-bit Windows 10 and 11. Update it if you have dropouts or speed problems.",
+        "Bluetooth: Intel Wireless Bluetooth drivers, a separate package from Wi-Fi. Intel recommends the latest version because it includes functional and security updates.",
+        "Ethernet: for Intel wired adapters. Intel offers a complete driver pack, a very large download that includes Intel PROSet, or separate drivers plus PROSet tools, a smaller download in 2 packages.",
+        "Chipset INF: the Chipset Device Software. Intel says it is not a driver and does not include drivers; it installs INF files so Windows and Device Manager name each chipset component correctly.",
+        "Management Engine (Intel ME): firmware-level software on the motherboard. Intel says its Windows drivers are customized based on how the CPU, chipset and motherboard are designed.",
+        "Rapid Storage Technology (Intel RST): the storage driver for RAID, Intel VMD and Optane setups. On newer platforms its installer, SetupRST.exe, installs the driver and starts installing the Intel Rapid Storage Management app from the Microsoft Store."
+      ]
+    },
+    {
+      "h": "Do You Need the Intel Chipset Driver?",
+      "body": [
+        "Usually not after Windows is installed. Intel's article on the Chipset Software Installation Utility says it is often called the chipset driver, which Intel calls a common misconception. It installs INF files, text files that tell Windows what each chipset component is, mainly so Device Manager shows the right product names. Intel says that in many cases Windows recognizes every part of the chipset without it, and that unless you are installing an operating system, you do not need to install it.",
+        "It also will not fix everything: Intel's download page notes the Chipset Device Software does not install drivers for AGP or USB, and that the manufacturer may have changed or replaced the software for your component. If Device Manager shows unknown chipset devices after a clean Windows install, run the chipset package from your PC or motherboard maker first. AMD systems use a different package; see [how to update AMD chipset drivers](/how-to-update-amd-chipset-drivers/)."
+      ]
+    },
+    {
+      "h": "Where Do You Get Intel Management Engine and Rapid Storage Drivers?",
+      "body": [
+        "From your PC or motherboard maker. Intel's article on Management Engine drivers is short: download the Intel ME driver from the system manufacturer's support site, and it is highly recommended to contact your laptop or desktop manufacturer for the customized Intel ME Windows drivers. Intel does host a generic Management Engine package in the Download Center, but its own support article points elsewhere.",
+        "Rapid Storage Technology follows the same rule, with Windows Update as the alternative Intel names. Treat a storage driver change with care on a PC that boots from a RAID array or Intel VMD; back up first, and use the version listed for your exact model."
+      ]
+    },
+    {
+      "h": "What Order Should You Install Intel Drivers In?",
+      "body": [
+        "Order matters mainly after a clean Windows install. Intel does not publish one universal sequence for every PC, but PC makers do, and they agree on the start: firmware, then chipset, then a restart, then the rest. A sensible order for the Intel drivers is:"
+      ],
+      "list": [
+        "BIOS update from your PC or motherboard maker, if one is due (see [how to update BIOS](/how-to-update-bios/)).",
+        "Chipset INF from your maker, so Windows identifies every chipset component, which Intel says is when the INF matters.",
+        "Management Engine and, if your PC uses it, Rapid Storage Technology, from your maker. Restart.",
+        "Network drivers: Ethernet and Wi-Fi first so the PC can get online, then Bluetooth.",
+        "Graphics driver last, then restart.",
+        "Run Intel DSA or your maker's tool afterwards to catch anything newer."
+      ],
+      "table": {
+        "caption": "Intel driver install order at a glance",
+        "head": ["Order", "Drivers", "Best source"],
+        "rows": [
+          ["1", "BIOS", "PC or motherboard maker"],
+          ["2", "Chipset INF", "PC or motherboard maker, or Download Center"],
+          ["3", "Management Engine, Rapid Storage", "PC or motherboard maker"],
+          ["4", "Ethernet, Wi-Fi, Bluetooth", "Maker, Download Center or Intel DSA"],
+          ["5", "Graphics", "Maker on laptops; Intel DSA or Download Center on desktops"]
+        ]
+      }
+    },
+    {
+      "h": "Windows Update vs Intel Drivers: Which Should You Use?",
+      "body": [
+        "Let Windows Update run as normal. It installs drivers your PC maker publishes through Microsoft, and Intel names it as an acceptable source for Rapid Storage drivers. For graphics, Wi-Fi and Bluetooth, Intel DSA or the Download Center usually has a newer generic version than Windows Update.",
+        "The catch is that Windows Update can replace a newer Intel graphics driver with an older one. Intel's fix is to install the latest driver over the version Windows Update installed, without uninstalling that version first. If that fails, download the driver for your graphics family, run the .exe, click Customize at the Install stage, make sure Execute a clean installation is not ticked, finish the install and click the optional reboot. Intel says to repeat this after any major Windows upgrade, and to check you are not on a Windows Insider build."
+      ]
+    },
+    {
+      "h": "How to Roll Back an Intel Driver",
+      "body": [
+        "If a device misbehaves after an update, roll it back. Intel's steps for graphics are: press Windows key + X and select Device Manager, expand Display adapters, double-click your Intel display device, open the Driver tab and click Roll Back Driver. The same Driver tab works for Intel Wi-Fi, Bluetooth and Ethernet devices under their own categories.",
+        "If Roll Back Driver is greyed out, Intel says either no earlier driver was installed for that device or Windows did not keep the files from the original version. In that case, install an older driver manually from the Download Center or your manufacturer's support site. Intel warns not to use Device Manager to install or uninstall its Windows DCH graphics drivers in place of its installer, since that bypasses the installer and can cause instability.",
+        "To remove an Intel graphics driver completely, Intel's steps are: disconnect from the internet so Windows does not reinstall it, open Device Manager, expand Display adapters (or Sound, video and game controllers for Intel Display Audio), right-click the device, select Uninstall device, tick Delete the driver software for this device, and restart. The Intel Display Audio driver is packaged with the graphics driver but must be uninstalled separately. For stubborn graphics problems, see our [DDU guide](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How to Fix an Intel Driver That Will Not Install",
+      "body": [
+        "Work through these in order:"
+      ],
+      "list": [
+        "Restart and run the installer again, from an administrator account.",
+        "Check you downloaded the package for your exact product and Windows version. Intel's Wi-Fi package is 64-bit only, and older adapters such as the AX200 and Wireless-AC 8260 and 8265 have separate pages; the Wireless-AC 7265 (Rev C), 3160 and 7260 are end of life with no current driver.",
+        "If a graphics installer reports a computer manufacturer driver or says the driver is not validated for your computer, your PC has a customized driver. Get the update from your PC maker, or follow Intel's guidance on that error before forcing the generic driver.",
+        "If Intel DSA does not list a device, it may be older, discontinued, not made by Intel or not in Intel's database. Download the driver by product from the Download Center or your maker.",
+        "For a Bluetooth upgrade, read the notes on Intel's download page first: Intel tells owners of some Wireless-AC 9560, 9462 and 9461 adapters to unpair all Bluetooth devices before certain version upgrades.",
+        "If nothing works, roll back or reinstall your manufacturer's driver, which is Intel's own advice for restoring a system after a generic driver causes trouble."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using a third-party driver updater site", "Get Intel drivers from Intel DSA, the Intel Download Center or your PC or motherboard maker. Unknown driver sites can bundle wrong, old or tampered packages."],
+    ["Forcing a generic Intel driver over a laptop maker's version", "Intel itself warns the generic graphics driver may overwrite customizations and has not been validated for your PC, and says the generic Rapid Storage driver is not recommended when your maker customizes it. Check the maker's support page first."],
+    ["Expecting Intel DSA to update everything", "DSA does not offer chipset drivers, Management Engine drivers for branded PCs, most firmware or BIOS for non-NUC systems. Use your PC or motherboard maker for those."],
+    ["Treating the chipset INF as a performance driver", "Intel says the Chipset Device Software is not a driver and you rarely need it outside a fresh Windows install. Reinstalling it will not speed up a PC or fix USB problems."],
+    ["Uninstalling a graphics driver while online", "Windows can reinstall a driver as soon as it is removed. Intel's uninstall steps start by disconnecting from the internet and end with ticking Delete the driver software for this device and restarting."]
+  ],
+  "bottomLine": "Intel drivers come from 3 places: Intel Driver & Support Assistant for graphics, Wi-Fi, Bluetooth, some Ethernet and Rapid Storage software; the Intel Download Center when you want a specific driver by product; and your PC or motherboard maker, which Intel recommends when it offers a customized version and which is the right source for chipset, Management Engine and Rapid Storage drivers. Let Windows Update run, install chipset before the rest after a clean Windows install, update graphics when you have a reason to, and use Device Manager's Roll Back Driver or your maker's driver if an update causes trouble.",
+  "faqs": [
+    {"q": "Are Intel drivers free?", "a": "Yes. Intel's drivers, Intel Driver & Support Assistant and the Download Center are free, and so are the Intel drivers on PC and motherboard makers' support pages."},
+    {"q": "How do I update all Intel drivers at once?", "a": "Run Intel Driver & Support Assistant, which finds newer Intel graphics, Wi-Fi, Bluetooth, supported Ethernet and Rapid Storage updates in one scan. It does not cover chipset or Management Engine drivers, so on a branded PC also run the maker's update tool, such as Dell SupportAssist or HP Support Assistant."},
+    {"q": "Should I use Intel's drivers or my laptop maker's drivers?", "a": "Start with the laptop maker's. Intel says that when available, it recommends drivers from your computer manufacturer because they may be customized and verified for your system. Use Intel's generic driver when the maker's version is too old to fix your problem, and roll back if anything breaks."},
+    {"q": "Does Windows Update install Intel drivers?", "a": "Yes, it installs Intel drivers that Microsoft distributes for your hardware, often the version your PC maker supplied. It is usually not the newest version, and it can roll a newer Intel graphics driver back; Intel's fix is to reinstall the latest driver over it without a clean installation."},
+    {"q": "Do I need the Intel chipset driver?", "a": "Rarely. Intel says the Chipset Device Software is not a driver; it installs INF files so Device Manager names chipset parts correctly, and you generally need it only when installing Windows. Get it from your PC or motherboard maker after a clean install."},
+    {"q": "Where do I download the Intel Management Engine driver?", "a": "From your PC or motherboard maker's support page. Intel's support article says to download the Intel ME driver from the system manufacturer, because the drivers are customized to each design of CPU, chipset and motherboard."},
+    {"q": "How do I know which Intel Wi-Fi card I have?", "a": "Open Device Manager (Windows key + X), expand Network adapters and read the Intel Wi-Fi entry, for example Intel Wi-Fi 6 AX201. Check it is listed on Intel's Wi-Fi driver page before downloading, since some older adapters are on separate pages or no longer supported."},
+    {"q": "How do I go back to an older Intel driver?", "a": "Open Device Manager, double-click the Intel device, select the Driver tab and click Roll Back Driver. If it is greyed out, download an older version from the Intel Download Center or your PC maker's site and install it."}
+  ],
+  "sources": [
+    "Intel support: An Introduction to Drivers (generic drivers vs computer manufacturer drivers, recommendation)",
+    "Intel: Download Drivers & Software (Download Center product categories, search, automatic updates)",
+    "Intel support: What Components Does Intel Driver & Support Assistant (Intel DSA) Detect?",
+    "Intel support: Intel Products That Aren't Supported by Intel Driver & Support Assistant (Intel DSA)",
+    "Intel support: Warning: Installing This Graphics Driver From Intel May Overwrite Customizations From Your Computer Manufacturer (OEM)",
+    "Intel support: Frequently Asked Questions about Intel Graphics Drivers (article 000005481)",
+    "Intel support: Download Intel PROSet/Wireless Software and Wi-Fi Drivers (article 000046918)",
+    "Intel support: Download Software and Drivers for Intel Wireless Bluetooth (article 000005489)",
+    "Intel support: How to Install Intel Ethernet Adapter Drivers and Software on Windows Operating Systems (article 000091148)",
+    "Intel support: How do I Use the Intel Chipset Software Installation Utility? (article 000005835)",
+    "Intel: Chipset INF Utility download page (Intel Chipset Device Software)",
+    "Intel support: Where to Find Intel Management Engine (Intel ME) Windows Drivers for Laptops or Desktop Systems (article 000058711)",
+    "Intel: Intel Rapid Storage Technology (Intel RST) installation for 12th to 15th Gen Platforms download page",
+    "Intel support: Windows Update Rolling Back Graphics Driver to a Previous Version (article 000087834)",
+    "Intel support: How to Roll Back a Driver to a Previous Version in Windows 10 and Windows 11 (article 000008628)",
+    "Intel support: How to Uninstall your Intel Graphics Drivers from Devices Manager (article 000005598)"
+  ],
+  "related": ["intel-driver-and-support-assistant", "how-to-update-intel-graphics-drivers", "dell-drivers", "hp-drivers", "lenovo-system-update", "how-to-update-bios", "how-to-update-amd-chipset-drivers", "how-to-use-ddu", "how-to-check-what-graphics-card-i-have"]
+}
