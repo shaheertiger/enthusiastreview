@@ -1,0 +1,154 @@
+{
+  "slug": "dell-update",
+  "published": "2026-12-14",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Update: 4 Ways to Check for Updates on Your Dell PC",
+  "h1": "Dell Update",
+  "query": "dell update",
+  "description": "Dell ended its Dell Update app on Dec 31, 2024, so check for Dell updates 4 ways now: SupportAssist, Command Update, Dell's website or Windows Update.",
+  "dek": "What the Dell Update app was, why Dell retired it, which update tool fits your Dell PC, and the 4 ways Dell now gives you to check for BIOS, driver and firmware updates.",
+  "quickAnswer": "Dell ended support for the Dell Update app on December 31, 2024 and recommends SupportAssist instead. To check for Dell updates on a home PC such as an Inspiron, XPS or Vostro, open SupportAssist from the Start menu, select Update software on the Home tab, then Start. On a Latitude, OptiPlex, Precision or Dell Pro, use Dell Command | Update. You can also use the Check for updates scan on Dell's Drivers & Downloads site, or Windows Update.",
+  "intro": [
+    "Dell Update was the app Dell preinstalled on select Inspiron, Vostro and XPS computers to install critical fixes and device drivers. Dell retired it: support ended on December 31, 2024, the app was removed from Dell's support site, and Dell now points owners to SupportAssist. If you still have it, it no longer gets updates.",
+    "This guide explains what Dell Update did, which Dell tool now applies to which Dell PC, and the 4 ways to check for Dell updates: SupportAssist, Dell Command | Update, Dell's website and Windows Update. Menu labels follow Dell's and Microsoft's own support pages."
+  ],
+  "stepsHeading": "How to Check for Dell Updates with SupportAssist, Step by Step",
+  "steps": [
+    {
+      "h": "Open SupportAssist from the Start menu",
+      "body": [
+        "Select Start, type SupportAssist and open the app. Dell says SupportAssist is preinstalled on most new Dell computers running Windows, and you can also find it in the Start menu under the Dell or Alienware folder. If it is missing, download SupportAssist for Home PCs from Dell's SupportAssist page, choose Install when the download finishes, and restart. You need to be signed in as an administrator."
+      ]
+    },
+    {
+      "h": "Select Update software on the Home tab",
+      "body": [
+        "On the Home tab, select Update software. This is the SupportAssist tile that checks Dell's catalog for driver and firmware updates for your exact model. Dell's pages do not all use the same wording, and labels can change between SupportAssist versions, so if you see Start now instead, that starts the same scan."
+      ]
+    },
+    {
+      "h": "Select Start to check for updates",
+      "body": [
+        "Select Start. SupportAssist scans the computer and lists the driver and firmware updates it finds. If a BIOS update is listed, plug a laptop into its charger and save your work first."
+      ]
+    },
+    {
+      "h": "Install the updates and restart",
+      "body": [
+        "Follow the on-screen instructions to install the updates, and restart if prompted. Dell notes the computer may restart during the process. Do not power off or close the lid while a BIOS update is being written; see our [Dell BIOS update guide](/how-to-update-dell-bios/) for the precautions."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Dell Update App?",
+      "body": [
+        "Dell Update is a standalone Dell application that installs updates for a Dell computer's system software: BIOS, firmware, drivers and Dell applications. Dell's overview says it automatically delivers critical fixes and important device drivers as they become available, and that these updates can improve performance, expand compatibility and fix minor issues. It can also install drivers once Windows and the network drivers are in place.",
+        "It was built for consumer Dell PCs. Dell lists it for select Inspiron, Vostro and XPS computers, and says it is not supported on Dell Precision workstations. Its sibling, Alienware Update, did the same job on select Alienware desktops and laptops; see our [Alienware Update guide](/alienware-update/). Both apps run on Windows only (Dell lists Windows 11, 10, 8.1, 8 and 7) and are not compatible with Linux or Ubuntu. You must be signed in as an administrator to apply updates, and the app has to run on the Dell computer that needs the updates.",
+        "Dell Update is not the same as Dell Command | Update. The similar name causes confusion, but Dell Command | Update is Dell's updater for business PCs such as Latitude and OptiPlex, and it is still supported. SupportAssist is a third tool, a support app that also installs updates."
+      ]
+    },
+    {
+      "h": "Is Dell Update Discontinued?",
+      "body": [
+        "Yes. Dell's end-of-life announcement says Dell is ending support for Alienware Update and Dell Update effective December 31, 2024, as part of product life cycle management, and that both apps were removed from the Dell support site as of that date. After end of life the apps no longer receive updates, and Dell warns they may experience security vulnerabilities and performance issues.",
+        "Dell recommends installing SupportAssist, which comes as SupportAssist for Home PCs and SupportAssist for Business PCs. Dell also says SupportAssist automatically detects and silently removes Dell Update and Alienware Update, so if the old app vanished from your Start menu after SupportAssist was installed or updated, that is expected.",
+        "Dell's separate Dell Update article still describes version 5.5 of the app and says it needs a .NET Desktop Runtime between 8.0.8 and 8.0.17 installed first, and that versions 4.7 and later dropped the Classic interface. The same article opens with the end-of-support notice. Treat any copy you still have as unsupported, and move to SupportAssist."
+      ]
+    },
+    {
+      "h": "Which Dell Update Tool Does Your Dell PC Use?",
+      "body": [
+        "It depends on the product line. Dell's own support pages split the tools this way:"
+      ],
+      "table": {
+        "caption": "Which Dell update tool to use (from Dell's support articles)",
+        "head": ["Your Dell PC", "Dell's tool today", "Notes"],
+        "rows": [
+          ["Inspiron, XPS, Vostro (home and small office)", "SupportAssist for Home PCs", "Replaces Dell Update, which Dell ended on Dec 31, 2024"],
+          ["Alienware desktops and laptops", "SupportAssist for Home PCs", "Replaces Alienware Update, ended on the same date"],
+          ["Latitude, OptiPlex, Precision", "Dell Command | Update", "Dell lists Latitude E-Series and newer, OptiPlex 745 and newer, Precision 390 and M2400 and newer"],
+          ["Newest Dell, Dell Plus, Dell Pro, All-in-One, Slim and Tower systems", "Dell Command | Update", "On Dell's supported list for Dell Command | Update"],
+          ["Any Dell PC", "Dell Drivers & Downloads website, or Windows Update", "No app needed for the manual download"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Check for Dell Updates on Dell's Website?",
+      "body": [
+        "Dell's Drivers & Downloads site has two routes. For an automatic scan, open a web browser, go to Dell's Drivers & Downloads page and click Check for updates under Automatic Updates, then follow the on-screen instructions. Dell's article on automatic downloads says the site may ask you to Download & Install SupportAssist to run the scan if it is not already on the PC.",
+        "For a manual download, follow Dell's steps:"
+      ],
+      "list": [
+        "Go to Dell's Drivers & Downloads website.",
+        "Identify your computer by clicking Detect This PC, or enter its Service Tag, Express Service Code or model number. Our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows where to find it.",
+        "Expand a driver category, such as Audio, BIOS, Chipset, Network or Video.",
+        "Click Download and save the file.",
+        "Run the file and follow the on-screen instructions."
+      ]
+    },
+    {
+      "h": "How Do You Check for Updates with Windows Update?",
+      "body": [
+        "Windows Update is the fourth route Dell lists for driver updates. Microsoft's steps are:"
+      ],
+      "list": [
+        "Windows 11: select Start, Settings, Windows Update, then Check for updates. If updates are available, select Download & install, and restart if prompted.",
+        "Windows 10: select Start, Settings, Update & Security, Windows Update, then Check for updates, and install what it finds.",
+        "Dell's Dell Update article also suggests this sequence if the Dell app will not install: run Windows Update, restart, then use SupportAssist to get the latest Dell drivers."
+      ]
+    },
+    {
+      "h": "Dell Update vs Dell Command Update vs SupportAssist",
+      "body": [
+        "Dell Update was a simple updater for consumer PCs and is now retired. [SupportAssist](/dell-supportassist/) for Home PCs is its replacement: Dell describes it as an app that monitors health, performance and security from one dashboard, updates software, removes viruses and malware, scans for hardware issues and cleans up files. [Dell Command | Update](/dell-command-update/) is the update-only tool for Dell business PCs. Dell says it compares the computer with the updates on Dell Support and installs drivers, BIOS and firmware, with a Check button, scheduled updates, Update History and Advanced Driver Restore.",
+        "In short: if you own an Inspiron, XPS, Vostro or Alienware and Dell Update has disappeared, use SupportAssist. If you use a Latitude, OptiPlex, Precision or Dell Pro, use Dell Command | Update, and on a work PC let IT decide. To check what drivers your model has before installing anything, see our [Dell drivers guide](/dell-drivers/)."
+      ]
+    },
+    {
+      "h": "What If Dell Update Says Unable to Retrieve System Inventory Information?",
+      "body": [
+        "Dell documents this error for Dell Update, Alienware Update and Dell Command | Update. After clicking Check for Updates, the app shows \"Unable to retrieve system inventory information.\" Dell says a core component of the software has trouble completing a scan of the computer. The fix is to install and run the Dell Update Recovery Utility from Dell's support site, on every PC that shows the error.",
+        "Because Dell Update itself is no longer supported, a better long-term fix on a home PC is to install SupportAssist, which removes Dell Update automatically, and check for updates there. If installing Dell's tools fails, Dell suggests running Windows Update and restarting first."
+      ]
+    },
+    {
+      "h": "Should You Uninstall Dell Update?",
+      "body": [
+        "Yes, on a home PC, once SupportAssist is installed. Dell says the app no longer receives updates after its end-of-life date and may carry security vulnerabilities, and SupportAssist removes it automatically anyway.",
+        "To remove it yourself, type Add or remove programs in the Windows search box, open it, select Dell Update, choose Uninstall and follow the prompts. Then install SupportAssist for Home PCs, or check Dell's Drivers & Downloads page for your Service Tag."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Keeping Dell Update as your only updater", "Dell ended support for Dell Update on December 31, 2024. It gets no new versions, and Dell warns retired apps may carry security vulnerabilities. Install SupportAssist on a home Dell PC, or use Dell's Drivers & Downloads page, so new BIOS and driver releases still reach you."],
+    ["Installing Dell Command Update on a home PC", "Dell's supported list for Dell Command | Update covers Latitude, OptiPlex, Precision and recent Dell Pro, Plus, Slim, Tower and All-in-One systems. For an Inspiron, XPS, Vostro or Alienware, Dell's tool is SupportAssist for Home PCs."],
+    ["Downloading Dell Update from third-party sites", "Dell removed Dell Update from its support site, so copies elsewhere are old or repackaged. Get Dell software only from Dell's own Drivers & Downloads and SupportAssist pages, and identify your PC by Service Tag so files match your model."],
+    ["Running a BIOS update on battery", "A BIOS update is written during a restart. Plug a laptop into its charger, save your work, and do not power off or close the lid until Windows loads again. Our Dell BIOS update guide covers BitLocker and other precautions."]
+  ],
+  "bottomLine": "The Dell Update app is retired: Dell ended support on December 31, 2024, removed it from its support site and names SupportAssist as the replacement. On an Inspiron, XPS, Vostro or Alienware, open SupportAssist, select Update software, then Start. On a Latitude, OptiPlex, Precision or Dell Pro, use Dell Command | Update. Any Dell PC can also use the Check for updates scan or a manual download on Dell's Drivers & Downloads site with its Service Tag, plus Windows Update for Microsoft-delivered updates.",
+  "faqs": [
+    {"q": "How do I check for Dell updates on my computer?", "a": "Open SupportAssist from the Start menu, select Update software on the Home tab, then Start, and install what it finds. On a Dell business PC, open Dell Command | Update and click Check instead. Without an app, go to Dell's Drivers & Downloads site and click Check for updates, or enter your Service Tag and download files by hand."},
+    {"q": "Is Dell Update still supported?", "a": "No. Dell ended support for Dell Update and Alienware Update effective December 31, 2024 and removed both from its support site. Dell recommends SupportAssist for Home PCs or SupportAssist for Business PCs instead, and says SupportAssist detects and silently removes the old apps."},
+    {"q": "What replaced the Dell Update app?", "a": "SupportAssist. Dell's end-of-life announcement names it as the replacement, in a Home PCs version and a Business PCs version. Dell business PCs such as Latitude and OptiPlex also have Dell Command | Update, which is still supported. See our [Dell SupportAssist guide](/dell-supportassist/)."},
+    {"q": "Is Dell Update the same as Dell Command Update?", "a": "No. Dell Update was a consumer updater for select Inspiron, Vostro and XPS computers and is now retired. Dell Command | Update is Dell's current updater for business PCs such as Latitude, OptiPlex and Precision, with a command line and scheduling for IT. See our [Dell Command Update guide](/dell-command-update/)."},
+    {"q": "Which Dell computers used Dell Update?", "a": "Dell lists select Inspiron, Vostro and XPS computers. Alienware systems used the sibling app, Alienware Update, and Dell says neither is supported on Dell Precision workstations. Both ran on Windows only and needed an administrator account to apply updates."},
+    {"q": "Why did Dell Update disappear from my PC?", "a": "Most likely SupportAssist removed it. Dell says SupportAssist automatically detects and silently removes Dell Update and Alienware Update on systems where it runs. Use SupportAssist to check for updates from now on."},
+    {"q": "Can I still download Dell Update?", "a": "Dell's end-of-life announcement says it removed Dell Update from its support site as of December 31, 2024. Dell's Dell Update article still describes version 5.5, but the app is unsupported. Download SupportAssist or use Dell's Drivers & Downloads page instead."},
+    {"q": "How do I fix Unable to retrieve system inventory information?", "a": "Install and run the Dell Update Recovery Utility from Dell's support site on the affected PC. Dell says the error means a core component could not finish scanning the computer, and the fix applies to Dell Update, Alienware Update and Dell Command | Update. On a home PC, moving to SupportAssist is the better long-term fix."}
+  ],
+  "sources": [
+    "Dell support: Alienware Update and Dell Update End of Life (EoL) Announcement (article 000255949: end of support December 31, 2024, removal from support site, SupportAssist replacement and auto-removal)",
+    "Dell support: Dell Update and Alienware Update: Overview and Common Questions (article 000149088: supported systems, Windows versions, admin rights, Linux, download, uninstall)",
+    "Dell support: Dell Update and Alienware Update (article 000187189: what the app updates, version 5.5, .NET requirement, end-of-support notice)",
+    "Dell support: How to Update Drivers on My Dell Computer (SupportAssist steps, Check for updates scan, manual download, Dell Command | Update for business PCs)",
+    "Dell support: How to Automatically Download and Install Drivers on a Dell Computer (article 000133088)",
+    "Dell support: SupportAssist for Home PCs: Overview and Common Questions (article 000130387: features, download, uninstall)",
+    "Dell support: How to Use Dell Command Update to Update All Drivers, BIOS, and Firmware For Your Computer (article 000108963: supported systems, update steps)",
+    "Dell support: Alienware Update, Dell Update, and Dell Command Update Cannot Check for Updates (article 000185515)",
+    "Microsoft support: Install Windows Updates (Windows 11 and Windows 10 steps)"
+  ],
+  "related": ["dell-supportassist", "dell-command-update", "dell-drivers", "how-to-update-dell-bios", "dell-service-tag-lookup", "alienware-update"]
+}
