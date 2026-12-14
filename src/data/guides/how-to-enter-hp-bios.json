@@ -86,24 +86,24 @@
     {
       "h": "Why Doesn't F10 Work on My HP?",
       "body": [
-        "The most common reason is timing. Many HP computers start so fast that the window for F10 is very short. HP's business desktop service guide names a specific cause: when Computer Setup is set to Fast Boot, the F10 prompt shows too briefly. HP's fix is to press and hold F10 before turning the computer on, then keep holding it until Computer Setup appears. Its other fix is the Windows route above.",
-        "Windows Fast Startup is a separate setting with a similar effect. It makes shutdown work like a partial hibernate, so the next power-on can skip the key window. Use Restart instead of Shut down, or turn Fast Startup off in Control Panel under Power Options, Choose what the power buttons do. HP's Tech Takes guide gives the same two fixes for PCs that boot too quickly: Advanced startup, or turning off Fast Startup.",
+        "The most common reason is timing. Some HP computers start so fast that the window for F10 is very short. HP's business desktop service guide names a specific cause: when Computer Setup is set to Fast Boot, the F10 prompt shows too briefly. HP's fix is to press and hold F10 before turning the computer on, then keep holding it until Computer Setup appears. Its other fix is the Windows route above.",
+        "Windows Fast Startup is a separate setting with a similar effect: a power-on after a normal shutdown can skip the key window. Use Restart instead of Shut down, or turn Fast Startup off in the Windows Power Options. HP's Tech Takes guide gives the same two fixes for PCs that boot too quickly: Advanced startup, or turning off Fast Startup.",
         "Other causes to check, in order:"
       ],
       "list": [
         "Try Esc first. If F10 alone keeps missing, tapping Esc to open the Startup Menu gives you a menu that waits for your choice.",
         "Use the built-in keyboard on a laptop. HP's guide for convertibles says the computer must be in notebook mode with the attached keyboard to start Setup Utility. On a desktop, a wired USB keyboard connected directly to the computer is the safest choice.",
-        "Watch the right screen. On a desktop with a graphics card, connect the monitor to the card. On a laptop with an external display, the start-up screens may only show on the built-in panel.",
+        "Watch the right screen. On a desktop with a separate graphics card, connect the monitor to the card so the start-up screens show.",
         "Use the tablet buttons on a tablet. HP tablets without keyboards use volume down (or volume up on some models) to open the Startup Menu, then F10 on screen.",
-        "If Windows will not start at all, Windows normally opens its recovery menu after two failed starts in a row; Microsoft documents that interrupting start-up twice leads to Automatic Repair, where Advanced options includes UEFI Firmware Settings."
+        "If Windows will not start at all, Microsoft documents another way into its recovery menu: interrupt start-up twice by holding the power button, and the third start shows Automatic Repair, where Advanced options leads to UEFI Firmware Settings."
       ]
     },
     {
       "h": "What About the HP BIOS Administrator Password?",
       "body": [
-        "HP BIOS setup can be locked by passwords that are separate from your Windows password. HP's guides describe a BIOS administrator password (older guides call it a setup password) that protects access to Computer Setup, and a power-on password that must be entered every time the computer starts. Business models can also have DriveLock passwords that lock the internal drive.",
+        "HP BIOS setup can be locked by passwords that are separate from your Windows password. HP's guides describe a BIOS administrator password (older guides call it a setup password) that protects access to Computer Setup, and a power-on password that must be entered every time the computer starts. Some business models also have DriveLock passwords that lock the internal drive.",
         "HP's desktop service guide explains how the two main passwords interact. With only an administrator password set, anyone can start the computer but not open Computer Setup. With only a power-on password set, that password is needed to start the computer and to open Computer Setup. With both set, only the administrator password opens Computer Setup.",
-        "HP's notebook guide warns that if you forget the power-on password, you cannot turn on or restart the computer, and if you forget both DriveLock passwords, the drive is permanently locked. HP does not list a key that bypasses these passwords. On a work computer, ask your IT department, which usually sets them; on a computer you own, contact HP support with proof of ownership rather than trying unofficial reset tools."
+        "HP's notebook guide warns that if you forget the power-on password, you cannot turn on or restart the computer, and if you forget both DriveLock passwords, the drive is permanently locked. HP does not list a key that bypasses these passwords. On a work computer, ask your IT department, which usually sets them; on a computer you own, contact HP support rather than trying unofficial reset tools."
       ]
     },
     {
@@ -124,7 +124,7 @@
       "h": "What Can You Change Once You Are in the HP BIOS?",
       "body": [
         "HP lists the main jobs of Computer Setup as changing the boot order, viewing system information, setting passwords and configuring features such as Secure Boot, power management, virtualization support and the TPM. On business models it can also turn ports and boot sources on or off and set an asset tag.",
-        "Secure Boot and the TPM matter for Windows 11 and some games' anti-cheat; see [how to enable Secure Boot](/how-to-enable-secure-boot/) for what to check. HP warns to use extreme care in Computer Setup because errors can stop the computer from working properly, so change one thing at a time. Updating the BIOS itself is done from Windows or a USB drive, not from F10 on most HP models: see [how to update HP BIOS](/how-to-update-hp-bios/), and [HP drivers](/hp-drivers/) for the other updates HP publishes."
+        "Secure Boot and the TPM matter for Windows 11 and some games' anti-cheat; see [how to enable Secure Boot](/how-to-enable-secure-boot/) for what to check. HP warns to use extreme care in Computer Setup because errors can stop the computer from working properly, so change one thing at a time. Updating the BIOS itself has its own steps: see [how to update HP BIOS](/how-to-update-hp-bios/), and [HP drivers](/hp-drivers/) for the other updates HP publishes."
       ]
     },
     {
