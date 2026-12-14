@@ -1,0 +1,165 @@
+{
+  "slug": "how-to-enter-hp-bios",
+  "published": "2026-12-14",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter HP BIOS: F10, Esc Startup Menu and 2 More Ways",
+  "h1": "How to Enter the BIOS on an HP Laptop or Desktop",
+  "query": "hp bios key",
+  "description": "Press F10 at the HP logo to enter the BIOS, or Esc for the Startup Menu and F9 for boot devices. If you miss the key, restart into UEFI from Windows.",
+  "dek": "The HP BIOS key, the Esc Startup Menu, the F9 boot menu, the Windows route that needs no key at all, and what to do when F10 does nothing.",
+  "quickAnswer": "The HP BIOS key is F10. Restart the PC and press F10 repeatedly as soon as it powers on, before Windows loads. Or tap Esc to open the Startup Menu, then press F10 for BIOS Setup or F9 for Boot Device Options. If the PC boots too fast, open Windows Settings, Recovery, Advanced startup, Restart now, then choose Troubleshoot, Advanced options, UEFI Firmware Settings.",
+  "intro": [
+    "This guide covers every way into the BIOS on an HP laptop, desktop or all-in-one: the F10 key, the Esc Startup Menu, the F9 boot menu, Windows Advanced startup and a command that restarts straight into firmware. HP calls its BIOS Computer Setup on business models and Setup Utility on many consumer models; both open with F10.",
+    "It also covers why the key sometimes does nothing, the HP administrator and power-on passwords that can lock you out of setup, and the small differences HP lists between laptops, desktops and tablets. Menu names vary by model and BIOS version, so where they differ we describe what to look for."
+  ],
+  "stepsHeading": "How to Enter the HP BIOS With the Keyboard, Step by Step",
+  "steps": [
+    {
+      "h": "Restart the computer, rather than shut down and power on",
+      "body": [
+        "Choose Restart from the Windows Start menu, or turn the computer on from fully off. HP's guides say you can only open Computer Setup by turning the computer on or restarting it. A restart is the safer choice, because Windows Fast Startup can make a normal shutdown and power-on skip the short window where the BIOS reads keys."
+      ]
+    },
+    {
+      "h": "Press F10 repeatedly as soon as the computer starts",
+      "body": [
+        "Start tapping F10 right away and keep tapping until the setup screen opens. HP's current notebook user guides say to press F10 when the HP logo appears, or before it appears on some models. HP's business desktop service guide says to press F10 repeatedly when the power button light turns white. If Windows starts loading, you missed it: restart and begin tapping earlier."
+      ]
+    },
+    {
+      "h": "Or tap Esc and choose F10 from the Startup Menu",
+      "body": [
+        "If F10 alone is hard to catch, tap Esc instead. Many HP computers show a message such as Press the ESC key for Startup Menu at the bottom of the screen during start-up. The Startup Menu lists keys for the options available at that moment. Press F10 there for BIOS Setup, F9 for Boot Device Options, or F2 for HP PC Hardware Diagnostics UEFI."
+      ]
+    },
+    {
+      "h": "Enter the BIOS administrator password if asked",
+      "body": [
+        "If someone has set a BIOS administrator password (also called a setup password), a password prompt appears before setup opens. Type it and press Enter. Without it, you cannot change BIOS settings. The section on passwords below explains what HP says about each password type."
+      ]
+    },
+    {
+      "h": "Move through the menus, then save and exit",
+      "body": [
+        "Use the arrow keys, Tab and Enter to move through the menus, and Esc to close a dialog. On many current HP notebooks you can also use the touchpad or a USB mouse. The main headings are usually Main, Security and Advanced; one HP business desktop guide also lists UEFI Drivers. To keep your changes, select Main, then Save Changes and Exit, then Yes. To leave without changing anything, select Ignore Changes and Exit. HP warns not to turn the computer off while the BIOS is saving."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the HP BIOS Key?",
+      "body": [
+        "F10. It opens Computer Setup (BIOS) on HP business laptops and desktops, and Setup Utility (BIOS) on HP consumer laptops. HP's own Tech Takes guide lists the HP BIOS keys as Esc or F10, because Esc opens the Startup Menu, and F10 from that menu opens the same setup screen.",
+        "The keys below are the ones HP lists in its current user and service guides. Not every key works on every model, and older HP models can differ, so check the user guide for your exact model on HP's support site if a key does nothing. Your model name and number are on the product label; see [how to find your HP serial number](/hp-serial-number-lookup/) for where to look."
+      ],
+      "table": {
+        "caption": "HP keys at start-up, as listed in HP user and service guides",
+        "head": ["Key", "What it does", "When to use it"],
+        "rows": [
+          ["F10", "Opens Computer Setup or Setup Utility (the BIOS)", "Changing settings: boot order, Secure Boot, virtualization, passwords"],
+          ["Esc", "Opens the Startup Menu", "When F10 or F9 is hard to catch, or to see every start-up option"],
+          ["F9", "Opens Boot Device Options (the boot menu)", "Booting a USB installer or recovery drive once"],
+          ["Esc, then F2", "Starts HP PC Hardware Diagnostics UEFI", "Checking memory, storage and other hardware outside Windows"],
+          ["F3 (select business desktops)", "Opens the third-party option ROM management screen", "Settings for add-in cards; HP lists it in a business desktop guide"],
+          ["Volume down (tablets)", "Opens the Startup Menu on tablets without keyboards", "Then tap F10 on screen for setup"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the HP Boot Menu Key?",
+      "body": [
+        "F9. Press it when the HP logo appears to open Boot Device Options, a list of the drives the computer can start from. Pick one with the arrow keys and press Enter. HP describes it as a way to choose a boot device for the current start-up only, so it is the safe way to start a Windows installer, a Linux live USB or HP Recovery media without changing the saved boot order.",
+        "You can also reach it in two steps: tap Esc to open the Startup Menu, then press F9. HP's business desktop guide gives both routes, Esc then F9, or F9 alone, skipping the Startup Menu. Its recovery instructions for laptops use the two-step version: turn on or restart the computer, quickly press Esc, then press F9 for boot options.",
+        "To change the boot order permanently, enter the BIOS with F10 and look for the boot options under the Advanced menu. Our [boot menu key guide](/boot-menu-key/) lists the keys for other brands too."
+      ]
+    },
+    {
+      "h": "How Do You Enter the HP BIOS From Windows 11 or Windows 10?",
+      "body": [
+        "Use Advanced startup, which needs no key press at all. In Windows 11, open Settings, then System, then Recovery, and select Restart now next to Advanced startup. In Windows 10, the same button is under Settings, Update and Security, Recovery. After the restart, choose Troubleshoot, then Advanced options, then UEFI Firmware Settings, and select Restart. The computer restarts straight into the HP BIOS.",
+        "Two faster ways open the same blue menu. Hold Shift while you select Restart from the Start menu's power options. Or open Terminal or Command Prompt as administrator and run shutdown /r /fw /t 0. Microsoft documents that /fw, combined with a shutdown or restart option, sends the next restart to the firmware user interface; /r restarts and /t 0 sets no delay.",
+        "If UEFI Firmware Settings is missing from the Advanced options list, Windows is usually running in legacy BIOS mode rather than UEFI, and the option is not offered. Use F10 or Esc at start-up instead."
+      ]
+    },
+    {
+      "h": "Why Doesn't F10 Work on My HP?",
+      "body": [
+        "The most common reason is timing. Many HP computers start so fast that the window for F10 is very short. HP's business desktop service guide names a specific cause: when Computer Setup is set to Fast Boot, the F10 prompt shows too briefly. HP's fix is to press and hold F10 before turning the computer on, then keep holding it until Computer Setup appears. Its other fix is the Windows route above.",
+        "Windows Fast Startup is a separate setting with a similar effect. It makes shutdown work like a partial hibernate, so the next power-on can skip the key window. Use Restart instead of Shut down, or turn Fast Startup off in Control Panel under Power Options, Choose what the power buttons do. HP's Tech Takes guide gives the same two fixes for PCs that boot too quickly: Advanced startup, or turning off Fast Startup.",
+        "Other causes to check, in order:"
+      ],
+      "list": [
+        "Try Esc first. If F10 alone keeps missing, tapping Esc to open the Startup Menu gives you a menu that waits for your choice.",
+        "Use the built-in keyboard on a laptop. HP's guide for convertibles says the computer must be in notebook mode with the attached keyboard to start Setup Utility. On a desktop, a wired USB keyboard connected directly to the computer is the safest choice.",
+        "Watch the right screen. On a desktop with a graphics card, connect the monitor to the card. On a laptop with an external display, the start-up screens may only show on the built-in panel.",
+        "Use the tablet buttons on a tablet. HP tablets without keyboards use volume down (or volume up on some models) to open the Startup Menu, then F10 on screen.",
+        "If Windows will not start at all, Windows normally opens its recovery menu after two failed starts in a row; Microsoft documents that interrupting start-up twice leads to Automatic Repair, where Advanced options includes UEFI Firmware Settings."
+      ]
+    },
+    {
+      "h": "What About the HP BIOS Administrator Password?",
+      "body": [
+        "HP BIOS setup can be locked by passwords that are separate from your Windows password. HP's guides describe a BIOS administrator password (older guides call it a setup password) that protects access to Computer Setup, and a power-on password that must be entered every time the computer starts. Business models can also have DriveLock passwords that lock the internal drive.",
+        "HP's desktop service guide explains how the two main passwords interact. With only an administrator password set, anyone can start the computer but not open Computer Setup. With only a power-on password set, that password is needed to start the computer and to open Computer Setup. With both set, only the administrator password opens Computer Setup.",
+        "HP's notebook guide warns that if you forget the power-on password, you cannot turn on or restart the computer, and if you forget both DriveLock passwords, the drive is permanently locked. HP does not list a key that bypasses these passwords. On a work computer, ask your IT department, which usually sets them; on a computer you own, contact HP support with proof of ownership rather than trying unofficial reset tools."
+      ]
+    },
+    {
+      "h": "Are HP Desktops and Laptops Different?",
+      "body": [
+        "The keys are the same: F10 for setup, Esc for the Startup Menu, F9 for boot devices. The cues differ. HP's notebook guides say to press F10 as the HP logo appears or quickly after power-on. HP's business desktop guide says to press F10 repeatedly when the power button light turns white, and its Fast Boot fix is to hold F10 down from before power-on.",
+        "The names differ too. HP business laptops and desktops call the BIOS Computer Setup, often written as Computer Setup (F10) Utility, with Main, Security and Advanced menus. HP consumer laptop guides call it Setup Utility (BIOS). Tablets and some detachables have no physical keys, so they use the volume buttons to open the Startup Menu. Some business desktops add F3 for option ROM management, which consumer laptops do not list."
+      ]
+    },
+    {
+      "h": "How Do You Reset HP BIOS Settings to Default?",
+      "body": [
+        "Enter the BIOS with F10, select Main, then Apply Factory Defaults and Exit, then Yes. On some models the option is named Restore Defaults. Your changes take effect at the next restart.",
+        "Two limits from HP's guides are worth knowing. Restoring defaults does not change passwords or security settings. On the business desktop guide we read, Security menu settings are reset separately with Restore Security Settings to Factory Defaults at the bottom of the Security menu. Restoring defaults also does not change the hard drive mode. Some business models also offer Save Custom Defaults, which lets you return to your own saved settings with Apply Custom Defaults and Exit."
+      ]
+    },
+    {
+      "h": "What Can You Change Once You Are in the HP BIOS?",
+      "body": [
+        "HP lists the main jobs of Computer Setup as changing the boot order, viewing system information, setting passwords and configuring features such as Secure Boot, power management, virtualization support and the TPM. On business models it can also turn ports and boot sources on or off and set an asset tag.",
+        "Secure Boot and the TPM matter for Windows 11 and some games' anti-cheat; see [how to enable Secure Boot](/how-to-enable-secure-boot/) for what to check. HP warns to use extreme care in Computer Setup because errors can stop the computer from working properly, so change one thing at a time. Updating the BIOS itself is done from Windows or a USB drive, not from F10 on most HP models: see [how to update HP BIOS](/how-to-update-hp-bios/), and [HP drivers](/hp-drivers/) for the other updates HP publishes."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced startup route works the same way on every brand. The keys differ. Custom-built PCs with an MSI board use Delete for the BIOS and F11 for the boot menu: see [how to enter MSI BIOS](/how-to-enter-msi-bios/). For a full key list by brand, see [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing F10 after Windows starts loading", "The BIOS only reads F10 during start-up. Once the Windows logo or spinning dots appear, the window is gone. Restart and begin tapping F10 or Esc as soon as the computer powers on."],
+    ["Shutting down with Fast Startup on", "Windows Fast Startup can make the next power-on skip the key window. Choose Restart instead of Shut down, or use Advanced startup from Windows, which opens the BIOS with no key press."],
+    ["Changing the saved boot order for a one-time boot", "To start a USB installer once, use F9 or Esc then F9. Changing the boot order in the BIOS and forgetting to change it back can make the computer keep booting from the USB drive."],
+    ["Setting a BIOS password you might forget", "HP warns that a forgotten power-on password stops the computer from starting, and forgotten DriveLock passwords lock the drive for good. Write passwords down and store them away from the computer."],
+    ["Switching off while the BIOS saves", "HP warns that turning the power off while the BIOS is saving can corrupt the settings. Wait until the computer has left the setup screen and restarted."]
+  ],
+  "bottomLine": "On an HP laptop or desktop, press F10 repeatedly as soon as the computer starts to open the BIOS, or tap Esc for the Startup Menu and choose F10 for setup or F9 for the boot menu. Use Restart rather than Shut down. If the key still misses, enter from Windows with Settings, Recovery, Advanced startup, then Troubleshoot, Advanced options, UEFI Firmware Settings, or run shutdown /r /fw /t 0 as administrator. On business desktops with Fast Boot on, hold F10 from before power-on. A BIOS administrator password blocks setup until it is entered.",
+  "faqs": [
+    {"q": "What is the HP BIOS key?", "a": "F10. Press it repeatedly as soon as the HP computer starts, before Windows loads. You can also tap Esc to open the Startup Menu and then press F10 for BIOS Setup."},
+    {"q": "What is the HP boot menu key?", "a": "F9. Press it at the HP logo to open Boot Device Options, or tap Esc first and then press F9 from the Startup Menu. The choice applies to that one start-up only."},
+    {"q": "What does the Esc key do on an HP at start-up?", "a": "It opens the HP Startup Menu, which lists the start-up options for that moment: F10 for BIOS Setup, F9 for Boot Device Options and F2 for HP PC Hardware Diagnostics UEFI, among others depending on the model."},
+    {"q": "How do I get into the HP BIOS from Windows 11?", "a": "Open Settings, System, Recovery, and select Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 as administrator does the same."},
+    {"q": "Why is F10 not working on my HP?", "a": "Usually the key window is too short. Restart instead of shutting down, try Esc first, or enter from Windows Advanced startup. HP says that on business desktops set to Fast Boot, you can hold F10 from before power-on until Computer Setup appears."},
+    {"q": "Is the HP BIOS key the same on desktops and laptops?", "a": "Yes. HP lists F10 for setup, Esc for the Startup Menu and F9 for boot devices on both. The timing cue differs: the HP logo on laptops, and the power button light turning white on the business desktop guide we read."},
+    {"q": "How do I reset the HP BIOS to defaults?", "a": "Enter the BIOS with F10, select Main, then Apply Factory Defaults and Exit, or Restore Defaults on some models, and confirm. HP notes that this does not change password or security settings."},
+    {"q": "Can I get into the HP BIOS without the administrator password?", "a": "No. When a BIOS administrator password is set, it is needed to open Computer Setup. On a work computer ask your IT department; on your own computer, contact HP support."}
+  ],
+  "sources": [
+    "HP Tech Takes: How to Enter BIOS Setup on Windows PCs (HP BIOS keys Esc or F10, Windows Advanced startup and UEFI Firmware Settings steps, Fast Startup and fast-boot tips)",
+    "HP notebook User Guide, document part number Q23137-001, first edition September 2026, on HP's kaas.hpcloud.hp.com document server (F10 at the HP logo, F9 Boot Device Options, Esc then F9 and Esc then F2, tablet volume-down Startup Menu, Computer Setup navigation, saving and factory defaults, BIOS administrator, power-on and DriveLock passwords)",
+    "HP notebook User Guide, document part number N81158-001, first edition March 2024, on HP's kaas.hpcloud.hp.com document server (Setup Utility (BIOS), F10 or Esc then F10, convertibles in notebook mode)",
+    "HP business desktop Maintenance and Service Guide, document part number N24546-001, first edition August 2022, on HP's kaas.hpcloud.hp.com document server (Computer Setup (F10) Utility, F10 when the power light turns white, Esc Startup Menu, F9 one-time boot, F3, Fast Boot troubleshooting, administrator and power-on passwords, Apply Factory Defaults and security settings)",
+    "Microsoft support: Windows recovery environment (Settings, Recovery, Advanced startup, Shift and Restart, Automatic Repair, UEFI Firmware Settings)",
+    "Microsoft Learn: shutdown command reference (/r, /t and /fw options)"
+  ],
+  "products": ["hp-omen-16l-rtx-5060"],
+  "related": ["how-to-enter-bios", "boot-menu-key", "how-to-update-hp-bios", "how-to-enter-msi-bios", "hp-serial-number-lookup", "hp-drivers", "how-to-enable-secure-boot"]
+}
