@@ -1,0 +1,209 @@
+{
+  "slug": "nvidia-drivers",
+  "published": "2026-12-14",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "NVIDIA Drivers: How to Download and Update Them in 3 Ways",
+  "h1": "NVIDIA Drivers",
+  "query": "nvidia drivers",
+  "description": "Get NVIDIA drivers 3 ways: the NVIDIA App, NVIDIA's driver search on nvidia.com or Windows Update. Game Ready vs Studio, laptops and older GPU support.",
+  "dek": "Where to download NVIDIA and GeForce drivers (the NVIDIA App, NVIDIA's driver search, Windows Update and your laptop maker), Game Ready vs Studio drivers, how to find your GPU and installed driver version, what NVIDIA says about clean installs and rollbacks, and which older GPUs still get updates.",
+  "quickAnswer": "NVIDIA drivers come from 3 places. The NVIDIA App finds, downloads and installs new drivers for you, with a dropdown to switch between Game Ready and Studio. NVIDIA's driver search on nvidia.com lets you pick your GPU series, model and Windows version by hand. Windows Update installs a recommended driver automatically, usually not the newest. Laptop owners should also check the laptop maker, which NVIDIA says provides certified drivers for each notebook.",
+  "intro": [
+    "NVIDIA drivers are the software that lets Windows and your games use a GeForce, RTX or older NVIDIA graphics card. NVIDIA publishes one driver package that covers a wide range of desktop and laptop GPUs; its Release 580 notes, for example, list cards from the GeForce RTX 50 series back to Maxwell-era GTX 900 and GTX 750 Ti models, on Windows 11 and 64-bit Windows 10.",
+    "This guide is the overview: the 3 routes for getting NVIDIA drivers (the NVIDIA App, NVIDIA's driver search and Windows Update), where your laptop maker fits, Game Ready vs Studio drivers, how to find your GPU model and installed version, what NVIDIA says about reinstalling and rolling back, and which older GPUs still get driver updates. For the full click-by-click update process, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+  ],
+  "stepsHeading": "How to Download NVIDIA Drivers From nvidia.com, Step by Step",
+  "steps": [
+    {
+      "h": "Find your exact GPU model first",
+      "body": [
+        "Press Windows key + X, select Device Manager and expand Display adapters. Note the exact NVIDIA name, such as NVIDIA GeForce RTX 4060 or NVIDIA GeForce RTX 4060 Laptop GPU, and whether it is a desktop card or a laptop GPU. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide covers other ways to find it."
+      ]
+    },
+    {
+      "h": "Open NVIDIA's driver search",
+      "body": [
+        "Go to the Drivers page on nvidia.com (the GeForce drivers page has the same manual search). Under the manual search, pick the Product Category, Product Series and Product, then your Operating System and Language. Laptop GPUs have their own series entries marked Notebook, so pick those on a laptop rather than the desktop series with the same number."
+      ]
+    },
+    {
+      "h": "Choose Game Ready or Studio",
+      "body": [
+        "On the GeForce drivers page, the download type selector offers All, Game Ready Driver and Studio Driver. NVIDIA's own rule of thumb: choose Game Ready if you want day-of-launch support for the latest games, patches and DLCs, and Studio if you prioritize reliability in creative apps. Click Find Drivers. If you see No Drivers Found, NVIDIA's page asks you to select a different combination, which usually means the wrong series or OS was picked."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Click Download. NVIDIA's release notes describe the rest: run the file, accept or change the extraction folder, and the NVIDIA Installer launches automatically. Click Agree and Continue at the license agreement and follow the prompts. NVIDIA says you need free disk space of about 1.5 times the download size for extracted and temporary files."
+      ]
+    },
+    {
+      "h": "Restart and confirm the version",
+      "body": [
+        "Restart if asked, then check the installed version. NVIDIA's driver FAQ says you can open NVIDIA Control Panel and select Help, then System Information, or look at the driver version in Windows Device Manager, where the last 5 digits are the NVIDIA driver version number."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Where Do You Download NVIDIA Drivers?",
+      "body": [
+        "From NVIDIA, from Microsoft through Windows Update, or from your laptop maker, never from a random driver download site. NVIDIA's own release notes list as a safe computing practice to only download or execute content and programs from trusted third parties. The routes compare like this:"
+      ],
+      "list": [
+        "NVIDIA App: NVIDIA's free Windows app. Its Drivers tab shows new Game Ready or Studio drivers with what's new and what's fixed, and installs them. NVIDIA calls it the essential companion for PC gamers and creators.",
+        "NVIDIA driver search (nvidia.com): pick your product, series, model and Windows version by hand and download the installer. Best for offline installs, a specific driver type or a PC without the app.",
+        "Windows Update: Microsoft says Windows 10 and 11 install recommended drivers automatically. Optional driver updates are not installed automatically and must be picked by hand.",
+        "Laptop maker (Dell, HP, Lenovo, ASUS, MSI and others): NVIDIA says your notebook maker provides certified drivers for your specific notebook on its website, and recommends checking with the maker about recommended updates."
+      ],
+      "table": {
+        "caption": "Which NVIDIA driver source fits which job",
+        "head": ["Source", "Best for", "Driver type", "Notes"],
+        "rows": [
+          ["NVIDIA App", "Most desktop and laptop gamers", "Game Ready or Studio (dropdown)", "Can auto-download new drivers; login optional"],
+          ["nvidia.com driver search", "Manual or offline installs", "Game Ready, Studio, or All", "Pick Notebook series for laptop GPUs"],
+          ["Windows Update", "A working baseline after a Windows install", "Recommended driver Microsoft distributes", "Usually not the newest; optional updates are manual"],
+          ["Laptop maker", "Laptops with unusual hardware or problems after a generic driver", "Maker-certified driver", "Often older than NVIDIA's; NVIDIA recommends checking it"]
+        ]
+      }
+    },
+    {
+      "h": "Route 1: Get NVIDIA Drivers With the NVIDIA App",
+      "body": [
+        "The NVIDIA App is the answer to most searches for NVIDIA driver update and GeForce drivers. NVIDIA's driver pages present it under Get Automatic Driver Updates, and its product page says it keeps your PC up to date with the latest NVIDIA drivers. NVIDIA's launch article lists the driver features: a Drivers tab with what's new and what's fixed bullet points and the games a driver supports, a dropdown in the top right corner to switch between Game Ready and Studio drivers, and an option under Settings, then Drivers, to automatically download a new driver when it is released.",
+        "It can also go back. NVIDIA says that beneath the newest driver's details, you can roll back to a driver previously installed through the NVIDIA App by clicking the three dots, then Reinstall. Login is optional: NVIDIA says the login only redeems bundles and rewards, and all other parts of the app work without an account. The app replaces GeForce Experience, whose feature migration NVIDIA calls complete, but not all of NVIDIA Control Panel yet. See our [NVIDIA App guide](/nvidia-app/) for setup and settings."
+      ]
+    },
+    {
+      "h": "Route 2: Download NVIDIA Drivers From nvidia.com",
+      "body": [
+        "The manual driver search is the right route when you do not want the app, when you are installing on a PC with no internet afterwards, or when you need a specific branch. The steps at the top of this page cover it. NVIDIA's main Drivers page also lists professional options for RTX workstation and Quadro cards: a Production Branch, which NVIDIA says most users select for optimal stability and performance, and a New Feature Branch with newer features and fixes between Production releases but a shorter support window. GeForce owners choose between Game Ready and Studio instead.",
+        "Older drivers live on the same site. NVIDIA's driver FAQ points to Beta and Archived Drivers under Additional Software and Drivers on the download page, which is where you find a previous version to go back to. Linux drivers are on NVIDIA's Unix Driver Archive, though NVIDIA notes many Linux distributions ship their own NVIDIA driver packages, which may integrate better with the distribution."
+      ]
+    },
+    {
+      "h": "Route 3: Let Windows Update Install an NVIDIA Driver",
+      "body": [
+        "Windows Update installs a recommended NVIDIA driver automatically on Windows 10 and 11, which is why a fresh Windows install often shows your GeForce card working before you install anything. It is a reasonable baseline, but it is usually not the newest Game Ready driver and does not include the NVIDIA App.",
+        "To look for an optional driver on Windows 11, Microsoft's steps are: open Settings, then Windows Update, then Advanced options, make sure Receive updates for other Microsoft products is On, then under Additional options select Optional updates, pick the driver and choose Download and install. Restart afterwards, even if nothing asks you to. On Windows 10 the same option is under Update and Security, then Windows Update, as View optional updates. If Windows Update finds nothing, Microsoft's advice is to check the hardware manufacturer's website, which for a desktop graphics card means nvidia.com."
+      ]
+    },
+    {
+      "h": "Game Ready vs Studio Drivers: Which Should You Install?",
+      "body": [
+        "Game Ready for gaming, Studio for creative work, and NVIDIA says either type can run the best games and creative apps. On its GeForce drivers page, NVIDIA says to choose Game Ready Drivers if you are a gamer who prioritizes day-of-launch support for the latest games, patches and DLCs, and Studio Drivers if you are a content creator who prioritizes reliability for video editing, animation, photography, graphic design and livestreaming. Both are WHQL-certified, according to NVIDIA's Drivers page.",
+        "The difference is cadence and testing. NVIDIA's Studio driver announcement says there are a significant number of Game Ready drivers released over the year, while Studio drivers are only released a handful of times a year and undergo extensive testing against multiple revisions of the top creative apps. You can switch at any time in the NVIDIA App's driver dropdown, or by picking the other type in the manual search."
+      ],
+      "table": {
+        "caption": "Game Ready vs Studio drivers at a glance",
+        "head": ["", "Game Ready", "Studio"],
+        "rows": [
+          ["Who NVIDIA aims it at", "Gamers wanting launch-day support for new games, patches and DLC", "Creators relying on a handful of creative apps"],
+          ["Release cadence", "Many releases a year", "A handful of releases a year"],
+          ["Testing focus", "New games", "Multiple revisions of top creative apps"],
+          ["WHQL-certified", "Yes", "Yes"],
+          ["How to switch", "NVIDIA App dropdown or manual search", "NVIDIA App dropdown or manual search"]
+        ]
+      }
+    },
+    {
+      "h": "Which NVIDIA Driver Do You Need for Your GPU or Laptop?",
+      "body": [
+        "Match the driver to the exact product, not just the number. NVIDIA's search separates desktop series from Notebook series, and its release notes keep separate supported product lists for desktop and notebook GPUs. A GeForce RTX 4060 Laptop GPU is listed apart from the desktop GeForce RTX 4060, and NVIDIA's notebook list names RTX 50 laptop parts without the Laptop GPU suffix, so read the Notebook label in the series menu rather than the model name alone.",
+        "The good news is that one current package covers many generations. NVIDIA's Release 580 notes list desktop support from the RTX 50, 40, 30 and 20 series, the GTX 16 series, Pascal cards such as the GTX 10 series and GT 1030, and Maxwell cards such as the GTX 900 series, GTX 750 Ti, 750 and 745. On notebooks the list runs from RTX 50 laptop GPUs back to Maxwell parts such as the GTX 900M series and GeForce 940MX. Supported systems are Windows 11 and 64-bit Windows 10."
+      ]
+    },
+    {
+      "h": "NVIDIA Drivers on Laptops: What Is Different?",
+      "body": [
+        "You can install NVIDIA's own driver on most laptops, but NVIDIA adds a caveat. Its release notes say the driver is a reference driver, part of the NVIDIA Notebook Driver Program, that can be installed on supported NVIDIA notebook GPUs, but that your notebook maker provides certified drivers for your specific notebook on its website. NVIDIA recommends checking with the maker about recommended software updates, and warns that the maker may not provide technical support for issues that arise from using NVIDIA's reference driver.",
+        "In practice: use the NVIDIA App or nvidia.com for gaming updates, but if something laptop-specific breaks after an update, go back to the driver on your laptop maker's support page. NVIDIA's notes also say to check that your notebook has a supported GPU and to back up your current system configuration before installing. Most laptops pair the NVIDIA GPU with integrated graphics (NVIDIA calls these Optimus notebooks), so update the integrated graphics driver too; see our [Intel drivers](/intel-drivers/) guide for Intel-based laptops."
+      ]
+    },
+    {
+      "h": "How Do You Check Which NVIDIA Driver Version You Have?",
+      "body": [
+        "NVIDIA's driver FAQ gives 2 ways. Open NVIDIA Control Panel and select Help, then System Information; the driver version is shown in the details. Or open Device Manager, expand Display adapters, open your NVIDIA GPU's properties and read the version on the Driver tab. That Windows version string is longer than NVIDIA's version number; NVIDIA says the last 5 digits are the NVIDIA driver version.",
+        "Compare that number with the newest driver listed in the NVIDIA App's Drivers tab or NVIDIA's driver search to know whether you need an update at all. Our [NVIDIA Control Panel guide](/nvidia-control-panel/) covers getting the Control Panel back if it is missing."
+      ]
+    },
+    {
+      "h": "Do You Need a Clean Install of NVIDIA Drivers?",
+      "body": [
+        "Usually not. NVIDIA's driver FAQ says you do not need to uninstall the old driver first, and recommends installing the newer driver over the older one, which keeps your NVIDIA Control Panel settings and profiles. Save a clean reinstall for real problems: crashes or display errors that began after an update, a driver that will not install, or a switch between very different GPUs.",
+        "If you do remove a driver, NVIDIA's release notes say uninstalling it through Windows Device Manager is not supported and may not remove associated files or applications; NVIDIA recommends Add and Remove Programs instead. For a deeper cleanup, many owners use third-party tools: see our guides to [Display Driver Uninstaller](/how-to-use-ddu/), which removes driver leftovers in Safe Mode, and [NVCleanstall](/nvcleanstall/), which builds a slimmer driver package. Neither tool is made or supported by NVIDIA."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an NVIDIA Driver?",
+      "body": [
+        "There are 3 ways, and NVIDIA's own guidance differs from Windows' default. In the NVIDIA App, click the three dots under the newest driver's details and select Reinstall next to a driver previously installed through the app. On nvidia.com, download an older version from Beta and Archived Drivers.",
+        "Microsoft's generic method is Device Manager: right-click the device, select Properties, open the Driver tab and select Roll Back Driver, signed in as an administrator. NVIDIA's release notes, however, say not to use the Windows rollback feature for NVIDIA graphics drivers because it will not reliably restore all the previous driver files. NVIDIA's method is to remove the current driver with Add and Remove Programs, then install the older driver with its setup program. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide walks through each one."
+      ]
+    },
+    {
+      "h": "Do Older NVIDIA GPUs Still Get Driver Updates?",
+      "body": [
+        "Maxwell, Pascal and Volta cards are now on security updates only. NVIDIA announced that after a final Game Ready driver release in October 2025, GeForce GPUs based on the Maxwell, Pascal and Volta architectures would move to quarterly security updates through October 2028. That covers the GTX 900 series, GTX 750 Ti, 750 and 745, the GTX 10 series, GT 1030, MX100 through MX300 laptop GPUs and the TITAN X, Xp and V. NVIDIA put the support lifetime for these GPUs at up to 11 years.",
+        "In practice, an owner of a GTX 1080 Ti or GTX 970 keeps a working, patched driver but no new game-specific optimizations. GTX 16 series and RTX 20 series and newer are not part of that change. For cards older than Maxwell, NVIDIA's driver FAQ says to select Legacy under the product type in its driver search to find their last driver. In 2025 NVIDIA said it would extend Windows 10 Game Ready driver support for GeForce RTX GPUs to October 2026, a year after Windows 10 reached end of support; check NVIDIA's driver search for what your card gets on Windows 10 now. To see what a modern card replaces your old one with, see our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) chart."
+      ],
+      "table": {
+        "caption": "NVIDIA GeForce driver status by architecture, as NVIDIA states it",
+        "head": ["Architecture", "Example GeForce cards", "Driver status"],
+        "rows": [
+          ["Blackwell, Ada Lovelace, Ampere", "RTX 50, RTX 40, RTX 30 series", "Game Ready and Studio drivers"],
+          ["Turing", "RTX 20 series, GTX 16 series", "Game Ready and Studio drivers"],
+          ["Volta, Pascal, Maxwell", "TITAN V, GTX 10 series, GTX 900 series, GTX 750 Ti", "Final Game Ready driver October 2025; quarterly security updates through October 2028"],
+          ["Older than Maxwell", "Earlier GTX cards", "Legacy drivers only, found via the Legacy product type"]
+        ]
+      }
+    },
+    {
+      "h": "What If the NVIDIA Driver Will Not Install?",
+      "body": [
+        "Work through these in order:"
+      ],
+      "list": [
+        "Confirm you picked the right product: desktop vs Notebook series, and Windows 11 or 64-bit Windows 10. NVIDIA's Release 580 notes list only Windows 11 and 64-bit Windows 10.",
+        "Check free disk space. NVIDIA says the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "If the installer says Install failed or could not find compatible graphics hardware on a PC that has a supported NVIDIA card, NVIDIA's release notes name a damaged or missing Windows WMI service as one cause, which must be repaired before the driver installs.",
+        "On a laptop, try the driver from the laptop maker's support page, which NVIDIA says is certified for your specific notebook.",
+        "Remove the current driver with Add and Remove Programs, restart and run the installer again. For stubborn cases, see our [DDU guide](/how-to-use-ddu/) and the full [NVIDIA update guide](/how-to-update-nvidia-drivers/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading from a third-party driver site", "Get NVIDIA drivers from the NVIDIA App, nvidia.com, Windows Update or your laptop maker. NVIDIA's own release notes say to only download or run programs from trusted sources; unknown driver sites can bundle wrong, old or tampered packages."],
+    ["Picking the desktop series for a laptop GPU", "NVIDIA lists desktop and Notebook series separately in its driver search. Check Device Manager for the exact name, and pick the Notebook series on a laptop so the search returns the right package."],
+    ["Uninstalling the driver from Device Manager", "NVIDIA says removing its driver through Device Manager is not supported and may leave files and applications behind. Use Add and Remove Programs, or a dedicated tool such as DDU for a deeper cleanup."],
+    ["Expecting new Game Ready drivers for a GTX 10 or 900 series card", "NVIDIA moved Maxwell, Pascal and Volta GeForce GPUs to quarterly security updates after a final Game Ready driver in October 2025. Keep those updates installed, but do not expect new game optimizations."],
+    ["Clean installing every time", "NVIDIA recommends installing a new driver over the old one, which keeps your Control Panel settings and profiles. A clean reinstall is a troubleshooting step, not routine maintenance."]
+  ],
+  "bottomLine": "NVIDIA drivers come from 3 places: the NVIDIA App, which finds and installs new Game Ready or Studio drivers and can reinstall an older one; NVIDIA's driver search on nvidia.com for manual downloads; and Windows Update as a baseline. Laptop owners should also know NVIDIA calls its own notebook driver a reference driver and points to the laptop maker's certified version. Pick Game Ready for gaming and Studio for creative work, install over the old driver, and remember Maxwell, Pascal and Volta cards now get security updates only.",
+  "faqs": [
+    {"q": "Are NVIDIA drivers free?", "a": "Yes. NVIDIA's Game Ready and Studio drivers, the NVIDIA App and the driver search on nvidia.com are free, and so are the NVIDIA drivers Windows Update and laptop makers provide. NVIDIA says the app's optional login is only for redeeming bundles and rewards."},
+    {"q": "What is the difference between NVIDIA drivers and GeForce drivers?", "a": "For a gaming PC, they are the same thing. GeForce drivers are NVIDIA's drivers for its GeForce and RTX gaming GPUs, offered as Game Ready or Studio versions. NVIDIA also publishes separate branches for RTX workstation and Quadro cards on the same Drivers page."},
+    {"q": "Do I need the NVIDIA App to update my drivers?", "a": "No. The NVIDIA App is the easiest route because it checks for new drivers and installs them, but you can download the same drivers manually from NVIDIA's driver search on nvidia.com. Windows Update also installs a recommended NVIDIA driver, usually not the newest."},
+    {"q": "Should I install Game Ready or Studio drivers?", "a": "Game Ready if gaming is your priority, Studio if you mainly use creative apps. NVIDIA says Game Ready drivers give day-of-launch support for new games, while Studio drivers come out a handful of times a year and are tested against creative apps. Both are WHQL-certified and either can run games and creative apps."},
+    {"q": "Should I use NVIDIA's driver or my laptop maker's driver?", "a": "Start with NVIDIA's for gaming updates, but keep the maker's in mind. NVIDIA calls its laptop driver a reference driver, says your notebook maker provides certified drivers for your specific notebook, and recommends checking with the maker about updates. If something laptop-specific breaks, go back to the maker's version."},
+    {"q": "How do I know which NVIDIA driver version I have?", "a": "Open NVIDIA Control Panel and select Help, then System Information. In Device Manager, the version on your GPU's Driver tab is longer; NVIDIA says its last 5 digits are the NVIDIA driver version number."},
+    {"q": "Does my GTX 1060 or GTX 970 still get NVIDIA driver updates?", "a": "Yes, but only security updates. NVIDIA said Maxwell, Pascal and Volta GeForce GPUs, which include the GTX 10 and GTX 900 series, got a final Game Ready driver in October 2025 and then quarterly security updates through October 2028."},
+    {"q": "Do I need to uninstall my old NVIDIA driver before installing a new one?", "a": "No. NVIDIA's driver FAQ says you do not need to uninstall first and recommends installing the new driver over the old one, which keeps your NVIDIA Control Panel settings and profiles. Uninstall only to fix problems, using Add and Remove Programs rather than Device Manager."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (manual driver search, Production Branch and New Feature Branch, Game Ready and Studio descriptions, NVIDIA App automatic updates)",
+    "NVIDIA: GeForce drivers page (driver search fields, Game Ready vs Studio guidance)",
+    "NVIDIA: Driver Help FAQ (overinstalling, Legacy product type, Beta and Archived Drivers, checking the driver version)",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA GeForce News: NVIDIA App download and features article (Drivers tab, Game Ready/Studio dropdown, reinstall, optional login)",
+    "NVIDIA GeForce News: Available Now: NVIDIA Studio Drivers Supercharge Creative Apps",
+    "NVIDIA GeForce News: Mafia: The Old Country Game Ready driver article (Maxwell, Pascal and Volta support transition; Windows 10 support)",
+    "NVIDIA: Release 580 Driver for Windows, Version 581.80 release notes (supported products and OS, notebook driver program, installation, rollback and uninstall guidance)",
+    "Microsoft Support: Automatically get recommended and updated hardware drivers",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "nvidia-control-panel", "how-to-use-ddu", "nvcleanstall", "intel-drivers"]
+}

@@ -1,0 +1,176 @@
+{
+  "slug": "how-to-enter-dell-bios",
+  "published": "2026-12-14",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter Dell BIOS: F2 Key, F12 Boot Menu and 2 More Ways",
+  "h1": "How to Enter the BIOS on a Dell Computer",
+  "query": "dell bios key",
+  "description": "Press F2 at the Dell logo to enter BIOS setup, or F12 for the one-time boot menu. If Windows starts too fast, restart into UEFI Firmware Settings instead.",
+  "dek": "The Dell BIOS key, the F12 boot menu key, the Windows 11 and Windows 10 routes that skip the keys entirely, and what Dell says to check when F2 does nothing.",
+  "quickAnswer": "The Dell BIOS key is F2: turn the computer on and tap F2 about once per second as soon as the Dell logo appears. F12 opens the One Time Boot Menu, which also has a BIOS Setup entry. On laptops where the top row controls brightness, press Fn + F2. From Windows 11, open Settings, System, Recovery, click Restart now next to Advanced startup, then choose Troubleshoot, Advanced options, UEFI Firmware Settings.",
+  "intro": [
+    "This guide covers every way into BIOS setup (Dell also calls it System Setup) on a Dell desktop, laptop, 2-in-1 or Alienware system: the F2 key, the F12 boot menu, the Windows Advanced startup route, the sign-in screen shortcut and a command that restarts straight into firmware. It is based on Dell's own support articles and Microsoft's Windows documentation.",
+    "It also covers why F2 sometimes does nothing: Windows Fast Startup, a wireless or docked keyboard, laptop function keys set to media controls, and a monitor on the wrong port. Dell BIOS screens differ between older and newer models, so where menu names vary we describe what to look for instead of guessing a label."
+  ],
+  "stepsHeading": "How to Enter the Dell BIOS With the F2 Key, Step by Step",
+  "steps": [
+    {
+      "h": "Start from a restart or a full power-off",
+      "body": [
+        "Dell's steps start with the computer turned off, then powered on. If Windows Fast Startup is on, a shutdown is closer to hibernation and the next start can be too quick to catch the key, so Dell suggests choosing Restart instead, because Fast Startup only affects shutdown. Either way, save your work first."
+      ]
+    },
+    {
+      "h": "Use a keyboard that works before Windows loads",
+      "body": [
+        "Dell notes that wireless and Bluetooth keyboards often do not work until Windows has started. Use a wired USB keyboard plugged straight into the computer, not into a dock, hub or KVM switch. If a USB 3.0 port does not respond at this stage, Dell suggests trying a USB 2.0 port."
+      ]
+    },
+    {
+      "h": "Tap F2 about once per second at the Dell logo",
+      "body": [
+        "As soon as the Dell logo appears, tap F2 about once per second until setup opens. Tap rather than hold: Dell says holding the key down can trigger a keyboard error message. On many models, a short Preparing to enter Setup message appears in the top-right corner of the screen, which means the key press registered and you can stop tapping."
+      ]
+    },
+    {
+      "h": "On a laptop, try Fn + F2",
+      "body": [
+        "On many Dell laptops, the top row controls brightness, volume and other media functions by default. If pressing F2 changes the brightness instead of opening setup, hold Fn and tap F2. Dell says this behavior can be changed inside the BIOS, under POST Behavior or Fn Lock Options depending on the model."
+      ]
+    },
+    {
+      "h": "Exit without saving if you were only looking",
+      "body": [
+        "Newer Dell models show a graphical setup screen you can use with a mouse or touch. Older models use a blue text screen driven by the arrow keys, Enter and Esc. Use Apply Changes to save and Exit to restart. Dell says viewing the BIOS and exiting without saving is safe, and that it is best to change one setting at a time and write down what you changed."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Dell BIOS Key?",
+      "body": [
+        "F2. Dell lists F2 as the key that opens BIOS setup, or System Setup, on its computers. Tap it about once per second from the moment the Dell logo appears. The same key works on Alienware desktops and laptops, which Dell also covers in the same support article.",
+        "If F2 does not work, F12 is the backup: it opens the One Time Boot Menu, which includes a BIOS Setup or System Setup entry, so it is a second route into the same screens. On laptops, add Fn to either key if the top row is set to media functions. Tablets and 2-in-1s without a keyboard use the volume buttons instead, covered below."
+      ],
+      "table": {
+        "caption": "Dell and Alienware start-up keys, per Dell support",
+        "head": ["Key", "What it does", "When to use it"],
+        "rows": [
+          ["F2", "Opens BIOS setup (System Setup)", "Changing boot order, Secure Boot, TPM or other settings"],
+          ["F12", "Opens the One Time Boot Menu", "Booting a USB drive once, running Diagnostics, or reaching BIOS Setup when F2 fails"],
+          ["Fn + F2 or Fn + F12", "Same as F2 or F12", "Laptops where the top row controls brightness and volume"],
+          ["Volume up + Power", "Opens the boot menu", "Dell tablets and 2-in-1s without a keyboard attached (some models use Volume down)"],
+          ["F2 and F12 on Alienware", "Same as other Dell systems", "Alienware desktops and laptops"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Dell Boot Menu Key?",
+      "body": [
+        "F12. Tap it at the Dell logo to open the One Time Boot Menu. Dell says the menu lists one-time boot options such as a USB drive, plus Diagnostics and a BIOS Setup or System Setup entry. Pick an item with the arrow keys and press Enter. The choice applies to that one start only, so it is the safe way to boot a Windows installer or recovery drive without changing the saved boot order.",
+        "If your USB drive does not appear in the list, the BIOS may not see it as bootable, or the drive was prepared for a different boot mode. Windows 11 expects UEFI mode with Secure Boot available, which our [Secure Boot guide](/how-to-enable-secure-boot/) explains. For the boot menu key on other brands, see the [boot menu key table](/boot-menu-key/).",
+        "The F12 menu is also a useful fallback when F2 seems to do nothing. Dell's article describes F12 as an alternative way into setup, so if one key keeps missing, try the other on the next restart."
+      ]
+    },
+    {
+      "h": "How Do You Enter the Dell BIOS From Windows 11?",
+      "body": [
+        "Use Advanced startup. Open Settings, then System, then Recovery. Next to Advanced startup, click Restart now and confirm. When the blue Choose an option screen appears, select Troubleshoot, then Advanced options, then UEFI Firmware Settings, then Restart. The computer restarts straight into the Dell BIOS without any key press.",
+        "Dell points out one easy mistake: UEFI Firmware Settings is not the same as Startup Settings. Startup Settings controls Windows options such as Safe Mode and does not open the BIOS.",
+        "Microsoft describes UEFI Firmware Settings as the Windows Recovery Environment option that restarts the device into its firmware settings screen, where you can change hardware-level settings such as boot order and Secure Boot. Because this route does not depend on catching a key at the logo, it is the most reliable one when the computer starts too fast."
+      ]
+    },
+    {
+      "h": "How Do You Enter the Dell BIOS From Windows 10?",
+      "body": [
+        "The route is the same apart from where the button lives. Microsoft lists it under Settings, Update and Security, Recovery: click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings and Restart.",
+        "On both Windows 10 and Windows 11 there are two faster ways to the same blue menu. Hold Shift while you select Power, then Restart, from the Start menu or the sign-in screen; Dell lists the sign-in screen version as its fourth method. Or open Command Prompt or Terminal as administrator and run shutdown /r /fw /t 0. Microsoft's shutdown reference says the /fw option makes the next restart go to the firmware user interface, and /t 0 removes the countdown. Dell's own article on this command uses shutdown /r /fw and says the computer restarts into BIOS after a delay. A related command, shutdown /r /o /t 0, opens the recovery menu instead of the BIOS."
+      ]
+    },
+    {
+      "h": "Why Is F2 Not Working on My Dell?",
+      "body": [
+        "Dell's own article on restarting into the BIOS from Windows admits that pressing F2 at the Dell start screen can be difficult or even impossible on some systems. These are the causes Dell lists, roughly in the order to check them.",
+        "Windows starts too quickly. Fast Startup makes a shutdown work like a partial hibernate, which shortens the moment where the BIOS reads keys. Restart instead of shutting down. To turn Fast Startup off, Dell gives this path: Control Panel, Hardware and Sound, Power Options, Choose what the power buttons do, Change settings that are currently unavailable, then clear Turn on fast startup (recommended) and click Save changes.",
+        "The keyboard is not ready. Wireless and Bluetooth keyboards, docks, hubs and KVM switches can all miss the key. Use a wired keyboard connected directly to the computer, or skip the key with one of the Windows routes above.",
+        "The function keys are set to media controls. On a laptop, press Fn + F2. Holding the key instead of tapping it can also cause a keyboard error message, per Dell.",
+        "The BIOS itself has a Fast Boot setting as well. Dell says many systems ship with Fast Boot set to Minimal for faster start-up times, while the BIOS default after a reset is Thorough. If F2 is hard to catch on your model, the Windows Advanced startup route is the dependable way in. Where Fast Boot sits in setup varies by model, so check your model's manual before changing it."
+      ],
+      "list": [
+        "Restart instead of Shut down, or turn off Windows Fast Startup",
+        "Use the built-in keyboard or a wired USB keyboard, not a dock, hub or wireless keyboard",
+        "Try Fn + F2 on a laptop, and tap the key about once per second rather than holding it",
+        "Try F12 and pick BIOS Setup from the One Time Boot Menu",
+        "Use Settings, Recovery, Advanced startup, UEFI Firmware Settings, or shutdown /r /fw /t 0"
+      ]
+    },
+    {
+      "h": "What If UEFI Firmware Settings Is Missing?",
+      "body": [
+        "Dell lists three reasons the UEFI Firmware Settings tile might not appear in Advanced options: Windows is running in legacy boot mode, the system drive uses MBR rather than GPT, or the Windows Recovery Environment is turned off or damaged. To check the boot mode, run msinfo32 and look at the BIOS Mode line in System Summary. In any of these cases, use F2 or F12 at the Dell logo instead.",
+        "Legacy mode matters beyond this menu, because Windows 11 and Secure Boot expect UEFI. Converting a drive from MBR to GPT is a separate job; read up on it before changing the boot mode, and see [how to enable Secure Boot](/how-to-enable-secure-boot/) for the settings involved."
+      ]
+    },
+    {
+      "h": "What If the Screen Stays Black or the Dell Will Not Start?",
+      "body": [
+        "Dell's first suggestions are to disconnect external devices and, on a desktop with a separate graphics card, to connect the monitor to the graphics card rather than the motherboard's video ports. With the display on the wrong output, you may see nothing at the Dell logo even though the computer is running.",
+        "If the computer starts but misbehaves, run Dell's built-in Diagnostics from the F12 One Time Boot Menu and write down any error codes. Dell Technical Support will ask for them, along with your Service Tag, which our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows how to find."
+      ]
+    },
+    {
+      "h": "How Do You Enter the BIOS on a Dell Tablet or 2-in-1 Without a Keyboard?",
+      "body": [
+        "Use the volume buttons. Dell's steps: shut the device down and undock it, then press and hold Volume up, press the Power button, and keep holding Volume up until the boot menu appears. Select BIOS Setup. Dell notes that some models use Volume down instead, so check your model's manual if Volume up does nothing."
+      ]
+    },
+    {
+      "h": "What About BIOS Passwords and BitLocker?",
+      "body": [
+        "A BIOS administrator password stops you from changing settings, and sometimes from entering setup at all. Dell says Latitude, OptiPlex and Precision systems in particular may have one set by an IT department. On a work computer, ask your IT administrator: Dell states it cannot remove or recover a BIOS administrator password for you. On a personal computer with a forgotten password, Dell asks you to contact Dell Technical Support with the Service Tag and proof of ownership.",
+        "BitLocker is the other thing to check before changing settings. Dell advises suspending BitLocker before you change Secure Boot, TPM or the boot mode; otherwise Windows may ask for the 48-digit recovery key at the next start. Microsoft also notes that some recovery tools need the BitLocker key on an encrypted device. Personal Microsoft accounts can find their key at account.microsoft.com/devices/recoverykey, and work devices get it from IT. Dell adds that just looking at the BIOS and exiting without saving does not trigger BitLocker."
+      ]
+    },
+    {
+      "h": "What Can You Change Once You Are in the Dell BIOS?",
+      "body": [
+        "Dell lists the main categories as General, Boot Configuration, Storage, Security and Virtualization Support, though names vary by model, and some models have an Advanced Setup toggle that reveals more options. Most people visit to change the boot order, turn on Secure Boot or the TPM for Windows 11, or switch the function key behavior on a laptop.",
+        "To undo changes, Dell's setup screens have a Restore Settings or Load Defaults option. Dell warns that the defaults may not match the settings the computer shipped with, because it customizes some settings at the factory; Fast Boot is its example. Updating the BIOS is a separate task, normally done from Windows: see [how to update Dell BIOS](/how-to-update-dell-bios/)."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced startup route works the same on every brand; only the keys differ. Desktop motherboards usually use Delete: see [how to enter MSI BIOS](/how-to-enter-msi-bios/) and [how to enter Gigabyte BIOS](/how-to-enter-gigabyte-bios/). For every brand in one place, read [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Holding F2 instead of tapping it", "Dell says to tap F2 about once per second from the Dell logo. Holding the key down can produce a keyboard error message instead of opening setup."],
+    ["Shutting down with Fast Startup on", "Windows Fast Startup can make the next power-on too quick to catch F2. Choose Restart instead, or turn Fast Startup off in Power Options."],
+    ["Picking Startup Settings instead of UEFI Firmware Settings", "In the Advanced options menu, Startup Settings is for Windows options such as Safe Mode. UEFI Firmware Settings is the one that opens the Dell BIOS."],
+    ["Using a wireless or docked keyboard", "Dell notes that wireless and Bluetooth keyboards, docks, hubs and KVM switches often do not register keys before Windows loads. Use a wired keyboard plugged straight into the computer."],
+    ["Changing Secure Boot or TPM without suspending BitLocker", "Dell advises suspending BitLocker first. Otherwise the next start may ask for the 48-digit recovery key, so know where to find it before you change anything."]
+  ],
+  "bottomLine": "On a Dell or Alienware computer, tap F2 about once per second at the Dell logo to enter BIOS setup, and F12 for the One Time Boot Menu, which also links to setup. On laptops, use Fn + F2 if the top row controls brightness. If the key never registers, the usual causes are Windows Fast Startup or a wireless or docked keyboard. The dependable fallback is Windows: Settings, Recovery, Advanced startup, Troubleshoot, Advanced options, UEFI Firmware Settings, or shutdown /r /fw /t 0 as administrator. Suspend BitLocker before changing security settings.",
+  "faqs": [
+    {"q": "What is the Dell BIOS key?", "a": "F2. Tap it about once per second as soon as the Dell logo appears after turning the computer on. On many models a Preparing to enter Setup message shows in the top-right corner when it works."},
+    {"q": "What is the Dell boot menu key?", "a": "F12. It opens the One Time Boot Menu, where you can boot a USB drive once, run Diagnostics, or choose BIOS Setup or System Setup."},
+    {"q": "What is the BIOS key on an Alienware computer?", "a": "Also F2, with F12 for the one-time boot menu. Dell lists the same keys for Alienware desktops and laptops as for other Dell systems."},
+    {"q": "How do I get into the Dell BIOS from Windows 11?", "a": "Open Settings, System, Recovery, and click Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Running shutdown /r /fw /t 0 as administrator does the same."},
+    {"q": "Why does F2 not work on my Dell laptop?", "a": "The most common causes are Windows Fast Startup, function keys set to media controls, or a wireless or docked keyboard. Restart instead of shutting down, press Fn + F2, use the built-in or a wired keyboard, or enter from Windows instead."},
+    {"q": "Why is UEFI Firmware Settings missing from Advanced options?", "a": "Dell lists legacy boot mode, an MBR system drive, or a disabled or damaged Windows Recovery Environment as causes. Check BIOS Mode in msinfo32, and use F2 or F12 at the Dell logo instead."},
+    {"q": "How do I enter the BIOS on a Dell tablet without a keyboard?", "a": "Shut it down and undock it, hold Volume up, press Power, and keep holding Volume up until the boot menu appears, then select BIOS Setup. Some models use Volume down."},
+    {"q": "Can Dell remove a BIOS password?", "a": "Not a BIOS administrator password set by an IT department: Dell says to ask your IT administrator. For a personal computer, contact Dell Technical Support with the Service Tag and proof of ownership."}
+  ],
+  "sources": [
+    "Dell support article 000126121: How to Enter BIOS or UEFI Setup on a Dell Computer",
+    "Dell support article 000204669: How to Automatically Restart Windows 10 or 11 into BIOS",
+    "Dell support article 000129861: Resetting the BIOS to default configuration may not match the BIOS settings configured from the factory",
+    "Microsoft support: Windows recovery environment (Advanced startup and UEFI Firmware Settings in Windows 11 and Windows 10)",
+    "Microsoft Learn: shutdown command reference (/fw, /o and /t options)"
+  ],
+  "related": ["how-to-enter-bios", "boot-menu-key", "how-to-update-dell-bios", "how-to-enter-msi-bios", "how-to-enter-gigabyte-bios", "dell-service-tag-lookup", "how-to-enable-secure-boot", "how-to-enter-hp-bios"]
+}

@@ -4,10 +4,10 @@
   "type": "article",
   "kind": "howto",
   "category": "motherboards",
-  "title": "Dell Command Update: 5 Steps to Update Drivers and BIOS",
+  "title": "Dell Command Update: Download and Update Drivers in 5 Steps",
   "h1": "Dell Command Update",
   "query": "dell command update",
-  "description": "Dell Command | Update installs 4 kinds of updates on Dell business PCs: BIOS, firmware, drivers and apps. Download, use, CLI, BitLocker and error fixes.",
+  "description": "Dell Command Update downloads from Dell's Drivers and Downloads page in 4 steps and installs BIOS, firmware, driver and app updates on Latitude and OptiPlex",
   "dek": "What Dell Command | Update is, which Dell PCs it is for, how it differs from SupportAssist, where to download the current version, how to check and install updates, how it handles BIOS updates and BitLocker, the dcu-cli.exe basics for IT, and the fixes Dell documents for its common errors.",
   "quickAnswer": "Dell Command | Update (DCU) is Dell's own updater for its commercial PCs, such as Latitude, OptiPlex, Precision and Dell Pro. It installs BIOS, firmware, driver and Dell application updates matched to your exact model. Open it from the Start menu, click Check, keep the Recommended Updates selected, tick Automatically restart system (when required) and click Install. Expect one or more restarts.",
   "intro": [
@@ -195,6 +195,8 @@
   "bottomLine": "Dell Command | Update is the right updater for Dell business PCs such as Latitude, OptiPlex, Precision and Dell Pro: open it, click Check, keep the Recommended Updates, tick automatic restart and click Install. It handles BIOS updates on BitLocker drives by suspending BitLocker for you when Automatically suspend BitLocker is on. Download the current version (5.7.2, or 5.7.1 for ARM) from Dell's Drivers & Downloads page with .NET Desktop Runtime 10.0.8 installed. IT teams can script it with dcu-cli.exe. Home Dell PCs should use SupportAssist instead.",
   "faqs": [
     {"q": "What does Dell Command Update do?", "a": "It finds and installs BIOS, firmware, driver and Dell application updates for your exact Dell business PC. Click Check, select the updates and click Install. It can also schedule automatic updates, export a driver version report, restore all drivers after a Windows reinstall and run from the command line with dcu-cli.exe."},
+    {"q": "How do I download Dell Command Update?", "a": "From Dell's support site in 4 steps: open Drivers & Downloads, identify your PC by Service Tag, serial number or the product list, search for Dell Command | Update or filter by System Management, then download and run the .exe file as an administrator. Version 5.7.2 needs .NET Desktop Runtime 10.0.8 or later, so install that first if the installer stops. Avoid third-party download sites."},
+    {"q": "How do I run Dell Command Update?", "a": "Search for Dell Command Update in the Start menu and open it. On the first launch Dell recommends choosing Yes, run automatically with the default settings. Then click Check, keep the Recommended Updates selected, tick Automatically restart system (when required) and click Install. IT teams can run the same scan from the command line with dcu-cli.exe."},
     {"q": "Is Dell Command Update the same as SupportAssist?", "a": "No. Dell Command | Update is an update-only tool for commercial PCs such as Latitude, OptiPlex and Precision, with a command line for IT. SupportAssist for Home PCs is the support app on home PCs such as Inspiron and XPS, with hardware scans and tune-ups as well as updates. See our [Dell SupportAssist guide](/dell-supportassist/)."},
     {"q": "What is the latest version of Dell Command Update?", "a": "DCU 5.7.2 for computers with Intel or AMD processors, released in September 2026, and DCU 5.7.1 for computers with ARM processors, released in August 2026. Version 5.7.2 needs .NET Desktop Runtime 10.0.8 or later. Get it from Dell's Drivers & Downloads page under System Management."},
     {"q": "Can I use Dell Command Update on an Inspiron or XPS?", "a": "Dell's supported list for Dell Command | Update covers Latitude, OptiPlex, Precision and the newest Dell Pro, Dell Plus, All-in-One, Slim and Tower systems. For Inspiron, XPS and other home PCs, Dell's tool is SupportAssist, or download drivers and BIOS from Drivers & Downloads with your Service Tag."},
@@ -212,5 +214,5 @@
     "Dell support: Alienware Update, Dell Update, and Dell Command Update Cannot Check for Updates (article 000185515)",
     "Dell support: Dell Command Update Cannot Install a Baseline of Applications (article 000186909)"
   ],
-  "related": ["dell-supportassist", "how-to-update-dell-bios", "how-to-update-bios", "dell-drivers", "dell-service-tag-lookup"]
+  "related": ["dell-supportassist", "how-to-update-dell-bios", "how-to-update-bios", "dell-drivers", "dell-service-tag-lookup", "dell-update"]
 }
