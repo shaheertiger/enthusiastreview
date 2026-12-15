@@ -1,0 +1,224 @@
+{
+  "slug": "how-to-disable-secure-boot",
+  "published": "2026-12-15",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Disable Secure Boot: 5 Steps (and What Breaks)",
+  "h1": "How to Disable Secure Boot",
+  "query": "how to disable secure boot",
+  "description": "Disable Secure Boot in 5 steps: check msinfo32, save your BitLocker key, open UEFI Firmware Settings, set Secure Boot to Disabled, then save and exit.",
+  "dek": "How to switch Secure Boot off on Dell, ASUS and other PCs, what stops working when you do, and how to turn it back on afterwards.",
+  "quickAnswer": "Save your BitLocker recovery key first. Then hold Shift while you click Restart, choose Troubleshoot, Advanced options, UEFI Firmware Settings, and restart into the firmware. Find Secure Boot, usually on the Security, Boot or Authentication tab, set it to Disabled (Other OS on ASUS desktop boards), and save. Back in Windows, msinfo32 should show Secure Boot State: Off.",
+  "intro": [
+    "This guide is for anyone who needs Secure Boot off, usually to install Linux or an older version of Windows, or to use a graphics card or other hardware that will not start with it on. It covers the check in Windows, the BitLocker precaution, the firmware steps, where the switch sits on Dell and ASUS systems, and what to expect afterwards.",
+    "Microsoft's own advice is to ask first whether you really need to turn it off, and to turn it back on once you are done. The last sections cover what can break with it off and how to re-enable it. If you came here to switch it on, read [how to enable Secure Boot](/how-to-enable-secure-boot/) instead."
+  ],
+  "stepsHeading": "How to Disable Secure Boot, Step by Step",
+  "steps": [
+    {
+      "h": "Check Secure Boot State in Windows",
+      "body": [
+        "Search the Start menu for System Information (or press Windows+R, type msinfo32 and press Enter). On the System Summary page, read BIOS Mode and Secure Boot State. Dell's support article sums up the three results: UEFI with On means Secure Boot is enabled, UEFI with Off means it is already disabled in the firmware, and Legacy with Unsupported means the PC is booting in legacy mode, where Secure Boot does not run at all.",
+        "If it already says Off or Unsupported, you do not need to change anything for Secure Boot itself. Whatever is failing to boot has another cause."
+      ]
+    },
+    {
+      "h": "Save your BitLocker recovery key",
+      "body": [
+        "If the drive is encrypted with BitLocker or Device Encryption, find the recovery key before you touch the firmware. ASUS warns that changing BIOS settings on an encrypted drive may ask for the BitLocker key on the next start. Microsoft describes the key as a 48-digit number and says one saved to your Microsoft account can be found by signing in at aka.ms/myrecoverykey from another device.",
+        "For a planned firmware change, Microsoft suggests temporarily suspending BitLocker instead of waiting for a recovery prompt. The drive stays fully encrypted. Note that suspended protection resumes automatically at the next reboot unless you set a reboot count with PowerShell or manage-bde, so a single suspend may not cover the restart into the firmware and the restart back."
+      ]
+    },
+    {
+      "h": "Open the UEFI firmware settings",
+      "body": [
+        "From Windows, hold Shift while you select Restart. On the blue menu, choose Troubleshoot, Advanced options, UEFI Firmware Settings, then Restart. This works on any brand and avoids hunting for a key on a PC that boots quickly.",
+        "You can also press a key while the PC starts. Microsoft lists F1, F2, F12 and Esc as common ones. Dell says to tap F2 at the Dell logo, and ASUS says to hold F2 on its laptops. Our guide on [how to enter the BIOS](/how-to-enter-bios/) lists the key for every major brand, with separate pages for [Dell](/how-to-enter-dell-bios/), [HP](/how-to-enter-hp-bios/) and [MSI](/how-to-enter-msi-bios/)."
+      ]
+    },
+    {
+      "h": "Set Secure Boot to Disabled",
+      "body": [
+        "Find the Secure Boot setting. Microsoft says it is usually on the Security, Boot or Authentication tab. Set it to Disabled. On boards that open in a simplified screen, switch to the advanced view first; ASUS uses F7 for this.",
+        "The wording is not always a plain on and off switch. On ASUS desktop boards you change OS Type from Windows UEFI mode to Other OS, which ASUS says deactivates Secure Boot. On ASUS laptops the setting is Secure Boot Control, set to Disable. See the brand table below for where it sits on each make."
+      ]
+    },
+    {
+      "h": "Save, exit and confirm it is off",
+      "body": [
+        "Press F10 and confirm, or use Save Changes and Exit on the Exit page (Dell labels it Apply or Save and Exit). The PC restarts. Once Windows loads, open msinfo32 again: Secure Boot State should now read Off, and BIOS Mode should still read UEFI.",
+        "Now install the operating system, graphics card or tool that needed Secure Boot off. Leave the boot mode on UEFI unless that software specifically needs legacy boot; the section on CSM below explains why."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Why Would You Disable Secure Boot?",
+      "body": [
+        "Microsoft's page on disabling Secure Boot names three cases: certain PC graphics cards, other hardware, and operating systems such as Linux or a previous version of Windows. The reason is how Secure Boot works. When the PC starts, the firmware checks the signature of each piece of boot software, including UEFI firmware drivers (option ROMs on add-in cards), EFI applications and the operating system loader, against the keys stored on the board. Anything unsigned, or signed by a key the board does not trust, is refused.",
+        "So an older card whose firmware driver is not signed, a boot tool that is not signed, or an operating system loader the board's keys do not cover will not start while Secure Boot is on. Turning it off removes that check for everything.",
+        "Before you do, Microsoft suggests checking Windows Update and your PC maker's website, because manufacturers update the list of trusted hardware, drivers and operating systems from time to time. For Linux, check your distribution's install notes first: if it supports Secure Boot, you may not need to change anything."
+      ]
+    },
+    {
+      "h": "Where Is the Secure Boot Setting on Dell, HP, ASUS, MSI, Gigabyte and ASRock?",
+      "body": [
+        "The setting does the same thing everywhere; only the menu moves. The table covers the paths the makers publish for their own systems. Menus vary by model and BIOS version, so if your screen differs, the manual for your exact board or PC has the right label.",
+        "Dell: tap F2 at the Dell logo. Dell says Secure Boot is usually under the Boot or Secure Boot menu, in the Boot Configuration area, and that screens vary by model. Set Secure Boot to Disabled, then select Apply or Save and Exit.",
+        "ASUS: on desktops, enter the BIOS, press F7 for Advanced Mode, open the Boot screen and then Secure Boot, and set OS Type to Other OS. ASUS notes that the Secure Boot state shown on that page cannot be changed by hand; it reads User when keys are present and Setup when they are not. On ASUS laptops, all-in-ones and handhelds, hold F2 while powering on, press F7, open the Security screen, then Secure Boot, and set Secure Boot Control to Disable. Save with F10 on both.",
+        "HP, MSI, Gigabyte and ASRock: their menus differ by model and generation, so start from our guides to entering the [HP BIOS](/how-to-enter-hp-bios/), [MSI BIOS](/how-to-enter-msi-bios/) and [Gigabyte BIOS](/how-to-enter-gigabyte-bios/), and look for Secure Boot on the Security or Boot tab as Microsoft describes. ASRock boards have their own page: [ASRock Secure Boot](/asrock-secure-boot/)."
+      ],
+      "table": {
+        "caption": "Where to switch Secure Boot off, by brand",
+        "head": [
+          "Brand",
+          "Enter firmware",
+          "Where to look",
+          "Setting to change"
+        ],
+        "rows": [
+          [
+            "Dell",
+            "F2 at the Dell logo",
+            "Boot or Secure Boot menu (Boot Configuration)",
+            "Secure Boot: Disabled"
+          ],
+          [
+            "ASUS desktop",
+            "F2 or Delete (per ASUS), then F7",
+            "Boot, Secure Boot",
+            "OS Type: Other OS"
+          ],
+          [
+            "ASUS laptop",
+            "Hold F2 at power on, then F7",
+            "Security, Secure Boot",
+            "Secure Boot Control: Disable"
+          ],
+          [
+            "HP",
+            "See our HP BIOS guide",
+            "Usually Security or Boot tab",
+            "Check your model's manual"
+          ],
+          [
+            "MSI, Gigabyte, ASRock",
+            "Delete on most boards",
+            "Usually Security or Boot tab",
+            "Check your board's manual"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Can Windows 11 Run With Secure Boot Off?",
+      "body": [
+        "Windows 11 asks for a PC that is Secure Boot capable, which Microsoft describes as having UEFI enabled. Microsoft's own support page says you may need to temporarily disable Secure Boot to address an issue, and recommends turning it back on once that issue is resolved. So switching it off does not uninstall or deactivate Windows 11.",
+        "What you lose is the protection itself. With Secure Boot off, the firmware no longer refuses unsigned boot software, which is exactly the gap that bootkits and rootkits use to load before Windows and its antimalware. You can also lose software that checks for it: some games with kernel anti-cheat refuse to launch unless Secure Boot State reads On. Our [enable guide](/how-to-enable-secure-boot/) covers which ones and why.",
+        "Secure Boot is also in the middle of a certificate change. Microsoft says the Secure Boot certificates issued in 2011 began expiring in June 2026 and that supported versions of Windows receive the new ones automatically. That update only matters while Secure Boot is in use."
+      ]
+    },
+    {
+      "h": "Will Disabling Secure Boot Trigger BitLocker Recovery?",
+      "body": [
+        "It can. ASUS warns that if the drive uses Device Encryption or BitLocker, changing BIOS settings may require the BitLocker key to unlock the drive. Microsoft's list of events that put a PC into BitLocker recovery includes firmware upgrades, changes to the boot manager, turning off or clearing the TPM, and modifying the Platform Configuration Registers the TPM uses to validate the boot.",
+        "If the recovery screen appears, type the 48-digit key and Windows starts normally. The safer route is to suspend BitLocker before entering the firmware, with a reboot count high enough to cover the restarts, then resume it afterwards. Microsoft says suspending leaves the drive fully encrypted and reseals the key without asking for the recovery key. Do this again when you turn Secure Boot back on."
+      ]
+    },
+    {
+      "h": "Do You Need to Enable CSM or Legacy Boot Too?",
+      "body": [
+        "Usually not. Disabling Secure Boot and switching the PC to legacy boot are two separate changes, and the firmware lets you turn Secure Boot off while staying in UEFI mode.",
+        "Microsoft says that in some cases you may need to change other settings, such as enabling the Compatibility Support Module (CSM) to support operating systems that only boot in legacy BIOS mode, and that using CSM may also mean reformatting the drive as MBR and reinstalling Windows. Dell is blunter: switching boot mode between Legacy and UEFI makes the current Windows installation unbootable, so back up first.",
+        "If all you need is Secure Boot off, leave CSM alone and keep BIOS Mode on UEFI. Your current Windows install will keep booting, and turning Secure Boot back on later is a single setting."
+      ]
+    },
+    {
+      "h": "Why Is the Secure Boot Option Greyed Out or Missing?",
+      "body": [
+        "Microsoft's steps say to set Secure Boot to Disabled if possible, because not every PC exposes the switch the same way. On ASUS desktops the Secure Boot state line is read-only by design: you change OS Type instead, and the state follows. On boards that show a Secure Boot Mode option, the related key settings may only appear in Custom mode.",
+        "If the option is locked, check the manual for your exact model for any prerequisite and make sure the BIOS is current. Microsoft's advice for PCs where the steps do not work is to contact the manufacturer."
+      ]
+    },
+    {
+      "h": "How Do You Turn Secure Boot Back On?",
+      "body": [
+        "Microsoft's re-enable steps run in reverse. First uninstall any graphics card, hardware or operating system that is not compatible with Secure Boot. Then open the firmware the same way, find Secure Boot and set it to Enabled (Windows UEFI mode on ASUS desktops). On some PCs you choose Custom and load the Secure Boot keys built into the PC. If the PC will not let you enable it, Microsoft suggests resetting the BIOS to factory settings.",
+        "Save and exit. If the PC will not boot afterwards, go back in, disable Secure Boot again and boot as before. Microsoft warns that after you have installed other software and hardware with Secure Boot off, you may need to refresh or reset the PC to its original state before Secure Boot can be turned back on.",
+        "Our full guide to [how to enable Secure Boot](/how-to-enable-secure-boot/) covers the key-loading step, the 'Unsupported' and 'User Mode' messages, and brand menus in detail. If you also changed TPM settings, see [how to enable TPM 2.0](/how-to-enable-tpm-2-0/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Not having the BitLocker key",
+      "A firmware security change can send an encrypted drive into BitLocker recovery. Without the 48-digit key you cannot get back into Windows. Look it up in your Microsoft account, or suspend BitLocker with a reboot count, before you open the firmware."
+    ],
+    [
+      "Switching to legacy boot when you only needed Secure Boot off",
+      "Turning on CSM or changing the boot mode from UEFI to Legacy is a separate change. Dell says it makes the current Windows install unbootable. Disable Secure Boot only, and change the boot mode only if the software you are installing truly requires it."
+    ],
+    [
+      "Clearing the Secure Boot keys instead of disabling",
+      "Wiping the keys can also stop Secure Boot, but ASUS notes the board then sits in Setup state with no keys, and you have to restore the factory keys before it can be turned back on. Use the plain Secure Boot or OS Type setting instead."
+    ],
+    [
+      "Leaving it off for good",
+      "Microsoft recommends re-enabling Secure Boot once the issue is solved. With it off, unsigned boot software can load before Windows, and anti-cheat games that check for it will not start. Set a reminder to switch it back on."
+    ]
+  ],
+  "bottomLine": "Disabling Secure Boot is one firmware setting: open UEFI Firmware Settings from Windows' Advanced startup menu, set Secure Boot to Disabled (Other OS on ASUS desktops, Secure Boot Control on ASUS laptops), and save. Check msinfo32 before and after, and have your BitLocker recovery key ready or suspend BitLocker first. Leave CSM and the boot mode alone unless you truly need legacy boot. When the job is done, turn Secure Boot back on, as Microsoft recommends.",
+  "faqs": [
+    {
+      "q": "How do I disable Secure Boot in Windows 11?",
+      "a": "You cannot switch it off from inside Windows; it lives in the firmware. Hold Shift while you click Restart, choose Troubleshoot, Advanced options, UEFI Firmware Settings, then set Secure Boot to Disabled on the Security, Boot or Authentication tab and save."
+    },
+    {
+      "q": "Is it safe to disable Secure Boot?",
+      "a": "It does not harm the hardware or delete files, but it removes a protection. With it off, unsigned boot software, including bootkits, can load before Windows. Microsoft recommends turning it back on once you no longer need it off."
+    },
+    {
+      "q": "Will Windows 11 still work with Secure Boot disabled?",
+      "a": "Yes. Microsoft's requirement is a Secure Boot capable PC, and its support page says you may need to disable Secure Boot temporarily to fix an issue. Windows keeps running, but games and apps that check for Secure Boot may refuse to start."
+    },
+    {
+      "q": "Does disabling Secure Boot delete my data?",
+      "a": "No. It only stops the firmware checking signatures at startup. Data loss risks come from other changes: switching the boot mode to Legacy can leave Windows unbootable, and a BitLocker prompt locks you out if you do not have the recovery key."
+    },
+    {
+      "q": "Do I need to disable Secure Boot to install Linux?",
+      "a": "Sometimes. Microsoft lists Linux as a case where you may need to, but whether you do depends on the distribution. Check its install notes, and disable Secure Boot only if the installer or a driver will not load with it on."
+    },
+    {
+      "q": "How do I disable Secure Boot on an ASUS motherboard?",
+      "a": "Enter the BIOS, press F7 for Advanced Mode, open Boot, then Secure Boot, and change OS Type to Other OS. ASUS says this deactivates Secure Boot. Press F10 and confirm to save. On ASUS laptops, set Secure Boot Control to Disable on the Security screen."
+    },
+    {
+      "q": "How do I disable Secure Boot on a Dell?",
+      "a": "Tap F2 at the Dell logo. Dell says Secure Boot is usually under the Boot or Secure Boot menu in the Boot Configuration area. Set Secure Boot to Disabled, then select Apply or Save and Exit. Screens vary by model."
+    },
+    {
+      "q": "How do I check that Secure Boot is off?",
+      "a": "Open System Information (msinfo32) and read Secure Boot State on the System Summary page. Off means it is disabled. If BIOS Mode reads Legacy, it will show Unsupported, which means the PC is booting through legacy mode."
+    }
+  ],
+  "sources": [
+    "Microsoft Learn: Disabling Secure Boot",
+    "Microsoft Learn: Secure boot (OEM guidance)",
+    "Microsoft Learn: BitLocker recovery overview",
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft support: Finding your BitLocker recovery key in Windows",
+    "Dell support: How to enable Secure Boot on your Dell device",
+    "ASUS support FAQ: How to Enable/Disable Secure Boot"
+  ],
+  "related": [
+    "how-to-enable-secure-boot",
+    "how-to-enter-bios",
+    "asrock-secure-boot",
+    "how-to-enable-tpm-2-0",
+    "how-to-enter-dell-bios",
+    "how-to-enter-hp-bios",
+    "how-to-enter-msi-bios"
+  ]
+}
