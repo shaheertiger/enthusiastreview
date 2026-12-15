@@ -1,0 +1,304 @@
+{
+  "slug": "how-to-enable-virtualization",
+  "type": "article",
+  "kind": "howto",
+  "category": "processors",
+  "title": "How to Enable Virtualization: VT-x or SVM in 4 Steps",
+  "h1": "How to Enable Virtualization",
+  "query": "how to enable virtualization",
+  "description": "Enable virtualization in 4 steps: check systeminfo, restart into UEFI, turn on Intel VT-x or AMD SVM Mode under CPU Configuration, then save with F10.",
+  "dek": "How to check whether CPU virtualization is already on, what Intel VT-x and AMD SVM Mode are called in the BIOS, where ASUS and Dell put the setting, and which Windows features need it.",
+  "quickAnswer": "Run systeminfo in a command prompt and read the Hyper-V Requirements section. If it says a hypervisor has been detected, virtualization is already on. If not, restart into the UEFI firmware, find Intel Virtualization Technology (VT-x, sometimes shown as VMX) on Intel systems or SVM Mode (AMD-V) on AMD systems, usually under Advanced, CPU Configuration, set it to Enabled and press F10 to save.",
+  "intro": [
+    "This guide is for anyone whose PC has refused to start a virtual machine, WSL 2, Windows Sandbox or an Android emulator because virtualization is off. Microsoft notes that many Windows PCs already have it enabled, so the first step is a check, not a trip into the BIOS.",
+    "We cover the checks in Windows, what Intel and AMD call the setting, where ASUS boards and Dell PCs keep it, and the Windows features that depend on it. Menu names change between BIOS versions, so we describe what each setting does as well as its usual label."
+  ],
+  "stepsHeading": "How to Enable Virtualization, Step by Step",
+  "steps": [
+    {
+      "h": "Check whether virtualization is already on",
+      "body": [
+        "Open Command Prompt or PowerShell, type systeminfo and press Enter, then scroll to the Hyper-V Requirements section at the bottom. Microsoft says that if every listed requirement reads Yes, the PC can run Hyper-V. If the section instead reads A hypervisor has been detected. Features required for Hyper-V will not be displayed, a hypervisor is already running, which means virtualization is on in the firmware and you can skip to the Windows features below.",
+        "Intel and ASUS also use Task Manager as a quick check: it shows a Virtualization line that reads Enabled or Disabled. If it says Disabled, the setting is off in the BIOS or the processor does not support it."
+      ]
+    },
+    {
+      "h": "Restart into the UEFI firmware",
+      "body": [
+        "Microsoft's route from Windows works on any modern PC: open Settings, then System, Recovery, and select Restart now next to Advanced startup. In the blue recovery menu choose Troubleshoot, Advanced options, UEFI Firmware Settings, then Restart. The PC boots straight into its firmware setup.",
+        "You can also tap the setup key as the logo appears: Delete on most ASUS desktop boards (Del or F2 per ASUS) and F2 at the Dell logo on Dell PCs. Our guide on [how to enter BIOS](/how-to-enter-bios/) covers every brand. On an ASUS desktop board, press F7 to switch from EZ Mode to Advanced Mode; ROG boards open in Advanced Mode already."
+      ]
+    },
+    {
+      "h": "Turn on Intel VT-x or AMD SVM Mode",
+      "body": [
+        "On Intel systems, look for Intel Virtualization Technology. ASUS desktop boards label it Intel (VMX) Virtualization Technology under Advanced, CPU Configuration. On AMD systems, the setting for AMD-V is usually called SVM Mode, which ASUS puts in the same Advanced, CPU Configuration menu. Set it to Enabled.",
+        "On a Dell PC, check Advanced, Virtualization or Virtualization Support, Virtualization, and set Virtualization to Enabled. Brand-by-brand locations are in the table further down. If you cannot find the option, check the board or PC maker's documentation before assuming the CPU lacks it."
+      ]
+    },
+    {
+      "h": "Save, reboot and turn on the Windows feature",
+      "body": [
+        "Press F10 and confirm to save and exit; ASUS and most boards use F10, and Dell's article simply says to save and exit. Back in Windows, run systeminfo again or check Task Manager.",
+        "Turning on virtualization in the firmware does not install anything in Windows. Microsoft's support article says to then open Turn Windows features on or off and select Virtual Machine Platform, restarting if asked. For Hyper-V, Windows Sandbox or WSL 2, enable that feature instead, as the section on Windows features explains."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "How Do You Check if Virtualization Is Enabled in Windows?",
+      "body": [
+        "There are three quick checks, and they answer slightly different questions. systeminfo is the one Microsoft documents for Hyper-V. Its Hyper-V Requirements section lists what Hyper-V needs, and every item should read Yes. If any item reads No, Microsoft says to check the requirements and adjust what you can, which usually means the firmware setting. If Windows already runs a hypervisor, the section is replaced by the line A hypervisor has been detected, and Microsoft's .NET MAUI documentation reads that as Hyper-V already being enabled.",
+        "Task Manager shows a Virtualization status of Enabled or Disabled. Intel's support article pairs it with the Intel Processor Identification Utility, whose CPU Technologies tab shows whether the processor supports Intel Virtualization. Reading the two together tells you whether the problem is the BIOS, another program or the processor itself.",
+        "To check a CPU before you buy or troubleshoot, Intel says to look up the processor on its specification site and read the Intel Virtualization Technology fields under Specifications, Security and Reliability. VT-d is listed there too."
+      ],
+      "table": {
+        "caption": "Intel's guide to reading the two checks together",
+        "head": [
+          "Intel Processor ID Utility",
+          "Task Manager",
+          "What Intel says it means"
+        ],
+        "rows": [
+          [
+            "Virtualization checked",
+            "Enabled",
+            "Virtualization is enabled and available to use"
+          ],
+          [
+            "Virtualization checked",
+            "Disabled",
+            "Virtualization is disabled in the BIOS"
+          ],
+          [
+            "Not checked",
+            "Enabled",
+            "Virtualization is enabled but in use by other software, such as a hypervisor"
+          ],
+          [
+            "Not checked",
+            "Disabled",
+            "The processor does not support Intel Virtualization"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Intel VT-x vs AMD-V: What Is the BIOS Setting Called?",
+      "body": [
+        "Both are hardware-assisted virtualization, the CPU feature that lets a hypervisor run virtual machines efficiently. Microsoft's Hyper-V requirements name them as Intel Virtualization Technology (Intel VT) and AMD Virtualization (AMD-V). The firmware rarely uses those exact words, which is why people get stuck.",
+        "On Intel, the extension is VT-x, and many BIOS menus call it Intel Virtualization Technology. ASUS desktop boards call it Intel (VMX) Virtualization Technology, after the VMX instructions it switches on. On AMD, ASUS explains that AMD-V appears in the BIOS as SVM Mode, and Microsoft's Android emulator documentation says Virtualization or SVM must be enabled on AMD systems. Dell PCs use a plain Virtualization switch.",
+        "Do not confuse VT-x with VT-d. VT-d is Intel's I/O virtualization, used for passing devices such as a GPU or NVMe drive straight to a virtual machine. Intel says VT-d needs support from the BIOS, the chipset and the processor. Dell's article recommends enabling Direct-IO (VT-d) alongside Virtualization, but WSL 2, Windows Sandbox and ordinary Hyper-V virtual machines need VT-x or AMD-V, not VT-d."
+      ],
+      "table": {
+        "caption": "What the setting is usually called",
+        "head": [
+          "Platform",
+          "Feature",
+          "Usual BIOS label",
+          "Related setting"
+        ],
+        "rows": [
+          [
+            "Intel",
+            "VT-x",
+            "Intel Virtualization Technology, or Intel (VMX) Virtualization Technology on ASUS boards",
+            "VT-d (Intel Virtualization Technology for Directed I/O)"
+          ],
+          [
+            "AMD",
+            "AMD-V",
+            "SVM Mode (Secure Virtual Machine)",
+            "IOMMU, for device passthrough"
+          ],
+          [
+            "Dell PCs",
+            "Either",
+            "Virtualization",
+            "Direct-IO or VT-d"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Where Is Virtualization in the BIOS on ASUS, Dell and Other PCs?",
+      "body": [
+        "ASUS desktop boards: press Delete (or F2) at power-on, then F7 for Advanced Mode. Open Advanced, CPU Configuration. On Intel boards set Intel (VMX) Virtualization Technology to Enabled; ASUS says it is enabled by default on its Intel motherboards. On AMD boards set SVM Mode to Enabled. Press F10 and confirm. ASUS notes that menus differ between boards and BIOS versions. If Delete does not work, see [how to enter the ASUS BIOS](/how-to-enter-asus-bios/).",
+        "ASUS laptops: ASUS says both Intel Virtualization Technology and AMD SVM Mode are enabled by default. If the Intel option is greyed out, ASUS says to set Intel Trusted Execution Technology to Disabled first, then change Intel Virtualization Technology.",
+        "Dell: press F2 at the Dell logo. Dell says the location varies by model: look under Advanced, Virtualization or under Virtualization Support, Virtualization. Set Virtualization to Enabled and Direct-IO (or VT-d) to Enabled, then save and exit. On Dell computers released in 2025 and later, Dell says some models hide the VT-x option until you press Ctrl+Alt+S in the BIOS. Dell also says not all of its computers support virtualization; if there is no option, the model does not. Our [Dell BIOS guide](/how-to-enter-dell-bios/) covers getting in.",
+        "HP, MSI and others: Microsoft's Enable virtualization article links to the maker's own guide for Acer, ASUS, Dell, HP and Lenovo, and says Surface devices already have virtualization enabled. For HP, use HP's Enable Virtualization Technology in the BIOS page for your model; our [HP BIOS guide](/how-to-enter-hp-bios/) covers the setup key. On MSI desktop boards, check the board manual for the exact menu; our [MSI BIOS guide](/how-to-enter-msi-bios/) explains how to get into Advanced Mode. Intel's general advice applies to all of them: if the BIOS has no virtualization option, ask the motherboard maker."
+      ],
+      "table": {
+        "caption": "Where the setting lives, per the maker's own documentation",
+        "head": [
+          "Brand",
+          "Setup key",
+          "Intel",
+          "AMD"
+        ],
+        "rows": [
+          [
+            "ASUS desktop",
+            "Delete or F2, then F7",
+            "Advanced, CPU Configuration, Intel (VMX) Virtualization Technology: Enabled",
+            "Advanced, CPU Configuration, SVM Mode: Enabled"
+          ],
+          [
+            "ASUS laptop",
+            "See ASUS BIOS FAQ",
+            "Intel Virtualization Technology (on by default)",
+            "SVM Mode (on by default)"
+          ],
+          [
+            "Dell",
+            "F2",
+            "Advanced, Virtualization or Virtualization Support, Virtualization: Enabled",
+            "Same menu"
+          ],
+          [
+            "Surface",
+            "Not needed",
+            "Already enabled, per Microsoft",
+            "Already enabled, per Microsoft"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Features Need Virtualization?",
+      "body": [
+        "Hyper-V: Microsoft lists Windows 10 or 11 Pro or Enterprise, a 64-bit processor with Second Level Address Translation (SLAT), VM Monitor Mode extensions, at least 4 GB of RAM, hardware-assisted virtualization turned on in the BIOS or UEFI, and hardware Data Execution Prevention enabled (the XD bit on Intel, the NX bit on AMD). The Hyper-V role cannot be installed on Windows 10 Home or Windows 11 Home. Enable it in Turn Windows features on or off, or in an administrator PowerShell window with Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All, then restart.",
+        "WSL 2: Microsoft says wsl --install, run in an administrator PowerShell window, enables the features WSL needs and installs Ubuntu, with new installs set to WSL 2 by default. It needs Windows 10 version 2004 (build 19041) or later, or Windows 11. WSL 2 relies on the Virtual Machine Platform feature, which Microsoft says requires virtualization capabilities; on a manual install it is enabled with dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart.",
+        "Windows Sandbox: Microsoft lists an AMD64 processor (or Arm64 on Windows 11 version 22H2 and later), virtualization enabled in the BIOS, at least 4 GB of RAM (8 GB recommended), 1 GB of free disk space and at least two CPU cores. Turn it on in Turn Windows features on or off. Microsoft says that if the Windows Sandbox option is missing, the PC does not meet the requirements.",
+        "Android emulators: Microsoft's .NET MAUI documentation says the Android emulator is best accelerated through the Windows Hypervisor Platform, which needs VT-x (plus EPT and Unrestricted Guest) on Intel, or Virtualization or SVM enabled on AMD."
+      ],
+      "table": {
+        "caption": "Windows features that use CPU virtualization",
+        "head": [
+          "Feature",
+          "Windows editions (per Microsoft)",
+          "How to turn it on"
+        ],
+        "rows": [
+          [
+            "Hyper-V",
+            "Windows 10 or 11 Pro or Enterprise; not Home",
+            "Turn Windows features on or off, Hyper-V"
+          ],
+          [
+            "WSL 2",
+            "Windows 10 version 2004 or later, Windows 11",
+            "wsl --install in an administrator PowerShell window"
+          ],
+          [
+            "Virtual Machine Platform",
+            "Used by WSL 2",
+            "Turn Windows features on or off, Virtual Machine Platform"
+          ],
+          [
+            "Windows Sandbox",
+            "Windows 10 version 1903 or later, Windows 11",
+            "Turn Windows features on or off, Windows Sandbox"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Does WSL 2 Say Virtualization Is Not Enabled?",
+      "body": [
+        "The usual message is Error 0x80370102: The virtual machine could not be started because a required feature is not installed. Microsoft's WSL troubleshooting page lists 0x80070003 and 0x80370102 as install errors, and its fix is the same: enable the Virtual Machine Platform feature and make sure virtualization is enabled in the BIOS, where Microsoft says it is most likely under CPU-related options.",
+        "If the BIOS setting is already on, Microsoft suggests checking that the hypervisor is set to start. In an administrator PowerShell window, run bcdedit /enum | findstr -i hypervisorlaunchtype. If it shows Off, run bcdedit /set hypervisorlaunchtype Auto and restart.",
+        "Older processors can fail even with everything switched on. Microsoft says WSL 2 needs a CPU with SLAT, which arrived with Intel's first-generation Core (Nehalem) processors and AMD Opteron, and that CPUs such as the Core 2 Duo cannot run WSL 2. If you run Windows inside a virtual machine, nested virtualization has to be enabled on the host as well."
+      ]
+    },
+    {
+      "h": "Can VirtualBox or VMware Run With Hyper-V Turned On?",
+      "body": [
+        "Usually, if they are recent. Microsoft's Hyper-V install guide warns that third-party virtualization apps relying on the same processor features, such as VMware Workstation and VirtualBox, may not start virtual machines or may run unreliably while the Hyper-V hypervisor is running. You can still install Hyper-V without removing them.",
+        "Microsoft's WSL troubleshooting page says VMware 15.5.5 or later and VirtualBox 6 or later support running alongside Hyper-V, and that older versions should be updated or turned off. This matters because WSL 2, Windows Sandbox and Virtual Machine Platform all start the Windows hypervisor, so turning on one of them can affect an older VirtualBox setup even if you never opened Hyper-V Manager."
+      ]
+    },
+    {
+      "h": "Why Did Virtualization Turn Off After a BIOS Update or New Motherboard?",
+      "body": [
+        "Firmware settings belong to the motherboard, not the CPU. Intel's support article covers a processor that had VT-x enabled being moved to a new motherboard and showing it disabled: the fix is to turn the setting on in the new board's BIOS. The same applies after loading default settings, which is part of many BIOS updates.",
+        "After any [BIOS update](/how-to-update-bios/), recheck systeminfo or Task Manager. While you are in the firmware, check the other two settings Windows 11 and many games look for: [TPM 2.0](/how-to-enable-tpm-2-0/) and [Secure Boot](/how-to-enable-secure-boot/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Enabling the BIOS setting and stopping there",
+      "The firmware switch only makes the CPU feature available. Windows still needs Hyper-V, Virtual Machine Platform, Windows Sandbox or WSL turned on in Turn Windows features on or off, followed by a restart. Microsoft's own article lists both steps."
+    ],
+    [
+      "Turning on VT-d instead of VT-x",
+      "VT-d is Intel's I/O virtualization for device passthrough. It sits close to VT-x in many menus but does not replace it. WSL 2 and Hyper-V virtual machines need Intel Virtualization Technology (VT-x) or AMD SVM Mode set to Enabled."
+    ],
+    [
+      "Reading a missing systeminfo list as a failure",
+      "If systeminfo says A hypervisor has been detected instead of listing Hyper-V requirements, virtualization is already on and in use. Changing BIOS settings at that point will not help; look at the Windows feature or the app instead."
+    ],
+    [
+      "Expecting Hyper-V on Windows Home",
+      "Microsoft says the Hyper-V role cannot be installed on Windows 10 Home or Windows 11 Home. WSL 2 works on Home through Virtual Machine Platform, but Hyper-V Manager needs Pro or Enterprise."
+    ]
+  ],
+  "bottomLine": "Check first: run systeminfo, and if it reports that a hypervisor has been detected, virtualization is already on. If not, restart into the UEFI firmware from Settings, Recovery, Advanced startup, and enable Intel Virtualization Technology (VT-x, VMX on ASUS) or AMD SVM Mode, usually under Advanced, CPU Configuration, or Virtualization on Dell PCs. Save with F10, then turn on the Windows feature you actually need: Hyper-V on Pro or Enterprise, Virtual Machine Platform and WSL 2, or Windows Sandbox.",
+  "faqs": [
+    {
+      "q": "How do I enable virtualization in the BIOS?",
+      "a": "Restart into the BIOS, find Intel Virtualization Technology (VT-x) on an Intel system or SVM Mode on an AMD system, set it to Enabled and press F10 to save. On ASUS desktop boards both live under Advanced, CPU Configuration in Advanced Mode (F7). On Dell PCs look for Virtualization under Advanced or Virtualization Support."
+    },
+    {
+      "q": "How do I know if virtualization is already enabled?",
+      "a": "Run systeminfo and read the Hyper-V Requirements section. If every item reads Yes, the PC is ready for Hyper-V; if it says a hypervisor has been detected, virtualization is already on and in use. Intel and ASUS also point to Task Manager, which shows Virtualization as Enabled or Disabled."
+    },
+    {
+      "q": "What is SVM Mode in the BIOS?",
+      "a": "SVM Mode is how most AMD motherboards label AMD-V, AMD's hardware virtualization. ASUS says AMD-V appears in the BIOS as SVM Mode, and Microsoft's Android emulator documentation says Virtualization or SVM must be enabled on AMD systems. Set it to Enabled to run Hyper-V, WSL 2 or Windows Sandbox."
+    },
+    {
+      "q": "Can I enable virtualization without entering the BIOS?",
+      "a": "No. The CPU feature is switched on in the firmware, and Intel says VT-x is enabled or disabled in the BIOS. What you can do from Windows is get into the firmware without a key press: Settings, System, Recovery, Advanced startup, Restart now, then Troubleshoot, Advanced options, UEFI Firmware Settings."
+    },
+    {
+      "q": "Why is the virtualization option missing or greyed out?",
+      "a": "On ASUS laptops, ASUS says a greyed-out Intel Virtualization Technology option is fixed by disabling Intel Trusted Execution Technology first. On Dell PCs released in 2025 and later, some models hide VT-x until you press Ctrl+Alt+S in the BIOS. If no option exists at all, Dell says the model does not support it, and Intel says to ask the motherboard maker."
+    },
+    {
+      "q": "Does WSL 2 need virtualization enabled in the BIOS?",
+      "a": "Yes. WSL 2 runs on the Virtual Machine Platform feature, which Microsoft says requires virtualization capabilities. If installing a distribution fails with error 0x80370102, Microsoft's fix is to enable Virtual Machine Platform and make sure virtualization is enabled in the BIOS. The CPU also needs SLAT, which Core 2 Duo-era processors lack."
+    },
+    {
+      "q": "Is it safe to enable virtualization?",
+      "a": "Enabling it only makes a processor feature available to the operating system; nothing runs until you turn on a feature such as Hyper-V or WSL 2. ASUS says it is enabled by default on its Intel motherboards and laptops, and Microsoft says Surface devices ship with it on. Older VMware and VirtualBox versions can conflict with Hyper-V, so update them first."
+    },
+    {
+      "q": "Do I need to enable VT-d too?",
+      "a": "Only for device passthrough, such as handing a GPU or NVMe drive directly to a virtual machine. Dell recommends enabling Direct-IO (VT-d) alongside Virtualization on its PCs, which does no harm, but Hyper-V virtual machines, WSL 2 and Windows Sandbox need VT-x or AMD-V. Intel says VT-d needs BIOS, chipset and processor support."
+    }
+  ],
+  "sources": [
+    "Microsoft Support: Enable virtualization on Windows",
+    "Microsoft Learn: Install Hyper-V in Windows and Windows Server",
+    "Microsoft Learn: System requirements for Hyper-V on Windows and Windows Server",
+    "Microsoft Learn: Install WSL",
+    "Microsoft Learn: Manual installation steps for older versions of WSL",
+    "Microsoft Learn: Troubleshooting Windows Subsystem for Linux",
+    "Microsoft Learn: Install Windows Sandbox",
+    "Microsoft Learn: Enable hardware acceleration for the Android emulator (.NET MAUI)",
+    "Intel support article 000005486: Does my processor support Intel Virtualization Technology?",
+    "Intel support article 000088345: How to run Intel Virtualization Technology on a new motherboard",
+    "Dell support article 000195978: How to enable or disable hardware virtualization on Dell systems",
+    "ASUS support FAQ 1045141: How to set VT (Virtualization Technology) in BIOS and install a virtual machine in Windows",
+    "ASUS support FAQ 1043786: How to enable Intel (VMX) Virtualization Technology in the BIOS",
+    "ASUS support FAQ 1043181: How to enable or disable Intel Virtualization Technology (VT-x) on notebooks",
+    "ASUS support FAQ 1043992: How to enable or disable AMD Virtualization (AMD-V) technology on notebooks"
+  ],
+  "related": [
+    "how-to-enter-bios",
+    "how-to-enable-tpm-2-0",
+    "how-to-enable-secure-boot"
+  ]
+}
