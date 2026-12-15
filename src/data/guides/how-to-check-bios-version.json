@@ -1,0 +1,175 @@
+{
+  "slug": "how-to-check-bios-version",
+  "published": "2026-12-15",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Check BIOS Version: 4 Ways in Windows and the BIOS",
+  "h1": "How to Check BIOS Version",
+  "query": "how to check bios version",
+  "description": "There are 4 ways to check your BIOS version, and msinfo32 is fastest: read BIOS Version/Date. Then compare it with the latest file on the maker's support page.",
+  "dek": "Find the BIOS version from Windows System Information, PowerShell, a maker app or the BIOS itself, then check whether Dell, HP or ASUS has a newer one for your model.",
+  "quickAnswer": "Press the Windows key, type msinfo32 and press Enter. In System Summary, the BIOS Version/Date line shows the maker, the version and the release date. From PowerShell, run (Get-CimInstance -ClassName Win32_BIOS).SMBIOSBIOSVersion. Then open your maker's support page for your exact model and compare that version with the newest BIOS listed there.",
+  "intro": [
+    "This guide covers 4 ways to check which BIOS (UEFI firmware) version a PC is running: Windows System Information, a PowerShell or Command Prompt command, a maker app or the DirectX Diagnostic Tool, and the BIOS setup screen itself. They work on prebuilt desktops, laptops and DIY motherboards alike.",
+    "It also shows how to compare the result with the newest version on the Dell, HP and ASUS support sites, what the version string means where the maker explains it, and why the old wmic command no longer works on current Windows 11 installs."
+  ],
+  "stepsHeading": "How to Check BIOS Version in Windows, Step by Step",
+  "steps": [
+    {
+      "h": "Open System Information (msinfo32)",
+      "body": [
+        "Press the Windows key, type msinfo32 and press Enter, or press Windows + R, type msinfo32 in the Run box and press Enter. Typing System Information in the Start search opens the same app. It is built into Windows 11 and Windows 10, so there is nothing to install."
+      ]
+    },
+    {
+      "h": "Stay on System Summary",
+      "body": [
+        "The app opens on System Summary, the top item in the left pane. The right pane lists the operating system, the system maker and model, the processor and the firmware details. You do not need to expand any of the categories below it."
+      ]
+    },
+    {
+      "h": "Read the BIOS Version/Date line",
+      "body": [
+        "Find the line labelled BIOS Version/Date. It shows the BIOS maker, the version and the release date on one line. Dell, ASUS and Intel all point to this field in their own support articles. Write the version down exactly as shown, including any letters, dots or leading zeros, because that is what you will compare against the maker's download page."
+      ]
+    },
+    {
+      "h": "Note the System Manufacturer and System Model too",
+      "body": [
+        "On the same screen, System Manufacturer and System Model tell you which support page to open. On a DIY PC, the BaseBoard Manufacturer and BaseBoard Product lines name the motherboard. A BIOS file only fits the exact model it was written for, so the model name matters as much as the version."
+      ]
+    },
+    {
+      "h": "Compare it with the maker's latest BIOS",
+      "body": [
+        "Open the support or download page for your exact model and look at the BIOS section. If the newest listed version is higher or has a later date than yours, an update exists. Whether you should install it is a separate decision, covered below and in the [BIOS update guide](/how-to-update-bios/)."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are the 4 Ways to Check Your BIOS Version?",
+      "body": [
+        "Every method below reads the same firmware data, so they should all agree. System Information is the quickest for most people. PowerShell is the one to use for scripts or remote machines. The BIOS setup screen works even when Windows will not start."
+      ],
+      "table": {
+        "caption": "Ways to check the BIOS version and where the number appears",
+        "head": ["Method", "How to open it", "Where the version appears"],
+        "rows": [
+          ["System Information", "Windows key, type msinfo32, Enter", "BIOS Version/Date line in System Summary"],
+          ["PowerShell", "Open Terminal or PowerShell, run (Get-CimInstance -ClassName Win32_BIOS).SMBIOSBIOSVersion", "Printed on the next line"],
+          ["Command Prompt (older installs only)", "Run wmic bios get smbiosbiosversion", "Under SMBIOSBIOSVersion; removed from current Windows 11 24H2 and 25H2"],
+          ["DirectX Diagnostic Tool", "Windows key, type dxdiag, Enter", "BIOS field on the System tab"],
+          ["Maker app", "MyASUS on ASUS laptops and desktops", "System info, Firmware section"],
+          ["BIOS or UEFI setup", "Restart and press the setup key (F2 on Dell, Delete or F2 on ASUS)", "Main, Overview or System Information screen, depending on the maker"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Check the BIOS Version With PowerShell?",
+      "body": [
+        "Open Windows Terminal or PowerShell. Administrator rights are not needed. Run (Get-CimInstance -ClassName Win32_BIOS).SMBIOSBIOSVersion and the version prints on the next line. To see the maker, release date and other fields together, run Get-CimInstance -ClassName Win32_BIOS | Format-List *.",
+        "Get-CimInstance is Microsoft's cmdlet for reading WMI classes, and Win32_BIOS is the WMI class that holds the firmware details. Microsoft documents SMBIOSBIOSVersion as the BIOS version as reported by SMBIOS, taken from the BIOS Version field of the firmware's own information table. That is the same value System Information shows.",
+        "Two other fields can confuse people. Version is a string the BIOS maker creates, and it is often not the version number you want: in Microsoft's own sample output from a Dell PC, SMBIOSBIOSVersion reads A04 while Version reads DELL - 27d60a0d. ReleaseDate is the BIOS release date in a long UTC format that starts with the year, month and day, so 20061013000000.000000+000 means October 13, 2006."
+      ]
+    },
+    {
+      "h": "Does wmic bios get smbiosbiosversion Still Work?",
+      "body": [
+        "Not on current Windows 11. Microsoft deprecated the WMIC tool as of Windows 10, version 21H1. Its documentation now states that starting in August 2026, Windows 11 versions 24H2 and 25H2 no longer include WMIC and that it cannot be added back as a Feature on Demand. WMIC was already missing by default on new installs of those versions.",
+        "On an older Windows 10 or Windows 11 install that still has it, open Command Prompt and run wmic bios get smbiosbiosversion. Dell still lists this command in its BIOS guide. If Windows replies that wmic is not recognized, use the PowerShell command above instead. Microsoft is clear that only the WMIC tool is going away: WMI itself, which PowerShell uses, remains supported."
+      ]
+    },
+    {
+      "h": "How Do You Check the BIOS Version in the BIOS Itself?",
+      "body": [
+        "Restart the PC, press the setup key at the logo, and look at the first screen or a System Information page. This works without Windows, so it is the method to use when the PC will not boot or you are about to update the BIOS from a USB drive.",
+        "On a Dell, press F2 repeatedly at the Dell logo and look under System Information or Overview. On an ASUS laptop or desktop, ASUS says to hold F2 and then press the power button; in the UEFI interface, press F7 for Advanced Mode, open Advanced, then ASUS EZ Flash 3 Utility, and read the Version field. On ASUS motherboards, press Delete or F2 at the ASUS logo to enter the BIOS.",
+        "On HP business PCs, the BIOS is called HP Computer Setup. In HP's interactive BIOS simulator for the EliteBook 845 G8, the Main menu has a System Information page whose System BIOS line shows the version and date, and an Update System BIOS page that lists the Current System BIOS Version, the Current BIOS Release Date and the Installation Date of Current BIOS. If you cannot reach the setup screen, see [how to enter the BIOS](/how-to-enter-bios/), or the brand guides for [Dell](/how-to-enter-dell-bios/), [HP](/how-to-enter-hp-bios/) and [MSI](/how-to-enter-msi-bios/)."
+      ]
+    },
+    {
+      "h": "Are There Other Ways to See the BIOS Version in Windows?",
+      "body": [
+        "Yes. The DirectX Diagnostic Tool shows it: press the Windows key, type dxdiag and press Enter, select Yes if it asks about checking drivers, and read the BIOS field on the System tab. ASUS lists this method alongside System Information.",
+        "Maker apps show it too. On ASUS laptops and desktops, open MyASUS, go to System info, and find the version in the Firmware section. Dell and HP update tools also read the installed version when they check for updates, which is covered in the [Dell BIOS update](/how-to-update-dell-bios/) and [HP BIOS update](/how-to-update-hp-bios/) guides.",
+        "To save a full report, Microsoft documents msinfo32 /report followed by a path, such as msinfo32 /report C:\\TEMP\\TEST.TXT, which writes everything System Information shows to a text file. Run it from a Command Prompt opened as administrator. Microsoft notes that System Information cannot show hardware details in Safe Mode."
+      ]
+    },
+    {
+      "h": "How Do You Find the Latest BIOS Version for Your PC?",
+      "body": [
+        "Go to the maker's support site, identify your exact model, and open the BIOS download section. The newest entry is the latest version. Compare it with what System Information showed.",
+        "Dell: open Dell Drivers and Downloads and enter the Service Tag or Express Service Code, and the page shows whether a critical or recommended BIOS update exists. Dell also delivers BIOS updates through Windows Update, where they appear under optional driver updates as Dell Firmware. Dell says its BIOS updates are generally cumulative, so you usually need only the latest, though some require a minimum earlier version first.",
+        "ASUS: in the ASUS Download Center, enter the model, click Product information, then Driver and Tools, and select BIOS and Software. ASUS recommends the latest version and says you do not need to step through every version in between, though a few models require a specific intermediate BIOS first.",
+        "HP: open HP's support site, find your model by name or serial number, and look in the BIOS category of the software and drivers list. On business PCs, HP Computer Setup also has a Check HP.com for BIOS Updates option on its Update System BIOS page, which looks up the latest release on the network and lets you decide whether to install it."
+      ]
+    },
+    {
+      "h": "What Does the BIOS Version Number Mean?",
+      "body": [
+        "There is no single format. Each maker numbers its own releases, so compare versions only against the same maker's list for the same model. A higher number or a later release date means a newer BIOS.",
+        "ASUS uses short numbers. Its examples include 202, 205 and 310 for laptops, and four-digit numbers such as 0403 and 0405 for motherboards. In the MyASUS screen inside the UEFI, ASUS shows the model and version together, as in X1505ZA.201, where the part after the dot (201) is the BIOS version.",
+        "Dell's older BIOS versions used a letter and number, such as A04, which is the value in Microsoft's Win32_BIOS example from a Dell PC. HP's Computer Setup shows a code, the word Ver. and a number, then the date, as in T82 Ver. 99.00.97 12/03/2020 in the EliteBook 845 G8 simulator. Match the whole string, code included, against the BIOS listed for your exact HP model."
+      ],
+      "table": {
+        "caption": "BIOS version examples from maker and Microsoft documentation",
+        "head": ["Maker", "Example as shown", "Where it comes from"],
+        "rows": [
+          ["ASUS laptop", "310, 205, 202", "ASUS FAQ on checking the BIOS version"],
+          ["ASUS laptop (UEFI MyASUS screen)", "X1505ZA.201 (version 201)", "ASUS FAQ on checking the BIOS version"],
+          ["ASUS motherboard", "0403, 0405", "ASUS FAQ on the shipped BIOS label"],
+          ["Dell (older PC)", "A04", "Microsoft Win32_BIOS sample output"],
+          ["HP business notebook", "T82 Ver. 99.00.97 12/03/2020", "HP EliteBook 845 G8 BIOS simulator"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Check Which BIOS a New Motherboard Shipped With?",
+      "body": [
+        "On ASUS boards, read the barcode label. ASUS says the shipped BIOS version is the last four digits on the barcode sticker between the CPU socket and the memory slots. Its examples are a ROG Maximus XII Extreme that shipped with 0403 and a PRIME X570-PRO that shipped with 0405.",
+        "This matters before you build: a board that shipped before your CPU launched may not start with it. ASUS's advice for a new CPU that will not power on is to boot once with an older supported CPU and update the BIOS to the latest version, or use USB BIOS FlashBack if the board has it, which updates without a CPU installed. The label only shows the factory version. If the board has been updated since, the BIOS setup screen shows the current one."
+      ]
+    },
+    {
+      "h": "Should You Update the BIOS If a Newer Version Exists?",
+      "body": [
+        "Not always. Install it if the release notes fix a problem you have, add support for a CPU you plan to use, or are marked critical or security related. Otherwise a working PC does not need every release.",
+        "Plan for the update being one way. Dell says BIOS downgrades might be restricted when an update includes security fixes, and ASUS says whether a downgrade is possible depends on what the update changed. Back up your files first, keep a laptop plugged in, and follow the [BIOS update guide](/how-to-update-bios/) or the brand guides for [Dell](/how-to-update-dell-bios/) and [HP](/how-to-update-hp-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Reading the wrong Win32_BIOS field", "The Version property is a maker string that can look like DELL - 27d60a0d. The number you compare with downloads is SMBIOSBIOSVersion, the same value System Information shows as BIOS Version/Date."],
+    ["Relying on wmic on Windows 11", "Microsoft removed WMIC from Windows 11 24H2 and 25H2 and it cannot be added back. If the command is not recognized, use Get-CimInstance in PowerShell or System Information instead."],
+    ["Comparing against the wrong model's page", "A BIOS file only fits the exact model it was written for. Check System Model or the motherboard name in System Information, or use the Dell Service Tag, before comparing versions or downloading a file."],
+    ["Treating the ASUS label as the current version", "The last four digits on an ASUS barcode label show the BIOS the board shipped with, not what it runs now. Check the BIOS setup screen or System Information for the installed version."],
+    ["Updating only because a number is higher", "A newer BIOS is not automatically needed, and some makers block rolling back after security updates. Read the release notes and update for a reason: a fix, CPU support or a critical patch."]
+  ],
+  "bottomLine": "To check your BIOS version, press the Windows key, type msinfo32, and read the BIOS Version/Date line in System Summary. From PowerShell, (Get-CimInstance -ClassName Win32_BIOS).SMBIOSBIOSVersion prints the same value. The old wmic command is gone from current Windows 11 installs. If Windows will not start, enter the BIOS and read the version on the main or System Information screen. Then compare it with the newest BIOS on the Dell, HP or ASUS support page for your exact model, and update only when the release notes give you a reason.",
+  "faqs": [
+    {"q": "How do I check my BIOS version in Windows 11?", "a": "Press the Windows key, type msinfo32 and press Enter. In System Summary, read the BIOS Version/Date line, which shows the maker, the version and the release date. The same steps work in Windows 10."},
+    {"q": "What is the command to check the BIOS version?", "a": "In PowerShell, run (Get-CimInstance -ClassName Win32_BIOS).SMBIOSBIOSVersion. On older installs that still have WMIC, wmic bios get smbiosbiosversion in Command Prompt also works, but Microsoft has removed WMIC from Windows 11 24H2 and 25H2."},
+    {"q": "Why does wmic say it is not recognized?", "a": "WMIC is no longer part of current Windows 11. Microsoft deprecated it in Windows 10 version 21H1, and from August 2026 Windows 11 24H2 and 25H2 do not include it and it cannot be added back. Use the Get-CimInstance command in PowerShell instead."},
+    {"q": "How do I check the BIOS version without Windows?", "a": "Restart and enter the BIOS setup screen. On a Dell, press F2 at the logo and look under System Information or Overview. On HP business PCs, Computer Setup shows it under Main, System Information. ASUS boards use Delete or F2 to enter the BIOS."},
+    {"q": "How do I know if my BIOS is up to date?", "a": "Compare the version from System Information with the newest BIOS on your maker's support page for your exact model. If the listed version is higher or newer than yours, an update exists. Dell uses the Service Tag to find your model; ASUS lists BIOS under Driver and Tools."},
+    {"q": "What does BIOS Version/Date mean in System Information?", "a": "It shows three things on one line: the BIOS maker, the version number, and the date that BIOS version was released. The date is the release date of the firmware, not the date it was installed on your PC."},
+    {"q": "How do I check the BIOS version on an ASUS motherboard?", "a": "In Windows, use System Information and the BIOS Version/Date line. To see what the board shipped with, ASUS says to read the last four digits of the barcode label between the CPU socket and memory slots, such as 0405."},
+    {"q": "Does checking the BIOS version change anything?", "a": "No. System Information, PowerShell, dxdiag and the BIOS setup screen only read the version. Nothing changes unless you start a BIOS update, which is a separate step."}
+  ],
+  "sources": [
+    "Microsoft support: Description of Microsoft System Information (Msinfo32.exe) tool",
+    "Microsoft Learn: Win32_BIOS class (SMBIOSBIOSVersion, Version and ReleaseDate properties)",
+    "Microsoft Learn: Get-CimInstance (CimCmdlets) cmdlet reference",
+    "Microsoft Learn: WMI command-line (WMIC) utility, deprecation and removal notes",
+    "Dell support: Dell BIOS and UEFI Update Download and Installation Guide (article 000124211)",
+    "Dell support: BIOS and UEFI self-support knowledge base page (Drivers and Downloads, Windows Update, downgrades)",
+    "HP: Interactive BIOS simulator for the HP EliteBook 845 G8 Notebook PC (HP Computer Setup menus)",
+    "ASUS support FAQ: How to check the model name and BIOS version (Windows 11/10)",
+    "ASUS support FAQ: How to check what BIOS version your motherboard is shipped with",
+    "ASUS support FAQ: ASUS EZ Flash introduction, and How to update BIOS of the motherboard",
+    "Intel support: How to find BIOS version, motherboard manufacturer and model (article 000022425)"
+  ],
+  "related": ["how-to-update-bios", "how-to-enter-bios", "how-to-update-dell-bios", "how-to-update-hp-bios", "how-to-enter-msi-bios", "how-to-enter-dell-bios", "how-to-enter-hp-bios"]
+}

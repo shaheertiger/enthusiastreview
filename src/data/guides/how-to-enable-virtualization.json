@@ -3,6 +3,7 @@
   "type": "article",
   "kind": "howto",
   "category": "processors",
+  "published": "2026-12-15",
   "title": "How to Enable Virtualization: VT-x or SVM in 4 Steps",
   "h1": "How to Enable Virtualization",
   "query": "how to enable virtualization",
@@ -109,7 +110,7 @@
             "AMD",
             "AMD-V",
             "SVM Mode (Secure Virtual Machine)",
-            "IOMMU, for device passthrough"
+            "Check the board manual"
           ],
           [
             "Dell PCs",
@@ -153,7 +154,7 @@
             "Dell",
             "F2",
             "Advanced, Virtualization or Virtualization Support, Virtualization: Enabled",
-            "Same menu"
+            "Not listed separately by Dell"
           ],
           [
             "Surface",
@@ -272,7 +273,7 @@
     },
     {
       "q": "Is it safe to enable virtualization?",
-      "a": "Enabling it only makes a processor feature available to the operating system; nothing runs until you turn on a feature such as Hyper-V or WSL 2. ASUS says it is enabled by default on its Intel motherboards and laptops, and Microsoft says Surface devices ship with it on. Older VMware and VirtualBox versions can conflict with Hyper-V, so update them first."
+      "a": "Microsoft treats it as a normal step before turning on Hyper-V, WSL 2 or Windows Sandbox. ASUS says it is enabled by default on its Intel motherboards and laptops, and Microsoft says Surface devices ship with it on. Older VMware and VirtualBox versions can conflict with Hyper-V, so update them first."
     },
     {
       "q": "Do I need to enable VT-d too?",
