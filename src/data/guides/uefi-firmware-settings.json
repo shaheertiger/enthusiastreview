@@ -31,7 +31,7 @@
     {
       "h": "Select Restart now next to Advanced startup",
       "body": [
-        "Find Advanced startup and select Restart now, then confirm. The PC restarts into the blue Choose an option screen of the Windows Recovery Environment (WinRE). On a 2-in-1, ASUS says to make sure the keyboard is attached before you start."
+        "Find Advanced startup and select Restart now, then confirm. The PC restarts into the Choose an option screen of the Windows Recovery Environment (WinRE). On a 2-in-1, ASUS says to make sure the keyboard is attached before you start."
       ]
     },
     {
@@ -59,7 +59,7 @@
     {
       "h": "What Are the 3 Ways to Open UEFI Firmware Settings?",
       "body": [
-        "All three end in the same firmware setup screen. The Settings route is easiest. Shift + Restart is quickest when you are already at the Start menu or the sign-in screen. The shutdown command skips the blue menus entirely."
+        "All three end in the same firmware setup screen. The Settings route is easiest. Shift + Restart is quickest when you are already at the Start menu or the sign-in screen. The shutdown command skips the recovery menus entirely."
       ],
       "table": {
         "caption": "Ways to reach UEFI Firmware Settings from Windows",
@@ -76,8 +76,8 @@
     {
       "h": "How Do You Use Shift + Restart?",
       "body": [
-        "Select the Power icon in the Start menu, or on the sign-in screen, then press and hold Shift while you select Restart. Keep holding Shift until the Please wait or Choose an option screen appears. Then go to Troubleshoot > Advanced options > UEFI Firmware Settings and select Restart.",
-        "Microsoft lists the sign-in screen as an official entry point into the recovery environment, and Dell recommends this route when you cannot sign in to Windows. It needs no password, which makes it the quickest route on a PC you can see but not log in to."
+        "Select the Power icon in the Start menu, or on the sign-in screen, then press and hold Shift while you select Restart. When the Choose an option screen appears, go to Troubleshoot > Advanced options > UEFI Firmware Settings and select Restart.",
+        "Microsoft lists the sign-in screen as an official entry point into the recovery environment, and Dell lists it as a separate method that starts from the Windows sign-in screen, so you do not have to sign in first."
       ]
     },
     {
@@ -85,7 +85,7 @@
       "body": [
         "Open Windows Terminal, PowerShell or Command Prompt as administrator and run shutdown /r /fw /t 0. In Microsoft's reference for the shutdown command, /r restarts the computer, /fw combined with a shutdown option makes the next restart go to the firmware user interface, and /t sets the delay in seconds, which defaults to 30. With /t 0 the restart happens at once, so save your work first.",
         "Dell notes that the command needs administrator rights and only works on computers that support the firmware handover. If you set a delay and change your mind, Microsoft documents shutdown /a combined with /fw to cancel the pending restart and clear the boot to firmware.",
-        "To open the blue Advanced startup menu instead of the firmware, use shutdown /r /o /t 0. Microsoft says /o goes to the advanced boot options menu and must be used with /r."
+        "To open the Advanced startup menu instead of the firmware, use shutdown /r /o /t 0. Microsoft says /o goes to the advanced boot options menu and must be used with /r."
       ]
     },
     {
@@ -124,7 +124,7 @@
     {
       "h": "What Can You Change in UEFI Firmware Settings?",
       "body": [
-        "The menus come from the PC or motherboard maker, so the exact options vary. HP lists the boot order, such as the Windows Boot Manager or a USB device, Secure Boot on or off, the date and time, and which devices can reach the system. Microsoft's Surface UEFI adds a UEFI password and boot configuration, and shows the serial number and firmware version without letting you change them.",
+        "The menus come from the PC or motherboard maker, so the exact options vary. HP lists the boot order, such as the Windows Boot Menu or a USB device, Secure Boot on or off, the date and time, and which devices can reach the system. Microsoft's Surface UEFI adds a UEFI password and boot configuration, and shows the serial number and firmware version without letting you change them.",
         "Common jobs and the guides that cover them: turning Secure Boot on for Windows 11 in [how to enable Secure Boot](/how-to-enable-secure-boot/), turning it off for some Linux installs or older tools in [how to disable Secure Boot](/how-to-disable-secure-boot/), and booting once from a USB drive with the [boot menu key](/boot-menu-key/). Microsoft notes that if a PC is set to Legacy or CSM mode, it may look as if Secure Boot is not available, and the fix is to switch the boot mode to UEFI and make UEFI the first or only boot option.",
         "Surface support adds a fair warning that applies to every PC: you normally do not need to change firmware settings, and changing them can affect security and how the device works. Change one thing at a time and write down the old value."
       ]
@@ -146,7 +146,7 @@
     }
   ],
   "mistakes": [
-    ["Opening Startup Settings instead", "Startup Settings sits next to UEFI Firmware Settings under Advanced options, but it only controls Windows start options such as Safe Mode. Dell flags this mix-up. If the PC restarts to a numbered list of Windows options, go back and pick UEFI Firmware Settings."],
+    ["Opening Startup Settings instead", "Startup Settings sits next to UEFI Firmware Settings under Advanced options, but it only controls Windows start options such as Safe Mode. Dell flags this mix-up. If you land in Windows startup options instead of the firmware, go back and pick UEFI Firmware Settings."],
     ["Running the command without admin rights", "shutdown /r /fw /t 0 needs an administrator Terminal or Command Prompt, according to Dell. In a normal window it fails. With /t 0 the PC restarts at once, so save open files before you press Enter."],
     ["Changing Secure Boot with BitLocker active", "Dell advises suspending BitLocker before changing Secure Boot, the TPM or the boot mode. Otherwise the next start can ask for the 48-digit recovery key. Have the key ready before you change anything."],
     ["Converting MBR to GPT on a whim", "MBR2GPT can make the missing option appear, but Microsoft says the firmware must then be switched to UEFI mode and the device must support UEFI. The tool's output warns the change cannot be undone. Back up first."],
@@ -155,7 +155,7 @@
   "bottomLine": "UEFI Firmware Settings is the Windows shortcut into your PC's firmware setup. In Windows 11, open Settings > System > Recovery, select Restart now next to Advanced startup, then choose Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. Shift + Restart and shutdown /r /fw /t 0 reach the same screen. If the option is missing, Windows most likely booted in legacy BIOS mode, the disk is MBR, or the recovery environment is off. The startup key, such as F2, Delete or Esc, works either way. Leave without saving if you only came to look.",
   "faqs": [
     {"q": "What is UEFI Firmware Settings in Windows?", "a": "It is an option in the Windows Advanced startup menu that restarts the PC directly into its firmware setup, the screen usually called the BIOS. It saves you from pressing a key at the logo. Windows does not change any firmware setting itself; it only sends the next restart to the setup screen."},
-    {"q": "How do I get to UEFI Firmware Settings in Windows 11?", "a": "Open Settings > System > Recovery and select Restart now next to Advanced startup. On the blue screen, choose Troubleshoot > Advanced options > UEFI Firmware Settings, then Restart. The PC restarts into firmware setup."},
+    {"q": "How do I get to UEFI Firmware Settings in Windows 11?", "a": "Open Settings > System > Recovery and select Restart now next to Advanced startup. On the Choose an option screen, choose Troubleshoot > Advanced options > UEFI Firmware Settings, then Restart. The PC restarts into firmware setup."},
     {"q": "How do I open UEFI settings in Windows 10?", "a": "Go to Settings > Update & security > Recovery and select Restart now under Advanced startup. Then choose Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. Shift + Restart from the Start menu or sign-in screen also works."},
     {"q": "Why don't I see UEFI Firmware Settings under Advanced options?", "a": "Usually because Windows started in legacy BIOS mode. Dell says Windows only shows the option in UEFI mode, and also lists an MBR system disk or a disabled or damaged recovery environment as causes. Check BIOS Mode in msinfo32, and use the startup key in the meantime."},
     {"q": "What is the command to boot into UEFI settings?", "a": "Run shutdown /r /fw /t 0 in a Terminal or Command Prompt opened as administrator. Microsoft documents /fw as sending the next restart to the firmware user interface. Dell notes it only works on PCs that support the firmware handover."},
