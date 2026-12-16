@@ -63,7 +63,7 @@
           ["System disk partition style", "GPT (Windows does not boot UEFI from MBR)", "MBR"],
           ["Secure Boot", "Supported; Secure Boot State shows On or Off", "Not available; Dell says Secure Boot State shows Unsupported"],
           ["Windows 11 requirement", "Meets the UEFI, Secure Boot capable requirement", "Does not meet it"],
-          ["Future Windows 11 releases", "Supported", "Cannot install or upgrade, per Microsoft KB5143468"]
+          ["Future Windows 11 releases", "Supported", "Cannot install the next releases, per Microsoft"]
         ]
       }
     },
@@ -79,14 +79,14 @@
       "h": "What Does Legacy BIOS Mode Mean for Windows 11?",
       "body": [
         "Microsoft's Windows 11 system requirements list the system firmware as UEFI, Secure Boot capable. Microsoft's Windows 11 and Secure Boot page adds that Windows 11 only needs the PC to be Secure Boot capable, meaning UEFI is enabled; actually turning Secure Boot on is recommended but not required.",
-        "The bigger change is new. In KB5143468, first published December 12, 2026, Microsoft announced that the next versions of Windows 11 and Windows Server will support only UEFI firmware, with the Legacy BIOS boot components removed. Insider Preview builds become UEFI-only from January 2027, and Microsoft says there is no supported way to bypass the requirement. If Windows Setup runs on a Legacy BIOS device, it stops with the message: The PC must use UEFI firmware (Legacy BIOS isn't supported).",
-        "Current releases are not cut off. Microsoft lists Windows 11 24H2, 25H2, 26H1 and 26H2 as not affected, and says existing releases continue to work on Legacy BIOS devices and receive updates under their normal lifecycle. Microsoft's advice for affected PCs is the check above: Legacy means affected, UEFI means not, and a PC whose firmware supports UEFI can be converted."
+        "The bigger change is new. In its support article Legacy BIOS boot support removal from future Windows releases, first published December 12, 2026, Microsoft announced that the next versions of Windows 11 and Windows Server will support only UEFI firmware, with the Legacy BIOS boot components removed. Insider Preview builds become UEFI-only from January 2027, and Microsoft says there is no supported way to bypass the requirement. If Windows Setup runs on a Legacy BIOS device, it stops with the message: The PC must use UEFI firmware (Legacy BIOS isn't supported).",
+        "Current releases are not cut off. Microsoft says existing Windows releases are not affected: they continue to work on Legacy BIOS devices and receive security and quality updates under their published lifecycle. Microsoft's advice for affected PCs is the check above: Legacy means affected, UEFI means not, and a PC whose firmware supports UEFI can be converted."
       ]
     },
     {
       "h": "Why Does Legacy Mode Block Secure Boot?",
       "body": [
-        "Secure Boot is a UEFI feature. Microsoft's KB5143468 says Legacy BIOS cannot support Secure Boot or other modern boot protections, and describes UEFI as the foundation for Secure Boot, measured boot and current boot-signing certificates.",
+        "Secure Boot is a UEFI feature. Microsoft's That Microsoft article says Legacy BIOS cannot support Secure Boot or other modern boot protections, and describes UEFI as the foundation for Secure Boot, measured boot and current boot-signing certificates.",
         "Microsoft's Secure Boot page puts it in practical terms: to enable Secure Boot you switch the boot mode from Legacy BIOS (also called CSM mode) to UEFI, and on firmware that offers both, UEFI must be the first or only option. ASUS says the same for its boards: with CSM disabled the board uses pure UEFI boot with full Secure Boot support. Once BIOS Mode reads UEFI, follow the [Secure Boot guide](/how-to-enable-secure-boot/); for the opposite task, see [how to disable Secure Boot](/how-to-disable-secure-boot/)."
       ]
     },
@@ -178,7 +178,7 @@
   ],
   "sources": [
     "Microsoft Learn: MBR2GPT (requirements, options, EFI system partition rules, BitLocker, return codes, partition style checks)",
-    "Microsoft support: KB5143468, Legacy BIOS boot support removal from future Windows releases",
+    "Microsoft support: Legacy BIOS boot support removal from future Windows releases (support.microsoft.com/help/5143468, published December 12, 2026)",
     "Microsoft support: Windows 11 and Secure Boot",
     "Microsoft: Windows 11 specifications and system requirements",
     "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode",
