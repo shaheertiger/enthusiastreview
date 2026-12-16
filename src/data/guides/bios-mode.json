@@ -1,0 +1,191 @@
+{
+  "slug": "bios-mode",
+  "published": "2026-12-16",
+  "type": "article",
+  "kind": "explainer",
+  "category": "motherboards",
+  "title": "BIOS Mode: UEFI vs Legacy, and 5 Steps to Switch to UEFI",
+  "h1": "BIOS Mode: UEFI vs Legacy",
+  "query": "bios mode",
+  "description": "BIOS Mode in msinfo32 shows 1 of 2 values, UEFI or Legacy. Legacy blocks Secure Boot and future Windows 11 releases, and MBR2GPT is the way out.",
+  "dek": "What the BIOS Mode line in System Information means, how to check it, why Legacy matters for Windows 11 and Secure Boot, and how Microsoft's MBR2GPT tool and a firmware change move a PC to UEFI.",
+  "quickAnswer": "BIOS Mode is the firmware mode Windows booted in. Press Windows + R, type msinfo32, press Enter, and read BIOS Mode in System Summary. UEFI is what Windows 11 and Secure Boot expect. Legacy means the PC boots through the old BIOS or CSM path from an MBR disk. To switch, convert the system disk to GPT with MBR2GPT, then turn off CSM or Legacy Support in the firmware.",
+  "intro": [
+    "This page explains the 2 values the BIOS Mode line in Windows System Information can show, UEFI and Legacy, and what each means for Secure Boot, Windows 11 and the disk's partition style (GPT or MBR). It is for anyone who opened msinfo32 and saw Legacy, or who is preparing an older PC for Windows 11.",
+    "It then walks through the switch from Legacy to UEFI in 5 steps, based on Microsoft's MBR2GPT documentation and the Dell and ASUS firmware guides, with the BitLocker and backup precautions Microsoft and Dell call out."
+  ],
+  "stepsHeading": "How to Switch BIOS Mode From Legacy to UEFI, Step by Step",
+  "steps": [
+    {
+      "h": "Confirm Legacy mode and an MBR system disk",
+      "body": [
+        "Open System Information (Windows + R, msinfo32, Enter) and check that BIOS Mode reads Legacy. Then check the partition style: in PowerShell run Get-Disk | ft -Auto and read the Partition Style column, or in Disk Management right-click the disk, choose Properties, open the Volumes tab and read Partition style. Legacy plus MBR is the case MBR2GPT is built for. Microsoft also says to make sure the device supports UEFI before converting."
+      ]
+    },
+    {
+      "h": "Back up and suspend BitLocker",
+      "body": [
+        "Back up your personal files first, as Dell advises before any boot mode change. MBR2GPT works on a disk with BitLocker-encrypted volumes only while protection is suspended; with encrypted volumes it stops with return code 6. Microsoft notes that to resume BitLocker after the conversion, the existing protectors have to be deleted and then recreated, so have your BitLocker recovery key saved somewhere other than this PC."
+      ]
+    },
+    {
+      "h": "Validate the disk with MBR2GPT",
+      "body": [
+        "Open Command Prompt as administrator and run mbr2gpt /validate /allowFullOS. The tool is already in Windows\\System32 on supported versions of Windows. It checks the disk without changing anything and reports whether it can be converted. If validation fails, read the setupact.log and setuperr.log files it writes to the Windows folder before going further."
+      ]
+    },
+    {
+      "h": "Convert the disk to GPT",
+      "body": [
+        "Run mbr2gpt /convert /allowFullOS. The tool repartitions the disk, creates an EFI system partition, installs the UEFI boot files, writes the GPT layout, updates the boot configuration and restores drive letters. Microsoft's own output warns that once the conversion succeeds the disk can only be booted in GPT mode and the changes cannot be undone."
+      ]
+    },
+    {
+      "h": "Switch the firmware to UEFI and check again",
+      "body": [
+        "Restart into the firmware: in Windows, go to Settings, System, Recovery, and select Restart now next to Advanced startup, then Troubleshoot, Advanced options, UEFI Firmware Settings, Restart. Turn off CSM or Legacy boot and select UEFI (the maker-specific paths are below), save and exit. Back in Windows, msinfo32 should now show BIOS Mode: UEFI. You can then turn on Secure Boot with the [Secure Boot guide](/how-to-enable-secure-boot/)."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Does BIOS Mode Mean in System Information?",
+      "body": [
+        "BIOS Mode tells you which firmware interface Windows started through. It is not the BIOS version; that is the separate BIOS Version/Date line covered in [how to check your BIOS version](/how-to-check-bios-version/). BIOS Mode shows one of 2 values.",
+        "UEFI means Windows booted through the Unified Extensible Firmware Interface, the newer firmware standard Microsoft describes as a replacement for the older BIOS firmware interface. Legacy means Windows booted the old way, through a traditional BIOS or the Compatibility Support Module (CSM) that many UEFI boards include to imitate one. Microsoft uses Legacy BIOS, PC/AT and CSM mode as names for the same thing.",
+        "Microsoft says a PC boots automatically in the same mode Windows was installed with. That is why a PC with modern UEFI firmware can still show Legacy: Windows was installed while CSM or Legacy boot was turned on, and it has booted that way ever since."
+      ],
+      "table": {
+        "caption": "What each BIOS Mode value means",
+        "head": ["", "UEFI", "Legacy"],
+        "rows": [
+          ["Boot path", "UEFI firmware", "Legacy BIOS or CSM mode"],
+          ["System disk partition style", "GPT (Windows does not boot UEFI from MBR)", "MBR"],
+          ["Secure Boot", "Supported; Secure Boot State shows On or Off", "Not available; Dell says Secure Boot State shows Unsupported"],
+          ["Windows 11 requirement", "Meets the UEFI, Secure Boot capable requirement", "Does not meet it"],
+          ["Future Windows 11 releases", "Supported", "Cannot install the next releases, per Microsoft"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Check BIOS Mode on Your PC?",
+      "body": [
+        "Press Windows + R, type msinfo32 and press Enter (or select OK). System Information opens on System Summary. Find the BIOS Mode line in the right pane and read UEFI or Legacy. Microsoft, Dell and ASUS all give these same steps.",
+        "Look at Secure Boot State on the same page while you are there. Dell explains the pairing: Secure Boot is active when BIOS Mode is UEFI and Secure Boot State is On. If BIOS Mode is Legacy, Secure Boot State is listed as Unsupported.",
+        "When you are booted into Windows PE rather than Windows, Microsoft documents a registry check instead: run reg query HKLM\\System\\CurrentControlSet\\Control /v PEFirmwareType. A result of 0x1 means BIOS mode and 0x2 means UEFI mode."
+      ]
+    },
+    {
+      "h": "What Does Legacy BIOS Mode Mean for Windows 11?",
+      "body": [
+        "Microsoft's Windows 11 system requirements list the system firmware as UEFI, Secure Boot capable. Microsoft's Windows 11 and Secure Boot page adds that Windows 11 only needs the PC to be Secure Boot capable, meaning UEFI is enabled; actually turning Secure Boot on is recommended but not required.",
+        "The bigger change is new. In its support article Legacy BIOS boot support removal from future Windows releases, first published December 12, 2026, Microsoft announced that the next versions of Windows 11 and Windows Server will support only UEFI firmware, with the Legacy BIOS boot components removed. Insider Preview builds become UEFI-only from January 2027, and Microsoft says there is no supported way to bypass the requirement. If Windows Setup runs on a Legacy BIOS device, it stops with the message: The PC must use UEFI firmware (Legacy BIOS isn't supported).",
+        "Current releases are not cut off. Microsoft says existing Windows releases are not affected: they continue to work on Legacy BIOS devices and receive security and quality updates under their published lifecycle. Microsoft's advice for affected PCs is the check above: Legacy means affected, UEFI means not, and a PC whose firmware supports UEFI can be converted."
+      ]
+    },
+    {
+      "h": "Why Does Legacy Mode Block Secure Boot?",
+      "body": [
+        "Secure Boot is a UEFI feature. Microsoft's That Microsoft article says Legacy BIOS cannot support Secure Boot or other modern boot protections, and describes UEFI as the foundation for Secure Boot, measured boot and current boot-signing certificates.",
+        "Microsoft's Secure Boot page puts it in practical terms: to enable Secure Boot you switch the boot mode from Legacy BIOS (also called CSM mode) to UEFI, and on firmware that offers both, UEFI must be the first or only option. ASUS says the same for its boards: with CSM disabled the board uses pure UEFI boot with full Secure Boot support. Once BIOS Mode reads UEFI, follow the [Secure Boot guide](/how-to-enable-secure-boot/); for the opposite task, see [how to disable Secure Boot](/how-to-disable-secure-boot/)."
+      ]
+    },
+    {
+      "h": "What Is the Link Between BIOS Mode and GPT vs MBR?",
+      "body": [
+        "UEFI mode needs a GPT system disk, and Legacy mode uses MBR. Microsoft's Windows and GPT FAQ says systems that support UEFI require the boot partition to be on a GPT disk, that Windows does not support booting UEFI from MBR disks, and that Windows boots from GPT only in 64-bit editions on UEFI systems. Microsoft's boot-mode guide makes the same pairing for setup: preformat drives as GPT for UEFI mode or MBR for BIOS mode.",
+        "This is why simply turning off CSM on a Legacy install fails. The firmware stops offering the old boot path, but the disk still has an MBR layout with no EFI system partition, so there is nothing for UEFI to start. ASUS warns not to switch to UEFI or enable Secure Boot until the disk is converted to GPT, or Windows may fail to boot. GPT also lifts MBR's limits: MBR supports only 4 partition table entries, while Windows allows up to 128 partitions on a GPT disk.",
+        "Data disks are separate. Microsoft says other drives in a UEFI system can be MBR or GPT; only the boot disk has to be GPT."
+      ]
+    },
+    {
+      "h": "What Does MBR2GPT Need Before It Will Convert a Disk?",
+      "body": [
+        "MBR2GPT converts a system disk from MBR to GPT without modifying or deleting data, according to Microsoft. By default it runs only from Windows PE; the /allowFullOS switch lets it run from normal Windows. It converts system disks only, not secondary data disks. Before changing anything, it checks the layout and refuses to continue if any check fails."
+      ],
+      "list": [
+        "The disk currently uses MBR.",
+        "There are at most 3 primary partitions in the MBR partition table.",
+        "One partition is set as active and is the system partition.",
+        "The disk has no extended or logical partitions.",
+        "The boot configuration store on the system partition has a default Windows entry.",
+        "There is free space for the GPT tables: 16 KB plus 2 sectors at the start of the disk and 16 KB plus 1 sector at the end.",
+        "Every partition is an MBR type Windows recognizes, or has a /map option for it."
+      ],
+      "table": {
+        "caption": "MBR2GPT options Microsoft documents",
+        "head": ["Option", "What it does"],
+        "rows": [
+          ["/validate", "Runs the disk checks only and reports whether the disk can be converted"],
+          ["/convert", "Runs the checks and converts the disk if they all pass"],
+          ["/disk:N (disk number)", "Picks the disk; without it, the system disk is used"],
+          ["/logs:folder", "Writes logs to an existing folder instead of the Windows folder"],
+          ["/map:source=destination", "Maps an MBR partition type Windows does not recognize to a GPT type"],
+          ["/allowFullOS", "Lets the tool run from full Windows instead of only Windows PE"]
+        ]
+      }
+    },
+    {
+      "h": "What Happens to Your Partitions During the Conversion?",
+      "body": [
+        "MBR2GPT needs an EFI system partition for Windows to stay bootable. When run from Windows PE, it reuses the existing system partition if that partition is not also the Windows or recovery partition and is between 100 MB (260 MB on 4K-sector disks) and 1 GB. Run from full Windows with /allowFullOS, the old system partition is in use, so the tool shrinks the Windows partition and creates a new 100 MB (or 260 MB) FAT32 EFI system partition instead.",
+        "If the old system partition is not reused, it stays on the disk but is no longer used for booting, and Microsoft notes it may be given a drive letter that you then hide manually. Recovery partitions of type 0x27 become GPT recovery partitions; other recognized partitions become basic data partitions. The tool also remaps drive letters and reports any it could not restore so you can fix them by hand.",
+        "Microsoft says offline conversion of disks with Windows 7, 8 or 8.1 is not officially supported. Its recommendation for those PCs is to upgrade to a supported version of Windows first and then convert."
+      ]
+    },
+    {
+      "h": "How Do You Turn Off CSM or Legacy Boot in the Firmware?",
+      "body": [
+        "The setting name and location depend on the maker, and Microsoft points to your PC maker's documentation for the exact steps. To reach the firmware, use the Windows route in step 5 or press the setup key at startup; Microsoft lists Esc, Delete, F1, F2, F10, F11 and F12 as the common keys. The [how to enter the BIOS](/how-to-enter-bios/) guide and the [MSI BIOS guide](/how-to-enter-msi-bios/) cover the keys by brand.",
+        "Dell: tap F2 when the Dell logo appears. Dell says the UEFI and Legacy setting is under Boot Configuration, and that under the Boot or Boot Sequence option you change Boot List from Legacy to UEFI. Then select Apply or Save and Exit. Dell notes its BIOS screens vary by model.",
+        "ASUS motherboards: press Delete at startup and enter Advanced Mode. ASUS gives the CSM path as Boot, then CSM (Compatibility Support Module), then Launch CSM; disabling it gives pure UEFI boot. For Secure Boot, ASUS says to go to Boot, then Secure Boot, set OS Type to Windows UEFI mode and set Secure Boot Mode to Standard.",
+        "Some boards cannot use CSM at all. ASUS says Intel 500 series and newer chipsets do not support VBIOS display, so with integrated graphics the CSM option appears grayed out and those boards boot UEFI only."
+      ]
+    },
+    {
+      "h": "Do You Have to Reinstall Windows to Switch to UEFI?",
+      "body": [
+        "Not if MBR2GPT converts the disk first. Dell's Secure Boot article warns that switching the boot mode from Legacy to UEFI makes the current Windows installation unbootable and that Windows must be reinstalled. That is what happens if you change the firmware alone, because the MBR disk has no UEFI boot files. Microsoft's MBR2GPT exists to cover that gap: it adds the EFI system partition and UEFI boot files in place, without deleting data, and Microsoft's boot-mode guide names it as the tool to use if you need to switch modes after Windows is installed.",
+        "A clean install in UEFI mode is the fallback when MBR2GPT validation fails, for example on a disk with 4 primary partitions or a logical partition. Boot the Windows setup USB from the firmware boot menu entry that names UEFI, such as UEFI: USB Drive, which Microsoft gives as an example; the same drive can appear twice, once as UEFI and once as BIOS."
+      ]
+    },
+    {
+      "h": "What Are the Risks of Changing BIOS Mode?",
+      "body": [
+        "The conversion is one way. Microsoft's tool output says the disk can only be booted in GPT mode afterward and the changes cannot be undone, and the drive letter step runs after the layout change, so it cannot be rolled back either. Back up first.",
+        "BitLocker is the most common trap. MBR2GPT will not convert while BitLocker volumes are protected, and after the conversion Microsoft says the existing protectors must be deleted and recreated before BitLocker is resumed. Save the recovery key somewhere other than the PC before you start.",
+        "Order matters: convert the disk before you change the firmware. Turning off CSM first leaves an MBR install the firmware will not boot. And check UEFI support before you start; a very old PC whose firmware is BIOS-only cannot boot a GPT system disk in UEFI mode at all. If you are also updating firmware to fix boot options, see the [BIOS update guide](/how-to-update-bios/), and for the other Windows 11 firmware requirement, [how to enable TPM 2.0](/how-to-enable-tpm-2-0/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Switching the firmware before converting the disk", "Turning off CSM or Legacy boot on an MBR install leaves nothing UEFI can start, which is why Dell warns the current installation becomes unbootable. Run MBR2GPT first, then change the firmware."],
+    ["Converting with BitLocker still on", "MBR2GPT fails with return code 6 when volumes are encrypted and protected. Suspend BitLocker first, save the recovery key, and recreate the protectors after the conversion as Microsoft describes."],
+    ["Confusing BIOS Mode with the BIOS version", "BIOS Mode reads UEFI or Legacy. BIOS Version/Date is the firmware release. Updating the BIOS does not change BIOS Mode, and switching to UEFI does not update the BIOS."],
+    ["Skipping the validate run", "mbr2gpt /validate shows whether the disk meets the rules, such as no more than 3 primary partitions and no logical partitions, without touching anything. Run it first and read the logs if it fails."],
+    ["Expecting Secure Boot to appear while in Legacy mode", "Secure Boot needs UEFI. Dell says Secure Boot State reads Unsupported while BIOS Mode is Legacy, so switch the mode before looking for the Secure Boot option."]
+  ],
+  "bottomLine": "BIOS Mode in msinfo32 reads UEFI or Legacy. UEFI is what Windows 11, Secure Boot and Microsoft's upcoming UEFI-only Windows releases expect; Legacy means the PC boots through BIOS or CSM from an MBR disk. If you see Legacy and the PC supports UEFI, back up, suspend BitLocker, run mbr2gpt /validate and then /convert with /allowFullOS, and only then turn off CSM or switch the boot list to UEFI in the firmware. Check msinfo32 again, then enable Secure Boot.",
+  "faqs": [
+    {"q": "What should BIOS Mode be, UEFI or Legacy?", "a": "UEFI. Windows 11 lists UEFI, Secure Boot capable firmware as a requirement, Secure Boot only works in UEFI mode, and Microsoft says the next Windows 11 releases will support only UEFI. Legacy still runs current releases such as Windows 11 24H2 and 25H2."},
+    {"q": "Where do I find BIOS Mode in Windows 11?", "a": "Press Windows + R, type msinfo32 and press Enter. System Information opens on System Summary, and the BIOS Mode line shows UEFI or Legacy. Secure Boot State is a few lines away on the same page."},
+    {"q": "Can I change BIOS Mode from Legacy to UEFI without losing data?", "a": "Usually, yes. Microsoft's MBR2GPT tool converts the system disk from MBR to GPT without modifying or deleting data, and then you switch the firmware to UEFI. It only works if the disk passes validation, so back up first; the change cannot be undone."},
+    {"q": "Why does Secure Boot State say Unsupported?", "a": "Because BIOS Mode is Legacy. Dell explains that Secure Boot State is listed as Unsupported in Legacy mode. Convert the disk to GPT, switch the firmware to UEFI, and the field changes to Off or On."},
+    {"q": "What is CSM in the BIOS?", "a": "CSM, the Compatibility Support Module, lets UEFI firmware boot the old Legacy BIOS way from MBR disks. ASUS lists it under Boot, CSM, Launch CSM. Disabling it gives pure UEFI boot with Secure Boot support. Some newer boards, such as Intel 500 series with integrated graphics, cannot use it."},
+    {"q": "Is UEFI the same as BIOS?", "a": "No, though people use BIOS for both. UEFI is the newer firmware interface that replaced the older BIOS. Microsoft notes firmware is commonly called UEFI and sometimes BIOS, which is why the settings screen on a UEFI PC is still often called the BIOS."},
+    {"q": "Does updating the BIOS switch BIOS Mode to UEFI?", "a": "No. A BIOS update changes the firmware version, not the mode Windows was installed in. Microsoft says a PC keeps booting in the mode Windows was installed with until you convert the disk and change the firmware setting."},
+    {"q": "Does MBR2GPT work on Windows 10?", "a": "Yes, on currently supported versions of Windows, where it is in Windows\\System32. Microsoft says offline conversion of Windows 7, 8 and 8.1 disks is not officially supported and recommends upgrading Windows before converting."}
+  ],
+  "sources": [
+    "Microsoft Learn: MBR2GPT (requirements, options, EFI system partition rules, BitLocker, return codes, partition style checks)",
+    "Microsoft support: Legacy BIOS boot support removal from future Windows releases (support.microsoft.com/help/5143468, published December 12, 2026)",
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft: Windows 11 specifications and system requirements",
+    "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode",
+    "Microsoft Learn: Windows and GPT FAQ",
+    "Dell support: How to Enable Secure Boot on Dell Devices for Windows 11 (article 000190116)",
+    "ASUS support FAQ: Enable Secure Boot and Update TPM 2.0 (fTPM) on Windows PCs (FAQ 1055973)",
+    "ASUS support FAQ: Why the CSM option is gray on Intel 500 series motherboards with integrated graphics (FAQ 1045467)"
+  ],
+  "related": ["how-to-enable-secure-boot", "how-to-check-bios-version", "how-to-enter-bios", "how-to-disable-secure-boot", "how-to-enable-tpm-2-0", "how-to-update-bios", "how-to-enter-msi-bios"]
+}

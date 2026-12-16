@@ -1,0 +1,217 @@
+{
+  "slug": "secure-boot-state",
+  "published": "2026-12-16",
+  "type": "article",
+  "kind": "fix",
+  "category": "motherboards",
+  "title": "Secure Boot State: What On, Off and Unsupported Mean (3 Fixes)",
+  "h1": "Secure Boot State: On, Off or Unsupported?",
+  "query": "secure boot state",
+  "description": "Secure Boot State has 3 values in msinfo32: On, Off or Unsupported. Here is what each one means, why it reads Off, and how to turn the state On again.",
+  "dek": "Where Windows shows Secure Boot State, what On, Off and Unsupported mean, and the three fixes that turn it On.",
+  "quickAnswer": "Press Windows+R, type msinfo32 and read Secure Boot State on the System Summary page. On means Secure Boot is running. Off with BIOS Mode UEFI means the firmware setting is disabled, or the board has no Secure Boot keys loaded. Unsupported with BIOS Mode Legacy means the PC boots in legacy (CSM) mode, where Secure Boot cannot run. Fix Off in the firmware; fix Unsupported by converting the disk to GPT and switching to UEFI first.",
+  "intro": [
+    "Secure Boot State is the one line in Windows that tells you whether Secure Boot is actually running, not just whether the firmware has the option. Games with anti-cheat, the Windows 11 compatibility check and IT support all point you to it. This page explains where to read it, what each of its three values means and why it shows Off or Unsupported.",
+    "It is about reading and fixing the value. For the full firmware walkthrough by brand, see [how to enable Secure Boot](/how-to-enable-secure-boot/). If you need it switched off for Linux or an older graphics card, see [how to disable Secure Boot](/how-to-disable-secure-boot/)."
+  ],
+  "stepsHeading": "How to Turn Secure Boot State On: 3 Fixes",
+  "steps": [
+    {
+      "h": "Fix 1: State is Off and BIOS Mode is UEFI, so enable the setting",
+      "body": [
+        "This is the most common case. Dell describes UEFI with Off as UEFI mode being active but Secure Boot disabled in the BIOS. Restart into the firmware: in Windows, hold Shift while you select Restart, then choose Troubleshoot, Advanced options, UEFI Firmware Settings. Microsoft says the Secure Boot option is usually on the Security, Boot or Authentication tab. Set it to Enabled, save and exit.",
+        "The label varies by maker. Dell says to tap F2 at the Dell logo, set Secure Boot to Enabled and choose Apply or Save and Exit. On ASUS motherboards, open Advanced Mode, go to Boot, then Secure Boot, and change OS Type from Other OS to Windows UEFI mode; ASUS says Other OS is the default and leaves Secure Boot off. ASRock owners can follow our [ASRock Secure Boot](/asrock-secure-boot/) page."
+      ]
+    },
+    {
+      "h": "Fix 2: The setting is on but the state stays Off, so load the default keys",
+      "body": [
+        "Secure Boot needs keys in the firmware before it can enforce anything. Microsoft's OEM guidance requires the firmware to report Secure Boot as enabled and Setup Mode as off, with a platform key (PK) and the signature databases installed. ASUS shows this on its own Secure Boot page: the BIOS state line reads User when keys are installed and Setup when they are not, and its own table lists Setup mode with cleared keys as Secure Boot Off even with Windows UEFI mode selected.",
+        "Microsoft's re-enable steps cover this: on some PCs, select Custom, then load the Secure Boot keys that are built into the PC. The exact menu item differs by brand, so look for a Key Management or similar page next to the Secure Boot switch. If the PC still will not let you enable it, Microsoft suggests resetting the BIOS to factory settings."
+      ]
+    },
+    {
+      "h": "Fix 3: State is Unsupported and BIOS Mode is Legacy, so move to UEFI first",
+      "body": [
+        "Dell says Legacy with Unsupported means the computer is in legacy mode, which does not support Secure Boot. Secure Boot only works when the firmware boots in UEFI mode, so turning on the Secure Boot switch alone does nothing here.",
+        "Do not just flip the boot mode. Dell warns that switching Boot Mode from Legacy to UEFI makes the current Windows installation unbootable. A legacy install sits on an MBR disk, and UEFI boot needs GPT. Microsoft's MBR2GPT tool, built into Windows, converts the system disk from MBR to GPT without modifying or deleting data. After it finishes, Microsoft says the firmware must be switched to boot in UEFI mode, which on many boards means disabling CSM. Then apply Fix 1 and check msinfo32 again. The section below has the commands."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Where Do You See Secure Boot State?",
+      "body": [
+        "The usual place is System Information. Press Windows+R, type msinfo32 and press Enter, or search the Start menu for System Information. On the System Summary page, find two lines: BIOS Mode and Secure Boot State. Dell and ASUS both point to msinfo32 for this check, and Dell reads the two lines together.",
+        "The second place is PowerShell. Microsoft documents a cmdlet called Confirm-SecureBootUEFI. Open PowerShell as administrator and run it. Microsoft says it returns True if the computer supports Secure Boot and it is enabled, and False if the computer supports Secure Boot and it is disabled. On a PC that does not support Secure Boot, or that is a BIOS (non-UEFI) computer, it shows 'Cmdlet not supported on this platform'. If you run it without administrator rights you get 'Unable to set proper privileges. Access was denied', which says nothing about Secure Boot itself.",
+        "Do not confuse the Windows line with the Secure Boot State line inside the firmware menu. On ASUS boards that firmware line is greyed out and reads User or Setup, which describes whether keys are installed, not whether Windows booted with Secure Boot on."
+      ]
+    },
+    {
+      "h": "What Do On, Off and Unsupported Mean?",
+      "body": [
+        "Read Secure Boot State together with BIOS Mode. The pairing tells you both the result and the cause. Dell's support article spells out the three combinations, and Microsoft's PowerShell cmdlet maps to the same three outcomes."
+      ],
+      "table": {
+        "caption": "Secure Boot State values in msinfo32 and what to do",
+        "head": [
+          "BIOS Mode",
+          "Secure Boot State",
+          "What it means",
+          "PowerShell result",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "UEFI",
+            "On",
+            "Secure Boot is enabled and running",
+            "True",
+            "Nothing"
+          ],
+          [
+            "UEFI",
+            "Off",
+            "UEFI is active but Secure Boot is disabled, or no keys are loaded",
+            "False",
+            "Fix 1, then Fix 2 if needed"
+          ],
+          [
+            "Legacy",
+            "Unsupported",
+            "PC boots in legacy (CSM) mode, which does not support Secure Boot",
+            "Cmdlet not supported on this platform",
+            "Fix 3: convert to GPT, switch to UEFI, then Fix 1"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Does Secure Boot State Say Off?",
+      "body": [
+        "There are two common causes, and both live in the firmware, not in Windows.",
+        "The first is that the Secure Boot setting is disabled. Some makers word the switch indirectly: ASUS boards default to OS Type: Other OS, which leaves Secure Boot off. Someone may also have turned it off to install Linux or an older graphics card. Microsoft notes that after Secure Boot has been off and other software or hardware installed, you may need to uninstall that hardware or software, or even restore the PC to its original state, before it can be turned back on.",
+        "The second is that the setting is enabled but the board is in Setup Mode with no platform key. Microsoft's guidance for PC makers says the platform key is what signs updates to the key database and can turn Secure Boot off, and that the firmware must report Setup Mode as off for Secure Boot to be in force. ASUS's own table shows the result: with keys cleared the board reads Setup, and Secure Boot is Off even with Windows UEFI mode selected, so the switch looks enabled while Windows still reports Off. Loading the factory keys (Fix 2) solves it."
+      ]
+    },
+    {
+      "h": "Why Does Secure Boot State Say Unsupported?",
+      "body": [
+        "In almost every case it is BIOS Mode: Legacy. The PC boots through the Compatibility Support Module, the firmware's old BIOS emulation, and Secure Boot is a UEFI feature that simply does not run in that mode. Dell's article describes exactly this pairing. Microsoft's PowerShell documentation gives the less common second reason: a computer that does not support Secure Boot at all, such as an older BIOS-only machine.",
+        "Unsupported with BIOS Mode Legacy does not prove the motherboard lacks Secure Boot; it cannot engage while Windows boots in legacy mode. Check the drive's partition style before you change anything. Microsoft lists three ways: Disk Management (the Volumes tab of the disk's Properties shows Partition style), the PowerShell command Get-Disk, or DiskPart, where list disk puts an asterisk in the Gpt column for GPT disks. A legacy install is almost always on an MBR disk.",
+        "If you plan to change the boot mode, it also helps to know your firmware version; see [how to check your BIOS version](/how-to-check-bios-version/)."
+      ]
+    },
+    {
+      "h": "How Do You Convert to GPT Without Reinstalling Windows?",
+      "body": [
+        "Use MBR2GPT, which Microsoft includes in Windows\\System32 on supported versions of Windows. It converts the system disk from MBR to GPT without modifying or deleting data. By default it runs from the Windows Preinstallation Environment; the /allowFullOS option lets it run from inside Windows, in which case it creates a new EFI system partition by shrinking the Windows partition.",
+        "Open Command Prompt as administrator. Run mbr2gpt /validate /allowFullOS first; it only checks the disk and reports whether it can be converted. If validation passes, run mbr2gpt /convert /allowFullOS. The tool itself warns that the change cannot be undone and that the disk can then only be booted in GPT mode. When it finishes, restart into the firmware, switch the boot mode to UEFI (usually by disabling CSM), save, and boot Windows. Then enable Secure Boot.",
+        "Microsoft lists conditions the disk must meet, including no more than three primary partitions, no extended or logical partitions, and one active system partition. If any check fails, nothing is changed and an error is returned. BitLocker-encrypted disks can be converted only while protection is suspended, and Microsoft says the existing protectors must be deleted and recreated afterwards. Back up first: Dell's advice for a legacy-to-UEFI switch is to back up all personal data before you continue."
+      ],
+      "list": [
+        "Check the disk: mbr2gpt /validate /allowFullOS",
+        "Convert it: mbr2gpt /convert /allowFullOS",
+        "Restart into the firmware and set the boot mode to UEFI (CSM off)",
+        "Boot Windows, then set Secure Boot to Enabled and confirm in msinfo32"
+      ]
+    },
+    {
+      "h": "Does Windows 11 Need Secure Boot State On?",
+      "body": [
+        "Microsoft's wording is that the system firmware must be 'UEFI, Secure Boot capable'. Its support page on Windows 11 and Secure Boot says the PC must be Secure Boot capable by having UEFI/BIOS enabled. Capable is the key word: the requirement is about the firmware supporting Secure Boot in UEFI mode. Microsoft also lists TPM version 2.0 as a separate requirement; see [how to enable TPM 2.0](/how-to-enable-tpm-2-0/).",
+        "So a Secure Boot State of Off on a UEFI PC is a setting you can change, and Microsoft's disable guidance accepts that you may turn it off temporarily. Unsupported is the reading to fix before an upgrade, because it means the PC is not booting in UEFI mode. Microsoft's support page describes moving from Legacy BIOS (also called CSM mode) to UEFI, and says that if the firmware offers both, UEFI should be the first or only option.",
+        "Software can set a higher bar than Windows. Some games with kernel anti-cheat check that the state actually reads On, not just that the PC is capable. Our [enable guide](/how-to-enable-secure-boot/) covers those cases."
+      ]
+    },
+    {
+      "h": "How Do You Get Into the Firmware to Change It?",
+      "body": [
+        "The brand-neutral way is from Windows. Microsoft's steps: open Settings, System, Recovery, choose Restart now under Advanced startup, then Troubleshoot, Advanced options, UEFI Firmware Settings, and Restart. Holding Shift while you click Restart on the power menu reaches the same screen.",
+        "You can also press a key during startup. Microsoft names F1, F2, F12 and Esc as common keys, Dell says F2 at the Dell logo, and ASUS desktop boards use Delete. Our guide on [how to enter the BIOS](/how-to-enter-bios/) lists the key for each major brand, and [how to enter Dell BIOS](/how-to-enter-dell-bios/) covers Dell PCs in more detail.",
+        "Microsoft warns that the BIOS menu is designed for advanced users and that a wrong setting can stop the PC from starting correctly. Change only the Secure Boot and boot mode settings this page describes, and follow your maker's instructions for anything else."
+      ]
+    },
+    {
+      "h": "Does Secure Boot State On Mean You Are Up to Date?",
+      "body": [
+        "Not entirely. On tells you Secure Boot is enforcing, but the keys it trusts are certificates with expiry dates. Microsoft says the Secure Boot certificates issued in 2011 expire during 2026: the KEK CA 2011 on June 24, the UEFI CA 2011 on June 27, and the Windows Production PCA 2011 on October 19.",
+        "Microsoft says most Windows devices will receive the updated 2023 certificates automatically. Devices without them keep starting and running normally, but do not receive new early-boot protections. Keeping Windows updated is the practical step. Your Secure Boot State line will still read On either way."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Switching the boot mode to UEFI before converting the disk",
+      "Dell warns that changing Boot Mode from Legacy to UEFI makes the current Windows install unbootable. If msinfo32 says Legacy and Unsupported, run MBR2GPT first, then change the firmware. If you already flipped it and Windows will not start, switch back to Legacy to boot again."
+    ],
+    [
+      "Reading the BIOS state line instead of Windows",
+      "On ASUS boards the firmware's Secure Boot State line shows User or Setup, a key status that cannot be set by hand. It is not the same as Windows reporting On. Confirm the result in msinfo32 or with Confirm-SecureBootUEFI after you save."
+    ],
+    [
+      "Running Confirm-SecureBootUEFI without admin rights",
+      "Without administrator rights, Microsoft says the cmdlet reports that access was denied. That is a permissions error, not a Secure Boot result. Right-click PowerShell, choose Run as administrator and run it again."
+    ],
+    [
+      "Converting an encrypted disk with BitLocker active",
+      "Microsoft says MBR2GPT converts BitLocker-encrypted disks only while protection is suspended, and the protectors must then be deleted and recreated. Find your recovery key before you start, and suspend BitLocker before converting or changing firmware settings."
+    ]
+  ],
+  "bottomLine": "Secure Boot State lives on the System Summary page of msinfo32 and has three values. On means it is running. Off with BIOS Mode UEFI is a firmware setting: enable Secure Boot, and load the default keys if the board is in Setup Mode. Unsupported with BIOS Mode Legacy means legacy CSM boot: convert the disk with MBR2GPT, switch the firmware to UEFI, then enable Secure Boot. Windows 11 asks for a Secure Boot capable UEFI PC, so Unsupported is the one to fix first.",
+  "faqs": [
+    {
+      "q": "What is Secure Boot State?",
+      "a": "It is the line in System Information (msinfo32) that reports whether Secure Boot is active on the current boot. It reads On, Off or Unsupported, and the BIOS Mode line just above it explains why."
+    },
+    {
+      "q": "How do I turn Secure Boot State on?",
+      "a": "Restart into UEFI Firmware Settings, find Secure Boot on the Security, Boot or Authentication tab and set it to Enabled, then save. If BIOS Mode says Legacy, convert the disk to GPT with MBR2GPT and switch the firmware to UEFI first. Full steps are in our enable guide."
+    },
+    {
+      "q": "Why is Secure Boot State Off when Secure Boot is enabled in the BIOS?",
+      "a": "The board probably has no Secure Boot keys loaded, so it sits in Setup Mode and does not enforce anything. Microsoft's fix is to choose Custom and load the keys built into the PC, or reset the BIOS to factory settings if it will not enable."
+    },
+    {
+      "q": "What does Secure Boot State Unsupported mean?",
+      "a": "Usually that Windows is booting in Legacy (CSM) mode, which does not support Secure Boot. Dell describes BIOS Mode Legacy with Unsupported this way. Less often, the PC is an older BIOS-only machine without Secure Boot support at all."
+    },
+    {
+      "q": "How do I check Secure Boot state in PowerShell?",
+      "a": "Open PowerShell as administrator and run Confirm-SecureBootUEFI. Microsoft says True means Secure Boot is enabled, False means it is supported but disabled, and 'Cmdlet not supported on this platform' means a non-UEFI PC or one without Secure Boot support."
+    },
+    {
+      "q": "Does Windows 11 require Secure Boot to be on?",
+      "a": "Microsoft's requirement is firmware that is 'UEFI, Secure Boot capable'. A UEFI PC with the state Off meets that wording, but an Unsupported reading from legacy boot needs fixing. Some games set a higher bar and require the state to read On."
+    },
+    {
+      "q": "Will turning Secure Boot State on delete my files?",
+      "a": "Enabling the setting does not touch your files. The risk is changing the boot mode: Dell says switching from Legacy to UEFI makes the current install unbootable. Microsoft's MBR2GPT converts the disk without deleting data, but back up first."
+    },
+    {
+      "q": "Can I check Secure Boot State from the BIOS?",
+      "a": "Some boards show a Secure Boot State line in the firmware, but it may mean something different. ASUS's line reads User or Setup to show whether keys are installed. Windows' msinfo32 is the reliable check for whether Secure Boot is actually on."
+    }
+  ],
+  "sources": [
+    "Microsoft Learn: Confirm-SecureBootUEFI (SecureBoot module)",
+    "Microsoft Learn: Secure boot (OEM guidance)",
+    "Microsoft Learn: Disabling Secure Boot",
+    "Microsoft Learn: MBR2GPT",
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft: Windows 11 specifications and system requirements",
+    "Microsoft support: Windows Secure Boot certificate expiration and CA updates",
+    "Dell support: How to enable Secure Boot on your Dell device",
+    "ASUS support FAQ: How to enable or disable Secure Boot (motherboards)"
+  ],
+  "related": [
+    "how-to-enable-secure-boot",
+    "how-to-disable-secure-boot",
+    "asrock-secure-boot",
+    "how-to-enable-tpm-2-0",
+    "how-to-enter-bios",
+    "how-to-check-bios-version",
+    "how-to-enter-dell-bios",
+    "bios-mode"
+  ]
+}
