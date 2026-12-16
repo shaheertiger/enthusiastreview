@@ -1,0 +1,289 @@
+{
+  "slug": "virtual-machine-platform",
+  "type": "article",
+  "kind": "howto",
+  "category": "processors",
+  "published": "2026-12-16",
+  "title": "Virtual Machine Platform: How to Enable It in 3 Ways",
+  "h1": "Virtual Machine Platform",
+  "query": "virtual machine platform",
+  "description": "Enable Virtual Machine Platform 3 ways: the Windows Features dialog, one DISM command or wsl --install, after CPU virtualization is on in the BIOS.",
+  "dek": "What the Virtual Machine Platform feature in Windows does, how it differs from Hyper-V, the commands Microsoft documents to turn it on, check it and turn it off, and how to fix error 0x80370102.",
+  "quickAnswer": "Virtual Machine Platform is an optional Windows feature that WSL 2 needs. Open Start, type Windows features, choose Turn Windows features on or off, tick Virtual Machine Platform, select OK and restart. From an administrator PowerShell window, Microsoft's command is dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart, followed by a restart. CPU virtualization must also be enabled in the BIOS.",
+  "intro": [
+    "This guide is for anyone who has been told to turn on Virtual Machine Platform, usually by a WSL 2 install that failed with error 0x80370102, or by Microsoft's own Enable virtualization article. It is one checkbox in Windows, but it only works when the CPU's virtualization is already switched on in the firmware.",
+    "We cover what the feature is, how Microsoft describes its link to Hyper-V, three ways to enable it, how to check that it is on, how to turn it off and the errors Microsoft documents. The firmware side is covered in our guide on [how to enable virtualization](/how-to-enable-virtualization/), so we only summarize it here."
+  ],
+  "stepsHeading": "How to Enable Virtual Machine Platform, Step by Step",
+  "steps": [
+    {
+      "h": "Make sure CPU virtualization is on first",
+      "body": [
+        "Microsoft's manual WSL install page says your machine will require virtualization capabilities to use Virtual Machine Platform. That means Intel VT-x or AMD-V (usually labeled SVM Mode) must be enabled in the BIOS or UEFI. Many PCs ship with it on, and Microsoft says it is already enabled on Surface devices.",
+        "If you are not sure, follow the checks in [how to enable virtualization](/how-to-enable-virtualization/) before you go further. Enabling the Windows feature on a PC with virtualization switched off in the firmware is the most common reason WSL 2 still fails afterward."
+      ]
+    },
+    {
+      "h": "Method 1: tick it in Windows Features",
+      "body": [
+        "Microsoft Support's steps: open the Start menu, type Windows features and select Turn Windows features on or off. In the Windows Features window, find Virtual Machine Platform, select it and select OK. Windows may ask you to restart; do it, because the feature is not active until you do.",
+        "The same window is reachable from Control Panel, Programs, Programs and Features, Turn Windows features on or off. Do not confuse Virtual Machine Platform with the separate Windows Hypervisor Platform entry, which is a different feature in the same list."
+      ]
+    },
+    {
+      "h": "Method 2: run the DISM command",
+      "body": [
+        "Open PowerShell as administrator (Start, type PowerShell, right-click it and choose Run as administrator) and run the command from Microsoft's manual WSL install page: dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart. Then restart the PC.",
+        "The /all switch enables any parent features the feature depends on, and /norestart stops DISM from rebooting on its own, which is why you restart yourself. The PowerShell cmdlet that does the same job is Enable-WindowsOptionalFeature, which takes the same feature name through its -Online and -FeatureName parameters, with -All and -NoRestart as optional switches."
+      ]
+    },
+    {
+      "h": "Method 3: let wsl --install do it",
+      "body": [
+        "If you are turning on Virtual Machine Platform for WSL, Microsoft's simplest route is one command. On Windows 10 version 2004 (build 19041) or later, or Windows 11, open PowerShell as administrator, run wsl --install and restart. Microsoft says the command enables the features necessary to run WSL and installs Ubuntu, and new installs are set to WSL 2 by default.",
+        "Microsoft notes that wsl --install only works when WSL is not installed at all. If it prints the WSL help text instead, WSL is already present, and you can enable Virtual Machine Platform with Method 1 or 2 and then install a distribution with wsl --install -d followed by its name."
+      ]
+    },
+    {
+      "h": "Restart and confirm it is on",
+      "body": [
+        "After the restart, reopen Turn Windows features on or off and check that Virtual Machine Platform is still ticked, or run one of the commands in the section on checking below. For WSL, run wsl -l -v in PowerShell: the VERSION column shows 2 for distributions running on WSL 2."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Virtual Machine Platform in Windows?",
+      "body": [
+        "Virtual Machine Platform is an optional component of Windows 10 and Windows 11. Microsoft's WSL FAQ describes it as a subset of Hyper-V architecture, provided as an optional component and available on all Desktop SKUs, which includes the Home editions. Its internal feature name, used in DISM and PowerShell, is VirtualMachinePlatform.",
+        "The main thing that uses it is WSL 2. Microsoft says WSL 2 runs a real Linux kernel inside a lightweight utility virtual machine that Windows manages for you, and its FAQ says WSL 2 needs two features enabled: Virtual Machine Platform and Windows Subsystem for Linux. WSL 1 does not use a virtual machine, so it does not need Virtual Machine Platform.",
+        "Microsoft Support's Enable virtualization article is broader. It says virtualization lets a Windows device emulate a different operating system, like Android or Linux, and puts turning on Virtual Machine Platform as the Windows-side step after enabling virtualization in the firmware. It also notes that the steps may apply if you upgraded from Windows 10 to Windows 11."
+      ]
+    },
+    {
+      "h": "Virtual Machine Platform vs Hyper-V: What Is the Difference?",
+      "body": [
+        "Hyper-V is Microsoft's full virtualization product: the hypervisor plus Hyper-V Manager and the tools to create and run your own virtual machines. Microsoft lists it for Windows 10 or 11 Pro or Enterprise only and says the Hyper-V role cannot be installed on Windows 10 Home or Windows 11 Home.",
+        "Virtual Machine Platform is the smaller piece. Microsoft calls it a subset of Hyper-V architecture that WSL 2 uses for its virtualization, and it is available on Home as well. You get no Hyper-V Manager and no way to build general-purpose virtual machines from it; it exists so that features such as WSL 2 can run their managed virtual machine.",
+        "Windows Hypervisor Platform is a third, separate checkbox. Microsoft's WSL FAQ says it exposes a set of APIs that third-party virtualization apps can use to run on top of the Hyper-V architecture, naming the Google Android Emulator and VirtualBox 6 and later. Microsoft's .NET MAUI documentation uses Hyper-V and Windows Hypervisor Platform to accelerate the Android emulator, not Virtual Machine Platform."
+      ],
+      "table": {
+        "caption": "Three similar-sounding Windows features, per Microsoft's documentation",
+        "head": [
+          "Feature",
+          "What Microsoft says it is for",
+          "Windows editions",
+          "Feature name"
+        ],
+        "rows": [
+          [
+            "Virtual Machine Platform",
+            "A subset of Hyper-V architecture that WSL 2 uses",
+            "All Desktop SKUs, including Home",
+            "VirtualMachinePlatform"
+          ],
+          [
+            "Hyper-V",
+            "Creating and running your own virtual machines",
+            "Windows 10 or 11 Pro or Enterprise; not Home",
+            "Microsoft-Hyper-V"
+          ],
+          [
+            "Windows Hypervisor Platform",
+            "APIs that third-party apps such as the Android Emulator use",
+            "Listed in Turn Windows features on or off",
+            "Not covered on this page"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Are the Requirements for Virtual Machine Platform?",
+      "body": [
+        "There are three, and the first is the one people miss. Hardware virtualization must be enabled in the BIOS or UEFI: Intel Virtualization Technology (VT-x) on Intel, SVM Mode (AMD-V) on AMD. Microsoft's troubleshooting page says the setting will most likely be under CPU-related options. Our [virtualization guide](/how-to-enable-virtualization/) covers where ASUS, Dell and others put it, and [how to enter BIOS](/how-to-enter-bios/) covers getting there.",
+        "Second, the CPU needs Second Level Address Translation (SLAT) for WSL 2. Microsoft says SLAT arrived with Intel Nehalem (first-generation Core) and AMD Opteron processors, and that older CPUs such as the Intel Core 2 Duo cannot run WSL 2 even if Virtual Machine Platform installs successfully.",
+        "Third, the Windows version. For WSL 2, Microsoft lists Windows 10 version 1903 build 18362.1049 or later on x64, version 2004 build 19041 or later on Arm64, or Windows 11. The one-line wsl --install route needs Windows 10 version 2004 (build 19041) or later."
+      ],
+      "table": {
+        "caption": "What Microsoft lists for Virtual Machine Platform and WSL 2",
+        "head": [
+          "Requirement",
+          "Detail",
+          "Where to check"
+        ],
+        "rows": [
+          [
+            "CPU virtualization",
+            "Intel VT-x or AMD-V (SVM Mode) enabled in firmware",
+            "systeminfo or Task Manager; see our virtualization guide"
+          ],
+          [
+            "SLAT",
+            "Intel Nehalem (1st-gen Core) or newer, AMD Opteron or newer",
+            "systeminfo, Hyper-V Requirements section"
+          ],
+          [
+            "Windows 10 x64",
+            "Version 1903, build 18362.1049 or later",
+            "Windows key + R, winver"
+          ],
+          [
+            "Windows 10 Arm64",
+            "Version 2004, build 19041 or later",
+            "Windows key + R, winver"
+          ],
+          [
+            "Windows 11",
+            "Any version",
+            "Windows key + R, winver"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Check if Virtual Machine Platform Is Enabled?",
+      "body": [
+        "The quickest check is the Windows Features window: if the Virtual Machine Platform box is ticked, the feature is enabled. If you ticked it but have not restarted since, restart before you trust the result.",
+        "From an administrator PowerShell window, Get-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform returns details for the feature, including its state. Microsoft documents Get-WindowsOptionalFeature with -Online for the running system and -FeatureName for one feature. The DISM equivalent is dism /online /get-featureinfo /featurename:VirtualMachinePlatform, built from DISM's documented /Get-FeatureInfo option.",
+        "A working WSL 2 install is the practical proof. Run wsl -l -v; if your distribution shows VERSION 2 and starts, Virtual Machine Platform and firmware virtualization are both doing their jobs."
+      ]
+    },
+    {
+      "h": "How Do You Turn Off Virtual Machine Platform?",
+      "body": [
+        "Reverse Method 1: open Turn Windows features on or off, clear the Virtual Machine Platform box, select OK and restart. From an administrator prompt, DISM's documented /Disable-Feature option does the same: dism /online /disable-feature /featurename:VirtualMachinePlatform, then restart. In PowerShell, the matching cmdlet is Disable-WindowsOptionalFeature with -Online and -FeatureName VirtualMachinePlatform.",
+        "Know what stops working. WSL 2 distributions need Virtual Machine Platform, so they will fail to start with error 0x80370102 until you turn it back on. WSL 1 distributions keep working. You can switch a distribution to WSL 1 with wsl --set-version followed by its name and 1 before you disable the feature.",
+        "Turning off Virtual Machine Platform alone may not free the CPU's virtualization for an older third-party hypervisor. Microsoft's .NET MAUI documentation notes that several Windows features enable Hyper-V implicitly, so check Hyper-V, Windows Hypervisor Platform and Windows Sandbox in the same list as well."
+      ]
+    },
+    {
+      "h": "How Do You Fix Error 0x80370102?",
+      "body": [
+        "The full message is Error: 0x80370102 The virtual machine could not be started because a required feature is not installed. Microsoft's first instruction is to enable the Virtual Machine Platform Windows feature and make sure virtualization is enabled in the BIOS. Its troubleshooting list then goes in this order:",
+        "Check the Hyper-V system requirements, including SLAT. If Windows itself is running in a virtual machine, enable nested virtualization on the host: Microsoft's PowerShell command is Set-VMProcessor -VMName followed by the VM's name and -ExposeVirtualizationExtensions $true. Follow your PC maker's steps to enable virtualization in the firmware. Restart after enabling Virtual Machine Platform.",
+        "If all of that is done, check that the hypervisor is set to launch. In an elevated PowerShell window run bcdedit /enum | findstr -i hypervisorlaunchtype. If it shows hypervisorlaunchtype Off, run bcdedit /set hypervisorlaunchtype Auto and restart. Microsoft also says third-party hypervisors must be on versions that support Hyper-V, VMware 15.5.5 or later and VirtualBox 6 or later, or be turned off. On an Azure virtual machine, Trusted Launch must be disabled, because Microsoft says nested virtualization is not supported with it."
+      ],
+      "table": {
+        "caption": "WSL install errors Microsoft lists and its fix for each",
+        "head": [
+          "Error",
+          "What Microsoft says causes it",
+          "Microsoft's fix"
+        ],
+        "rows": [
+          [
+            "0x80370102",
+            "A required feature is not installed, or virtualization is off",
+            "Enable Virtual Machine Platform, enable virtualization in the BIOS, restart"
+          ],
+          [
+            "0x80070003",
+            "Listed with 0x80370102 for virtualization; also distributions stored off the system drive",
+            "Enable BIOS virtualization; keep distributions on the system drive (usually C:)"
+          ],
+          [
+            "0x8007019e",
+            "The Windows Subsystem for Linux component is not enabled",
+            "Tick Windows Subsystem for Linux in Turn Windows features on or off"
+          ],
+          [
+            "hypervisorlaunchtype Off",
+            "The hypervisor is disabled in the boot configuration",
+            "bcdedit /set hypervisorlaunchtype Auto, then restart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Does Virtual Machine Platform Affect VirtualBox or VMware?",
+      "body": [
+        "It can. Microsoft's WSL FAQ says some third-party applications cannot work while Hyper-V is in use, which means they will not run when WSL 2 is enabled, and names VMware and VirtualBox. It adds that both have since released versions that support Hyper-V and WSL 2.",
+        "Microsoft's comparison page is more specific: WSL 2 works with VMware 15.5.5 and later, and although VirtualBox 6 and later state WSL support, Microsoft says there are still significant challenges that make it unsupported. If an older virtual machine app stops starting VMs after you enable Virtual Machine Platform, update it first. Microsoft's Hyper-V install guide gives the same warning for the full Hyper-V feature."
+      ]
+    },
+    {
+      "h": "Do You Need Virtual Machine Platform for Android Apps?",
+      "body": [
+        "Not any more for the Microsoft Store route. Windows Subsystem for Android, which ran Android apps from the Amazon Appstore on Windows 11, listed virtualization as a setting that needs to be enabled, but Microsoft says that starting March 5, 2025, Windows Subsystem for Android and the Amazon Appstore are no longer available in the Microsoft Store.",
+        "For Android development, Microsoft's .NET MAUI documentation recommends the Windows Hypervisor Platform to accelerate the Android emulator, which on Windows 10 October 2018 Update and later it says Hyper-V uses automatically. That is a different checkbox from Virtual Machine Platform, so check which one your emulator's documentation asks for."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Ticking the box while BIOS virtualization is off",
+      "Virtual Machine Platform installs fine on a PC with VT-x or SVM Mode disabled, then WSL 2 fails with 0x80370102. Microsoft's fix always pairs the two steps: enable the Windows feature and enable virtualization in the firmware. Check the firmware first with our virtualization guide."
+    ],
+    [
+      "Skipping the restart",
+      "Microsoft's DISM command uses /norestart, and Microsoft's troubleshooting list says to restart after enabling Virtual Machine Platform. Until you do, the feature is not active and WSL 2 behaves as if it were missing. Restart, then run wsl -l -v."
+    ],
+    [
+      "Enabling Windows Hypervisor Platform instead",
+      "Windows Hypervisor Platform and Virtual Machine Platform sit next to each other in Turn Windows features on or off. They are different features: WSL 2 needs Virtual Machine Platform, while Microsoft links Windows Hypervisor Platform to third-party apps such as the Android Emulator."
+    ],
+    [
+      "Thinking you need Windows Pro",
+      "Hyper-V needs Pro or Enterprise, but Microsoft says Virtual Machine Platform is available on all Desktop SKUs and WSL 2 runs on Windows 10 Home and Windows 11 Home. There is no need to upgrade your edition to run WSL 2."
+    ]
+  ],
+  "bottomLine": "Virtual Machine Platform is the Windows feature that lets WSL 2 run its managed Linux virtual machine. Microsoft describes it as a subset of Hyper-V that works on Home as well as Pro. Turn on CPU virtualization in the BIOS first, then tick Virtual Machine Platform in Turn Windows features on or off, or run dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart as administrator, and restart. If WSL 2 then shows 0x80370102, recheck the BIOS setting, SLAT support and the hypervisorlaunchtype boot setting.",
+  "faqs": [
+    {
+      "q": "What is Virtual Machine Platform in Windows 11?",
+      "a": "It is an optional Windows feature that provides a subset of Hyper-V architecture, according to Microsoft's WSL FAQ. WSL 2 uses it to run its Linux kernel in a lightweight managed virtual machine. It is available on all desktop editions, including Windows 11 Home, and is turned on in Turn Windows features on or off."
+    },
+    {
+      "q": "How do I enable Virtual Machine Platform?",
+      "a": "Open Start, type Windows features, select Turn Windows features on or off, tick Virtual Machine Platform, select OK and restart. Or run dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart in an administrator PowerShell window and restart. CPU virtualization must be enabled in the BIOS for it to work."
+    },
+    {
+      "q": "Is Virtual Machine Platform the same as Hyper-V?",
+      "a": "No. Microsoft calls Virtual Machine Platform a subset of Hyper-V architecture. Hyper-V is the full product with Hyper-V Manager for building your own virtual machines, and Microsoft says it cannot be installed on Windows 10 Home or Windows 11 Home. Virtual Machine Platform is available on Home and mainly serves WSL 2."
+    },
+    {
+      "q": "Should I enable Virtual Machine Platform?",
+      "a": "Enable it if you use WSL 2 or an app that asks for it. Microsoft Support lists it as the Windows step after turning on virtualization in the firmware. If you only use older VirtualBox or VMware versions, Microsoft warns they may not run while Hyper-V-based features are on, so update those first."
+    },
+    {
+      "q": "Why is Virtual Machine Platform not working after I enabled it?",
+      "a": "The most common cause is CPU virtualization switched off in the BIOS. Microsoft's fix for error 0x80370102 is to enable both the feature and BIOS virtualization, then restart. Also check that the CPU supports SLAT and that bcdedit shows hypervisorlaunchtype set to Auto rather than Off."
+    },
+    {
+      "q": "Does Windows 11 Home have Virtual Machine Platform?",
+      "a": "Yes. Microsoft's WSL FAQ says Virtual Machine Platform is available on all Desktop SKUs and that WSL 2 is available on Windows 10 Home and Windows 11 Home. Hyper-V is the feature Home lacks, not Virtual Machine Platform."
+    },
+    {
+      "q": "Can I turn off Virtual Machine Platform?",
+      "a": "Yes. Clear its box in Turn Windows features on or off and restart, or run dism /online /disable-feature /featurename:VirtualMachinePlatform as administrator and restart. WSL 2 distributions will not start until you turn it back on. WSL 1 distributions are not affected, because WSL 1 does not use a virtual machine."
+    },
+    {
+      "q": "Does Virtual Machine Platform slow down gaming?",
+      "a": "Microsoft does not publish a gaming performance figure for Virtual Machine Platform. What it does document is a compatibility issue: older VirtualBox and VMware versions may not run while Hyper-V-based features are on. If you suspect a problem with a specific game or anti-cheat tool, check that publisher's support page."
+    }
+  ],
+  "sources": [
+    "Microsoft Support: Enable virtualization on Windows",
+    "Microsoft Learn: Manual installation steps for older versions of WSL",
+    "Microsoft Learn: Install WSL",
+    "Microsoft Learn: FAQ's about Windows Subsystem for Linux",
+    "Microsoft Learn: Comparing WSL Versions",
+    "Microsoft Learn: Troubleshooting Windows Subsystem for Linux",
+    "Microsoft Learn: Install Hyper-V in Windows and Windows Server",
+    "Microsoft Learn: Enable-WindowsOptionalFeature (DISM PowerShell module)",
+    "Microsoft Learn: Get-WindowsOptionalFeature (DISM PowerShell module)",
+    "Microsoft Learn: Disable-WindowsOptionalFeature (DISM PowerShell module)",
+    "Microsoft Learn: DISM Operating System Package Servicing Command-Line Options",
+    "Microsoft Learn: Enable hardware acceleration for the Android emulator (.NET MAUI)",
+    "Microsoft Learn: Windows Subsystem for Android (previous versions)",
+    "Microsoft Support: Windows Subsystem for Android device requirements"
+  ],
+  "related": [
+    "how-to-enable-virtualization",
+    "how-to-enter-bios",
+    "how-to-enable-tpm-2-0",
+    "how-to-enable-secure-boot",
+    "how-to-enter-dell-bios",
+    "how-to-enter-hp-bios"
+  ]
+}
