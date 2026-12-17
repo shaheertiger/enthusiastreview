@@ -1,0 +1,365 @@
+{
+  "slug": "memory-integrity",
+  "type": "article",
+  "kind": "howto",
+  "category": "processors",
+  "published": "2026-12-17",
+  "title": "Memory Integrity: How to Turn It On (and 3 Fixes If It Won't)",
+  "h1": "Memory Integrity",
+  "query": "memory integrity",
+  "description": "Memory integrity is 1 toggle in Windows Security under Core isolation. It needs CPU virtualization on in the BIOS and no incompatible drivers to switch on.",
+  "dek": "What Core isolation and Memory integrity (HVCI) do according to Microsoft, the hardware they need, how to turn them on and off, why the toggle stays off or greyed out, and how to check virtualization-based security in msinfo32.",
+  "quickAnswer": "Memory integrity, also called Hypervisor-protected Code Integrity (HVCI), is a Core isolation feature in Windows Security. To turn it on, open Windows Security, go to Device security, select Core isolation details, switch Memory integrity on and restart. It needs CPU virtualization enabled in the BIOS or UEFI. If it will not turn on, Windows usually reports an incompatible driver: update that driver or remove the device or app that uses it.",
+  "intro": [
+    "This guide is for anyone who opened Windows Security and found Memory integrity switched off, greyed out or refusing to turn on, or who saw a message that a driver cannot load on this device. It is one toggle, but it depends on firmware settings and on every driver on the PC being compatible.",
+    "We cover what Core isolation and memory integrity are in Microsoft's words, the hardware Microsoft lists, how to turn the feature on and off, the three common reasons it will not turn on and how to check virtualization-based security (VBS) status. The firmware side is covered in our guide on [how to enable virtualization](/how-to-enable-virtualization/), so we only summarize it here."
+  ],
+  "stepsHeading": "How to Turn On Memory Integrity, Step by Step",
+  "steps": [
+    {
+      "h": "Make sure CPU virtualization is on in the firmware",
+      "body": [
+        "Microsoft Support lists one requirement on the Core isolation page itself: hardware virtualization must be enabled in your UEFI or BIOS. On Intel that setting is usually called Intel Virtualization Technology (VT-x); on AMD it is usually SVM Mode. Microsoft's memory integrity enablement page also lists virtualization enabled in the BIOS as a condition for turning the feature on by default.",
+        "If you are not sure whether it is on, follow the checks in [how to enable virtualization](/how-to-enable-virtualization/). Our [UEFI firmware settings](/uefi-firmware-settings/) guide covers how to reach the firmware menu from Windows."
+      ]
+    },
+    {
+      "h": "Open Core isolation in Windows Security",
+      "body": [
+        "Microsoft's path on Windows 11 is Start, Settings, Privacy and security, Windows Security, Device security, Core isolation details. On Windows 10 the first section is called Update and Security instead of Privacy and security. You can also open the Windows Security app directly and go to Device security, then Core isolation details."
+      ]
+    },
+    {
+      "h": "Switch Memory integrity on",
+      "body": [
+        "Set the Memory integrity toggle to On. If a driver is incompatible, Microsoft says memory integrity may not turn on and Windows Security may report the incompatible driver instead. Jump to the section on why memory integrity will not turn on if that happens."
+      ]
+    },
+    {
+      "h": "Restart and confirm",
+      "body": [
+        "Restart the PC so the change takes effect. Afterward, reopen Core isolation details and check the toggle still reads On, or run msinfo32 and look for memory integrity under the virtualization-based security entries at the bottom of System Summary, as described below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are Core Isolation and Memory Integrity?",
+      "body": [
+        "Core isolation is the heading in Windows Security for a group of protections. Microsoft Support says core isolation protects core Windows processes from malicious software by isolating them in memory and running them in a virtualized environment. Which features appear under it depends on your Windows version and hardware.",
+        "Memory integrity is the main one. Microsoft Support says it makes it harder for malicious programs to hijack your PC through low-level drivers, using hardware virtualization to verify code in an isolated environment before Windows runs it. Microsoft Learn explains the mechanism: memory integrity moves kernel mode code integrity decisions into a hypervisor-protected environment, so only validated code can run in kernel mode, and it restricts kernel memory allocations that could be used to compromise the system.",
+        "The same feature goes by several names. Microsoft says memory integrity is sometimes referred to as hypervisor-protected code integrity (HVCI) or hypervisor enforced code integrity, and that it was originally released as part of Device Guard. Device Guard is now only the name under which you still find the memory integrity and VBS settings in Group Policy and the registry."
+      ]
+    },
+    {
+      "h": "What Is Virtualization-Based Security (VBS)?",
+      "body": [
+        "Virtualization-based security is the layer memory integrity runs on. Microsoft Learn says VBS uses hardware virtualization and the Windows hypervisor to create an isolated virtual environment that becomes the root of trust of the OS, on the assumption that the kernel itself can be compromised. Windows then hosts security solutions inside that environment.",
+        "Memory integrity is one VBS feature. Others Microsoft lists include Credential Guard, which it says is available only on Enterprise and Education editions, and Kernel-mode Hardware-enforced Stack Protection, which Microsoft says requires memory integrity to be on and a CPU with Intel Control-Flow Enforcement Technology or AMD Shadow Stack.",
+        "Turning memory integrity on also brings the Microsoft vulnerable driver blocklist with it. Microsoft Support says the blocklist turns on automatically when memory integrity, Smart App Control or Windows S mode is on, and blocks drivers with known vulnerabilities, drivers signed with certificates used for malware and drivers that bypass the Windows security model."
+      ],
+      "table": {
+        "caption": "Features under Core isolation, per Microsoft Support",
+        "head": [
+          "Feature",
+          "What Microsoft says it does",
+          "What it needs"
+        ],
+        "rows": [
+          [
+            "Memory integrity (HVCI)",
+            "Verifies kernel code in an isolated environment before it runs",
+            "Hardware virtualization on in UEFI or BIOS; compatible drivers"
+          ],
+          [
+            "Kernel-mode Hardware-enforced Stack Protection",
+            "Blocks attacks that change return addresses in kernel memory",
+            "Memory integrity on; Intel CET or AMD Shadow Stack CPU"
+          ],
+          [
+            "Local Security Authority protection",
+            "Blocks untrusted software from running in or reading LSA",
+            "Toggle plus a reboot; on by default on new installs"
+          ],
+          [
+            "Microsoft vulnerable driver blocklist",
+            "Blocks drivers with known vulnerabilities",
+            "Turns on with memory integrity, Smart App Control or S mode"
+          ],
+          [
+            "Memory access protection",
+            "Stops devices on PCI-based ports such as Thunderbolt reading memory directly",
+            "Hardware support; shown when available"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Hardware Does Memory Integrity Need?",
+      "body": [
+        "For a home PC, the requirement Microsoft Support names is hardware virtualization enabled in the firmware. Microsoft's hardware documentation for PC makers goes further. It says VBS needs the Windows hypervisor, which runs only on 64-bit processors with virtualization extensions such as Intel VT-x and AMD-V, and that the CPU must support Second Level Address Translation (SLAT): Intel Extended Page Tables or AMD Rapid Virtualization Indexing.",
+        "The same page lists an IOMMU (Intel VT-d, AMD-Vi), TPM 2.0, Secure Boot enabled, UEFI firmware that reports a Memory Attributes Table, firmware SMM protections, Secure MOR revision 2 and memory integrity-compatible drivers. These are the components Microsoft asks PC makers to provide and configure. Our guides on [TPM 2.0](/how-to-enable-tpm-2-0/), [Secure Boot](/how-to-enable-secure-boot/) and [BIOS mode](/bios-mode/) cover checking the firmware-side items.",
+        "CPU generation matters for speed rather than support. Microsoft Learn says memory integrity works better with Intel Kaby Lake and later processors that have Mode-Based Execution Control, and AMD Zen 2 and later processors with Guest Mode Execute Trap. Older processors rely on an emulation called Restricted User Mode and, in Microsoft's words, will have a bigger impact on performance."
+      ],
+      "table": {
+        "caption": "VBS and memory integrity requirements Microsoft lists for PC makers",
+        "head": [
+          "Requirement",
+          "Detail",
+          "Where it is set"
+        ],
+        "rows": [
+          [
+            "64-bit CPU with virtualization",
+            "Intel VT-x or AMD-V",
+            "CPU; enabled in BIOS or UEFI"
+          ],
+          [
+            "SLAT",
+            "Intel EPT or AMD RVI",
+            "CPU feature"
+          ],
+          [
+            "IOMMU",
+            "Intel VT-d, AMD-Vi or Arm64 SMMU",
+            "CPU and firmware"
+          ],
+          [
+            "TPM 2.0",
+            "Trusted Platform Module 2.0",
+            "Firmware"
+          ],
+          [
+            "Secure Boot",
+            "Must be enabled on devices using VBS",
+            "Firmware"
+          ],
+          [
+            "UEFI memory reporting",
+            "UEFI v2.6 Memory Attributes Table",
+            "Firmware"
+          ],
+          [
+            "Compatible drivers",
+            "Every driver must pass memory integrity checks",
+            "Windows"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Won't Memory Integrity Turn On? 3 Fixes",
+      "body": [
+        "Fix 1: update or remove the incompatible driver. This is the most common cause. Microsoft Support says that if memory integrity won't turn on, it may report an incompatible driver, and that you should check with the device manufacturer for an updated driver or remove the device or app that uses it. Look for updates in Windows Update first, then on the maker's website. If you remove software, use its uninstaller or Device Manager rather than deleting driver files by hand. Then return to Core isolation details and try the toggle again.",
+        "To see which drivers were blocked, Microsoft's troubleshooting guidance points to Event Viewer: Applications and Services Logs, Microsoft, Windows, CodeIntegrity, Operational. Microsoft says memory integrity compatibility events generally have Event ID 3087.",
+        "Fix 2: turn on CPU virtualization in the firmware. Memory integrity needs hardware virtualization, so a PC with VT-x or SVM Mode switched off cannot run it. Microsoft's list of reasons Windows declines to turn memory integrity on by default also includes missing SLAT, Secure Boot capability, an IOMMU and UEFI, so check that the PC boots in UEFI mode with Secure Boot available. Our [Secure Boot state](/secure-boot-state/) guide explains what On, Off and Unsupported mean.",
+        "Fix 3: check whether the setting is managed. Microsoft documents that memory integrity can be configured through Group Policy (Computer Configuration, Administrative Templates, System, Device Guard, Turn on Virtualization Based Security), Intune and the registry, and that it can be set up so the toggle is greyed out with the message This setting is managed by your administrator. On a work or school PC, ask IT. If an administrator enabled it with UEFI lock, Microsoft says you need access to the UEFI menu to turn off Secure Boot before memory integrity can be turned off."
+      ],
+      "table": {
+        "caption": "Symptoms and Microsoft's documented fix",
+        "head": [
+          "What you see",
+          "Likely cause",
+          "What Microsoft says to do"
+        ],
+        "rows": [
+          [
+            "Toggle flips back to Off, incompatible driver reported",
+            "A driver that fails memory integrity checks",
+            "Get an updated driver from the maker, or remove the device or app"
+          ],
+          [
+            "A driver can't load on this device",
+            "Memory integrity blocked a driver",
+            "Update the driver; turn memory integrity off only if that fails"
+          ],
+          [
+            "Toggle greyed out, managed by your administrator",
+            "Group Policy, Intune or registry configuration",
+            "Change it in the policy that set it, or ask IT"
+          ],
+          [
+            "Memory integrity missing or VBS not running",
+            "Virtualization off or hardware requirements not met",
+            "Enable virtualization in UEFI or BIOS; check Secure Boot and UEFI mode"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Does A Driver Can't Load on This Device Mean?",
+      "body": [
+        "It means memory integrity did its job. Microsoft Support says the message appears when the Memory integrity setting in Windows Security is preventing a driver from loading. Microsoft adds that the driver is most likely not malicious, but has a minor vulnerability, and the notification shows the driver name and company name.",
+        "Microsoft's order of fixes is clear. First, check Windows Update or the driver maker's website for a compatible version, and contact the maker if none exists. Only if that does not work does Microsoft suggest turning memory integrity off and restarting, so that the device or feature the driver supports works again. It warns that on a Secured-core PC, turning memory integrity off takes the device out of its Secured-core state."
+      ]
+    },
+    {
+      "h": "How Do You Turn Off Memory Integrity?",
+      "body": [
+        "Open Windows Security, go to Device security, select Core isolation details, set Memory integrity to Off and restart. That is the method Microsoft Support gives for both Windows 10 and Windows 11. From Windows 11 version 22H2, Microsoft says Windows Security shows a warning when memory integrity is off, which also appears on the taskbar icon; you can dismiss it inside Windows Security.",
+        "If Windows will not boot or is unstable after memory integrity was turned on, Microsoft documents a recovery route. Disable any policy that turns it on, boot into the Windows Recovery Environment and set the registry value Enabled to 0 under HKLM\\SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity with reg add, then restart. If it was enabled with UEFI lock, Microsoft says you must disable Secure Boot to complete those steps.",
+        "Turning it off has a cost. You lose the kernel code checks, Windows Security's hardware security rating can no longer read Enhanced, which Microsoft defines as including memory integrity turned on, and Kernel-mode Hardware-enforced Stack Protection, which depends on memory integrity, stops as well."
+      ]
+    },
+    {
+      "h": "How Do You Check VBS and Memory Integrity Status?",
+      "body": [
+        "msinfo32 is the quickest full check. Microsoft Learn says to run msinfo32.exe from an elevated PowerShell session (right-click PowerShell, Run as administrator, type msinfo32 and press Enter). The VBS features are listed at the bottom of the System Summary page. Microsoft names the entry Virtualization-based Security Services Running as the place to see whether memory integrity is active.",
+        "For a scriptable answer, run Get-CimInstance -ClassName Win32_DeviceGuard -Namespace root\\Microsoft\\Windows\\DeviceGuard in an elevated PowerShell window. In the output, VirtualizationBasedSecurityStatus reads 0 if VBS is not enabled, 1 if it is enabled but not running and 2 if it is enabled and running. A 2 in SecurityServicesRunning means memory integrity is running.",
+        "Windows Security gives a summary too. Under Device security, Microsoft says a PC rated Standard hardware security supports memory integrity and core isolation and has TPM 2.0, Secure Boot, DEP and UEFI MAT, while Enhanced means it meets those requirements and has memory integrity turned on. Standard hardware security not supported means at least one requirement is missing."
+      ],
+      "table": {
+        "caption": "Win32_DeviceGuard values Microsoft documents",
+        "head": [
+          "Field",
+          "Value",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "VirtualizationBasedSecurityStatus",
+            "0",
+            "VBS is not enabled"
+          ],
+          [
+            "VirtualizationBasedSecurityStatus",
+            "1",
+            "VBS is enabled but not running"
+          ],
+          [
+            "VirtualizationBasedSecurityStatus",
+            "2",
+            "VBS is enabled and running"
+          ],
+          [
+            "SecurityServicesRunning",
+            "2",
+            "Memory integrity is running"
+          ],
+          [
+            "AvailableSecurityProperties",
+            "7",
+            "MBEC or GMET is available"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is Memory Integrity On by Default?",
+      "body": [
+        "On many new PCs, yes. Microsoft says memory integrity is turned on by default on clean installs of Windows 11 on compatible hardware and on all Secured-core PCs, and that it is expanding enablement to eligible existing Windows 11 devices. Microsoft adds that existing settings chosen by a user or administrator are respected.",
+        "For automatic enablement on a clean install, Microsoft lists an Intel 8th-generation or later processor from Windows 11 version 22H2 (11th generation for version 21H2), AMD Zen 2 or newer, or Qualcomm Snapdragon 8180 or newer, at least 8 GB of RAM on x64, an SSD of at least 64 GB, compatible drivers and virtualization enabled in the BIOS. Upgrades are not covered by that rule, which is why a PC upgraded from Windows 10 may have it off."
+      ],
+      "table": {
+        "caption": "Microsoft's conditions for turning memory integrity on by default",
+        "head": [
+          "Component",
+          "Minimum"
+        ],
+        "rows": [
+          [
+            "Intel CPU",
+            "8th generation or later (Windows 11 22H2 and later)"
+          ],
+          [
+            "AMD CPU",
+            "Zen 2 architecture or newer"
+          ],
+          [
+            "RAM",
+            "8 GB (x64)"
+          ],
+          [
+            "Storage",
+            "SSD, at least 64 GB"
+          ],
+          [
+            "BIOS",
+            "Virtualization enabled"
+          ],
+          [
+            "Drivers",
+            "Memory integrity-compatible"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Does Memory Integrity Affect Gaming Performance?",
+      "body": [
+        "Microsoft does not publish a frame-rate figure for memory integrity in the pages we read. What it does say is that performance depends on the CPU: processors with Intel Mode-Based Execution Control (Kaby Lake and later) or AMD Guest Mode Execute Trap (Zen 2 and later) handle it better, while older processors use an emulation that Microsoft says has a bigger impact on performance.",
+        "The other gaming issue is drivers. If a game's anti-cheat or a peripheral app installs a driver that is incompatible, memory integrity may block it or refuse to turn on. Check the publisher's support page for an updated version before turning memory integrity off. Memory integrity is separate from [Virtual Machine Platform](/virtual-machine-platform/), the optional feature WSL 2 uses, although both rely on the Windows hypervisor."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Deleting driver files by hand",
+      "When Windows names an incompatible driver, it is tempting to delete the .sys file. Microsoft's advice is to get an updated driver or remove the device or app that uses it. Use the app's uninstaller or Device Manager, so Windows is not left trying to load a missing driver at boot."
+    ],
+    [
+      "Turning memory integrity off first",
+      "Microsoft puts turning it off last. For a blocked driver, check Windows Update and the maker's site for a compatible version first. Turning it off also disables the vulnerable driver blocklist it brings and takes a Secured-core PC out of its Secured-core state."
+    ],
+    [
+      "Ignoring the firmware",
+      "Memory integrity needs hardware virtualization on in the UEFI or BIOS. A BIOS update or reset can switch VT-x or SVM Mode off again, after which VBS will not run. Recheck the firmware setting whenever the toggle disappears or msinfo32 shows VBS not running."
+    ],
+    [
+      "Fighting a managed setting",
+      "If the toggle is greyed out with This setting is managed by your administrator, a policy controls it. Changing it in Windows Security will not work. On a work PC, ask IT; on a home PC, look for the Group Policy or registry change that set it."
+    ]
+  ],
+  "bottomLine": "Memory integrity, also called HVCI, is the Core isolation feature that uses the Windows hypervisor to check kernel drivers before they run. Turn it on in Windows Security under Device security and Core isolation details, then restart. It needs CPU virtualization on in the firmware and only compatible drivers. If it will not turn on, update or remove the driver Windows names, confirm VT-x or SVM Mode is enabled, and check whether a policy manages the setting. Use msinfo32 or Win32_DeviceGuard to confirm VBS is running.",
+  "faqs": [
+    {
+      "q": "What is memory integrity in Windows?",
+      "a": "Memory integrity, also called Hypervisor-protected Code Integrity (HVCI), is a Core isolation feature that Microsoft says makes it harder for malicious programs to hijack your PC through low-level drivers. It uses hardware virtualization to verify kernel code in an isolated environment before Windows runs it."
+    },
+    {
+      "q": "Should memory integrity be on or off?",
+      "a": "Microsoft turns it on by default on clean Windows 11 installs on compatible hardware, and Windows 11 22H2 and later show a warning in Windows Security when it is off. Turn it off only if a driver you need is blocked and no compatible update exists, which is the order Microsoft gives in its support article on drivers that cannot load."
+    },
+    {
+      "q": "Why is memory integrity off and won't turn on?",
+      "a": "Usually an incompatible driver. Windows Security reports it when the toggle will not stay on. Microsoft says to get an updated driver from the device maker or remove the device or app that uses it. CPU virtualization switched off in the BIOS, or a policy that manages the setting, can also stop it."
+    },
+    {
+      "q": "Why is the memory integrity toggle greyed out?",
+      "a": "Microsoft documents that the toggle is greyed out with the message This setting is managed by your administrator when memory integrity is configured by Group Policy, Intune or certain registry settings. Change it where it was set, or on a work PC ask IT."
+    },
+    {
+      "q": "What is the difference between core isolation and memory integrity?",
+      "a": "Core isolation is the section in Windows Security that groups several protections running in a virtualized environment. Memory integrity is the main feature in that section. Others include Kernel-mode Hardware-enforced Stack Protection, Local Security Authority protection and the Microsoft vulnerable driver blocklist."
+    },
+    {
+      "q": "How do I check if virtualization-based security is running?",
+      "a": "Run msinfo32 and look at the bottom of System Summary, where Microsoft says the VBS features are listed, including Virtualization-based Security Services Running. In PowerShell, Win32_DeviceGuard reports VirtualizationBasedSecurityStatus as 2 when VBS is enabled and running."
+    },
+    {
+      "q": "Does memory integrity slow down games?",
+      "a": "Microsoft does not publish a gaming figure. It says memory integrity works better on Intel Kaby Lake and later and AMD Zen 2 and later processors, and that older processors use an emulation with a bigger performance impact. If a game or peripheral app's driver is blocked, look for an updated version first."
+    },
+    {
+      "q": "Does memory integrity need TPM 2.0 and Secure Boot?",
+      "a": "Microsoft's VBS requirements for PC makers list TPM 2.0 and Secure Boot along with CPU virtualization, SLAT and an IOMMU. The Windows Security page itself names hardware virtualization in the UEFI or BIOS as the requirement users need to check."
+    }
+  ],
+  "sources": [
+    "Microsoft Support: Core isolation",
+    "Microsoft Support: Device protection in Windows Security",
+    "Microsoft Support: A driver can't load on this device",
+    "Microsoft Learn: Enable memory integrity",
+    "Microsoft Learn: Virtualization-based Security (VBS)",
+    "Microsoft Learn: Memory integrity enablement"
+  ],
+  "related": [
+    "how-to-enable-virtualization",
+    "virtual-machine-platform",
+    "how-to-enable-secure-boot",
+    "secure-boot-state",
+    "how-to-enable-tpm-2-0",
+    "bios-mode",
+    "uefi-firmware-settings"
+  ]
+}

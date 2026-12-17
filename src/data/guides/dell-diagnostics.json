@@ -1,0 +1,170 @@
+{
+  "slug": "dell-diagnostics",
+  "published": "2026-12-17",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Diagnostics: 3 Ways to Run a Hardware Test (ePSA, Online)",
+  "h1": "Dell Diagnostics: How to Run a Hardware Test on a Dell PC",
+  "query": "dell diagnostics",
+  "description": "Dell diagnostics run 3 ways: tap F12 at the Dell logo and pick Diagnostics, scan hardware in SupportAssist, or use Dell's online test. Codes explained.",
+  "dek": "How to start Dell's built-in pre-boot diagnostics (ePSA), the SupportAssist hardware scan in Windows and the online test, and what to do with an error code and validation code.",
+  "quickAnswer": "The fastest Dell diagnostics test needs no software: turn the computer off, plug in the AC adapter, turn it on and tap F12 at the Dell logo to open the One Time Boot Menu, then select Diagnostics. A Quick Test starts on its own. If a test fails, write down the error code, the validation code and your Service Tag, and enter them in Dell's SupportAssist Pre-Boot System Performance Check lookup page or give them to Dell Technical Support.",
+  "intro": [
+    "This guide covers the 3 ways Dell offers to test the hardware in a Dell desktop, laptop or Alienware system: the diagnostics built into the computer's firmware, which you start from the F12 boot menu; the hardware scan inside the SupportAssist app in Windows; and the online diagnostics on Dell's support site. It is based on Dell's own support pages and Dell's how-to videos.",
+    "It also explains what the results mean, how to look up an error code and validation code, and what Dell asks for when you report a failure. Dell has renamed these tools several times, so you will see ePSA, PSA, SupportAssist On-board Diagnostics and SupportAssist Pre-Boot System Performance Check used for the same built-in test."
+  ],
+  "stepsHeading": "How to Run Dell Pre-Boot Diagnostics (ePSA), Step by Step",
+  "steps": [
+    {
+      "h": "Turn the computer off and connect power",
+      "body": [
+        "Dell's steps start with the computer turned off, the AC adapter connected and the computer plugged into a power source. On a laptop, do not run the test on battery alone: a thorough test can take a while, and Dell's video says to keep the computer plugged in for the whole process."
+      ]
+    },
+    {
+      "h": "Tap F12 at the Dell logo",
+      "body": [
+        "Turn the computer on and tap F12 repeatedly as soon as the Dell logo appears, until the One Time Boot Menu opens. On a laptop where the top row controls brightness and volume, use Fn + F12. If the key never seems to register, our guide on [how to enter the Dell BIOS](/how-to-enter-dell-bios/) covers the usual causes, such as Windows Fast Startup and wireless keyboards."
+      ]
+    },
+    {
+      "h": "Select Diagnostics",
+      "body": [
+        "In the One Time Boot Menu, use the arrow keys to highlight Diagnostics and press Enter. Dell says the On-board Diagnostics Quick Test then starts running automatically. The mouse does not work during testing, so use the keyboard. Press Esc if you need to stop a test."
+      ]
+    },
+    {
+      "h": "Run the Advanced Test for a deeper check",
+      "body": [
+        "When the Quick Test finishes, choose Advanced Test for a longer run. You can keep the Select all box checked to test everything, or clear it and pick individual components. Check Thorough mode for more extensive tests, then click Run Test. Thorough mode takes much longer, so start it when you can leave the computer alone."
+      ]
+    },
+    {
+      "h": "Read the result and write down any codes",
+      "body": [
+        "If nothing is wrong, Dell's tool shows an All tests passed successfully message. If a test fails, the screen shows the failure with recommended next steps. Dell says to always note any error code along with its validation code, and most of its recommendations end with contacting Dell Technical Support. Click Exit when you are done to restart the computer."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are the 3 Ways to Run Dell Diagnostics?",
+      "body": [
+        "Dell gives you one test that runs before Windows starts and two that run from Windows. Which one to use depends on whether the computer still boots.",
+        "Pre-boot diagnostics are built into the computer, so they work even when Windows will not start, the drive is failing or there is no operating system at all. This is the test Dell Technical Support usually asks for first, because the result comes with a validation code Dell can check. The SupportAssist hardware scan runs inside Windows and can open a support request for you if it finds a problem. Dell's online diagnostics start from its support website and need the computer to be online."
+      ],
+      "table": {
+        "caption": "Dell hardware diagnostics options, per Dell support pages and videos",
+        "head": ["Method", "How to start it", "Needs Windows?", "Best for"],
+        "rows": [
+          ["Pre-boot diagnostics (ePSA / PSA, SupportAssist On-board Diagnostics)", "Tap F12 at the Dell logo, then select Diagnostics", "No", "A PC that will not boot, or getting an error code and validation code for Dell"],
+          ["SupportAssist hardware scan", "Open SupportAssist and run the hardware scan", "Yes", "A quick check from Windows that can create a support request"],
+          ["Online diagnostics", "Go to Dell's support site, enter the Service Tag and start a test", "Yes, plus internet", "Checking a working PC without installing much"]
+        ]
+      }
+    },
+    {
+      "h": "What Is ePSA, PSA or SupportAssist Pre-Boot System Performance Check?",
+      "body": [
+        "They are names for the same kind of tool: hardware diagnostics stored in the computer's firmware rather than on the drive. PSA and ePSA (Enhanced Pre-boot System Assessment) are the older names. Dell's lookup page now calls it the SupportAssist Pre-Boot System Performance Check, and Dell's video calls the newest version SupportAssist On-board Diagnostics, describing it as the latest version of ePSA with quicker tests and simpler messages.",
+        "Dell's lookup page sums up the point of the tool: pre-boot diagnostics test your hardware without using the operating system, and if an issue is found you see an alert with error code information. Because the test does not depend on Windows, a failure it reports points at the hardware rather than at drivers or software.",
+        "Screens and button names can differ by model and tool version. The way in, F12 at the Dell logo and then Diagnostics, is the same."
+      ]
+    },
+    {
+      "h": "What Is the Difference Between the Quick Test, Advanced Test and Thorough Mode?",
+      "body": [
+        "The Quick Test runs automatically as soon as you select Diagnostics and gives a fast pass over the main components. The Advanced Test lets you pick which devices to test, or keep Select all checked to test everything. Thorough mode, a check box in the Advanced Test, runs more extensive tests and takes much longer.",
+        "The Advanced Test screen also has two tabs worth knowing about. System Info shows the computer's current configuration and the health of some key components. Logs shows the history of earlier test runs, which Dell says a support agent can use. If a fault comes and goes, running the test more than once and keeping the log gives support more to work with."
+      ],
+      "list": [
+        "Quick Test: starts automatically, short, good first check",
+        "Advanced Test: choose all devices or single components, then Run Test",
+        "Thorough mode: the most extensive pre-boot test, run it when you can leave the PC for a while",
+        "Esc stops a running test; Exit restarts the computer"
+      ]
+    },
+    {
+      "h": "How Do You Run a Hardware Scan in Dell SupportAssist?",
+      "body": [
+        "Open SupportAssist from the Start menu. If it is not installed, our [Dell SupportAssist guide](/dell-supportassist/) covers the download. The menu names have changed between versions, so look for these options rather than an exact label.",
+        "In the Home PC version shown in one of Dell's videos, you click the chevron on the Home page to show the tiles, then Run Now on the Scan Hardware tile for a quick hardware scan. To test one device, open the Troubleshooting page and choose I want to check a specific piece of hardware. For a full system scan, choose I want to scan my entire PC. In a newer Dell video from 2025, the scan lives under the Optimize My System tile: point to the Hardware Status tile and click Open scan window, then pick a Default scan, a Stress scan or a Specific device scan.",
+        "If the scan finds a problem, it shows a failed status with details. Click Fix Now to see the issue and Dell's recommended solution, then Next and Finish to create a support request, which you can track inside the app. Dell says you need to sign in with a Dell account if you have no SupportAssist profile yet. Dell also notes that SupportAssist is not available on Linux, Windows RT, Windows 10 S, Android, Ubuntu or Chrome products, so on those systems use the pre-boot test instead."
+      ]
+    },
+    {
+      "h": "How Do Dell's Online Diagnostics Work?",
+      "body": [
+        "Dell's video on its PC Diagnostics says that if the computer has a problem but can still go online, you can run Online Diagnostics from Dell's support site. Enter your Service Tag or select your product from the list, then click Quick Test to check for common hardware issues, or create a custom test. Dell's video says the Quick Test takes about 10 minutes, and suggests a Full Test or a custom test if the Quick Test finds nothing.",
+        "The browser cannot test hardware on its own, so the site asks you to download and install a small Dell helper app first. Dell's older video names this helper app Dell System Detect; the site will tell you what to install. If a hardware failure is found, Dell says it offers replacement parts or a service call where possible. You need the Service Tag for this route, and our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows where to find it."
+      ]
+    },
+    {
+      "h": "What Do Dell Error Codes and Validation Codes Mean?",
+      "body": [
+        "When a pre-boot test fails, the screen shows an error code and a validation code. The error code says which test failed. The validation code goes with it, and Dell asks for both, plus your Service Tag, when you look up or report a failure.",
+        "Dell's lookup page asks for the error code without the 2000- prefix, which tells you that pre-boot error codes are shown in a 2000-NNNN format. Enter only the digits after the 2000- prefix. We do not list what individual codes mean, because the right fix can depend on the model; use Dell's lookup instead.",
+        "To look up a code, go to the SupportAssist Pre-Boot System Performance Check page on Dell's support site and fill in three required fields: Error Code (without the 2000- prefix), Validation Code and Service Tag, then click Submit. The page also links to Dell's guide to error codes. Take a photo of the screen before you exit the test, so you do not mistype either code."
+      ],
+      "table": {
+        "caption": "What Dell's error code lookup asks for",
+        "head": ["Field", "Where to find it", "Tip"],
+        "rows": [
+          ["Error Code", "On the failure screen of the pre-boot test", "Enter it without the 2000- prefix"],
+          ["Validation Code", "Shown next to the error code on the same screen", "Required: the lookup will not run without it"],
+          ["Service Tag", "On the computer's label, in the BIOS, or from Windows", "See our Service Tag lookup guide"]
+        ]
+      }
+    },
+    {
+      "h": "What About Dell Beep Codes and Blinking Power Lights?",
+      "body": [
+        "When a Dell computer cannot get far enough to show anything on screen, it may report the fault with a pattern of blinks on the power or battery light, or on older desktops, a pattern of beeps. These codes are model-specific, so we do not reproduce a table here: the same pattern can mean different things on different product lines.",
+        "To read a light or beep pattern, count it carefully, note any color changes, then look up your exact model's manual on Dell's support site, which you can reach with the Service Tag. If the computer does get to the Dell logo, run the pre-boot test from the F12 menu as well, because its error code and validation code give Dell Technical Support something precise to work with."
+      ]
+    },
+    {
+      "h": "What If Diagnostics Will Not Start or F12 Does Not Work?",
+      "body": [
+        "First make sure the key press is reaching the computer. Use the built-in keyboard or a wired USB keyboard plugged straight into the computer, restart rather than shut down if Windows Fast Startup is on, and try Fn + F12 on a laptop. Our guide on [how to enter the Dell BIOS](/how-to-enter-dell-bios/) covers each of these, and the [boot menu key guide](/boot-menu-key/) lists the keys for other brands.",
+        "If the boot menu opens but the test behaves oddly, or the system is several years old, a firmware update may help, since the diagnostics are part of the firmware. Our guide on [how to update the Dell BIOS](/how-to-update-dell-bios/) explains the safe way to do it."
+      ]
+    },
+    {
+      "h": "What Should You Do After a Test Fails?",
+      "body": [
+        "Write down the error code, the validation code and the Service Tag, or take a photo of the screen. Then either enter them in Dell's error code lookup page, or contact Dell Technical Support and give them the same three items. Dell's videos say most failure recommendations end with contacting Dell Technical Support with the error code and validation code. If the computer is still under warranty, the Service Tag is also how Dell checks your coverage.",
+        "If SupportAssist found the problem, it can create the support request for you through Fix Now. Either way, rerun the test after any fix, such as reseating a cable or replacing a part, to confirm it now passes.",
+        "If all tests pass but the computer still misbehaves, the problem is more likely software, drivers or firmware. Update drivers and the BIOS with [Dell Update](/dell-update/) or the [Dell drivers page](/dell-drivers/), then test again."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Running a long test on battery", "Dell's steps start with the AC adapter connected and the computer plugged in. A Thorough mode run can take a long time, and a laptop that dies mid-test gives you no result."],
+    ["Not writing down the validation code", "The error code alone is not enough. Dell's lookup page requires the error code, validation code and Service Tag together. Photograph the failure screen before you click Exit."],
+    ["Typing the 2000- prefix into the lookup", "Dell's lookup form asks for the error code without the 2000- prefix. Enter only the digits after it, or the lookup may not match your code."],
+    ["Reaching for the mouse during the test", "Dell says the mouse does not work during pre-boot testing. Use the arrow keys, Enter and Esc, and do not assume the test has frozen because the pointer is not moving."],
+    ["Stopping at the Quick Test", "If the Quick Test passes but the problem continues, run the Advanced Test with Thorough mode. Faults that only show under longer load may not appear in a short run."]
+  ],
+  "bottomLine": "To run Dell diagnostics, turn the computer off, plug in the AC adapter, turn it on and tap F12 at the Dell logo, then pick Diagnostics: the Quick Test starts by itself, and the Advanced Test with Thorough mode goes deeper. From Windows, the SupportAssist hardware scan or Dell's online test on its support site does a similar job. If anything fails, write down the error code, validation code and Service Tag, enter them in Dell's Pre-Boot System Performance Check lookup, and contact Dell Technical Support.",
+  "faqs": [
+    {"q": "How do I run Dell diagnostics?", "a": "Turn the computer off, connect the AC adapter, turn it on and tap F12 at the Dell logo. In the One Time Boot Menu, select Diagnostics and the Quick Test starts automatically. From Windows, you can also run a hardware scan in SupportAssist."},
+    {"q": "What key runs Dell diagnostics at startup?", "a": "F12. Tap it at the Dell logo to open the One Time Boot Menu, then choose Diagnostics. On laptops where the top row controls media functions, press Fn + F12."},
+    {"q": "What is Dell ePSA?", "a": "ePSA, the Enhanced Pre-boot System Assessment, is Dell's hardware test built into the computer's firmware. It runs without Windows. Dell now calls the current version SupportAssist On-board Diagnostics or the SupportAssist Pre-Boot System Performance Check."},
+    {"q": "How do I look up a Dell diagnostics error code?", "a": "Use Dell's SupportAssist Pre-Boot System Performance Check page on its support site. Enter the error code without the 2000- prefix, the validation code and your Service Tag, then click Submit."},
+    {"q": "What is a Dell validation code?", "a": "It is the second code shown with an error code when a pre-boot test fails. Dell's lookup page requires it alongside the error code and Service Tag, so always write both down before you exit the test."},
+    {"q": "How long does Dell diagnostics take?", "a": "The Quick Test is the short one and starts automatically. The Advanced Test with Thorough mode runs more extensive tests and takes much longer. For Dell's online diagnostics, Dell's video puts the Quick Test at about 10 minutes."},
+    {"q": "Can I run Dell diagnostics if Windows will not start?", "a": "Yes. The pre-boot diagnostics are built into the computer's firmware, so they run from the F12 menu without Windows or even a working drive. SupportAssist and the online test need Windows."},
+    {"q": "What do I do if Dell diagnostics finds a failure?", "a": "Note the error code, validation code and Service Tag, then use Dell's error code lookup page or contact Dell Technical Support with those details. If SupportAssist found it, click Fix Now to create a support request."}
+  ],
+  "sources": [
+    "Dell support: SupportAssist Pre-Boot System Performance Check error code lookup page (dell.com/support/home pre-boot-analysis)",
+    "Dell support video: How to Run Dell ePSA Dell SupportAssist On-board Diagnostics",
+    "Dell support video: Diagnose Hardware Issues on Your Dell Laptop or Desktop",
+    "Dell support video: How to Use Dell PC Diagnostics (online diagnostics)",
+    "Dell support video: How to scan your system hardware using SupportAssist for Home PCs",
+    "Dell support video: How To Perform Hardware Scan using SupportAssist (2025)"
+  ],
+  "related": ["how-to-enter-dell-bios", "dell-supportassist", "dell-service-tag-lookup", "dell-drivers", "how-to-update-dell-bios", "dell-update", "boot-menu-key"]
+}
