@@ -69,7 +69,7 @@
       "body": [
         "They are names for the same kind of tool: hardware diagnostics stored in the computer's firmware rather than on the drive. PSA and ePSA (Enhanced Pre-boot System Assessment) are the older names. Dell's lookup page now calls it the SupportAssist Pre-Boot System Performance Check, and Dell's video calls the newest version SupportAssist On-board Diagnostics, describing it as the latest version of ePSA with quicker tests and simpler messages.",
         "Dell's lookup page sums up the point of the tool: pre-boot diagnostics test your hardware without using the operating system, and if an issue is found you see an alert with error code information. Because the test does not depend on Windows, a failure it reports points at the hardware rather than at drivers or software.",
-        "Older Dell computers show an older-looking version of the tool, and the screens and button names can differ from the ones described here. The way in, F12 at the Dell logo and then Diagnostics, is the same."
+        "Screens and button names can differ by model and tool version. The way in, F12 at the Dell logo and then Diagnostics, is the same."
       ]
     },
     {
@@ -97,14 +97,14 @@
       "h": "How Do Dell's Online Diagnostics Work?",
       "body": [
         "Dell's video on its PC Diagnostics says that if the computer has a problem but can still go online, you can run Online Diagnostics from Dell's support site. Enter your Service Tag or select your product from the list, then click Quick Test to check for common hardware issues, or create a custom test. Dell's video says the Quick Test takes about 10 minutes, and suggests a Full Test or a custom test if the Quick Test finds nothing.",
-        "The browser cannot test hardware on its own, so the site asks you to download and install a small Dell helper app first. Dell's older video names it Dell System Detect; newer systems use SupportAssist for the same job. If a hardware failure is found, Dell says it offers replacement parts or a service call where possible. You need the Service Tag for this route, and our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows where to find it."
+        "The browser cannot test hardware on its own, so the site asks you to download and install a small Dell helper app first. Dell's older video names this helper app Dell System Detect; the site will tell you what to install. If a hardware failure is found, Dell says it offers replacement parts or a service call where possible. You need the Service Tag for this route, and our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows where to find it."
       ]
     },
     {
       "h": "What Do Dell Error Codes and Validation Codes Mean?",
       "body": [
         "When a pre-boot test fails, the screen shows an error code and a validation code. The error code says which test failed. The validation code goes with it, and Dell asks for both, plus your Service Tag, when you look up or report a failure.",
-        "Dell's lookup page asks for the error code without the 2000- prefix, which tells you that pre-boot error codes are shown in a 2000-NNNN format. For example, if the screen shows 2000-0123, you would enter only 0123. We do not list what individual codes mean, because the right fix can depend on the model; use Dell's lookup instead.",
+        "Dell's lookup page asks for the error code without the 2000- prefix, which tells you that pre-boot error codes are shown in a 2000-NNNN format. Enter only the digits after the 2000- prefix. We do not list what individual codes mean, because the right fix can depend on the model; use Dell's lookup instead.",
         "To look up a code, go to the SupportAssist Pre-Boot System Performance Check page on Dell's support site and fill in three required fields: Error Code (without the 2000- prefix), Validation Code and Service Tag, then click Submit. The page also links to Dell's guide to error codes. Take a photo of the screen before you exit the test, so you do not mistype either code."
       ],
       "table": {
