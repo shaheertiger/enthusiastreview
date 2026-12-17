@@ -1,0 +1,172 @@
+{
+  "slug": "dell-power-manager",
+  "published": "2026-12-17",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Dell Power Manager: 5 Features and What Replaced It",
+  "h1": "Dell Power Manager",
+  "query": "dell power manager",
+  "description": "Dell Power Manager has 5 battery and thermal features, but Dell now moves them into Dell Optimizer and MyDell. See which app your Dell laptop needs and why.",
+  "dek": "What Dell Power Manager does, which Dell laptops it was built for, its 5 battery and thermal features, where Dell says to get them now, and how to fix the install and battery problems Dell documents.",
+  "quickAnswer": "Dell Power Manager is Dell's Windows app for battery health and power settings on Dell laptops, with 5 main features: Battery Information, Advanced Charge Mode, Peak Shift, Thermal Management and Battery Extender. Dell now says its functions are integrated into newer apps: Dell Optimizer for Latitude, Precision and OptiPlex, and MyDell for XPS, Inspiron and Vostro. Get either one from Dell's Drivers and Downloads page under the Application category.",
+  "intro": [
+    "Dell Power Manager is the Dell app that shows battery health on a Dell laptop and lets you change how the battery charges, when the laptop runs on battery, and how hard the processor and fans work. Dell describes it as software that lets you maximize the performance and battery life of your Dell laptop.",
+    "It is no longer Dell's current tool. Dell's Power Manager support page says its functions are now integrated into Dell Optimizer and MyDell. This guide covers what Power Manager does, which Dell PCs it is for, its 5 features, how to download the right replacement, how to remove the old app, and the fixes Dell lists for common problems."
+  ],
+  "stepsHeading": "How to Get Dell Power Manager's Features on Your Dell Laptop, Step by Step",
+  "steps": [
+    {
+      "h": "Find your Dell model line",
+      "body": [
+        "Check whether your laptop is a Latitude, Precision or OptiPlex (Dell's business lines) or an XPS, Inspiron or Vostro. The model name is usually on the bottom of the laptop or on the sticker with the Service Tag. Our [Dell Service Tag lookup guide](/dell-service-tag-lookup/) shows where to find it and how Dell uses it to match downloads to your exact model."
+      ]
+    },
+    {
+      "h": "Open Dell's Drivers and Downloads page",
+      "body": [
+        "Go to Dell's Drivers and Downloads page in a web browser on the laptop. Dell's Power Manager page says to select This Device so the site detects your computer. If your device does not appear, select Browse all products instead and pick your model, or enter its Service Tag."
+      ]
+    },
+    {
+      "h": "Choose Application in the Category menu",
+      "body": [
+        "In the Category menu, choose Application. Dell says this is where you find the replacement apps. On a Latitude, Precision or OptiPlex, download the latest Dell Optimizer. On an XPS, Inspiron or Vostro, download the latest MyDell. If your model still lists Dell Power Manager there instead, that is the version Dell offers for your PC."
+      ]
+    },
+    {
+      "h": "Run the installer as an administrator",
+      "body": [
+        "Run the downloaded file and follow the prompts. Dell's install instructions for the Dell Power Manager Service package say to review the dialog, install any prerequisites it names, then click Install. Dell's troubleshooting advice for failed installs is to run the installer with administrator rights, and to uninstall older versions first if problems continue."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Dell Power Manager?",
+      "body": [
+        "Dell Power Manager is a Windows application from Dell that manages battery and power behavior on Dell laptops. Dell's support page says it allows you to maximize the performance and battery life of your Dell laptop, shows battery health, and lets you configure power settings.",
+        "The download package on Dell's Drivers and Downloads site is called Dell Power Manager Service. Dell's description of that package says the app extends battery life, lets you set how the battery is maintained, and sends alerts about power adapter, battery, docking and USB Type-C incompatibilities. That alert function is useful when a laptop is plugged into a charger or dock that cannot supply enough power.",
+        "Dell Power Manager is not the same product as Dell Command | Power Manager or OpenManage Enterprise Power Manager, which are separate Dell products with similar names. Check the full name before you download anything."
+      ]
+    },
+    {
+      "h": "Which Dell Computers Is Dell Power Manager For?",
+      "body": [
+        "Dell's Power Manager support page lists these minimum requirements: a Dell Inspiron, Vostro or XPS laptop, Windows 11 or Windows 10, and Microsoft .NET Framework 4.6.1 installed on the system.",
+        "The compatibility list on the Dell Power Manager Service download page is wider. It covers Windows 11 and Windows 10 64-bit, and lists Dell laptops, tablets and workstations across the G-Series, Inspiron, Latitude, Precision, Vostro, XPS and Venue lines. In practice, the download page for your own Service Tag is the final word on whether Dell offers Power Manager for your model.",
+        "Dell Power Manager is a laptop tool. Its features deal with batteries, charging and fan behavior, so it has no real role on a desktop, and Dell's replacement guidance points desktop OptiPlex owners to Dell Optimizer."
+      ]
+    },
+    {
+      "h": "What Are Dell Power Manager's 5 Features?",
+      "body": [
+        "Dell's Power Manager page lists 5 key features. The descriptions below follow Dell's wording:"
+      ],
+      "table": {
+        "caption": "Dell Power Manager features (from Dell's Power Manager support page)",
+        "head": ["Feature", "What Dell says it does"],
+        "rows": [
+          ["Battery Information", "Displays health information for up to six installed batteries, depending on system capabilities, and lets you edit battery settings or create a custom setting"],
+          ["Advanced Charge Mode", "Controls battery charging to prolong battery life"],
+          ["Peak Shift", "Switches the system to battery power at set times of day, even when plugged in, to reduce power consumption"],
+          ["Thermal Management", "Controls processor and cooling fan settings to manage performance, system surface temperature and fan noise"],
+          ["Battery Extender", "Conserves battery charge by lowering CPU power level, screen brightness and keyboard illumination, and mutes audio"]
+        ]
+      }
+    },
+    {
+      "h": "How Do the Battery Settings Work?",
+      "body": [
+        "Battery Information is where you see the health of each installed battery and pick how it charges. Dell says you can edit the battery settings or create a custom setting. Which preset options appear depends on the laptop and the Power Manager version, so this guide does not list them by name; the app shows the choices your model supports.",
+        "Advanced Charge Mode is aimed at battery lifespan rather than runtime. Dell describes it as controlling battery charging to prolong battery life.",
+        "Peak Shift is a scheduling feature. Dell says it switches the laptop to battery power at certain times of day, even when it is connected to a power source, to reduce power consumption during those hours.",
+        "Battery Extender is the short-term option for when you need the charge to last. Dell says it lowers CPU power, screen brightness and keyboard illumination and mutes audio, so expect a slower, dimmer and quieter laptop while it is on."
+      ]
+    },
+    {
+      "h": "What Does Thermal Management Do?",
+      "body": [
+        "Thermal Management controls processor and cooling fan settings. Dell says the goal is to manage performance, system surface temperature and fan noise.",
+        "The exact thermal modes depend on the laptop. Pick the one that matches how you use the machine, then check how warm the palm rest and bottom get under your normal load. If a Dell laptop runs hot or loud whatever you choose, update the BIOS first, since Dell's troubleshooting advice for Power Manager problems includes updating the BIOS and drivers. Our [Dell BIOS guide](/how-to-enter-dell-bios/) explains how to get into the BIOS setup screen if you need to check your BIOS version or settings."
+      ]
+    },
+    {
+      "h": "Has Dell Power Manager Been Replaced by Dell Optimizer?",
+      "body": [
+        "Yes, Dell is moving its features to newer apps. Dell's Power Manager support page says Dell Power Manager functions are now integrated into the newer Dell Optimizer and MyDell applications. Dell splits it by product line:"
+      ],
+      "list": [
+        "Dell Latitude, Precision and OptiPlex: download the latest Dell Optimizer application.",
+        "Dell XPS, Inspiron and Vostro: download the latest MyDell application.",
+        "Dell's article list for Power Manager also includes a Guide to Dell Power Manager that notes Power Manager has been replaced by Dell Optimizer 6.x, and a Transition to the New Dell Optimizer article that covers moving from older MyDell and Dell Optimizer versions to Dell Optimizer 6.0 or newer."
+      ],
+      "table": {
+        "caption": "Which Dell app has Power Manager's features (from Dell's support pages)",
+        "head": ["Your Dell PC", "App Dell points to", "Where to get it"],
+        "rows": [
+          ["Latitude, Precision, OptiPlex", "Dell Optimizer", "Drivers and Downloads, Category: Application"],
+          ["XPS, Inspiron, Vostro", "MyDell (Dell is moving MyDell users to Dell Optimizer 6.0 or newer)", "Drivers and Downloads, Category: Application"],
+          ["Older model that still lists Power Manager", "Dell Power Manager Service", "Drivers and Downloads for your Service Tag"]
+        ]
+      }
+    },
+    {
+      "h": "Which Version of Dell Power Manager Is Current?",
+      "body": [
+        "Dell's Power Manager manuals page lists a Dell Power Manager User's Guide version 3.18 and Version 3.18 Release Notes, both updated March 31, 2026, alongside older documents for version 3.6. The Dell Power Manager Service package linked from Dell's Power Manager support page is version 3.9.0, A00, released May 20, 2021, and its only listed fix is enhanced installer stability. Because the version offered depends on the model, download from the page for your own Service Tag rather than from a generic link.",
+        "Dell has also published several security advisories for Dell Power Manager, including DSA-2023-075, DSA-2023-112, DSA-2023-181, DSA-2024-323, DSA-2024-439 and DSA-2026-149, covering access control, authorization, privilege assignment and an InstallShield installer issue. If you keep Power Manager, keep it on the latest version Dell offers for your model. If Dell offers Dell Optimizer or MyDell for your PC, moving to that app is the cleaner path."
+      ]
+    },
+    {
+      "h": "How Do You Uninstall Dell Power Manager?",
+      "body": [
+        "Dell Power Manager is a normal Windows app, so you remove it from Windows settings. Type Add or remove programs in the Windows search box, open it, find Dell Power Manager or Dell Power Manager Service in the list, select Uninstall and follow the prompts, then restart.",
+        "Dell gives two cases where you should remove it. Dell's download notes say that if Dell Power Manager-Lite is already installed, uninstall it before installing Dell Power Manager Service. Dell's install troubleshooting also says to uninstall older versions if installation problems continue. When you move to Dell Optimizer or MyDell, check the list again afterward so you do not end up with two apps changing the same battery settings."
+      ]
+    },
+    {
+      "h": "What Are the Common Dell Power Manager Problems?",
+      "body": [
+        "Dell's Power Manager page documents three common problems and its fixes for each:"
+      ],
+      "list": [
+        "Installation problems: confirm the laptop meets the minimum requirements (Inspiron, Vostro or XPS laptop, Windows 11 or 10, .NET Framework 4.6.1), download the latest version from Dell's support site, run the installer as an administrator, and uninstall older versions if it still fails.",
+        "Battery optimization not working: confirm the feature is enabled in the app's settings, update the BIOS and drivers, restart, and if needed reset power settings to default and set them up again.",
+        "Crashes or freezing: update Windows, reinstall Dell Power Manager, check for conflicting software, and contact Dell Technical Support if the problem continues."
+      ]
+    },
+    {
+      "h": "Dell Power Manager vs SupportAssist and Dell Command Update",
+      "body": [
+        "These apps do different jobs. Dell Power Manager, and now Dell Optimizer or MyDell, handle battery charging, power and thermal behavior. [SupportAssist](/dell-supportassist/) is Dell's support app for home PCs, with driver updates and hardware scans. [Dell Command | Update](/dell-command-update/) is Dell's driver, BIOS and firmware updater for business PCs. Neither updater changes how your battery charges.",
+        "Because Dell's own fix for battery settings that do not work is to update the BIOS and drivers, the updaters still matter. Our [Dell Update guide](/dell-update/) covers the 4 ways Dell gives to check for updates, and our [Dell drivers guide](/dell-drivers/) covers manual downloads by Service Tag."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading Power Manager for a laptop Dell has moved on", "Dell says Power Manager's functions are now in Dell Optimizer for Latitude, Precision and OptiPlex, and in MyDell for XPS, Inspiron and Vostro. Check the Application category on your model's Drivers and Downloads page first, and only install Power Manager if Dell still lists it for your Service Tag."],
+    ["Confusing it with similarly named Dell apps", "Dell Command | Power Manager and OpenManage Enterprise Power Manager are separate Dell products with their own downloads and manuals. Search results mix them up, so match the exact name Dell lists for your Service Tag before you install anything that controls battery settings."],
+    ["Leaving Power Manager-Lite installed", "Dell's download notes say to uninstall Dell Power Manager-Lite before installing Dell Power Manager Service. Two power apps on one laptop can fight over the same charge and thermal settings, which looks like battery settings that do not stick."],
+    ["Skipping BIOS and driver updates", "Dell's fix for battery optimization that does not work starts with updating the BIOS and drivers. Battery charging is controlled partly by firmware, so an old BIOS can make Power Manager settings look broken. Update with SupportAssist or Dell Command | Update first."],
+    ["Running an outdated version", "Dell has published security advisories for Dell Power Manager in 2023, 2024 and 2026. If you keep the app, install the latest version Dell offers for your model, or move to Dell Optimizer or MyDell where Dell lists them."]
+  ],
+  "bottomLine": "Dell Power Manager is Dell's battery and power app for Dell laptops, with 5 features: Battery Information, Advanced Charge Mode, Peak Shift, Thermal Management and Battery Extender. Dell now says those functions live in Dell Optimizer on Latitude, Precision and OptiPlex, and in MyDell on XPS, Inspiron and Vostro, with Dell moving users toward Dell Optimizer 6.0 or newer. Find the right app under Application on your model's Drivers and Downloads page, uninstall Power Manager-Lite or old versions first, and keep the BIOS and drivers current.",
+  "faqs": [
+    {"q": "What is Dell Power Manager used for?", "a": "Dell Power Manager manages battery health and power settings on Dell laptops. Dell says it shows battery health information, controls charging to prolong battery life, schedules battery use with Peak Shift, manages processor and fan settings, and alerts you about power adapter, battery, docking and USB Type-C incompatibilities."},
+    {"q": "Is Dell Power Manager still available?", "a": "Dell is moving away from it. Dell's Power Manager page says its functions are now integrated into Dell Optimizer and MyDell. Dell still hosts a Dell Power Manager Service download and a version 3.18 user guide, but Dell's guidance is to use Dell Optimizer or MyDell where your model lists them."},
+    {"q": "What replaced Dell Power Manager?", "a": "Dell Optimizer and MyDell. Dell says to download Dell Optimizer on Latitude, Precision and OptiPlex, and MyDell on XPS, Inspiron and Vostro. Dell's article list for Power Manager also says it has been replaced by Dell Optimizer 6.x, and Dell is moving MyDell users to Dell Optimizer 6.0 or newer."},
+    {"q": "Where do I download Dell Power Manager?", "a": "From Dell's Drivers and Downloads site. Select This Device or enter your Service Tag, then choose Application in the Category menu. That is where Dell lists Dell Optimizer, MyDell, or Dell Power Manager Service, depending on which app Dell offers for your model."},
+    {"q": "Does Dell Power Manager work on Windows 11?", "a": "Yes. Dell lists Windows 11 and Windows 10 as supported, and the Dell Power Manager Service package lists Windows 11 and Windows 10 64-bit. Dell's page also says the app needs Microsoft .NET Framework 4.6.1 installed."},
+    {"q": "What is Advanced Charge Mode in Dell Power Manager?", "a": "Advanced Charge Mode controls how the battery charges to prolong its life. Dell describes it in exactly those terms."},
+    {"q": "What is Peak Shift on a Dell laptop?", "a": "Peak Shift runs the laptop on battery power at set times of day, even while it is plugged in, to reduce power consumption during those hours. Dell lists it as one of Power Manager's 5 features."},
+    {"q": "Why is Dell Power Manager not working?", "a": "Dell's fixes are to confirm the feature is enabled, update the BIOS and drivers, restart, and reset power settings to default if needed. For install failures, run the installer as an administrator and uninstall older versions or Dell Power Manager-Lite. For crashes, update Windows, reinstall the app and check for conflicting software."}
+  ],
+  "sources": [
+    "Dell support: Dell Power Manager (Dell support knowledge page: features, minimum requirements, Dell Optimizer and MyDell replacement guidance, download path, common problems and fixes)",
+    "Dell Drivers and Downloads: Dell Power Manager Service, driver ID GD7J6 (version 3.9.0 A00, release date, description, supported OS, compatible systems, install steps, Power Manager-Lite note)",
+    "Dell support: Dell Power Manager Manuals and Documents (User's Guide and Release Notes version 3.18, version 3.6 documents)",
+    "Dell support: Dell Power Manager Articles list (Guide to Dell Power Manager replacement note, Transition to the New Dell Optimizer, Dell Security Advisories DSA-2023-075, DSA-2023-112, DSA-2023-181, DSA-2024-323, DSA-2024-439, DSA-2026-149)"
+  ],
+  "related": ["dell-supportassist", "dell-command-update", "dell-update", "dell-drivers", "dell-service-tag-lookup", "how-to-enter-dell-bios"]
+}
