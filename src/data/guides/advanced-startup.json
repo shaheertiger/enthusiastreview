@@ -1,0 +1,196 @@
+{
+  "slug": "advanced-startup",
+  "published": "2026-12-17",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Advanced Startup: 6 Ways to Open It and What Each Option Does",
+  "h1": "Advanced Startup",
+  "query": "advanced startup",
+  "description": "There are 6 ways to open Advanced startup in Windows 11 and 10, from Settings and Shift + Restart to shutdown /r /o. Here is what every recovery option does.",
+  "dek": "What Advanced startup and the Windows Recovery Environment are, every way Microsoft documents to open them in Windows 11 and 10, what each tool under Advanced options does, and how to get back to Windows.",
+  "quickAnswer": "Advanced startup is the menu that restarts Windows into the Windows Recovery Environment (WinRE), a set of built-in repair tools. In Windows 11, open Settings > System > Recovery and select Restart now next to Advanced startup. In Windows 10 the same button is under Settings > Update & Security > Recovery. Holding Shift while you select Power > Restart, or running shutdown /r /o /t 0, opens the same menu.",
+  "intro": [
+    "Advanced startup is the Windows menu behind most PC repair jobs: Safe Mode, rolling back an update, System Restore and getting into the firmware all start there. Microsoft documents 6 ways to open it, from a Settings button that works when Windows runs to installation media that works when it does not. This guide covers all 6 for Windows 11 and Windows 10.",
+    "It then walks through each tile under Troubleshoot > Advanced options, as Microsoft describes them, and how to leave without changing anything. Two of those tiles have their own guides here: [how to boot into Safe Mode](/how-to-boot-into-safe-mode/) covers Startup Settings, and [UEFI Firmware Settings](/uefi-firmware-settings/) covers the firmware tile."
+  ],
+  "stepsHeading": "How to Open Advanced Startup in Windows 11, Step by Step",
+  "steps": [
+    {
+      "h": "Save your work and have your BitLocker key ready",
+      "body": [
+        "Microsoft notes that opening Advanced startup signs off all user sessions before the menu appears, so save open files first. If the drive is encrypted, Microsoft says you will need the BitLocker recovery key to use certain recovery tools. Find it before you restart, ideally on another device, so you are not stuck at the prompt."
+      ]
+    },
+    {
+      "h": "Open Settings > System > Recovery",
+      "body": [
+        "Press Windows + I to open Settings, select System, then Recovery. On Windows 10, Microsoft says the same page is under Update & Security > Recovery. If you searched for change advanced startup options, this Recovery page is where that setting lives."
+      ]
+    },
+    {
+      "h": "Select Restart now next to Advanced startup",
+      "body": [
+        "Under Recovery options, find Advanced startup and select Restart now, then confirm the prompt. The PC restarts into the Windows Recovery Environment instead of the desktop."
+      ]
+    },
+    {
+      "h": "Pick an option on the Choose an option screen",
+      "body": [
+        "The first screen Microsoft shows in its documentation offers Continue, Use a device, Troubleshoot and Turn off your PC. Troubleshoot leads to the repair tools, and Advanced options inside it lists the tiles explained further down this page. Continue is the way back to Windows if you change your mind."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Advanced Startup?",
+      "body": [
+        "Advanced startup is the menu you use to start the Windows Recovery Environment, usually shortened to Windows RE or WinRE. Microsoft describes WinRE as a set of built-in Windows tools for troubleshooting and fixing common system problems. It is based on the Windows Preinstallation Environment and comes preloaded on Windows 10 and Windows 11 desktop editions, including Home, Pro, Enterprise and Education.",
+        "Microsoft's technical reference lists four things the Advanced startup menu lets you do: start recovery, troubleshooting and diagnostic tools; boot from a device; open the Firmware menu; and choose which operating system to boot if more than one is installed. Boot from a device and the Firmware menu are both marked UEFI only, which matters for PC builders and is covered below.",
+        "WinRE lives in its own recovery tools partition on the system drive, separate from the Windows partition. Microsoft explains that this keeps the tools usable even if the Windows partition is encrypted with BitLocker, and protects them from being changed or removed by accident."
+      ]
+    },
+    {
+      "h": "What Are the 6 Ways to Open Advanced Startup?",
+      "body": [
+        "Three work from a running copy of Windows, one happens on its own when Windows cannot start, and two work from outside Windows entirely. The Settings button is the easiest. The external methods are the ones to know before you need them."
+      ],
+      "table": {
+        "caption": "Ways to open Advanced startup or Windows RE, per Microsoft",
+        "head": ["Method", "How to start it", "Needs Windows to boot?"],
+        "rows": [
+          ["Settings (Windows 11)", "Settings > System > Recovery, Restart now next to Advanced startup", "Yes"],
+          ["Settings (Windows 10)", "Settings > Update & Security > Recovery, Restart now under Advanced startup", "Yes"],
+          ["Shift + Restart", "Hold Shift while you select Power > Restart, from the Start menu or the sign-in screen", "Yes, to the sign-in screen"],
+          ["Command", "shutdown /r /o /t 0 in Terminal or Command Prompt", "Yes"],
+          ["Automatic Repair", "Windows enters WinRE on its own after repeated failed starts", "No"],
+          ["Recovery drive, repair disc or installation media", "Boot from the USB drive or disc; on installation media select Repair my PC, then Next", "No"],
+          ["Hardware recovery button", "A button or key combination set by the PC maker", "No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Use Shift + Restart?",
+      "body": [
+        "Press and hold the Shift key while you select Power > Restart. Microsoft's support page gives this method for the Start menu, and its technical reference lists the sign-in screen as an entry point too: select the power button on the sign-in screen, then hold Shift while you select Restart. That second version helps when you cannot sign in to Windows.",
+        "Keep holding Shift until the PC actually begins to restart. If Windows simply restarts to the desktop, try again or use the Settings button instead."
+      ]
+    },
+    {
+      "h": "How Do You Open Advanced Startup With a Command?",
+      "body": [
+        "Open Windows Terminal, PowerShell or Command Prompt and run shutdown /r /o /t 0. In Microsoft's reference for the shutdown command, /o goes to the Advanced boot options menu and restarts the device, and it must be used with /r, which restarts the computer. The /t switch sets the delay in seconds; the default is 30, so /t 0 restarts at once.",
+        "Microsoft also notes that any delay greater than 0 implies /f, which forces running apps to close without warning, and that /f can lose unsaved data. Save first. If you set a delay and change your mind, run shutdown /a in a new window before the timer runs out to cancel it.",
+        "A close cousin, shutdown /r /fw /t 0, skips this menu and goes straight to the firmware setup. That one is covered in the [UEFI Firmware Settings](/uefi-firmware-settings/) guide."
+      ]
+    },
+    {
+      "h": "When Does Windows Open Advanced Startup by Itself?",
+      "body": [
+        "Windows fails over to WinRE on its own when it detects a startup problem. Microsoft's technical reference lists the triggers: two consecutive failed attempts to start Windows, two consecutive unexpected shutdowns within two minutes of boot completion, two consecutive reboots within two minutes of boot completion, a Secure Boot error (except issues related to Bootmgr.efi), and a BitLocker error on touch-only devices. You then see the Automatic Repair screen, and Microsoft says to select Advanced options to reach the full menu.",
+        "You can trigger this on purpose when Windows will not reach the desktop. Microsoft's steps: start the PC, and as soon as the Windows or maker logo appears, press and hold the power button until it shuts down. Do that twice. On the third start, Windows should show the Automatic Repair screen.",
+        "Microsoft explains how the detection works. The Windows loader sets a status flag when startup begins and clears it before the sign-in screen appears. If the flag is still set at the next start, Windows assumes a failure and starts WinRE. That is why a power cut during boot can drop you into recovery even when nothing is wrong."
+      ]
+    },
+    {
+      "h": "How Do You Get to Advanced Startup From Installation Media?",
+      "body": [
+        "Use this when Windows cannot start and the automatic route does not appear. Microsoft lists three kinds of outside media: a USB recovery drive and a CD or DVD Windows Repair Disc, both of which take you directly to WinRE, and Windows installation media made with the Media Creation Tool on another working PC.",
+        "With installation media, Microsoft's steps are: connect it to the PC that will not start and turn it on, enter your language and other preferences on the initial setup screen and select Next, then select Repair my PC and select Next again to reach WinRE. Do not select the install option, since that starts a Windows install.",
+        "If the setup screen never appears, Microsoft says the PC may not be set to boot from a drive and points you to the maker's instructions for the boot order. The quickest fix is a one-time boot menu: see the [boot menu key](/boot-menu-key/) guide for the key on your board or laptop, or [how to enter the BIOS](/how-to-enter-bios/) to change the boot order permanently.",
+        "Microsoft adds that some failures make the built-in WinRE unreachable, so bootable media is the only way in: corrupt disk metadata in the MBR, partition table or boot sector of the WinRE partition, a missing or corrupted boot manager, or a missing or corrupted Boot Configuration Data (BCD) store."
+      ]
+    },
+    {
+      "h": "What Does Each Option on the Advanced Options Screen Do?",
+      "body": [
+        "These descriptions follow Microsoft's support page for the Windows Recovery Environment. The exact set of tiles can vary by Windows version and PC, and Microsoft notes that PC makers can add one custom tool to the menu."
+      ],
+      "table": {
+        "caption": "Advanced options tiles in Windows RE, as Microsoft describes them",
+        "head": ["Option", "What it does", "Use it when"],
+        "rows": [
+          ["Startup Repair", "Automatically diagnoses and repairs common issues that can prevent Windows from starting", "Windows will not boot and you have not changed anything yourself"],
+          ["Startup Settings", "Lets you change startup options, including Safe Mode, boot logging and low-resolution video", "A driver or app crashes Windows and you need Safe Mode"],
+          ["Command Prompt", "Opens a command line with the Windows PE command-line tools", "You know the command you need, such as chkdsk"],
+          ["Uninstall Updates", "Uninstalls recently installed Windows updates", "Problems started right after an update"],
+          ["UEFI Firmware Settings", "Restarts into the firmware setup for boot order, Secure Boot and other hardware settings", "You need the BIOS or UEFI setup"],
+          ["System Restore", "Reverts system files, registry settings and installed programs to a restore point, without touching personal files", "A recent install or change broke Windows and you have a restore point"],
+          ["System Image Recovery", "Restores the whole PC from a system image backup", "You made a full system image and want everything back as it was"]
+        ]
+      }
+    },
+    {
+      "h": "Startup Repair and Startup Settings",
+      "body": [
+        "Startup Repair is the manual version of Automatic Repair. Microsoft says it automatically diagnoses and repairs common issues that prevent Windows from starting. It is the safest first choice because it does not remove apps or files.",
+        "Startup Settings changes how Windows starts on the next boot. Microsoft lists nine choices, picked with the number keys or F1 to F9: Enable debugging, Enable boot logging, Enable low-resolution video, Enable Safe Mode, Safe Mode with Networking, Safe Mode with Command Prompt, Disable Driver Signature Enforcement, Disable early launch anti-malware protection, and Disable automatic restart on system failure. Press Enter on that screen to start Windows normally. Which Safe Mode to pick, and how to get out of it, is covered in [how to boot into Safe Mode](/how-to-boot-into-safe-mode/).",
+        "For PC builders, low-resolution video and Safe Mode can help after a graphics card swap: Safe Mode starts Windows with a minimal set of drivers, so you can then reinstall the display driver."
+      ]
+    },
+    {
+      "h": "Command Prompt and Uninstall Updates",
+      "body": [
+        "Microsoft says all Windows PE command-line tools are available from the WinRE Command Prompt, and gives Registry Editor and the Chkdsk disk-checking tool as examples. In Windows 10, Microsoft notes that selecting a WinRE tool from Advanced startup asks for the name and password of a local administrator account. In Windows 11, most tools run without picking an administrator account, but encrypted files stay unreadable without the key.",
+        "Uninstall Updates removes recently installed Windows updates. Microsoft's support page describes it only in that general way. If problems began right after an update installed, this is the targeted fix, and it is far less drastic than a reset."
+      ]
+    },
+    {
+      "h": "UEFI Firmware Settings and Use a Device",
+      "body": [
+        "These two are the hardware side of the menu. UEFI Firmware Settings restarts the PC and takes you to the firmware settings screen, where Microsoft says you can configure hardware settings such as boot order and Secure Boot. Use a device, on the first screen, boots from another drive such as a USB stick. Microsoft marks both as UEFI only, so on a PC running in legacy BIOS mode they are missing. Check which mode you are in with the [BIOS mode](/bios-mode/) guide.",
+        "The full walkthrough, including why the firmware tile can be missing and how to back out without saving, is in [UEFI Firmware Settings](/uefi-firmware-settings/). If Windows will not start at all, the maker's startup key does the same job: see the guides for [MSI](/how-to-enter-msi-bios/) and [Dell](/how-to-enter-dell-bios/)."
+      ]
+    },
+    {
+      "h": "System Restore and System Image Recovery",
+      "body": [
+        "System Restore reverts system files, registry settings and installed programs to an earlier restore point, without affecting personal files, according to Microsoft. From WinRE the path is Troubleshoot > Advanced options > System Restore; pick a restore point, select Next and Finish, then Restart when it is done. It only works if System Protection made a restore point before the problem began.",
+        "System Image Recovery restores the computer from a system image backup made earlier, usually to an external drive. Microsoft's technical documentation is blunt about the trade-off: a restore from a system image is a complete restoration. You cannot pick individual items, and all current programs, system settings and files are replaced.",
+        "Microsoft's support page also lists two related WinRE tools. Point-in-time restore rolls back the entire PC, including apps, settings and personal files, to a recent automatic restore point, and the recovery options page lists it for Windows 11, version 24H2 or later. Reset this PC returns Windows to factory settings, with options to keep or remove personal files."
+      ]
+    },
+    {
+      "h": "How Do You Leave Advanced Startup?",
+      "body": [
+        "On the Choose an option screen, select Continue to carry on into Windows, or Turn off your PC to shut down. Both labels appear on the WinRE screen in Microsoft's documentation. Opening the menu does not change anything by itself, so leaving it this way is safe.",
+        "If you are on the Startup Settings screen, Microsoft says you can press Enter to start Windows normally. If WinRE keeps coming back at every start, that is Automatic Repair responding to repeated failed boots, not a setting left on. Run Startup Repair, uninstall the latest update, or check hardware you changed recently, such as RAM or a new drive."
+      ]
+    },
+    {
+      "h": "Why Would a PC Builder Use Advanced Startup?",
+      "body": [
+        "Most hardware jobs end up here at some point. After a new build or a drive swap, Use a device boots a Windows installer from USB without touching the boot order. A new graphics card that blacks out the screen can be handled with low-resolution video or Safe Mode under Startup Settings. Enabling Secure Boot or the TPM for Windows 11 starts with UEFI Firmware Settings.",
+        "PC makers can also wire a hardware recovery button or key combination to WinRE, Microsoft notes, so check your laptop or prebuilt manual. On a custom desktop, the [boot menu key](/boot-menu-key/) and a USB recovery drive are the practical fallback when Windows itself will not load."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["No BitLocker key at hand", "Microsoft says encrypted PCs need the BitLocker recovery key to use certain WinRE tools, including System Restore. Look the key up before you restart, ideally from another device, so you are not stuck on a prompt with no way back."],
+    ["Releasing Shift too early", "Shift has to be held while you select Restart. Let go too soon and Windows just restarts to the desktop. Keep holding until the restart screen appears, or use the Settings button instead."],
+    ["Using System Image Recovery as a quick fix", "Microsoft says a system image restore is complete: all current programs, settings and files are replaced. Try Startup Repair, Uninstall Updates or System Restore first, and use the image only when you want the whole PC back as it was."],
+    ["Picking install instead of repair on media", "On Windows installation media, the repair path is Repair my PC after the language screen. Choosing to install starts a new Windows setup instead of opening the recovery tools."],
+    ["Looking for firmware tiles in legacy mode", "Use a device and UEFI Firmware Settings are UEFI only, per Microsoft. If Windows booted in legacy BIOS mode they will not appear. Use the maker's startup key or boot menu key instead."]
+  ],
+  "bottomLine": "Advanced startup is the doorway to the Windows Recovery Environment. In Windows 11, open Settings > System > Recovery and select Restart now next to Advanced startup; on Windows 10 it is under Update & Security > Recovery. Shift + Restart and shutdown /r /o /t 0 do the same, Windows opens it on its own after repeated failed starts, and recovery or installation media reach it when Windows will not boot. Start with Startup Repair or Uninstall Updates, keep your BitLocker key handy, and select Continue to go back to Windows.",
+  "faqs": [
+    {"q": "What is Advanced startup in Windows?", "a": "It is the menu that restarts Windows into the Windows Recovery Environment, a set of built-in tools for fixing startup and system problems. From it you can run Startup Repair, System Restore, Safe Mode and other tools, boot from a USB drive, or open the UEFI firmware settings."},
+    {"q": "How do I change advanced startup options in Windows 11?", "a": "Open Settings > System > Recovery and select Restart now next to Advanced startup. After the restart, choose Troubleshoot > Advanced options to pick a tool. To change startup behavior such as Safe Mode or low-resolution video, choose Startup Settings, then Restart, and press the matching number or F key."},
+    {"q": "How do I get to Advanced startup in Windows 10?", "a": "Go to Settings > Update & Security > Recovery and select Restart now under Advanced startup. Shift + Restart from the Start menu or the sign-in screen works too, as does shutdown /r /o /t 0. In Windows 10, Microsoft notes that WinRE tools ask for a local administrator account and password."},
+    {"q": "How do I open Advanced startup if Windows will not boot?", "a": "Interrupt startup twice by holding the power button as the logo appears; Microsoft says Windows should show Automatic Repair on the third start, where you select Advanced options. If that fails, boot from a recovery drive or from installation media and select Repair my PC."},
+    {"q": "What is the command for Advanced startup?", "a": "Run shutdown /r /o /t 0. Microsoft documents /o as going to the Advanced boot options menu and restarting the device, and it must be combined with /r. The /t 0 part restarts at once instead of after the 30-second default, so save your work first."},
+    {"q": "Is Advanced startup the same as the BIOS?", "a": "No. Advanced startup is a Windows menu, while the BIOS or UEFI setup belongs to the motherboard firmware. They are linked: the UEFI Firmware Settings tile in Advanced startup restarts the PC into the firmware setup, so you do not have to press a key at the logo."},
+    {"q": "Does opening Advanced startup delete anything?", "a": "No. Opening the menu only restarts the PC into the recovery environment, and you can select Continue to return to Windows. Some tools do change things: System Restore rolls back programs and settings, and System Image Recovery or Reset this PC can replace files, so read each option first."},
+    {"q": "How do I exit Advanced startup?", "a": "Select Continue on the Choose an option screen to go on to Windows, or Turn off your PC to shut down. On the Startup Settings screen, Microsoft says pressing Enter starts Windows normally. If WinRE returns every time, Windows is detecting failed starts and needs repair."}
+  ],
+  "sources": [
+    "Microsoft Learn: Windows Recovery Environment (Windows RE) technical reference (entry points, automatic failover triggers, Advanced startup menu, security considerations)",
+    "Microsoft Learn: WinRE troubleshooting features (boot status flag, Automatic Repair, System Image Recovery, Command Prompt tools)",
+    "Microsoft Learn: shutdown command reference (/r, /o, /fw, /t, /f and /a)",
+    "Microsoft support: Windows recovery environment (ways to access Windows RE and the Windows RE tools list)",
+    "Microsoft support: Advanced startup options (including safe mode) (Startup Settings choices)",
+    "Microsoft support: System Restore (running System Restore from Windows RE)",
+    "Microsoft support: Recovery options in Windows (Advanced startup path, point-in-time restore, BitLocker note)"
+  ],
+  "related": ["uefi-firmware-settings", "how-to-boot-into-safe-mode", "how-to-enter-bios", "boot-menu-key", "bios-mode", "how-to-enter-msi-bios", "how-to-enter-dell-bios"]
+}
