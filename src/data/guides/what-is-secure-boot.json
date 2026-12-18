@@ -1,0 +1,152 @@
+{
+  "slug": "what-is-secure-boot",
+  "published": "2026-12-18",
+  "type": "article",
+  "kind": "explainer",
+  "category": "motherboards",
+  "title": "What Is Secure Boot? UEFI Secure Boot and Its 4 Keys Explained",
+  "h1": "What Is Secure Boot? UEFI Secure Boot Explained",
+  "query": "what is secure boot",
+  "description": "UEFI Secure Boot uses 4 firmware key stores to decide what may boot. Here is what PK, KEK, db and dbx do, what enabled means, and how to check yours.",
+  "dek": "What UEFI Secure Boot is, how the firmware checks signatures against the PK, KEK, db and dbx stored on the motherboard, what Secure Boot enabled actually means, why Windows 11 and anti-cheat games care, and how to check it on your PC.",
+  "quickAnswer": "Secure Boot is a UEFI firmware feature that lets a PC start only boot software signed by a trusted key. When the PC powers on, the firmware checks the digital signature of each piece of boot code, such as UEFI drivers, EFI applications and the Windows Boot Manager, against an allowed list (db) and a blocked list (dbx) stored in the firmware. Secure Boot enabled means that check is switched on. To see yours, press Windows + R, type msinfo32, press Enter and read Secure Boot State: On, Off or Unsupported.",
+  "intro": [
+    "This page explains what UEFI Secure Boot is and how it works, in plain English: what the firmware checks at power-on, the 4 key stores behind it (PK, KEK, db and dbx), and what it means when Windows or a game says Secure Boot is enabled or not. It is for anyone who met the term in Windows 11's requirements, in a game launcher error or in their motherboard's firmware menus and wants to know what it actually does before changing anything.",
+    "It is an explainer, not a walkthrough. To change the setting, use the [how to enable Secure Boot](/how-to-enable-secure-boot/) or [how to disable Secure Boot](/how-to-disable-secure-boot/) guides, and to decode the On, Off and Unsupported values in System Information, see [Secure Boot State](/secure-boot-state/). Everything below comes from Microsoft's Secure Boot documentation, ASUS's support FAQ and Riot Games support."
+  ],
+  "stepsHeading": "How to Check Whether Secure Boot Is Enabled",
+  "steps": [
+    {
+      "h": "Open System Information",
+      "body": [
+        "Press Windows + R, type msinfo32 and press Enter. System Information opens on System Summary. ASUS gives this same route for checking Secure Boot on its boards."
+      ]
+    },
+    {
+      "h": "Read BIOS Mode and Secure Boot State",
+      "body": [
+        "In the right pane, find BIOS Mode and Secure Boot State. BIOS Mode should read UEFI, because Secure Boot is a UEFI feature. Secure Boot State reads On when the firmware is enforcing signatures, Off when the PC supports it but it is switched off, and Unsupported when the PC is booting in Legacy mode or has no Secure Boot. The [Secure Boot State guide](/secure-boot-state/) covers each value in detail."
+      ]
+    },
+    {
+      "h": "Confirm in PowerShell if you prefer",
+      "body": [
+        "Open PowerShell as administrator and run Confirm-SecureBootUEFI. Microsoft documents that it returns True when Secure Boot is supported and enabled, False when it is supported but disabled, and the message Cmdlet not supported on this platform on a computer that does not support Secure Boot or is a BIOS (non-UEFI) computer. Run without administrator rights, it reports that access was denied."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Secure Boot in Simple Terms?",
+      "body": [
+        "Secure Boot is a gatekeeper built into a PC's UEFI firmware. Microsoft describes it as a security standard developed by members of the PC industry to help make sure a device boots using only software that is trusted by the PC maker. In its Windows 11 support article, Microsoft puts it more simply: a feature that helps prevent malicious software from loading when a Windows PC starts up, by allowing only trusted, digitally signed software to run during startup.",
+        "The problem it solves is the gap before Windows loads. Antivirus, SmartScreen and User Account Control only protect a PC after Windows starts. Microsoft notes that without Secure Boot, a PC runs whatever bootloader is on the drive, with no way to tell a trusted operating system from a rootkit. Malware that gets in at that stage starts before Windows, with the same privileges, and can hide from everything that loads afterward.",
+        "Secure Boot is part of the firmware, not Windows. That is why you turn it on or off in the firmware settings screen (often still called the BIOS) rather than in Windows, and why Microsoft says software cannot change the Secure Boot settings: a person has to do it in the firmware menus."
+      ]
+    },
+    {
+      "h": "How Does UEFI Secure Boot Work?",
+      "body": [
+        "It works by checking signatures in a chain. Microsoft explains that when a PC starts, the firmware checks the signature of each piece of boot software, including UEFI firmware drivers (also called option ROMs), EFI applications and the operating system. If the signatures are valid, the PC boots and the firmware hands control to the operating system.",
+        "For the operating system loader, Microsoft spells out the rule: with Secure Boot enabled, the firmware examines the bootloader's digital signature to make sure it has not been modified. It then starts the bootloader only if it was signed with a trusted certificate (on PCs certified for Windows, Microsoft's certificate is trusted) or if the user has manually approved that bootloader's signature in the firmware. Microsoft's requirements for PC makers say the firmware must verify the signatures of all images in the boot sequence, up to and including the Windows Boot Manager.",
+        "From there, Windows takes over the checking. Microsoft calls the next stage Trusted Boot: the bootloader verifies the Windows kernel's signature before loading it, and the kernel verifies the boot drivers, startup files and the Early Launch Anti-Malware driver. If something has been modified, the bootloader refuses to load it. Secure Boot covers the firmware's part of that chain; Trusted Boot covers Windows' part."
+      ]
+    },
+    {
+      "h": "What Are PK, KEK, db and dbx?",
+      "body": [
+        "Secure Boot decides what to trust using 4 key stores held in the firmware's non-volatile memory, which Microsoft says the PC maker writes at the factory. You do not need to manage them on a home PC, but knowing what each one does explains most Secure Boot messages."
+      ],
+      "table": {
+        "caption": "The 4 Secure Boot key stores in plain English",
+        "head": ["Name", "What it is", "What it does", "Who usually owns it"],
+        "rows": [
+          ["PK (Platform Key)", "The top-level key; Microsoft lists 1 only", "Establishes trust between the platform owner and the firmware, and signs changes to the KEK or turning Secure Boot off", "The PC or motherboard maker (or a Microsoft-managed PK)"],
+          ["KEK (Key Exchange Key)", "Keys allowed to update the signature lists", "Lets an operating system vendor add entries to db and dbx, for example to trust new Windows loaders or block bad ones", "Microsoft, plus any keys the maker adds"],
+          ["db (allowed signature database)", "The allow list", "Holds certificates, keys and hashes for trusted firmware drivers and OS loaders, such as the Windows UEFI CA 2023 certificate", "Microsoft certificates and maker entries"],
+          ["dbx (forbidden signature database)", "The block list", "Holds hashes of known malicious or vulnerable boot components and revoked keys and certificates; anything matching it is not allowed to run", "Microsoft, updated over time"]
+        ]
+      }
+    },
+    {
+      "h": "How Do the Keys Work Together?",
+      "body": [
+        "Think of it as a chain of permission. The PK sits at the top and controls who may change the KEK. Keys in the KEK control who may change db and dbx. And db and dbx decide which boot code is actually allowed to run. Microsoft's key management guidance says that to change db or dbx, an update must be signed by a key in the KEK, and to change the KEK, it must be signed by the PK.",
+        "The block list wins. Microsoft says dbx must be checked before db when verifying an image, and that if an image hash appears in both databases, dbx takes precedence. That is how a bootloader that was once trusted can be revoked later without removing the certificate that signed it.",
+        "Microsoft requires its own KEK on Windows PCs for exactly this reason: it lets Microsoft add new operating systems to db and add known bad images to dbx in the future. Microsoft also says the PC maker locks the firmware against edits except for correctly signed updates or a person physically at the PC using the firmware menus."
+      ]
+    },
+    {
+      "h": "What Does Secure Boot Enabled Mean?",
+      "body": [
+        "Secure Boot enabled means the firmware is actually enforcing the signature check on every boot. It is different from Secure Boot capable, which only means the PC has UEFI firmware that can do it. Microsoft's Windows 11 article draws the same line: a PC needs to be Secure Boot capable for Windows 11, while turning Secure Boot on is optional but recommended.",
+        "On a Windows PC you can see which you have in System Information. Secure Boot State On means enabled and enforcing. Off means the PC is capable but the check is switched off, which often happens when Windows was installed in Legacy or CSM mode, or after someone turned it off to boot other software. Unsupported usually means Windows booted in Legacy mode, where Secure Boot cannot run at all; [BIOS Mode](/bios-mode/) explains that link and the switch to UEFI.",
+        "Under the hood, UEFI tracks this with firmware variables. Microsoft's requirements for PC makers have the SecureBoot variable set to 1 and SetupMode set to 0, with the signature database provisioned and a PK enrolled. Microsoft explains that enrolling the PK moves the firmware from setup mode into user mode, and putting the firmware back into setup mode disables Secure Boot. This is why some firmware screens show Setup Mode or User Mode next to the Secure Boot option, and why clearing the Secure Boot keys turns it off."
+      ]
+    },
+    {
+      "h": "Does Windows 11 Require Secure Boot?",
+      "body": [
+        "Windows 11 requires the PC to be Secure Boot capable, not to have it switched on. Microsoft's support article says that to upgrade a Windows 10 PC to Windows 11, it must be Secure Boot capable by having UEFI enabled, and that enabling Secure Boot is optional but recommended for better security.",
+        "In practice the UEFI part is the hurdle. A PC running in Legacy or CSM mode is not Secure Boot capable as far as Windows is concerned. Microsoft's own fix, in the same article, is to switch the boot mode from Legacy or CSM to UEFI in the firmware, with UEFI first or the only option. If the system disk is still MBR, convert it to GPT first, as covered in [BIOS Mode](/bios-mode/). Windows 11 also wants TPM 2.0, which is a separate firmware setting covered in [how to enable TPM 2.0](/how-to-enable-tpm-2-0/)."
+      ]
+    },
+    {
+      "h": "Why Do Games and Anti-Cheat Ask for Secure Boot?",
+      "body": [
+        "Some games now check that Secure Boot is on before they will launch. ASUS's support FAQ on game launch errors explains why: many modern anti-cheat drivers verify the integrity of the boot chain and security processor before a game will launch, so Secure Boot must be enabled and TPM 2.0 (fTPM on AMD) must be present and up to date. If either is missing or outdated, ASUS says games may refuse to start or show error codes at launch.",
+        "Riot Games says the same for its titles: its support page on Vanguard security requirements states that Riot Vanguard may require certain Windows security features to be enabled before Riot games launch, and Secure Boot and TPM are the features that page covers, and it lists VAN: RESTRICTION errors for that case.",
+        "Being capable is not enough for these games; Secure Boot State has to read On. The [how to enable Secure Boot](/how-to-enable-secure-boot/) guide covers the switch, and owners of ASRock boards can use the [ASRock Secure Boot](/asrock-secure-boot/) walkthrough."
+      ]
+    },
+    {
+      "h": "Can You Run Linux or Other Systems With Secure Boot On?",
+      "body": [
+        "Often, yes. Microsoft lists 3 options for non-Microsoft operating systems on PCs certified for Windows: use an operating system with a bootloader Microsoft has signed (Microsoft runs a signing service, and a signed open source bootloader that can load Linux exists), add your own bootloader's signature to the UEFI database, or turn Secure Boot off. Microsoft adds that turning it off removes the protection against bootkits.",
+        "Microsoft's certification rules for x86 PCs require Secure Boot to be enabled by default, Microsoft's certificate to be trusted, and the user to be able both to trust other bootloaders and to disable Secure Boot completely. So on a normal desktop or laptop, Secure Boot is a default you control, not a lock. Microsoft notes that some Secured-core PCs ship set to distrust the Microsoft third-party UEFI CA that signs Linux bootloaders, and need a firmware option enabled to trust it."
+      ]
+    },
+    {
+      "h": "Does Secure Boot On Mean You Are Fully Up to Date?",
+      "body": [
+        "Not necessarily. The keys themselves age. Microsoft's support article on certificate expiration says the original 2011 Secure Boot certificates expire in 2026: Microsoft Corporation KEK CA 2011 in June 2026, Microsoft UEFI CA 2011 in June 2026, and Microsoft Windows Production PCA 2011, which signs the Windows boot loader, in October 2026. Their replacements are Microsoft Corporation KEK 2K CA 2023 in the KEK, and Windows UEFI CA 2023, Microsoft UEFI CA 2023 and Microsoft Option ROM UEFI CA 2023 in db.",
+        "Microsoft says most Windows devices receive the new certificates automatically, and PC makers may ship firmware updates where needed. A PC that never gets them keeps booting and keeps getting normal Windows updates, but, per Microsoft, can no longer receive new security protections for the early boot process, such as boot manager updates and db and dbx revocation updates. Secure Boot State still reads On either way, so it tells you the check is running, not which certificates are in the firmware. Keeping Windows updated, and [updating the BIOS](/how-to-update-bios/) when your board maker offers a Secure Boot related release, covers both sides."
+      ]
+    },
+    {
+      "h": "Is Secure Boot the Same as TPM or BitLocker?",
+      "body": [
+        "No, they are separate features that work together. Secure Boot controls which boot code may run. A TPM (Trusted Platform Module) is a security chip or firmware module that stores keys and measurements; Riot describes it as a hardware-based feature used to help verify system integrity. Microsoft's Measured Boot uses the TPM to record a hash of the firmware, bootloader and boot drivers so the PC's startup can be checked later.",
+        "Microsoft notes that Secure Boot and Measured Boot are only possible on PCs with UEFI 2.3.1 and a TPM, and that Windows 10 and 11 PCs meeting its hardware compatibility requirements have both. BitLocker drive encryption can use the TPM and boot measurements, which is why changing Secure Boot settings can make BitLocker ask for its recovery key; the [disable Secure Boot guide](/how-to-disable-secure-boot/) covers that precaution."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Confusing Secure Boot capable with Secure Boot enabled", "Windows 11 only needs the PC to be capable (UEFI mode). Games with anti-cheat need it actually enabled, with Secure Boot State reading On."],
+    ["Turning on Secure Boot while Windows boots in Legacy mode", "Secure Boot is a UEFI feature. If BIOS Mode reads Legacy, the disk is usually MBR; switching the firmware alone can leave Windows unable to start. Convert to GPT first, as the BIOS Mode guide explains."],
+    ["Clearing the Secure Boot keys to fix an error", "Deleting the keys puts the firmware into setup mode, which Microsoft says disables Secure Boot. Restore the factory default keys instead if the firmware offers that option."],
+    ["Assuming Secure Boot State On means nothing else is needed", "Anti-cheat games often want TPM 2.0 as well, and the Secure Boot certificates themselves are being replaced in 2026. Keep Windows and firmware updated."],
+    ["Thinking Secure Boot blocks all non-Windows systems", "Microsoft requires certified PCs to let you trust other bootloaders or switch Secure Boot off, and many Linux distributions use a Microsoft-signed bootloader."]
+  ],
+  "bottomLine": "UEFI Secure Boot is a firmware check that lets a PC start only boot code signed by a trusted key. The firmware compares each boot component's signature with an allow list (db) and a block list (dbx), while the KEK and PK control who may change those lists. Secure Boot enabled means that check is running; you can confirm it in msinfo32, where Secure Boot State should read On and BIOS Mode should read UEFI. Windows 11 needs the PC to be capable of Secure Boot, and anti-cheat games increasingly need it switched on. Use the enable, disable and Secure Boot State guides for the hands-on steps.",
+  "faqs": [
+    {"q": "What does Secure Boot do?", "a": "It stops the PC from starting boot software that is not signed by a trusted key. At power-on the firmware checks the signatures of UEFI drivers, EFI applications and the operating system loader, and starts them only if they are valid and not on the block list."},
+    {"q": "Should Secure Boot be enabled or disabled?", "a": "Enabled, for most people. Microsoft recommends turning it on, it protects against bootkits that load before Windows, and some anti-cheat games need it. Turn it off only for a specific reason, such as booting unsigned software, and turn it back on afterward."},
+    {"q": "What does UEFI Secure Boot mean?", "a": "It is the full name of the same feature. Secure Boot is defined as part of UEFI, the firmware standard that replaced the old BIOS, so it only works when the PC boots in UEFI mode, not Legacy or CSM mode."},
+    {"q": "How do I know if Secure Boot is enabled?", "a": "Press Windows + R, type msinfo32 and press Enter, then read Secure Boot State in System Summary. On means enabled. Or run Confirm-SecureBootUEFI in an administrator PowerShell window; it returns True when Secure Boot is enabled."},
+    {"q": "Is Secure Boot required for Windows 11?", "a": "Windows 11 requires a Secure Boot capable PC, meaning UEFI firmware with UEFI mode in use. Microsoft says actually enabling Secure Boot is optional but recommended."},
+    {"q": "What are db and dbx in Secure Boot?", "a": "db is the allowed signature database: certificates, keys and hashes of boot code the firmware trusts. dbx is the forbidden database of revoked or known-bad items. If something is in both, dbx wins and it is blocked."},
+    {"q": "Why does a game say Secure Boot is not enabled when my PC supports it?", "a": "Supporting it is not the same as having it on. Secure Boot State likely reads Off, often because Windows was installed in Legacy or CSM mode or the setting was never switched on. Follow the how to enable Secure Boot guide."}
+  ],
+  "sources": [
+    "Microsoft Learn: Secure boot (OEM guidance: boot software signature checks, db, dbx, KEK, PK, boot sequence)",
+    "Microsoft Learn: Windows Secure Boot Key Creation and Management Guidance (PK, KEK, db, dbx, setup mode and user mode)",
+    "Microsoft Learn: Secure the Windows boot process (Secure Boot, Trusted Boot, ELAM, Measured Boot, non-Microsoft operating systems)",
+    "Microsoft Learn: Confirm-SecureBootUEFI (SecureBoot module)",
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft support: Windows Secure Boot certificate expiration and CA updates",
+    "ASUS support FAQ: Fix FPS Game Launch Errors: Enable Secure Boot and Update TPM 2.0 (fTPM) on Windows PCs (FAQ 1055973)",
+    "Riot Games support: Vanguard security requirements"
+  ],
+  "related": ["how-to-enable-secure-boot", "secure-boot-state", "how-to-disable-secure-boot", "bios-mode", "how-to-enable-tpm-2-0", "uefi-firmware-settings", "asrock-secure-boot"]
+}
