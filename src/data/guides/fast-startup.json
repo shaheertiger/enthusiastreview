@@ -1,0 +1,196 @@
+{
+  "slug": "fast-startup",
+  "published": "2026-12-18",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Fast Startup: How to Turn It Off or On in Windows 11 and 10",
+  "h1": "Fast Startup",
+  "query": "fast startup",
+  "description": "Fast startup is 1 checkbox in Power Options that hibernates the Windows kernel at shutdown. Here is how to turn it off or on, and when switching it off helps.",
+  "dek": "What Windows fast startup actually does at shutdown, how to turn it off or back on in Windows 11 and 10, how it ties into hibernation and powercfg, and the cases where Microsoft and PC makers point to it as the cause of a problem.",
+  "quickAnswer": "Fast startup makes Shut down hibernate the Windows kernel session instead of closing it, so the next start loads it back from the hiberfil.sys file. To turn it off in Windows 11 or 10, open Control Panel > System and Security > Power Options > Choose what the power buttons do, select Change settings that are currently unavailable, clear Turn on fast startup and select Save changes. Tick the same box to turn it back on. Restart always does a full boot, whatever this setting says.",
+  "intro": [
+    "Fast startup is the reason Shut down in Windows is not quite a shutdown. Microsoft made it the default shutdown behavior starting with Windows 8, and it is still on by default on any PC that can hibernate. It is also one of the first settings people are told to turn off when a PC will not enter the BIOS, a Linux install cannot read the Windows drive, or an update will not finish installing.",
+    "This guide explains what fast startup does, based on Microsoft's own documentation, then walks through turning it off and on in Windows 11 and Windows 10. It covers the hibernation link, the one-time full shutdown command, and which problems Microsoft and PC makers actually connect to it, so you can decide whether to leave it on."
+  ],
+  "stepsHeading": "How to Turn Off Fast Startup in Windows 11, Step by Step",
+  "steps": [
+    {
+      "h": "Open Power Options in Control Panel",
+      "body": [
+        "Open Control Panel, select System and Security, then Power Options. In Windows 11, ASUS's support page suggests a shortcut: type Choose a power plan in the search box on the taskbar and open the result. In Windows 10, ASUS says you can also open Settings > Power & sleep and select Additional power settings. All three routes land on the same Power Options window."
+      ]
+    },
+    {
+      "h": "Select Choose what the power buttons do",
+      "body": [
+        "In the left pane of Power Options, select Choose what the power buttons do. This opens the System Settings page, which Microsoft's troubleshooting article identifies as the place where fast startup is enabled: Control Panel\\All Control Panel Items\\Power Options\\System Settings. The same page holds the power button and lid settings."
+      ]
+    },
+    {
+      "h": "Select Change settings that are currently unavailable",
+      "body": [
+        "The checkboxes under Shutdown settings are greyed out until you select Change settings that are currently unavailable near the top of the page. This step needs administrator rights, so Windows may ask you to approve it through User Account Control. Microsoft's support page for sleep and hibernate uses the same step before you can change anything under Shutdown settings."
+      ]
+    },
+    {
+      "h": "Clear Turn on fast startup and save",
+      "body": [
+        "Under Shutdown settings, clear the Turn on fast startup (recommended) checkbox and select Save changes. The next Shut down is now a full shutdown. To turn fast startup back on later, repeat the same steps and tick the box again. If the checkbox is not on the page at all, hibernation is probably turned off; the section on powercfg below explains why."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Fast Startup in Windows?",
+      "body": [
+        "Fast startup is a shutdown mode that borrows from hibernation. Microsoft's hardware documentation says that starting with Windows 8.x, the default shutdown and restart scenario was updated and named fast startup. It begins with the normal shutdown process and then writes data to disk in a way similar to hibernate.",
+        "The difference from a true hibernate is what gets saved. Microsoft explains that all user sessions are logged off first, and only the remaining state is written to the hiberfile. Its troubleshooting article puts it plainly: during fast startup the kernel session is not closed, but hibernated. Windows saves the kernel session and device drivers to the hiberfil.sys file instead of closing them. Microsoft also calls this a hybrid shutdown, and its Shutdown command has a /hybrid switch for it.",
+        "When you power the PC back on, Windows reads that saved state instead of running a full boot in which Windows, drivers, devices and services are all initialized from scratch. Microsoft's driver documentation describes the cold start as building the kernel memory image from the kernel file and loading drivers one by one, while a fast startup simply loads Hiberfil.sys into memory. Because the user session was closed, the hibernate file is much smaller than in a normal hibernate, which is what keeps it quick."
+      ]
+    },
+    {
+      "h": "Fast Startup vs Shut Down, Restart and Hibernate",
+      "body": [
+        "The four ways to turn a PC off behave differently, and the differences explain most fast startup problems. The table below follows Microsoft's descriptions."
+      ],
+      "table": {
+        "caption": "How Windows power-off options compare, per Microsoft",
+        "head": ["Action", "What Windows does", "Next start"],
+        "rows": [
+          ["Shut down, fast startup on", "Closes apps and logs off users, then hibernates the kernel session and drivers to hiberfil.sys", "Loads the saved kernel from hiberfil.sys"],
+          ["Shut down, fast startup off", "Full shutdown; nothing is saved", "Full cold boot"],
+          ["Restart", "Full shutdown; the fast startup setting does not apply", "Full cold boot"],
+          ["Hibernate", "Writes the whole memory, including your open apps, to hiberfil.sys", "Returns to the exact state you left, apps and all"],
+          ["shutdown /s /t 0", "Full shutdown; Microsoft says this is the default for Shutdown.exe", "Full cold boot"]
+        ]
+      }
+    },
+    {
+      "h": "Is Fast Startup On by Default?",
+      "body": [
+        "Yes, on most PCs. Microsoft's article on updates says fast startup is enabled by default if your computer is capable of hibernation, and its shutdown troubleshooting article states that fast startup is enabled by default in Windows. If your PC cannot hibernate, for example because hibernation was turned off, the option does not apply.",
+        "Microsoft also says in that troubleshooting article that disabling fast startup is not recommended. That is the general advice. The rest of this guide covers the specific cases where turning it off, or working around it once, is the practical fix."
+      ]
+    },
+    {
+      "h": "How Do You Turn Fast Startup Off in Windows 10?",
+      "body": [
+        "The setting is the same Control Panel page as in Windows 11. ASUS's support steps for Windows 10 are: search for Power & sleep settings and open it, select Additional power settings, select Choose what the power button does, select Change settings that are currently unavailable if the option is greyed out, then clear Turn on fast startup and select Save changes.",
+        "You can also skip Settings and go straight through Control Panel > System and Security > Power Options. The checkbox, its label and the need for administrator approval are the same on both versions of Windows."
+      ]
+    },
+    {
+      "h": "How Do You Turn Fast Startup Back On?",
+      "body": [
+        "Go back to Control Panel > Power Options > Choose what the power buttons do, select Change settings that are currently unavailable, tick Turn on fast startup (recommended) and select Save changes. It takes effect at the next Shut down.",
+        "If the checkbox is missing, turn hibernation back on first. Microsoft's steps: search for cmd, right-click Command Prompt and select Run as administrator, approve the User Account Control prompt, type powercfg.exe /hibernate on and press Enter. Then reopen the power button settings, and the fast startup option should be available to tick."
+      ]
+    },
+    {
+      "h": "Does powercfg /hibernate off Turn Off Fast Startup?",
+      "body": [
+        "Effectively, yes. Microsoft describes fast startup as putting the computer into a hibernation state, and says it is on by default only if the computer is capable of hibernation. Its hibernation article explains that Windows uses the hidden Hiberfil.sys file in the root of the Windows drive for hibernation, and that without that file the computer cannot hibernate. Fast startup needs that same file to store the kernel session.",
+        "To make hibernation unavailable, Microsoft says to open Command Prompt as administrator and run powercfg.exe /hibernate off. Microsoft also warns of a side effect: when hibernation is unavailable, hybrid sleep does not work, and you may lose data if a power loss occurs while hybrid sleep is turned on. Microsoft notes that Hiberfil.sys is roughly the size of the installed RAM, which is why some people turn hibernation off to free disk space.",
+        "For most people, the Control Panel checkbox is the cleaner switch, because it turns off fast startup only and leaves Hibernate and hybrid sleep working. Use powercfg /hibernate off only if you also want hibernation gone. Run powercfg.exe /hibernate on to undo it."
+      ]
+    },
+    {
+      "h": "How Do You Do a Full Shutdown Without Turning Fast Startup Off?",
+      "body": [
+        "Use Restart, or the shutdown command. Microsoft's troubleshooting article says the fast startup setting does not apply to Restart, and that Restart continues to do a full boot cycle because a restart usually means you want a completely new Windows state, for example after installing a driver.",
+        "To power off fully just once, open Command Prompt or Terminal and run shutdown /s /t 0. Microsoft says a full shutdown is the default when you use Shutdown.exe. The command also takes a /hybrid switch, as in shutdown /s /hybrid /t 0, if you want the fast startup style shutdown instead. This is a good option if you only occasionally need a cold boot, such as before opening the case or swapping a drive."
+      ]
+    },
+    {
+      "h": "When Should You Turn Off Fast Startup?",
+      "body": [
+        "Leave it on unless you hit one of the problems below. Each reason is tied to the source that gives it."
+      ],
+      "table": {
+        "caption": "Reasons to turn off fast startup, and who documents them",
+        "head": ["Problem", "Why fast startup is involved", "Source"],
+        "rows": [
+          ["Updates do not finish installing after Shut down", "Some updates complete only at a start after a full shutdown, and fast startup hibernates instead", "Microsoft"],
+          ["Shut down or hibernate fails and returns to the Lock screen", "The hibernate step fails when a crash dump driver does not load", "Microsoft"],
+          ["A new driver or hardware change does not take effect", "Drivers and services are restored from the saved kernel, not restarted", "Microsoft"],
+          ["BIOS or UEFI key does nothing at power on", "The PC resumes from hibernation instead of a fresh start", "HP"],
+          ["Dual boot with Linux", "Windows hibernates and leaves its drive locked for other systems", "HP"]
+        ]
+      }
+    },
+    {
+      "h": "Fast Startup and Windows Updates",
+      "body": [
+        "Microsoft documents this one directly. Its support article says Windows updates might not be installed after you shut down the computer when fast startup is enabled, and that this does not happen when you restart. The reason: installation of some updates can be completed only when the computer starts after a full shutdown, and fast startup uses hibernation instead.",
+        "Microsoft's fix is simple: choose Restart from the Power menu to make sure pending updates are completed. You do not need to turn fast startup off for this. Just get in the habit of restarting, rather than shutting down, when Windows says an update is waiting."
+      ]
+    },
+    {
+      "h": "Fast Startup and Drivers",
+      "body": [
+        "Microsoft's hardware guidance warns that with fast startup, the uptime between kernel reboots can be much longer than in older versions of Windows, because during a user-initiated shutdown the kernel, drivers and services are preserved and restored, not just restarted. In other words, a PC that is only ever shut down may run the same kernel session for a long time.",
+        "That matters after a driver install. Microsoft says a restart is how you get a completely new Windows state after installing a driver or replacing Windows parts. If a graphics, chipset or network driver does not seem to have taken effect after Shut down and power on, use Restart instead. If problems keep coming back, turning fast startup off makes every shutdown a clean start.",
+        "Microsoft's driver documentation also notes that drivers are told to treat a fast startup like a cold start, and gives the example that Windows' network driver stack disables wake capabilities on a fast startup but not when waking from hibernation."
+      ]
+    },
+    {
+      "h": "Fast Startup and Getting Into the BIOS",
+      "body": [
+        "Microsoft's hardware documentation notes that with boot times this fast, the old method of interrupting startup with a key press to pick another boot path became impractical. HP's guidance is more direct: pressing Del, F2 or F10 often does nothing with fast startup on, because the PC resumes from hibernation instead of performing a fresh start.",
+        "You do not need to turn fast startup off to get in. Since Restart always does a full boot, select Restart and tap the setup key as the logo appears; our [how to enter the BIOS](/how-to-enter-bios/) guide lists the key for each brand. Even easier, use [UEFI Firmware Settings](/uefi-firmware-settings/) from [Advanced startup](/advanced-startup/), which restarts straight into the firmware. The motherboard's own fast boot option is a separate setting in the firmware."
+      ]
+    },
+    {
+      "h": "Fast Startup and Dual Boot",
+      "body": [
+        "If you run Linux or another operating system alongside Windows, HP recommends turning fast startup off, because Windows hibernates and locks the drive, which can stop the other system from mounting the Windows partition properly. This follows from Microsoft's own description: with fast startup on, Windows has not really shut down, and its kernel state is still saved on that drive.",
+        "Before setting up dual boot, turn fast startup off with the Control Panel steps above, then do one full shutdown. If you need the boot menu to pick the Linux installer, see the [boot menu key](/boot-menu-key/) guide."
+      ]
+    },
+    {
+      "h": "Shutdown or Hibernate Fails With Fast Startup On",
+      "body": [
+        "Microsoft has a troubleshooting article for a specific failure in Windows 10 and Windows 8.1: you try to shut down or hibernate, and the PC goes back to the Lock screen instead. Microsoft says it can happen when fast startup is enabled, because part of the hibernation process sets up the memory dump configuration, and if a dump driver is not loaded, the hibernate fails.",
+        "Microsoft's resolution is to check the System log for event ID 45 and, if it appears, edit the DumpFilters registry value so that dumpfve.sys is the only entry, then restart. That involves the registry, so back it up first. Its workaround avoids the registry entirely: shut down with shutdown /s /t 0, which skips the hybrid shutdown."
+      ]
+    },
+    {
+      "h": "Does Fast Startup Make a Difference on a Fast SSD?",
+      "body": [
+        "Microsoft's hardware guidance says disk throughput is critical to on and off performance, and that a faster drive can soften the cost of a lot of software loading at boot. Microsoft does not publish a single figure for how much time fast startup saves on a given PC, and it varies with the drive, the amount of RAM and what runs at startup.",
+        "Turning it off is reversible in a few clicks, so try it both ways and keep whichever you prefer."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using powercfg /hibernate off just to disable fast startup", "It removes fast startup, but Microsoft says it also stops hybrid sleep from working and makes Hibernate unavailable. Use the Turn on fast startup checkbox in Power Options if fast startup is the only thing you want off."],
+    ["Shutting down to finish an update", "Microsoft says some updates only complete after a full shutdown, and Shut down with fast startup on is not one. Choose Restart from the Power menu when an update is pending."],
+    ["Turning fast startup off to reach the BIOS once", "Restart already does a full boot, so restart and press the setup key, or use UEFI Firmware Settings in Advanced startup. Leave fast startup alone if this is a one-off."],
+    ["Missing the Change settings link", "The fast startup checkbox stays greyed out until you select Change settings that are currently unavailable at the top of the page, and that needs administrator approval."],
+    ["Mixing up fast startup and BIOS fast boot", "Fast startup is a Windows shutdown setting in Control Panel. Fast boot is a separate option in the motherboard firmware. Turning one off does not change the other."]
+  ],
+  "bottomLine": "Fast startup turns Shut down into a partial hibernate: Windows logs you off, then saves the kernel session and drivers to hiberfil.sys so the next start is quicker. It is on by default on PCs that can hibernate, and Microsoft recommends leaving it on. Turn it off in Control Panel > Power Options > Choose what the power buttons do if you dual boot, keep hitting shutdown or driver problems, or want every shutdown to be a full one. For updates, BIOS access and new drivers, Restart already does a full boot, and shutdown /s /t 0 gives a one-time full shutdown.",
+  "faqs": [
+    {"q": "What does fast startup do?", "a": "When you select Shut down, Windows closes your apps and logs you off, then hibernates the kernel session and device drivers to the hiberfil.sys file instead of closing them. At the next power on, Windows loads that saved state instead of doing a full boot, which makes startup faster."},
+    {"q": "Should I turn off fast startup?", "a": "Microsoft says disabling it is not recommended, so leave it on unless you have a reason. Good reasons include dual booting with Linux, updates that do not finish after Shut down, shutdowns that fail and return to the Lock screen, or wanting every shutdown to be a full one."},
+    {"q": "How do I turn off fast startup in Windows 11?", "a": "Open Control Panel > System and Security > Power Options and select Choose what the power buttons do. Select Change settings that are currently unavailable, clear Turn on fast startup (recommended) under Shutdown settings and select Save changes. Typing Choose a power plan in the taskbar search box is a quick way to open Power Options."},
+    {"q": "Why is the Turn on fast startup option missing?", "a": "Fast startup relies on hibernation, so if hibernation is turned off the option does not apply. Open Command Prompt as administrator and run powercfg.exe /hibernate on, which Microsoft documents as the way to make hibernation available again, then check the power button settings again."},
+    {"q": "Does fast startup affect Restart?", "a": "No. Microsoft says the fast startup setting does not apply to Restart, which always does a full boot. That is why Microsoft recommends Restart to finish pending updates, and why restarting is the easy way to get a clean kernel after installing a driver."},
+    {"q": "Is fast startup the same as hibernate?", "a": "Not quite. Hibernate saves everything in memory, including open apps, so you return to where you left off. Fast startup logs off all users first and saves only the kernel session and drivers, so the file is smaller and you start at the sign-in screen as after a normal shutdown."},
+    {"q": "Can fast startup stop me from getting into the BIOS?", "a": "It can make the setup key hard to hit, because the PC resumes from a saved state instead of starting fresh. Restart the PC instead of shutting it down and press the key, or use UEFI Firmware Settings in Advanced startup to go straight to the firmware."},
+    {"q": "How do I do a full shutdown once without changing the setting?", "a": "Run shutdown /s /t 0 in Command Prompt or Terminal. Microsoft says a full shutdown is the default when you use Shutdown.exe, so this powers off completely without touching the fast startup checkbox."}
+  ],
+  "sources": [
+    "Microsoft Learn: Delivering a great startup and shutdown experience (what fast startup is, hiberfile, kernel and drivers preserved across shutdowns, boot key presses)",
+    "Microsoft Learn: Distinguishing Fast Startup from Wake-from-Hibernation (cold vs fast startup, how Windows prepares a fast startup, NDIS wake behavior)",
+    "Microsoft Learn: Updates may not install with Fast Startup in Windows 10 (on by default if the PC can hibernate, Restart to finish updates)",
+    "Microsoft Learn: Fast startup causes hibernation or shutdown to fail in Windows 10 or Windows 8.1 (System Settings location, kernel session hibernated, Restart not affected, Shutdown /s and /hybrid, not recommended to disable)",
+    "Microsoft Learn: How to disable and re-enable hibernation (powercfg.exe /hibernate off and on, Hiberfil.sys, hybrid sleep warning)",
+    "Microsoft support: Shut down, sleep, or hibernate your PC (Choose what the power buttons do and Change settings that are currently unavailable)",
+    "ASUS support: How to disable Fast Startup in Windows 11/10 (Windows 11 and Windows 10 steps)",
+    "HP Tech Takes: How to Optimize Hybrid Boot (Fast Startup) in Windows 10 and 11 (dual boot and BIOS key reasons to disable)"
+  ],
+  "related": ["advanced-startup", "uefi-firmware-settings", "how-to-enter-bios", "boot-menu-key", "how-to-boot-into-safe-mode", "bios-mode", "how-to-update-bios"]
+}

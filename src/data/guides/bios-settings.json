@@ -1,0 +1,200 @@
+{
+  "slug": "bios-settings",
+  "published": "2026-12-18",
+  "type": "article",
+  "kind": "explainer",
+  "category": "motherboards",
+  "title": "BIOS Settings Explained: 10 Common Settings and What They Do",
+  "h1": "BIOS Settings Explained",
+  "query": "bios settings",
+  "description": "BIOS settings come down to 10 common options, from boot order and Secure Boot to XMP and fan control. What each one does and whether you should touch it.",
+  "dek": "How to open the BIOS settings on this PC from Windows 11, then the 10 settings you will actually see, what each one does, and which ones are safe to change.",
+  "quickAnswer": "BIOS settings are the firmware options that control how the PC starts before Windows loads. To open them in Windows 11, go to Settings > System > Recovery, select Restart now next to Advanced startup, then choose Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. The settings most people change are boot order, Secure Boot, the TPM, CPU virtualization and the XMP or EXPO memory profile. If anything goes wrong, load the optimized defaults and save.",
+  "intro": [
+    "BIOS settings, also called BIOS setup or UEFI settings, are the options built into your PC's firmware. They decide which drive the PC starts from, whether security features such as Secure Boot and the TPM are on, how fast the memory runs and how loud the fans get. Modern PCs use UEFI firmware rather than the original BIOS, but the setup screen is still called the BIOS almost everywhere.",
+    "This page is a practical tour: how to open the BIOS settings on this PC, then 10 common settings, what each one does and whether you should touch it. It does not list the startup key for every brand; that is in the [how to enter BIOS](/how-to-enter-bios/) guide. Menu names below come from Microsoft, Intel and ASUS documentation, and your PC's labels may differ."
+  ],
+  "stepsHeading": "How to Open BIOS Settings on This PC in Windows 11",
+  "steps": [
+    {
+      "h": "Save your work",
+      "body": [
+        "The PC restarts during these steps, so save open files first. Microsoft's Secure Boot article gives the same reminder before you select Restart now."
+      ]
+    },
+    {
+      "h": "Open Settings > System > Recovery",
+      "body": [
+        "Press Windows + I, select System, then Recovery. On Windows 10 the same page is under Settings > Update & Security > Recovery. ASUS also suggests typing Change advanced startup options into the Windows search box, which opens the same page."
+      ]
+    },
+    {
+      "h": "Select Restart now next to Advanced startup",
+      "body": [
+        "The PC restarts into the Windows Recovery Environment and shows a blue Choose an option screen. On a 2-in-1 laptop, ASUS says to attach the keyboard before you start."
+      ]
+    },
+    {
+      "h": "Choose Troubleshoot > Advanced options > UEFI Firmware Settings",
+      "body": [
+        "Select Troubleshoot, then Advanced options, then UEFI Firmware Settings, and finally Restart. The PC restarts straight into its BIOS setup with no key to press. If the UEFI Firmware Settings tile is missing, the [UEFI Firmware Settings guide](/uefi-firmware-settings/) explains why and how to fix it."
+      ]
+    },
+    {
+      "h": "Or press the startup key at power-on",
+      "body": [
+        "If Windows will not start, use the key instead. Microsoft lists Esc, Delete, F1, F2, F10, F11 and F12 as common keys, and Volume up or Volume down on tablets, and says the startup screen often names the key. ASUS says most of its devices open setup if you hold F2 and press the power button, and some older ASUS desktops use Delete. The full list by brand is in [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are BIOS Settings?",
+      "body": [
+        "They are the configuration options stored by the motherboard's firmware, the code that runs before Windows and hands control to it. BIOS settings decide things Windows cannot change by itself: the boot drive, the boot mode, firmware security features, memory speed and fan behavior.",
+        "Every maker builds its own setup screen, so a Dell laptop, a Surface and an ASUS motherboard look very different. Many motherboards open in a simple view first. On ASUS boards it is called EZ Mode, and ASUS's EZ Mode guide lists Default (F5), Save & Exit (F10), Advanced Mode (F7) and a Boot Menu (F8) along the bottom of the screen. The settings below exist on most PCs under some name, even when the exact label differs."
+      ]
+    },
+    {
+      "h": "Which BIOS Settings Will You See, and Should You Touch Them?",
+      "body": [
+        "Here are the 10 settings most people run into, with a plain answer on whether to change each one. Each gets its own section further down."
+      ],
+      "table": {
+        "caption": "Common BIOS settings, what they do and whether to change them",
+        "head": ["Setting", "What it does", "Should you touch it?"],
+        "rows": [
+          ["Boot order / Boot priority", "Sets which drive the PC tries to start from first", "Yes, when Windows will not boot or to make the Windows drive first"],
+          ["Secure Boot", "Lets only trusted, signed software run at startup", "Turn it on for Windows 11; leave it on"],
+          ["TPM (Intel PTT, AMD fTPM)", "Turns on the security chip or firmware TPM Windows 11 checks for", "Turn it on if Windows says no TPM 2.0 is found"],
+          ["CPU virtualization (VT-x, AMD-V)", "Lets the CPU run virtual machines", "Turn it on for virtual machines and Virtual Machine Platform"],
+          ["XMP / EXPO / DOCP", "Applies the memory kit's rated speed, timings and voltage", "Usually worth turning on; undo it if the PC becomes unstable"],
+          ["Fast Boot", "Skips some hardware start-up to boot faster", "Leave it as shipped; it can lock you out of the BIOS key"],
+          ["CSM (Compatibility Support Module)", "Adds legacy BIOS booting for old MBR installs", "Leave it off on Windows 11 PCs unless you need legacy boot"],
+          ["Fan control (Q-Fan and similar)", "Sets how fan speed follows temperature", "Safe to change; pick a preset before drawing curves"],
+          ["Load defaults / Optimized defaults", "Resets every setting to the factory values", "Yes, whenever something goes wrong"],
+          ["Save and exit", "Writes your changes and restarts", "Only when you meant to change something"]
+        ]
+      }
+    },
+    {
+      "h": "Boot Order and Boot Priority",
+      "body": [
+        "Boot order, also called boot priority, is the list of drives the firmware tries in turn. The first one with a working operating system wins. ASUS's troubleshooting guide for a PC that keeps landing in the BIOS says to open the Boot page and set Boot Option #1 to the drive that holds the operating system. In ASUS EZ Mode you can drag drives in the Boot Priority list to reorder them.",
+        "Should you touch it? Yes, if the PC boots to the wrong drive or straight into the BIOS. To start from a USB stick just once, for example to install Windows, use the one-time boot menu instead of changing the saved order. ASUS's EZ Mode lists it as Boot Menu (F8), and other brands' keys are in the [boot menu key](/boot-menu-key/) guide.",
+        "Microsoft's firmware documentation adds a detail worth knowing: the same USB drive can show up twice, for example as UEFI USB Drive and BIOS USB Drive. Each entry boots the same media in a different firmware mode. For a modern Windows install, pick the UEFI entry."
+      ]
+    },
+    {
+      "h": "Secure Boot",
+      "body": [
+        "Microsoft describes Secure Boot as a security feature that helps block malicious software during startup by allowing only trusted, digitally signed software to run. Most modern PCs support it, and Microsoft says upgrading to Windows 11 needs the PC to be Secure Boot capable. Some online games also check for it.",
+        "Should you touch it? Turn it on if it is off and the PC runs Windows 11. Microsoft notes that certain firmware settings can make Secure Boot look unavailable: the PC has to be in UEFI boot mode, not Legacy BIOS or CSM mode. On ASUS boards, the ASUS guide puts it under Advanced Mode > Boot > Secure Boot, with OS Type set to Windows UEFI and Secure Boot Mode set to Standard.",
+        "Do not flip the boot mode on a whim. ASUS warns that if the system disk is MBR or the firmware is in Legacy or CSM mode, you should not switch to UEFI or enable Secure Boot until the disk is converted to GPT, or Windows may fail to boot. The full process is in [how to enable Secure Boot](/how-to-enable-secure-boot/). Microsoft says Secure Boot may sometimes need to be turned off to fix a problem, and recommends turning it back on afterward."
+      ]
+    },
+    {
+      "h": "TPM, Intel PTT and AMD fTPM",
+      "body": [
+        "A TPM is a security processor, and Windows 11 checks for version 2.0. Microsoft's own check looks for a Security processor entry under Device Security in Windows Security. Most recent PCs have a TPM built into the processor's firmware rather than a separate chip, which is why the BIOS setting is often named after the CPU maker.",
+        "Microsoft's TPM article lists the names you may see: Security Device, Security Device Support, TPM State, AMD fTPM switch, AMD PSP fTPM, Intel PTT or Intel Platform Trust Technology. It says the option is usually in a submenu called Advanced, Security or Trusted Computing. On ASUS AMD boards, ASUS gives the path Advanced Mode > Advanced > AMD fTPM configuration, with Firmware TPM enabled.",
+        "Should you touch it? Turn it on if Windows says it cannot find a compatible TPM. To check first, press Windows + R, run tpm.msc and read Specification Version, which should be 2.0, as Microsoft describes. Step-by-step instructions are in [how to enable TPM 2.0](/how-to-enable-tpm-2-0/)."
+      ]
+    },
+    {
+      "h": "CPU Virtualization (Intel VT-x and AMD-V)",
+      "body": [
+        "This setting lets the processor run virtual machines efficiently. Windows features such as Virtual Machine Platform depend on it, along with virtual machine apps and some Android emulators. Microsoft says many devices already have it enabled, and Surface devices always do.",
+        "The name depends on the maker. Microsoft lists Virtualization Technology on Acer, AMD Virtualization (AMD-V) on ASUS boards with AMD processors, Intel (VMX) Virtualization Technology or Intel Virtualization Technology (VT-x) on ASUS boards with Intel processors, and Hardware Virtualization on Dell.",
+        "Should you touch it? Yes, if you need virtual machines. Microsoft's advice is to change only the virtualization setting while you are in the firmware, because other changes might stop Windows from starting. After turning it on, Microsoft says to enable Virtual Machine Platform under Turn Windows features on or off. The details are in [how to enable virtualization](/how-to-enable-virtualization/)."
+      ]
+    },
+    {
+      "h": "XMP and EXPO Memory Profiles",
+      "body": [
+        "Memory kits store a profile with their rated speed, timings and voltage, but they first boot at standard default (JEDEC) settings. Intel says this is a fail-safe that helps the first boot succeed. Turning on the profile in the BIOS applies the faster rated settings. XMP is Intel's format, EXPO is AMD's, and ASUS uses the name DOCP on both platforms.",
+        "On ASUS boards, ASUS says to press F7 for Advanced Mode, open the Ai Tweaker page and set Ai Overclock Tuner: XMP I for an XMP kit or EXPO I for an EXPO kit, or DOCP when the kit and the platform do not match. Press F10 to save. ASUS's EZ Mode also offers XMP I, which uses ASUS-tuned settings, and XMP II, which uses the memory's own profile.",
+        "Should you touch it? Usually yes, since otherwise the memory runs below its rated speed. Know the caveat: Intel's XMP page warns that running beyond standard clock and voltage settings may void warranties, reduce stability and shorten component life. If the PC crashes or will not start after enabling a profile, ASUS points to clearing the CMOS to go back to defaults. Check the result in Task Manager under Performance > Memory. More in [how to enable XMP or EXPO](/how-to-enable-xmp-expo/)."
+      ]
+    },
+    {
+      "h": "Fast Boot",
+      "body": [
+        "Fast Boot is a firmware option that shortens start-up by skipping some hardware work. ASUS's guide for Intel NUC Visual BIOS spells out what that means there: with Fast Boot on, the PC skips booting from network, optical and removable devices, and video and USB devices, keyboards included, are not available until Windows loads.",
+        "That is the catch. The same ASUS guide lists the side effects: you cannot press F2 to reach BIOS setup, and you cannot boot from a USB or optical drive to install an operating system. The NUC firmware has its own escape routes, such as a power-button menu, and it turns Fast Boot off automatically if a boot fails during start-up checks. Other motherboards handle this differently, so check your manual.",
+        "Should you touch it? Leave it as it shipped. If you do turn on an aggressive fast boot mode and the startup key stops working, the Windows route above still opens the BIOS. Windows also has a setting called Fast Startup; that is a separate Windows power option, not this firmware setting."
+      ]
+    },
+    {
+      "h": "CSM (Compatibility Support Module)",
+      "body": [
+        "CSM lets UEFI firmware act like an old-style BIOS so it can start legacy installs on MBR disks. ASUS gives the example of installing Windows 7, which needs CSM enabled, and says that with CSM disabled the board uses pure UEFI boot and fully supports Secure Boot. On ASUS boards it sits under Boot > CSM (Compatibility Support Module) > Launch CSM.",
+        "ASUS also notes that on Intel 500-series and newer boards, the CSM option can be greyed out when you use integrated graphics, because those chipsets do not support the legacy video BIOS that CSM needs.",
+        "Should you touch it? On a Windows 11 PC, leave CSM off. Turning it on, or switching the boot mode either way on an existing install, can stop Windows from starting. Microsoft says a PC boots in the same mode Windows was installed with. To see which mode yours uses, run msinfo32 and read BIOS Mode in System Summary, as ASUS describes. The [BIOS mode guide](/bios-mode/) explains UEFI versus Legacy."
+      ]
+    },
+    {
+      "h": "Fan Control",
+      "body": [
+        "Fan settings decide how fast each fan spins as temperatures change. ASUS calls its version Q-Fan Control. Its EZ Mode guide lists per-header settings for the CPU fan, chassis fans and pump headers, presets named Standard, Silent, Turbo and Full Speed, and a Manual mode where you drag points on a fan curve.",
+        "Two details from ASUS are worth knowing. Each header has a PWM or DC mode: PWM is for 4-pin fans and DC is for 3-pin fans. And the Optimize All button tunes every fan automatically but takes 2 to 5 minutes, during which ASUS says not to turn off or restart the PC.",
+        "Should you touch it? Only if you want the PC quieter or cooler. Start with a preset before moving to a manual curve, and check your board manual for what each mode does."
+      ]
+    },
+    {
+      "h": "Load Defaults (Optimized Defaults)",
+      "body": [
+        "Every BIOS has an option that resets all settings to the factory values. ASUS calls it Load Optimized Defaults: restart, press Delete to enter the BIOS, press F5 and select OK at the prompt. ASUS also puts it under the Save & Exit menu. Other brands use different keys and labels, such as Load Defaults or Restore Defaults, so look in the Exit or Save & Exit menu.",
+        "Should you touch it? Yes, any time a change makes the PC unstable or you lose track of what you changed. Defaults are not saved until you save and exit. If you cannot get into the BIOS at all, clearing the CMOS does the same reset from the motherboard; see [how to clear CMOS](/how-to-clear-cmos/). After a reset, check whether settings you rely on, such as XMP or EXPO, need turning back on."
+      ]
+    },
+    {
+      "h": "Save and Exit",
+      "body": [
+        "Nothing you change is kept until you save. On ASUS boards, F10 is Save & Exit, and ASUS's guides say to press F10, confirm and let the PC restart. ASUS also lists the option under the Save & Exit menu, or Exit on some desktops. Most firmware offers a matching option to exit without saving.",
+        "Should you touch it? Use save and exit only when you meant to change something. If you only came to look, choose the option that discards changes. Read the confirmation prompt before you press Enter."
+      ]
+    },
+    {
+      "h": "How Can You Check BIOS Settings From Windows?",
+      "body": [
+        "Several settings can be checked without entering the BIOS. Run msinfo32 and the System Summary page shows BIOS Mode (UEFI or Legacy) and Secure Boot State, as ASUS's Secure Boot guide notes. Run tpm.msc to see whether a TPM is present and which version it is, per Microsoft. Task Manager's Performance > Memory page shows the memory speed, which tells you whether XMP or EXPO is active, as ASUS describes.",
+        "Checking first saves a trip. If Secure Boot already reads On and the TPM is 2.0, there is nothing to change for Windows 11. To check which BIOS version you have, see [how to check your BIOS version](/how-to-check-bios-version/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Changing several settings at once", "If the PC will not start afterward, you will not know which change caused it. Change one setting, save, test, then move on. Microsoft gives the same advice for virtualization: change only that setting."],
+    ["Switching to UEFI or enabling Secure Boot on an MBR disk", "ASUS warns that Windows may fail to boot if you switch from Legacy or CSM to UEFI before the disk is converted to GPT. Check BIOS Mode in msinfo32 first and follow the conversion steps in the Secure Boot guide."],
+    ["Turning on aggressive Fast Boot without a way back", "Fast Boot can keep the keyboard inactive until Windows loads, so the startup key stops working. Make sure you can reach the BIOS from Windows Advanced startup before you turn it on."],
+    ["Leaving an unstable memory profile enabled", "Intel warns that running beyond standard settings can reduce stability. If the PC crashes after turning on XMP or EXPO, turn the profile off or load defaults, and check that the kit is on the motherboard's support list."],
+    ["Saving when you meant to discard", "Save and exit writes every change you touched. If you were only looking, use the exit option that discards changes, and read the confirmation prompt before you press Enter."]
+  ],
+  "bottomLine": "BIOS settings control how the PC starts before Windows loads. Open them from Windows 11 with Settings > System > Recovery > Advanced startup > Restart now, then Troubleshoot > Advanced options > UEFI Firmware Settings, or press the startup key at power-on. The settings worth changing are boot order, Secure Boot, the TPM, CPU virtualization and the XMP or EXPO memory profile. Leave Fast Boot and CSM as they are on a working Windows 11 PC. If anything goes wrong, load the optimized defaults, save and exit.",
+  "faqs": [
+    {"q": "How do I open BIOS settings on this PC?", "a": "In Windows 11, go to Settings > System > Recovery, select Restart now next to Advanced startup, then choose Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. If Windows will not start, press the startup key at power-on, commonly Delete, F2, F1, F10, F12 or Esc."},
+    {"q": "What are BIOS settings?", "a": "They are the firmware options that control how the PC starts before Windows loads: the boot drive and boot mode, Secure Boot, the TPM, CPU virtualization, memory profiles, fan behavior and more. Modern PCs use UEFI firmware, but the setup screen is still called the BIOS."},
+    {"q": "Which BIOS settings should I change?", "a": "Most people only need boot order, Secure Boot, the TPM (Intel PTT or AMD fTPM), CPU virtualization and the XMP or EXPO memory profile. Fan curves are also safe to adjust. Leave voltages, Fast Boot and CSM alone unless you have a specific reason."},
+    {"q": "How do I get to BIOS settings in Windows 11?", "a": "Use Advanced startup: Settings > System > Recovery > Restart now, then Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. ASUS also suggests searching for Change advanced startup options in the Windows search box to reach the same page."},
+    {"q": "What does load optimized defaults do?", "a": "It resets every BIOS setting to the values the board shipped with. On ASUS boards you press F5 and select OK, then save and exit. It is the first thing to try when a change makes the PC unstable. Afterward, check whether settings such as XMP need turning back on."},
+    {"q": "Should I turn on XMP or EXPO?", "a": "Usually yes, because without it the memory runs at slower default JEDEC settings. Intel warns that running beyond standard settings can reduce stability and may affect warranties, so turn it off or load defaults if the PC crashes afterward."},
+    {"q": "Should Fast Boot be on or off in the BIOS?", "a": "Leave it as shipped. Fast Boot can skip USB and video start-up, so the keyboard and the BIOS key may not work until Windows loads, and you may not be able to boot from USB. The Windows Advanced startup route still opens the BIOS."},
+    {"q": "Should CSM be enabled?", "a": "Not on a Windows 11 PC that boots in UEFI mode. ASUS says CSM is for legacy MBR booting, such as installing Windows 7, and that with CSM off the board uses pure UEFI boot and fully supports Secure Boot."}
+  ],
+  "sources": [
+    "Microsoft support: Windows 11 and Secure Boot (Advanced startup path, Legacy or CSM mode)",
+    "Microsoft support: Enable TPM 2.0 on your PC (tpm.msc check and TPM setting names)",
+    "Microsoft support: Enable virtualization on Windows (setting names by manufacturer, Virtual Machine Platform)",
+    "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode (common startup keys, UEFI and BIOS boot entries)",
+    "Intel: Intel Extreme Memory Profile (XMP) overview",
+    "ASUS support FAQ: How to enter the BIOS configuration (article 1008829)",
+    "ASUS support FAQ: UEFI BIOS EZ Mode GUI introduction (article 1044236)",
+    "ASUS support FAQ: How to restore BIOS settings (article 1030210)",
+    "ASUS support FAQ: Device boots directly into BIOS (article 1042868)",
+    "ASUS support FAQ: How to set XMP, EXPO or DOCP in BIOS (article 1042256)",
+    "ASUS support FAQ: Enable Secure Boot and update TPM 2.0 (fTPM) (article 1055973)",
+    "ASUS support FAQ: Why the CSM option is grey on Intel 500 series motherboards (article 1045467)",
+    "ASUS support FAQ: Using Fast Boot in Intel NUC Visual BIOS (article 1052523)"
+  ],
+  "related": ["how-to-enter-bios", "uefi-firmware-settings", "how-to-enable-secure-boot", "how-to-enable-tpm-2-0", "how-to-enable-virtualization", "how-to-enable-xmp-expo", "how-to-clear-cmos"]
+}

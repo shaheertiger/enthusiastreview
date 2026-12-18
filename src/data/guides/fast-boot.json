@@ -1,0 +1,177 @@
+{
+  "slug": "fast-boot",
+  "published": "2026-12-18",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Fast Boot in BIOS: What It Does and How to Turn It Off",
+  "h1": "Fast Boot in the BIOS",
+  "query": "fast boot bios",
+  "description": "In 3 steps you can turn off BIOS Fast Boot: open UEFI Firmware Settings from Windows, find Fast Boot on the Boot tab, set it to Disabled and save with F10.",
+  "dek": "What the Fast Boot option in your BIOS or UEFI actually skips, why it can stop the BIOS key and a USB keyboard from working at power-on, how to get into setup anyway, and how to switch it off or back on.",
+  "quickAnswer": "Fast Boot is a firmware setting that shortens start-up by skipping some hardware initialization before Windows loads. The catch is that USB keyboards, mice and drives may not be ready until Windows starts, so the BIOS key can stop working. To turn it off, restart into the BIOS from Windows (Settings > System > Recovery > Advanced startup > Restart now, then Troubleshoot > Advanced options > UEFI Firmware Settings > Restart), open the Boot tab, set Fast Boot to Disabled and press F10 to save. It is a different setting from Windows Fast Startup.",
+  "intro": [
+    "Fast Boot is one of the most common reasons people search for why their BIOS key does nothing. The option lives in the PC's firmware setup, the screen most people call the BIOS, and it trims the work the firmware does between power-on and handing over to Windows. That makes the PC start sooner, but it can also leave no window in which a key press counts.",
+    "This guide explains what firmware Fast Boot does, based on what ASUS, including its NUC mini PC documentation, and Microsoft publish, how it differs from Windows Fast Startup, and how to get into the BIOS when Fast Boot is blocking the key. It then walks through turning Fast Boot off, using the ASUS menu path as the worked example, and back on again if you want it."
+  ],
+  "stepsHeading": "How to Turn Off Fast Boot in the BIOS, Step by Step",
+  "steps": [
+    {
+      "h": "Restart into the firmware from Windows",
+      "body": [
+        "If Windows starts, you do not need the BIOS key at all. Open Settings > System > Recovery and select Restart now next to Advanced startup, or hold Shift while you select Restart from the Power menu. On the Choose an option screen, pick Troubleshoot > Advanced options > UEFI Firmware Settings, then Restart. Microsoft and ASUS both document this route, and it works whether Fast Boot is on or off, because Windows asks the firmware to open setup on the next start."
+      ]
+    },
+    {
+      "h": "Or hold the BIOS key from a full shutdown",
+      "body": [
+        "If Windows will not start, shut the PC down completely. ASUS says to press and hold F2, then press the power button, and keep holding F2 until the BIOS screen appears. Some older ASUS desktops use Delete instead. Use a wired keyboard: ASUS notes that Bluetooth keyboard drivers may not load before the operating system starts."
+      ]
+    },
+    {
+      "h": "Switch to Advanced Mode",
+      "body": [
+        "On an ASUS UEFI screen that opens in EZ Mode, press F7 or click Advanced Mode to reach the full menus. ASUS also shows a Legacy-style BIOS on some notebooks, which you move through with the arrow keys and Enter only. Other makers' menus look different, but the setting is usually on a Boot or boot behavior page."
+      ]
+    },
+    {
+      "h": "Open the Boot tab and set Fast Boot to Disabled",
+      "body": [
+        "ASUS's own instructions are to open the Boot tab, select Fast Boot and set it to Disabled. That path is the same in both the UEFI and Legacy layouts ASUS shows for its notebooks. On an ASUS motherboard or a PC from another maker the option may sit in a submenu, so check the manual for the exact location before you start changing other entries."
+      ]
+    },
+    {
+      "h": "Save with F10 and restart",
+      "body": [
+        "Press F10 to save and exit, then confirm. ASUS says the computer restarts with Fast Boot turned off. On the next start you should see the logo screen long enough for the BIOS key and the boot menu key to register, and USB devices should be ready before Windows loads."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Does Fast Boot Do in the BIOS?",
+      "body": [
+        "It shortens the firmware stage of start-up, the part that runs before Windows, by skipping or deferring some hardware initialization. The firmware normally runs its power-on self-test (POST), sets up the buses and devices, finds the boot drives and then hands over to the Windows boot manager. Fast Boot cuts out work in that sequence that is not needed for a normal boot from the usual drive.",
+        "ASUS's documentation for its NUC mini PCs is the clearest official description. It says Fast Boot shortens start-up by turning off some boot options, and that video and USB devices, including the keyboard, mouse and drives, will not be available until the operating system loads. It lists what that disables: booting from network, optical and removable devices, access to BIOS Setup with F2 during boot, installing an operating system from an optical or USB drive, and the Wake System from S5 option.",
+        "Microsoft's guidance to PC makers explains why the feature exists. It says the USB enumeration portion of POST can take a long time, and that with changes introduced in Windows 8, USB enumeration is no longer required in the default boot case. Microsoft recommends that firmware still enumerate USB when the boot is going anywhere other than the default path, for example when a different boot device has been chosen for the next boot or when the previous boots failed."
+      ],
+      "table": {
+        "caption": "What firmware Fast Boot can switch off, per ASUS NUC documentation",
+        "head": ["Item", "With Fast Boot on", "Why it matters"],
+        "rows": [
+          ["USB keyboard and mouse", "Not available until the operating system loads", "The BIOS key and boot menu key may do nothing"],
+          ["F2 into BIOS Setup", "Disabled during boot", "You need another route into setup"],
+          ["Boot from USB, optical or network", "Disabled", "A Windows or Linux installer stick will not start"],
+          ["Installing an operating system from USB or disc", "Disabled", "Turn Fast Boot off before a clean install"],
+          ["Video before Windows", "Not available until the operating system loads (Visual BIOS 1.x shows text instead of the logo)", "You may not see a key prompt at all"]
+        ]
+      }
+    },
+    {
+      "h": "Is Fast Boot the Same as Windows Fast Startup?",
+      "body": [
+        "No. They have similar names and both make the PC start sooner, but they live in different places and work on different stages. Fast Boot is a firmware setting in the BIOS or UEFI. Fast Startup is a Windows setting, found under Control Panel > Power Options > System Settings, and Microsoft covers it in detail; see our [Fast Startup](/fast-startup/) guide.",
+        "Microsoft describes Fast Startup as a hybrid shutdown. When you choose Shut down, Windows logs off all user sessions and hibernates the kernel session and device drivers to the hiberfil.sys file instead of closing them, then reads that state back at the next start instead of running a full Windows boot. Microsoft says Fast Startup is enabled by default, that it does not apply to Restart, and that turning it off is not recommended.",
+        "The firmware still runs at power-on either way. Microsoft's documentation notes that a hibernate resume starts with the firmware POST, which is similar to a full boot. So Fast Startup speeds up the Windows part, and Fast Boot speeds up the firmware part. You can have either, both or neither switched on."
+      ],
+      "table": {
+        "caption": "Fast Boot vs Fast Startup",
+        "head": ["", "Fast Boot", "Fast Startup"],
+        "rows": [
+          ["Where the setting lives", "BIOS or UEFI setup (on ASUS notebooks, the Boot tab)", "Windows: Control Panel > Power Options > System Settings"],
+          ["What it speeds up", "Firmware start-up before Windows", "Windows start-up after a Shut down"],
+          ["How it works", "Skips or defers some hardware initialization, such as USB", "Saves the kernel session and drivers to hiberfil.sys at Shut down"],
+          ["Applies to Restart?", "Not documented; check your board manual", "No, Microsoft says Restart does a full boot cycle"],
+          ["Can block the BIOS key?", "Yes, USB keyboards may not work until Windows loads", "Not directly; the firmware still runs POST"]
+        ]
+      }
+    },
+    {
+      "h": "Why Does Fast Boot Stop the BIOS Key From Working?",
+      "body": [
+        "Because the keyboard may not be set up yet when the key needs to be read. With Fast Boot on, ASUS's NUC documentation says USB keyboards are not available until the operating system loads, so by the time the keyboard works, the firmware has already handed over to Windows. Pressing F2 or Delete then does nothing and Windows starts as normal.",
+        "Microsoft made the same point to PC makers when Windows 8 arrived. It wrote that the old model of interrupting a boot with key presses to choose another boot path had become impractical with much faster boot times, because the window in which a key press can be detected is so short. That is why Windows offers UEFI Firmware Settings from inside the operating system.",
+        "Fast Boot is not the only cause. ASUS lists three others for the F2 key on its NUCs: a Bluetooth keyboard, whose drivers may not load before the operating system; a wired keyboard plugged into a front-panel USB port, which should be moved to a rear port; and a USB-connected monitor that does not show the F2 prompt, where ASUS suggests temporarily using an HDMI or DisplayPort monitor."
+      ]
+    },
+    {
+      "h": "How Do You Get Into the BIOS When Fast Boot Is On?",
+      "body": [
+        "Use Windows. The UEFI Firmware Settings option in Advanced startup restarts the PC straight into firmware setup with no key to press, so Fast Boot does not get in the way. ASUS's steps: type Change advanced startup options in the Windows search box and open it, select Restart now under Advanced startup, then choose Troubleshoot > Advanced options > UEFI Firmware Settings and click Restart. Microsoft documents the same end point from the Power menu: hold Shift while selecting Restart, then Troubleshoot > Advanced options > UEFI Firmware Settings. The full walkthrough, and what to do when that tile is missing, is in our [UEFI Firmware Settings](/uefi-firmware-settings/) and [Advanced startup](/advanced-startup/) guides.",
+        "If Windows does not start, try the key method from a full shutdown with a wired keyboard in a rear USB port. ASUS says to hold F2 and then press the power button on its laptops, and to hold Delete on some older desktops. Microsoft lists Esc, Delete, F1, F2, F10, F11 and F12 as the common keys, and Volume up or Volume down on tablets. Our [how to enter BIOS](/how-to-enter-bios/) guide and the brand guides for [ASUS](/how-to-enter-asus-bios/) and [Dell](/how-to-enter-dell-bios/) list the keys by maker.",
+        "Some firmware has its own way out. On ASUS NUCs with Visual BIOS 2.x or 3.x, ASUS describes a power button menu: with the system fully off, not asleep or hibernating, hold the power button for three seconds and release it before the four-second shutdown override, then press F3 to disable Fast Boot. ASUS notes the F3 option only appears when Fast Boot is enabled. That method is specific to those NUCs, so do not expect it on other PCs."
+      ]
+    },
+    {
+      "h": "Where Is the Fast Boot Setting on ASUS PCs?",
+      "body": [
+        "On ASUS notebooks, ASUS's FAQ puts it on the Boot tab. In the UEFI layout, press F7 or click Advanced Mode first, then open Boot, select Fast Boot and set it to Disabled, and press F10 to save and exit. In the Legacy layout the path is the same Boot tab, navigated with the arrow keys and Enter.",
+        "On ASUS NUCs the location depends on the Visual BIOS version. ASUS lists Boot > Boot Priority for Visual BIOS 3.x, used on the NUC8i7INH and NUC8i5INH, and Advanced > Boot > Boot Configuration for Visual BIOS 2.x, used on most other NUC models. First-generation NUCs with Visual BIOS 1.x split Fast Boot into three switches under Advanced > Boot: General, USB and Video Optimization.",
+        "Motherboards and PCs from other makers vary. The setting may be called Fast Boot, Fastboot or something close, and may offer more than on or off. Check the manual for your exact board or model before changing anything else in the same menu."
+      ],
+      "table": {
+        "caption": "Where ASUS documents the Fast Boot option",
+        "head": ["Device", "Menu path", "Source"],
+        "rows": [
+          ["ASUS notebook, UEFI layout", "F7 (Advanced Mode) > Boot > Fast Boot", "ASUS FAQ 1044641"],
+          ["ASUS notebook, Legacy layout", "Boot > Fast Boot", "ASUS FAQ 1044641"],
+          ["ASUS NUC, Visual BIOS 3.x", "Boot > Boot Priority > Fast Boot", "ASUS FAQ 1052523"],
+          ["ASUS NUC, Visual BIOS 2.x", "Advanced > Boot > Boot Configuration > Fast Boot", "ASUS FAQ 1052523"],
+          ["ASUS NUC, Visual BIOS 1.x", "Advanced > Boot > General, USB and Video Optimization", "ASUS FAQ 1052523"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Turn Fast Boot Back On?",
+      "body": [
+        "Go back to the same menu and set Fast Boot to Enabled, then save with F10. On ASUS NUCs, ASUS lists the enable path for each Visual BIOS version: Boot > Boot Priority on 3.x, Advanced > Boot > Boot Configuration on 2.x, and the three optimization switches under Advanced > Boot on 1.x.",
+        "Before you switch it back on, finish any job that needs USB at start-up. With Fast Boot enabled you will not be able to boot an installer from a USB drive or use the [boot menu key](/boot-menu-key/) reliably, so leave it off while you install an operating system, update firmware from a USB stick or test boot devices.",
+        "On first-generation NUCs, ASUS notes that USB Optimization cannot be enabled while a User or Hard Drive password is set, and that unplugging the computer temporarily disables it for the first boot after power returns."
+      ]
+    },
+    {
+      "h": "What Happens if a Boot Fails With Fast Boot On?",
+      "body": [
+        "On ASUS NUCs there is a built-in failsafe. ASUS says that if the previous boot failed during POST, Fast Boot is disabled for the next boot and the system asks: The previous boot attempt failed. Would you like to restore Fast Boot on the next boot? (Y/N). The same prompt appears if AC power is lost during POST. If the failure happened after POST, no message appears and Fast Boot stays active.",
+        "Microsoft recommends something similar to all PC makers: that firmware enumerate USB when failures occurred on the immediately preceding boots. Whether your own PC does this depends on its firmware, so do not rely on it. If a PC with Fast Boot on will not start properly, the Windows route into UEFI Firmware Settings, or a full shutdown followed by the BIOS key on a wired keyboard, is the dependable way in."
+      ]
+    },
+    {
+      "h": "Should You Leave Fast Boot On or Off?",
+      "body": [
+        "Leave it on if the PC starts reliably, you boot from the same drive every time and you are happy to reach the BIOS through Windows when you need it. That is the case it was designed for: Microsoft's guidance is built around a default boot from the usual drive.",
+        "Turn it off if you install operating systems from USB sticks, dual boot with a boot menu, need the BIOS key to work at power-on, or use a USB keyboard that does not respond before Windows. ASUS's NUC page lists booting from removable devices, OS installs from USB and F2 access as things Fast Boot disables, so it gets in the way of exactly those jobs.",
+        "Fast Startup is a separate choice. Turning off Fast Boot in the BIOS does not change the Windows setting, and turning off Fast Startup in Windows does not change the firmware setting. Microsoft does not recommend disabling Fast Startup, and points to Restart or shutdown /s /t 0 when you want a full shutdown and boot instead."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Confusing Fast Boot with Fast Startup", "Fast Boot is in the BIOS; Fast Startup is in Windows Power Options. Changing one does not change the other. If the BIOS key is not working, Fast Boot is the setting to look at."],
+    ["Using a Bluetooth keyboard to enter the BIOS", "ASUS notes that Bluetooth keyboard drivers may not load before the operating system starts. Use a wired keyboard, and on desktops plug it into a rear USB port rather than the front panel."],
+    ["Mashing the key instead of using Windows", "With Fast Boot on, USB keyboards may not be ready until Windows loads, so no amount of key presses will register. Restart into UEFI Firmware Settings from Advanced startup instead."],
+    ["Leaving Fast Boot on before a USB install", "ASUS's NUC documentation says Fast Boot disables booting from removable devices and installing an operating system from USB. Turn it off first, then use the boot menu key to pick the stick."],
+    ["Changing other settings while you are in there", "Only change Fast Boot, then press F10 and confirm. Menus differ between makers and models, so read the labels and the manual rather than guessing at nearby options."]
+  ],
+  "bottomLine": "Fast Boot is a BIOS or UEFI setting that shortens start-up by skipping some hardware initialization, and as a side effect USB keyboards and drives may not work until Windows loads. That is why the BIOS key can stop working. Get in through Windows instead: Settings > System > Recovery > Advanced startup > Restart now, then Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. On ASUS notebooks, set Boot > Fast Boot to Disabled and press F10. It is a separate setting from Windows Fast Startup, which hibernates the kernel at Shut down.",
+  "faqs": [
+    {"q": "What is Fast Boot in the BIOS?", "a": "It is a firmware option that shortens start-up by skipping or deferring some hardware initialization before Windows loads. ASUS's NUC documentation says that with it on, video and USB devices such as the keyboard, mouse and drives are not available until the operating system loads."},
+    {"q": "How do I turn off Fast Boot?", "a": "Enter the BIOS, open the Boot tab, select Fast Boot and set it to Disabled, then press F10 to save. That is ASUS's path for its notebooks; on the UEFI layout press F7 for Advanced Mode first. Other makers put the option in a similar boot menu."},
+    {"q": "How do I get into the BIOS if Fast Boot is on?", "a": "Use Windows: Settings > System > Recovery, Restart now next to Advanced startup, then Troubleshoot > Advanced options > UEFI Firmware Settings > Restart. This does not depend on the keyboard working at power-on."},
+    {"q": "Is Fast Boot the same as Fast Startup?", "a": "No. Fast Boot is a BIOS or UEFI setting that speeds up the firmware stage. Fast Startup is a Windows setting that hibernates the kernel session and drivers to hiberfil.sys at Shut down. Microsoft says Fast Startup does not apply to Restart."},
+    {"q": "Why does my USB keyboard not work at startup?", "a": "With Fast Boot on, the firmware may not initialize USB until Windows loads. ASUS also lists Bluetooth keyboards, front-panel USB ports and USB-connected monitors as causes. Try a wired keyboard in a rear port, or enter the BIOS from Windows."},
+    {"q": "Should I disable Fast Boot?", "a": "Disable it if you need the BIOS key, boot from USB sticks, install operating systems or dual boot. Leave it on if the PC boots from the same drive every time and you are happy to reach the BIOS through Windows."},
+    {"q": "Can I boot from a USB drive with Fast Boot enabled?", "a": "Often not. ASUS's NUC documentation lists booting from removable devices and installing an operating system from a USB drive among the things Fast Boot disables. Turn Fast Boot off first, then use the boot menu key."},
+    {"q": "Does disabling Fast Boot slow down my PC?", "a": "Fast Boot only changes the firmware stage of start-up, before Windows loads, so turning it off affects that stage. It is not a setting for how fast Windows runs once it is up."}
+  ],
+  "sources": [
+    "ASUS support FAQ: [Notebook] How to disable Fast Boot in BIOS configuration (article 1044641)",
+    "ASUS support FAQ: [NUC] Using Fast Boot in Visual BIOS (article 1052523)",
+    "ASUS support FAQ: [NUC] Can't Access BIOS Setup with F2 Key for NUC (article 1052511)",
+    "ASUS support FAQ: How to enter the BIOS configuration (article 1008829)",
+    "Microsoft Learn: Delivering a great startup and shutdown experience (fast startup, firmware POST and USB enumeration)",
+    "Microsoft Learn: Fast startup causes hibernation or shutdown to fail in Windows 10 or Windows 8.1",
+    "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode (firmware menus and common startup keys)",
+    "Microsoft support: Recovery options in Windows (Settings > Recovery > Advanced startup > Restart now)"
+  ],
+  "related": ["fast-startup", "uefi-firmware-settings", "advanced-startup", "how-to-enter-bios", "how-to-enter-asus-bios", "how-to-enter-dell-bios", "boot-menu-key"]
+}
