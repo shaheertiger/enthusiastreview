@@ -1,0 +1,171 @@
+{
+  "slug": "how-to-update-graphics-driver",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "published": "2026-12-19",
+  "title": "How to Update Graphics Driver: 5 Ways (NVIDIA, AMD, Intel)",
+  "h1": "How to Update Your Graphics Driver",
+  "query": "update graphics driver",
+  "description": "Update a graphics driver 5 ways on Windows 11 or 10: the NVIDIA App, AMD Software, Intel's tools, Windows Update or Device Manager, plus how to roll back.",
+  "dek": "Find out which GPU you have, pick the right tool for NVIDIA, AMD or Intel, and know what to do when a new driver causes trouble.",
+  "quickAnswer": "First check which graphics you have: press Windows + X, open Device Manager and expand Display adapters. Then use that maker's tool: the NVIDIA App for GeForce, AMD Software: Adrenalin Edition for Radeon, or Intel Driver & Support Assistant for Intel graphics. Install the driver it offers and restart if asked. On a laptop, check the laptop maker's support page first. Windows Update's optional driver updates are a fallback.",
+  "intro": [
+    "This page is the starting point for updating the graphics driver on any Windows 10 or Windows 11 PC, whether it has a GeForce card, a Radeon card, Intel Arc, or graphics built into the processor. It shows how to identify your GPU, gives the short version of each maker's update route, explains what Windows Update and Device Manager can and cannot do, covers laptops, and ends with rolling back a driver that misbehaves.",
+    "Each maker's route has its own detailed guide on this site. Here you get the steps that matter and a link to the full walkthrough."
+  ],
+  "stepsHeading": "How to Update a Graphics Driver in 5 Steps",
+  "steps": [
+    {
+      "h": "Find out which graphics you have",
+      "body": [
+        "Press Windows + X and choose Device Manager, then expand Display adapters. Each entry is a graphics device: an NVIDIA GeForce, AMD Radeon or Intel name. Many PCs, especially laptops, list two, one built into the processor and one separate card, and both need drivers. For other ways to check, including Task Manager and the DirectX Diagnostic Tool, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "On a laptop or prebuilt, check the maker's support page",
+      "body": [
+        "Laptop and prebuilt makers sometimes ship graphics drivers customized for their hardware. Look up your model on the maker's support site and note the newest graphics driver it offers. You can still use the GPU maker's driver afterward, but knowing where the maker's version lives makes a rollback easy."
+      ]
+    },
+    {
+      "h": "Open the GPU maker's tool",
+      "body": [
+        "For NVIDIA, open the [NVIDIA App](/nvidia-app/) and go to its Drivers page. For AMD, open AMD Software: Adrenalin Edition and check for updates. For Intel, run [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/), which scans your Intel hardware and lists the updates available for it. If you do not have the tool, each maker also offers a manual download; the vendor sections below link to the full steps."
+      ]
+    },
+    {
+      "h": "Download and install the driver",
+      "body": [
+        "Close games and video apps, then start the install and restart if asked. Choose the standard or express option for a routine update and keep clean installs for when something is already broken."
+      ]
+    },
+    {
+      "h": "Restart and confirm the version",
+      "body": [
+        "Restart if the installer asks. Then open Device Manager, expand Display adapters, right-click your GPU, choose Properties and read the driver version on the Driver tab, or check the version listed in the maker's app."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which way of updating your graphics driver should you use?",
+      "body": [
+        "Use the GPU maker's own tool or download first: that is where new drivers appear first. NVIDIA, for example, recommends the NVIDIA App for driver downloads. Use Windows Update when you just need a working driver after a fresh Windows install, and use Device Manager mainly for rolling back or installing a driver you have already downloaded."
+      ],
+      "table": {
+        "caption": "Five ways to update a graphics driver on Windows",
+        "head": ["Method", "Best for", "Trade-off"],
+        "rows": [
+          ["NVIDIA App", "GeForce cards and laptops", "NVIDIA only; runs in the background"],
+          ["AMD Software: Adrenalin Edition", "Radeon cards and Ryzen integrated graphics", "AMD only; needs an existing install or a download from AMD"],
+          ["Intel Driver & Support Assistant or Intel Graphics Software", "Intel Arc cards and Intel integrated graphics", "Intel only; some Intel products are not covered"],
+          ["Windows Update optional driver updates", "A working driver on a fresh install", "Often not the newest release"],
+          ["Device Manager, Update driver", "Installing a driver file you already downloaded; rollbacks", "Its automatic search only looks on the PC itself"]
+        ]
+      }
+    },
+    {
+      "h": "How do you update NVIDIA graphics drivers?",
+      "body": [
+        "Open the NVIDIA App, select Drivers, then download and install the newest driver. NVIDIA describes the app as the way to keep your PC on the latest Game Ready and Studio drivers, and its FAQ says signing in is optional. The app has taken over many of the features of GeForce Experience.",
+        "Without the app, go to the drivers page on nvidia.com and use the manual driver search: pick the product category (such as GeForce), series, exact product and operating system, choose Game Ready or Studio as the download type, then click Find Drivers. Game Ready drivers are aimed at games on launch day; Studio drivers focus on reliability in creative apps.",
+        "Full steps, including clean installs and laptops, are in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "How do you update AMD Radeon graphics drivers?",
+      "body": [
+        "AMD's driver and its control app come together as AMD Software: Adrenalin Edition. AMD's site was not readable when this guide was written, so for the full steps, including AMD's auto-detect installer and failed installs, see [how to update AMD drivers](/how-to-update-amd-drivers/) and our [AMD Adrenalin](/amd-adrenalin/) guide."
+      ]
+    },
+    {
+      "h": "How do you update Intel graphics drivers?",
+      "body": [
+        "Install Intel Driver & Support Assistant from Intel's support site, open it and let it scan. Intel says it detects most Intel hardware, lists the driver and software updates available for it, and supports Windows 11 and Windows 10. Install the graphics update it offers. Intel also notes that some Intel products are not supported by the tool; for those, use Intel's Download Center.",
+        "Arc cards and Core Ultra graphics also get updates through the [Intel Graphics Software](/intel-graphics-software/) app that installs with the driver. Intel splits its downloads by generation, with separate packages for 6th to 10th gen integrated graphics and for Arc and 11th gen or newer graphics, so match the package to your chip. The details are in [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/)."
+      ]
+    },
+    {
+      "h": "How do you get graphics driver updates from Windows Update?",
+      "body": [
+        "Windows Update installs many drivers on its own, video cards included. Microsoft lets hardware makers publish some drivers as optional instead of automatic, and since Windows 10 version 2004, Windows Update does not install those optional drivers by itself.",
+        "To see them, open Settings and go to Windows Update (in Windows 10, Settings, Update & Security, Windows Update). Open the optional updates page (in Windows 11 it sits under Advanced options), expand Driver updates, tick the graphics driver and install it. These drivers come from the hardware maker through Microsoft."
+      ]
+    },
+    {
+      "h": "Can you update a graphics driver from Device Manager?",
+      "body": [
+        "Yes, but with a catch. Right-click your GPU under Display adapters, choose Update driver, then Search automatically for drivers. Microsoft's documentation says that since Windows 10 version 2004 this only searches the drivers already on the PC; if it finds nothing newer, it offers a Search for updated drivers on Windows Update button that opens Settings, where newer drivers appear under optional driver updates. So Device Manager often reports that the best drivers are already installed even when the GPU maker has a newer one.",
+        "Device Manager is useful for installing a driver you downloaded yourself: choose Update driver, then Browse my computer for drivers, and point it at the folder with the extracted driver files. Most GPU drivers ship as an installer (.exe), though, and running that is simpler. Microsoft advises downloading drivers only from the maker's official site."
+      ]
+    },
+    {
+      "h": "Laptops: should you use the GPU maker's driver or the laptop maker's?",
+      "body": [
+        "Start with the laptop maker's support page, then use the GPU maker's driver if the laptop maker's version is old and you need a fix or support for a new game. Most gaming laptops have two GPUs, the processor's integrated graphics and a separate NVIDIA or AMD chip, so update both.",
+        "Intel documents one common snag: an installer error saying the system has a driver locked to the manufacturer's specification, which happens most often when the laptop maker installed an older non-DCH driver. Intel's fix is to download the right Intel package, disconnect from the internet so Windows Update cannot put the old driver back, run the installer and restart. Intel warns that replacing the maker's driver removes its customizations, and that if you then see flickering, blue screens or timeouts you should reinstall the laptop maker's latest driver.",
+        "Some laptop makers bundle their own update tools, such as [Dell SupportAssist](/dell-supportassist/), [HP Support Assistant](/hp-support-assistant/), [Lenovo Vantage](/lenovo-vantage/) and [MyASUS](/myasus/), which deliver the maker's tested graphics drivers."
+      ]
+    },
+    {
+      "h": "How do you roll back a graphics driver?",
+      "body": [
+        "If a new driver causes crashes or display problems, go back to the previous one in Device Manager. You need an administrator account."
+      ],
+      "list": [
+        "Press Windows + X and open Device Manager.",
+        "Expand Display adapters, right-click your GPU and choose Properties.",
+        "Open the Driver tab and click Roll Back Driver.",
+        "Pick a reason, confirm, and restart if asked."
+      ]
+    },
+    {
+      "h": "What if Roll Back Driver is greyed out?",
+      "body": [
+        "The button is greyed out when Windows did not keep the previous driver, for example after a clean install. Download the older version you want from the GPU maker's site or the laptop maker's site and install it. NVIDIA's FAQ says the NVIDIA App can also roll back to drivers you installed before. For GeForce cards, [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) walks through every option.",
+        "Check the release notes before updating again."
+      ]
+    },
+    {
+      "h": "When should you do a clean install?",
+      "body": [
+        "Routine updates install over the old driver, which is fine. Do a clean install after crashes, a failed install, or when switching between NVIDIA, AMD and Intel cards. For a full wipe, use Display Driver Uninstaller in Safe Mode, covered in [how to use DDU](/how-to-use-ddu/) and [how to boot into Safe Mode](/how-to-boot-into-safe-mode/), and stay offline until the new driver is installed so Windows Update cannot add its own."
+      ]
+    },
+    {
+      "h": "How often should you update your graphics driver?",
+      "body": [
+        "There is no fixed schedule. Update when you install a new game the release notes mention, when a release lists a fix for a problem you have, after a security bulletin, or after installing a new graphics card. If the PC is stable and you have something important coming up, waiting a few days costs nothing."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Updating only one of two GPUs", "Laptops and many desktops have integrated graphics plus a separate card. Both need current drivers, and the integrated GPU often drives a laptop's built-in screen."],
+    ["Trusting Device Manager's automatic search", "Since Windows 10 version 2004 it only searches drivers already on the PC, so \"the best drivers are already installed\" does not mean you have the newest one. Check the GPU maker's tool."],
+    ["Using third-party driver updater apps", "The GPU maker, the laptop maker and Windows Update cover every legitimate source. Microsoft advises getting drivers only from the maker's official site."],
+    ["Staying online during a clean reinstall", "Windows Update can install its own graphics driver in the gap. Disconnect until your chosen driver is installed."]
+  ],
+  "bottomLine": "Check which graphics you have in Device Manager, then update with the maker's tool: the NVIDIA App, AMD Software: Adrenalin Edition, or Intel Driver & Support Assistant. On laptops, start with the laptop maker's driver. Windows Update's optional driver updates are a fallback, and Device Manager is best for rollbacks and installing a downloaded driver. If a new driver misbehaves, use Roll Back Driver or install the older version from the maker's site.",
+  "faqs": [
+    {"q": "How do I update my graphics driver on Windows 11?", "a": "Find your GPU under Display adapters in Device Manager, then use its maker's tool: the NVIDIA App, AMD Software: Adrenalin Edition, or Intel Driver & Support Assistant. Windows Update's optional driver updates and Device Manager's Update driver are fallbacks."},
+    {"q": "How do I update my graphics driver on Windows 10?", "a": "The same way as on Windows 11: use the GPU maker's tool or download. Windows 10 lists optional driver updates via Settings, Update & Security, Windows Update, View optional updates."},
+    {"q": "Does Windows Update install graphics drivers?", "a": "Yes. It installs drivers for video cards automatically. Some newer drivers appear only as optional updates that you must select yourself."},
+    {"q": "Why does Device Manager say the best driver is already installed?", "a": "Since Windows 10 version 2004, Search automatically for drivers only looks on the PC itself. It does not check NVIDIA, AMD or Intel for newer releases, so use the maker's tool instead."},
+    {"q": "Do I need to uninstall the old graphics driver first?", "a": "No, for routine updates. Do a clean install or use DDU in Safe Mode only after crashes, a failed install, or when switching GPU brands."},
+    {"q": "Will updating my graphics driver delete my games or files?", "a": "No. A driver update does not touch games, saves or personal files. A clean install resets only the graphics settings, such as per-game profiles, to their defaults."},
+    {"q": "How do I update the graphics driver on a laptop?", "a": "Check the laptop maker's support page or update app first, then the GPU maker's tool if you need something newer. Update both the integrated graphics and the separate GPU if the laptop has two."}
+  ],
+  "sources": [
+    "Microsoft support: Update drivers through Device Manager in Windows (update, reinstall and roll back steps)",
+    "Microsoft Learn: Understanding Windows Update rules for driver distribution (automatic vs manual drivers, optional updates, Device Manager behavior since Windows 10 version 2004)",
+    "Microsoft support: Windows Update FAQ and Install Windows updates (Settings paths for Windows 11 and Windows 10)",
+    "NVIDIA App product page and NVIDIA App FAQ",
+    "NVIDIA drivers download page (manual driver search and driver types)",
+    "Intel Driver & Support Assistant page and Intel DSA FAQ",
+    "Intel support article 000056629: graphics driver installation error for drivers locked to manufacturer specification",
+    "Intel support article 000005848: identifying Intel graphics drivers and computer-manufacturer drivers"
+  ],
+  "products": ["rtx-5070", "rx-9060-xt-16gb", "arc-b580"],
+  "related": ["how-to-check-what-graphics-card-i-have", "how-to-update-nvidia-drivers", "how-to-update-amd-drivers", "how-to-update-intel-graphics-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "intel-driver-and-support-assistant"]
+}

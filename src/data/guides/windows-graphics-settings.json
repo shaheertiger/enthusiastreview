@@ -1,0 +1,262 @@
+{
+  "slug": "windows-graphics-settings",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "published": "2026-12-19",
+  "title": "Windows Graphics Settings: How to Pick a GPU in 4 Steps",
+  "h1": "Windows Graphics Settings",
+  "query": "windows graphics settings",
+  "description": "4 steps set which GPU a game uses on the Windows 11 Graphics page. Here is how to open it and what Auto HDR, VRR and the windowed games switch do.",
+  "dek": "How to open Settings, System, Display, Graphics in Windows 11, how to make a game use the high-performance GPU with Power saving, High performance or Let Windows decide, what the system-wide switches do according to Microsoft, and how the page relates to the NVIDIA Control Panel and AMD Software.",
+  "quickAnswer": "Open Settings, go to System, Display, Graphics. Under Custom options for apps, select the game (or add it with Add desktop app), select Options and pick a GPU preference: Let Windows decide (Power saving), Power saving or High performance. Choose High performance for a game that should run on the dedicated GPU, select Save and restart the game. The same page holds Optimizations for windowed games and Auto HDR, plus advanced options such as hardware-accelerated GPU scheduling and variable refresh rate when your hardware supports them.",
+  "intro": [
+    "This guide is for anyone who wants a game to run on the dedicated graphics card instead of the integrated GPU, or who opened the Graphics page in Windows 11 and wondered what its switches do. Microsoft documents each option, and this page sticks to those descriptions rather than promising frame rate gains.",
+    "We cover how to open the page, how to set a per-app GPU preference, what Optimizations for windowed games, Auto HDR, hardware-accelerated GPU scheduling and variable refresh rate do in Microsoft's words, and why Windows, not the NVIDIA Control Panel, now decides which GPU an app uses. If you are not sure which graphics hardware your PC has, start with [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+  ],
+  "stepsHeading": "How to Make a Game Use the Dedicated GPU, Step by Step",
+  "steps": [
+    {
+      "h": "Open the Graphics page",
+      "body": [
+        "Select Start, open Settings, then go to System, Display, Graphics. That is the path Microsoft Support gives for Windows 11. The page has system-wide settings at the top and a list of apps with their own settings below it."
+      ]
+    },
+    {
+      "h": "Find or add the game",
+      "body": [
+        "Look for the game under Custom options for apps. If it is not listed, Microsoft's DirectX team says to use Add desktop app for a classic program, which opens a file browser so you can pick the game's .exe, or Add Windows Store app for a Microsoft Store app, which you pick from a drop-down list."
+      ]
+    },
+    {
+      "h": "Choose High performance",
+      "body": [
+        "Select the game, then select Options. Under Graphics preference, Microsoft says that if your PC has more than one GPU you can choose Let Windows decide (Power saving), Power saving or High performance. For a game that should use the dedicated graphics card, choose High performance."
+      ]
+    },
+    {
+      "h": "Save and restart the game",
+      "body": [
+        "Select Save, then close and reopen the game or app. Microsoft's steps end with restarting the game, so a game that is already running keeps the GPU it started on until you relaunch it."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Windows Graphics Settings Page?",
+      "body": [
+        "Graphics is a page under Settings, System, Display in Windows 11. It holds two kinds of controls. System-wide settings apply to every eligible game. Custom options for apps let you give one app its own GPU preference and its own Auto HDR and windowed-games settings.",
+        "Microsoft's DirectX team says app-specific changes override the system-wide setting, and that some apps have settings Microsoft has changed for performance, so an app may not match the system-wide state. Each app entry also has Reset, which returns it to the default settings, and Remove, which takes it off the list; Microsoft notes you may need to reset an app's custom settings before you can remove it.",
+        "Microsoft redesigned the page in 2023 and says the same settings and functionality are still present on PCs without the new layout, so older Windows 11 builds may show the options as a pop-up or on a separate Default graphics settings page instead."
+      ],
+      "table": {
+        "caption": "What is on the Windows 11 Graphics page, per Microsoft",
+        "head": [
+          "Setting",
+          "Where it is",
+          "What Microsoft says it does"
+        ],
+        "rows": [
+          [
+            "GPU preference",
+            "Custom options for apps, Options",
+            "Picks Let Windows decide (Power saving), Power saving or High performance for one app on PCs with more than one GPU"
+          ],
+          [
+            "Optimizations for windowed games",
+            "Default settings, and per app",
+            "Improves DirectX 10 and 11 games in windowed and borderless windowed modes"
+          ],
+          [
+            "Auto HDR",
+            "Default settings, and per app",
+            "Expands SDR games to HDR on an HDR-capable display"
+          ],
+          [
+            "Default high performance GPU",
+            "Advanced graphics settings",
+            "Chooses which GPU counts as high performance when you have multiple discrete or external GPUs"
+          ],
+          [
+            "Hardware-accelerated GPU scheduling",
+            "Advanced graphics settings",
+            "Moves most GPU scheduling to dedicated hardware on the GPU; shown only with a supporting GPU and driver"
+          ],
+          [
+            "Variable refresh rate",
+            "Advanced graphics settings",
+            "Adds VRR to DirectX 11 full screen games without native support; shown only with the drivers and a VRR monitor"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Power Saving, High Performance or Let Windows Decide?",
+      "body": [
+        "The three options only appear as a real choice on a PC with more than one GPU, which in practice means most gaming laptops and desktops that have both processor graphics and a graphics card. Microsoft Support labels the default Let Windows decide (Power saving), so an app left on the default is treated as a power-saving app unless Windows or the app itself asks for more.",
+        "High performance is the option for games. Microsoft's DirectX team describes the high performance GPU as the one used for demanding apps like games, and adds that if you have several discrete or external GPUs, Default high performance GPU under Advanced graphics settings sets which one that is. Power saving is the choice for an app you want to keep on the lower-power GPU, for example to save battery on a laptop.",
+        "If you need to know which graphics adapters the PC has before you choose, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ],
+      "table": {
+        "caption": "GPU preference options on the Graphics page",
+        "head": [
+          "Option",
+          "When to use it"
+        ],
+        "rows": [
+          [
+            "Let Windows decide (Power saving)",
+            "The default; leave it for everyday apps"
+          ],
+          [
+            "Power saving",
+            "Keep an app on the lower-power GPU, for example to save battery"
+          ],
+          [
+            "High performance",
+            "Games and other demanding apps that should use the dedicated GPU"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Does Optimizations for Windowed Games Do?",
+      "body": [
+        "Microsoft Support says it improves performance for DirectX 10 and DirectX 11 games running in windowed or borderless windowed mode. It does this by moving compatible games from the older blt presentation model to the newer flip model, which Microsoft says reduces frame latency and enables features such as Auto HDR and variable refresh rate on supported displays.",
+        "To turn it on for every game, go to Settings, System, Display, Graphics and switch on Optimizations for windowed games under Default settings, then restart the game. To turn it off for one game, select the game under Custom options for apps, select Options, switch it off, select Save and restart the game.",
+        "One catch: Microsoft says turning on Auto HDR also turns on Optimizations for windowed games, and you must turn Auto HDR off first if you want to switch the optimizations off."
+      ]
+    },
+    {
+      "h": "What Is Auto HDR in Windows Graphics Settings?",
+      "body": [
+        "Auto HDR automatically expands the color range and brightness of games made for SDR to HDR. Microsoft Support names DirectX 11 and 12 games as examples, and the DirectX team's description of the Graphics page covers DirectX 10 through 12. It needs an HDR monitor and an HDR-capable device.",
+        "Microsoft's steps start on the Display page rather than the Graphics page: open Settings, System, Display, select your HDR-capable display if you have more than one, turn on HDR, expand the HDR section and turn on Auto HDR. On the Graphics page you can then leave Auto HDR on for all games and switch it off for one game by selecting the game, Options and Don't use Auto HDR."
+      ]
+    },
+    {
+      "h": "What Is Hardware-Accelerated GPU Scheduling?",
+      "body": [
+        "Hardware-accelerated GPU scheduling (HAGS) is under Advanced graphics settings. Microsoft's DirectX team says it moves most GPU scheduling work from a high-priority CPU thread to a dedicated scheduling processor on the GPU, and that the switch only appears if both the GPU and its driver support it. It arrived with the Windows 10 May 2020 Update and needs a WDDM 2.7 driver.",
+        "Microsoft launched it as an opt-in feature, off by default, and said users should not notice significant changes, since most applications already hide scheduling costs through buffering. Microsoft gave no frame rate figure for it, so treat it as a switch to try, not a guaranteed speed-up."
+      ]
+    },
+    {
+      "h": "What Is Variable Refresh Rate in Graphics Settings?",
+      "body": [
+        "Variable refresh rate (VRR) lets a compatible monitor change its refresh rate to match the game's frame rate. Microsoft's DirectX team says the Windows switch adds VRR support to DirectX 11 full screen games that do not support it natively, and that it only appears if the PC has the necessary drivers and a VRR-capable monitor.",
+        "It is a Windows switch; your GPU maker's adaptive sync setting is separate. To set up G-SYNC on an NVIDIA card, see [how to enable G-SYNC](/how-to-enable-g-sync/). To see whether your monitor supports VRR at all, Microsoft says the Display information panel under Settings, System, Display, Advanced display shows it.",
+        "Do not confuse it with Dynamic refresh rate (DRR) on the Advanced display page. Microsoft describes DRR as a separate Windows 11 feature that raises and lowers the refresh rate based on what you are doing to save battery, and says it needs a display that supports VRR and at least 120 Hz."
+      ]
+    },
+    {
+      "h": "Windows Graphics Settings vs NVIDIA Control Panel and AMD Software",
+      "body": [
+        "For choosing a GPU, Windows now has the final say. NVIDIA's Control Panel help says that beginning with Windows 10 20H1, Windows assigns the graphics processor for applications and overrides the NVIDIA Control Panel's setting for them. NVIDIA says to change the GPU preference in Windows Graphics settings, and that the Preferred graphics processor setting in Manage 3D settings applies only when Windows has no preference for the app.",
+        "Everything else in the driver apps still applies. Frame rate limits, low latency modes, V-Sync, texture filtering and G-SYNC live in the [NVIDIA Control Panel](/nvidia-control-panel/); our [NVIDIA Control Panel settings](/nvidia-control-panel-settings/) guide explains each one. On Radeon graphics the equivalent app is [AMD Software: Adrenalin Edition](/amd-adrenalin/), and on Intel it is the [Intel Graphics Command Center](/intel-graphics-command-center/). In short: use Windows to pick which GPU a game runs on, and use the GPU maker's app to tune how that GPU renders it."
+      ],
+      "table": {
+        "caption": "Where to change common graphics options",
+        "head": [
+          "Task",
+          "Where to do it"
+        ],
+        "rows": [
+          [
+            "Make a game use the dedicated GPU",
+            "Windows Settings, System, Display, Graphics"
+          ],
+          [
+            "Turn on Auto HDR",
+            "Windows Settings, System, Display (HDR section)"
+          ],
+          [
+            "Windowed game optimizations",
+            "Windows Settings, System, Display, Graphics"
+          ],
+          [
+            "Frame rate cap, V-Sync, low latency",
+            "NVIDIA Control Panel or AMD Software"
+          ],
+          [
+            "G-SYNC or FreeSync setup",
+            "NVIDIA Control Panel or AMD Software"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Setting the GPU only in the NVIDIA Control Panel",
+      "From Windows 10 20H1 on, NVIDIA says Windows overrides the Control Panel's Preferred graphics processor for apps Windows has a preference for. Set the game to High performance in Windows Graphics settings instead."
+    ],
+    [
+      "Not restarting the game",
+      "Microsoft's steps end with restarting the game or app. A game that is already running keeps its current settings until you close and reopen it."
+    ],
+    [
+      "Picking the launcher instead of the game",
+      "When you use Add desktop app, choose the game's own .exe file rather than a launcher or shortcut."
+    ],
+    [
+      "Trying to turn off windowed optimizations with Auto HDR on",
+      "Microsoft says Auto HDR turns Optimizations for windowed games on automatically. Turn Auto HDR off first, then the optimizations switch can be turned off."
+    ],
+    [
+      "Looking for a switch your hardware does not support",
+      "Microsoft says hardware-accelerated GPU scheduling only appears with a supporting GPU and driver, and variable refresh rate only with the right drivers and a VRR-capable monitor. If a switch is missing, update the graphics driver before assuming something is broken."
+    ]
+  ],
+  "bottomLine": "The Windows 11 Graphics page, under Settings, System, Display, Graphics, is where you decide which GPU an app uses. Select the game under Custom options for apps (or add its .exe), choose Options, set High performance, select Save and restart the game. Since Windows 10 20H1 this choice overrides the NVIDIA Control Panel's preferred graphics processor. The same page holds Optimizations for windowed games and Auto HDR, and, when your hardware supports them, hardware-accelerated GPU scheduling and variable refresh rate. Use your GPU maker's app for everything else.",
+  "faqs": [
+    {
+      "q": "Where are graphics settings in Windows 11?",
+      "a": "Open Settings and go to System, Display, Graphics. Microsoft Support gives this path for Windows 11. The page lists system-wide settings such as Optimizations for windowed games and Auto HDR, advanced settings when your hardware supports them, and Custom options for apps."
+    },
+    {
+      "q": "How do I make a game use my graphics card instead of integrated graphics?",
+      "a": "In Settings, System, Display, Graphics, select the game under Custom options for apps or add it with Add desktop app. Select Options, choose High performance, select Save and restart the game. The GPU preference choice appears when the PC has more than one GPU."
+    },
+    {
+      "q": "What does Let Windows decide mean in graphics settings?",
+      "a": "It is the default GPU preference. Microsoft Support labels it Let Windows decide (Power saving), so an app left on it is treated as a power-saving app. Choose High performance for a game you want on the dedicated GPU."
+    },
+    {
+      "q": "Does Windows graphics settings override the NVIDIA Control Panel?",
+      "a": "For GPU selection, yes. NVIDIA says that from Windows 10 20H1 Windows assigns the graphics processor for applications and overrides the NVIDIA Control Panel. The Control Panel's Preferred graphics processor applies only when Windows has no preference for the app."
+    },
+    {
+      "q": "Should I turn on Optimizations for windowed games?",
+      "a": "Microsoft says it improves performance for DirectX 10 and 11 games in windowed and borderless windowed modes by moving them to the flip presentation model, which reduces frame latency. You can turn it off for a single game under Custom options for apps if that game has problems."
+    },
+    {
+      "q": "Why don't I see hardware-accelerated GPU scheduling or variable refresh rate?",
+      "a": "Microsoft says hardware-accelerated GPU scheduling only appears when both the GPU and its driver support it, and variable refresh rate only with the necessary drivers and a VRR-capable monitor. Updating the graphics driver is the first thing to try."
+    },
+    {
+      "q": "Why can't I turn off Optimizations for windowed games?",
+      "a": "Auto HDR is probably on. Microsoft says turning on Auto HDR also turns on Optimizations for windowed games, and that you have to turn Auto HDR off before you can turn the optimizations off."
+    },
+    {
+      "q": "How do I reset graphics settings for an app?",
+      "a": "On the Graphics page, expand the app under Custom options for apps and choose Reset to return it to default settings, or Remove to take it off the list. Microsoft notes you may need to reset an app's custom settings before you can remove it."
+    }
+  ],
+  "sources": [
+    "Microsoft Support: Optimizations for windowed games in Windows 11 (Graphics page path, GPU preference options, Auto HDR note)",
+    "Microsoft Support: Use Auto HDR for better gaming in Windows",
+    "Microsoft Support: Change the refresh rate on your monitor in Windows (VRR in Display information, Dynamic refresh rate)",
+    "Microsoft DirectX Developer Blog: Navigating the redesigned Graphics settings page (January 19, 2023)",
+    "Microsoft DirectX Developer Blog: Hardware Accelerated GPU Scheduling",
+    "NVIDIA Control Panel Help: Setting the Preferred Graphics Processor (Windows 10 20H1 override)"
+  ],
+  "related": [
+    "nvidia-control-panel-settings",
+    "nvidia-control-panel",
+    "how-to-enable-g-sync",
+    "how-to-check-what-graphics-card-i-have",
+    "amd-adrenalin",
+    "intel-graphics-command-center"
+  ]
+}
