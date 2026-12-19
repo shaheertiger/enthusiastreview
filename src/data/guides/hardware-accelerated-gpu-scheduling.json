@@ -1,0 +1,230 @@
+{
+  "slug": "hardware-accelerated-gpu-scheduling",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "published": "2026-12-19",
+  "title": "Hardware Accelerated GPU Scheduling: 4 Steps to Turn It On",
+  "h1": "Hardware Accelerated GPU Scheduling",
+  "query": "hardware accelerated gpu scheduling",
+  "description": "Hardware accelerated GPU scheduling is 1 switch in Windows Graphics settings. It needs a supported GPU, a WDDM 2.7 driver and a restart to take effect.",
+  "dek": "What hardware-accelerated GPU scheduling (HAGS) does in Microsoft's words, the Windows version, driver and GPU it needs, how to turn it on or off, why NVIDIA DLSS Frame Generation needs it and why the toggle may be missing.",
+  "quickAnswer": "Hardware-accelerated GPU scheduling (HAGS) lets Windows hand most GPU scheduling work to a dedicated scheduling processor on the graphics card instead of a CPU thread. To turn it on, open Settings, System, Display, Graphics, find Hardware-accelerated GPU scheduling (under Advanced graphics settings on current builds, or on the separate default graphics settings page on older ones), switch it on and restart. It needs Windows 10 version 2004 or later, a supporting GPU and a driver that exposes the feature. If the toggle is missing, your GPU or driver does not support it.",
+  "intro": [
+    "This guide is for anyone who saw Hardware-accelerated GPU scheduling in Windows Graphics settings and wondered whether to turn it on, who was told a game needs it for DLSS Frame Generation, or who cannot find the toggle at all. It is one switch, but whether it appears depends on your Windows version, your graphics card and your driver.",
+    "We cover what the feature does according to Microsoft's DirectX team, the requirements Microsoft, Intel and NVIDIA document, how to turn it on and off, whether to use it, and the reasons the toggle may be missing. Updating the driver is the most common fix, so we link to our driver guides rather than repeat them here."
+  ],
+  "stepsHeading": "How to Turn On Hardware-Accelerated GPU Scheduling, Step by Step",
+  "steps": [
+    {
+      "h": "Check you are on Windows 10 version 2004 or later",
+      "body": [
+        "Microsoft introduced hardware-accelerated GPU scheduling with the Windows 10 May 2020 Update, which Intel identifies as version 2004, build 19041. NVIDIA's DLSS Frame Generation programming guide gives the same minimum: Windows 10 20H1, version 2004, build 19041 or higher. Any supported Windows 11 release is newer than that.",
+        "To check, press Windows key + R, type winver and press Enter. The window shows your version and OS build."
+      ]
+    },
+    {
+      "h": "Update your graphics driver",
+      "body": [
+        "Microsoft's DirectX blog says the feature needs a GPU with the necessary hardware and a WDDM 2.7 driver that exposes support to Windows, and that GPU makers announce which GPUs and driver versions support it. An old driver is the easiest thing to rule out.",
+        "Use our guides to [update NVIDIA drivers](/how-to-update-nvidia-drivers/), [update AMD drivers](/how-to-update-amd-drivers/) or [update Intel graphics drivers](/how-to-update-intel-graphics-drivers/). If you are not sure which card you have, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Open Graphics settings and find the toggle",
+      "body": [
+        "Open Start, Settings, System, Display, then select Graphics. Microsoft's 2020 announcement gives this path as Settings, System, Display, Graphics Settings.",
+        "Where the switch sits on that page depends on your build. Microsoft's DirectX team says a 2023 redesign combined the old separate default graphics settings page into the main Graphics page, and lists Hardware-accelerated GPU scheduling under Advanced graphics settings. On older builds, open the default graphics settings page linked from the Graphics page to find it."
+      ]
+    },
+    {
+      "h": "Switch it on or off and restart",
+      "body": [
+        "Set Hardware-accelerated GPU scheduling to On, or Off to disable it, then restart the PC. NVIDIA's DLSS Frame Generation guide tells testers to turn the setting on and restart the PC before checking that Frame Generation is available. Turning it off uses the same switch."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Hardware-Accelerated GPU Scheduling?",
+      "body": [
+        "Windows has always scheduled work for the graphics card. Microsoft's DirectX blog explains that a high-priority thread on the CPU coordinates, prioritizes and schedules the work that applications submit to the GPU. With hardware-accelerated GPU scheduling, Windows offloads most of that scheduling to a dedicated GPU-based scheduling processor.",
+        "Windows stays in control of priorities. Microsoft says Windows still decides which applications take priority, while the GPU's scheduling processor handles the time slices (quanta) and context switching across the GPU's engines. Microsoft's 2023 description of the setting puts it simply: it lets Windows offload most GPU scheduling to dedicated hardware on the GPU, reducing the load on your CPU.",
+        "The blog also explains why scheduling matters for latency. Applications buffer frames between the CPU and GPU to hide scheduling overhead, and Microsoft notes that an inherent side effect of that buffering is increased latency. Moving scheduling to the GPU is a foundation for reducing that overhead."
+      ]
+    },
+    {
+      "h": "What Do You Need for Hardware-Accelerated GPU Scheduling?",
+      "body": [
+        "Three things, according to Microsoft: Windows 10 May 2020 Update (version 2004) or later, a GPU with the necessary hardware and a driver that exposes the feature to Windows. Microsoft's DirectX blog and Intel both tie the feature to WDDM 2.7, the driver model released with that update. Microsoft Learn's WDDM version table lists the feature under WDDM 2.6 (Windows 10 1903) instead, but the user-facing setting arrived with version 2004.",
+        "GPU support is up to each maker, and Microsoft says vendors announce which GPU generations and driver versions support it. Intel's support article is the clearest example: Intel says the feature is supported on Intel Arc B-Series graphics cards on Windows 11 22H2 and newer builds, and is currently not supported on Intel Arc A-Series graphics cards. For NVIDIA and AMD cards, check your driver's release notes and keep the driver current."
+      ],
+      "table": {
+        "caption": "Hardware-accelerated GPU scheduling requirements, per official pages",
+        "head": [
+          "Requirement",
+          "Detail",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Windows version",
+            "Windows 10 version 2004 (build 19041) or later",
+            "Microsoft DirectX blog, Intel"
+          ],
+          [
+            "Driver model",
+            "A WDDM 2.7 driver that exposes support to Windows",
+            "Microsoft DirectX blog, Intel"
+          ],
+          [
+            "GPU",
+            "A GPU with the necessary scheduling hardware; vendors list supported GPUs",
+            "Microsoft DirectX blog"
+          ],
+          [
+            "Intel Arc B-Series",
+            "Supported on Windows 11 22H2 and newer builds",
+            "Intel"
+          ],
+          [
+            "Intel Arc A-Series",
+            "Currently not supported",
+            "Intel"
+          ],
+          [
+            "To apply a change",
+            "Restart the PC",
+            "NVIDIA DLSS Frame Generation guide"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Should You Turn Hardware-Accelerated GPU Scheduling On?",
+      "body": [
+        "For most games, Microsoft says you should not notice much either way. When it launched the feature, Microsoft's DirectX team said it expected the change to be largely transparent, because most applications already hide scheduling costs through buffering, and that it did not expect customers to experience performance regressions. Microsoft asked anyone who did see a problem to file feedback.",
+        "The clear reason to turn it on is NVIDIA DLSS Frame Generation. NVIDIA's own DLSS Frame Generation programming guide lists hardware-accelerated GPU scheduling as a requirement: it must be enabled in Windows graphics settings, along with Windows 10 version 2004 or later. If any requirement is missing, NVIDIA says Frame Generation is unavailable.",
+        "Microsoft launched the feature as an opt-in setting that was off by default, so a PC may have it on or off depending on its history. If you have no specific need and everything runs well, Microsoft's guidance gives no reason to change it. If a game or app misbehaves after you switch it, turn it back and restart."
+      ]
+    },
+    {
+      "h": "Hardware-Accelerated GPU Scheduling and DLSS Frame Generation",
+      "body": [
+        "If a game greys out DLSS Frame Generation on a GeForce RTX card that should support it, check this setting first. NVIDIA's Streamline guide for developers says Frame Generation requires the minimum Windows version and that Hardware-accelerated GPU Scheduling must be enabled, and tells games to inform the user when the OS or driver requirements are not met.",
+        "Turn the setting on as described above, restart, then reopen the game. If the toggle is not there, update the GeForce driver with our [NVIDIA driver update guide](/how-to-update-nvidia-drivers/) and check again. Our [NVIDIA Control Panel settings](/nvidia-control-panel-settings/) guide covers the driver-side options, which are separate from this Windows setting."
+      ]
+    },
+    {
+      "h": "Why Is Hardware-Accelerated GPU Scheduling Missing? 4 Causes",
+      "body": [
+        "Microsoft states the rule plainly: the setting only appears if your system has one or more supporting GPUs and the necessary display drivers. Every cause of a missing toggle comes back to that.",
+        "Cause 1: the GPU does not support it. Some graphics hardware does not support the feature at all, as Intel's note on Arc A-Series cards shows. No setting change will make the toggle appear on unsupported hardware.",
+        "Cause 2: the driver is old or generic. Microsoft says the driver must expose support to Windows, and GPU makers add support in specific driver versions. If you are running an old driver, or no driver from your GPU maker at all, install the current one from NVIDIA, AMD or Intel and check again.",
+        "Cause 3: Windows is older than version 2004. The feature arrived with the Windows 10 May 2020 Update, so earlier builds do not have it. Intel's Arc B-Series support also starts at Windows 11 22H2.",
+        "Cause 4: you are looking in the wrong place. After Microsoft's 2023 redesign of the Graphics page, the switch sits under Advanced graphics settings on the Graphics page itself. Older builds keep it on a separate default graphics settings page linked from Graphics."
+      ],
+      "table": {
+        "caption": "Missing toggle: causes and fixes",
+        "head": [
+          "What you see",
+          "Likely cause",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "No toggle on an Intel Arc A-Series card",
+            "Intel says A-Series does not currently support it",
+            "Nothing to change; the feature is not available"
+          ],
+          [
+            "No toggle after a fresh Windows install",
+            "Generic or outdated display driver",
+            "Install the current driver from NVIDIA, AMD or Intel"
+          ],
+          [
+            "No toggle on an older PC",
+            "Windows older than version 2004, or GPU without support",
+            "Update Windows; check your GPU maker's support notes"
+          ],
+          [
+            "Toggle not on the Graphics page you expected",
+            "Layout differs between Windows builds",
+            "Look under Advanced graphics settings or the default graphics settings page"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Forgetting to restart",
+      "The switch changes how Windows schedules GPU work, and NVIDIA's guide tells you to restart the PC after turning it on. Until you restart, a game may still report that Frame Generation is unavailable."
+    ],
+    [
+      "Expecting a big frame rate jump",
+      "Microsoft said at launch that most users should see no significant visible change, because applications already hide scheduling costs with buffering. Turn it on for a feature that needs it, such as DLSS Frame Generation, not as a general speed boost."
+    ],
+    [
+      "Hunting for the toggle on unsupported hardware",
+      "Microsoft says the setting only appears with a supporting GPU and driver. If your card is not supported, as Intel says of Arc A-Series, there is nothing to switch on. Update the driver, then check your GPU maker's notes."
+    ],
+    [
+      "Leaving the basic display driver installed",
+      "Microsoft ties the toggle to a driver that exposes the feature. After a clean Windows install or a driver removal, install the current driver from your GPU maker before looking for it; our [DDU guide](/how-to-use-ddu/) covers clean reinstalls."
+    ]
+  ],
+  "bottomLine": "Hardware-accelerated GPU scheduling moves most GPU scheduling from a CPU thread to dedicated hardware on the graphics card. Turn it on in Settings, System, Display, Graphics (under Advanced graphics settings, or the default graphics settings page on older builds), then restart. It needs Windows 10 version 2004 or later, a supporting GPU and a current driver. Microsoft expects little visible difference for most users, but NVIDIA requires it for DLSS Frame Generation. If the toggle is missing, update the driver and check whether your GPU supports it.",
+  "faqs": [
+    {
+      "q": "What does hardware-accelerated GPU scheduling do?",
+      "a": "It lets Windows offload most GPU scheduling from a high-priority CPU thread to a dedicated scheduling processor on the GPU. Microsoft says Windows still decides priorities, while the GPU handles time slices and context switching, which reduces the load on the CPU."
+    },
+    {
+      "q": "Should I turn hardware-accelerated GPU scheduling on or off?",
+      "a": "Turn it on if you want NVIDIA DLSS Frame Generation, which NVIDIA lists as requiring it. Otherwise Microsoft expects little visible change for most users and said it did not expect performance regressions, so leave it as it is unless a game needs it or misbehaves."
+    },
+    {
+      "q": "Where is hardware-accelerated GPU scheduling in Windows 11?",
+      "a": "Open Settings, System, Display, Graphics. On current builds it is under Advanced graphics settings on that page. On older builds it is on a separate default graphics settings page linked from Graphics."
+    },
+    {
+      "q": "Why can't I find hardware-accelerated GPU scheduling?",
+      "a": "Microsoft says the option only appears if your PC has a supporting GPU and the necessary display driver. Update the graphics driver, make sure Windows is version 2004 or later, and check your GPU maker's support notes."
+    },
+    {
+      "q": "Do I need to restart after changing it?",
+      "a": "Yes. Restart the PC after turning hardware-accelerated GPU scheduling on. NVIDIA's DLSS Frame Generation guide includes a restart after switching it on."
+    },
+    {
+      "q": "Does DLSS Frame Generation need hardware-accelerated GPU scheduling?",
+      "a": "Yes. NVIDIA's DLSS Frame Generation programming guide says hardware-accelerated GPU scheduling must be enabled and Windows must be version 2004 or later. If a requirement is not met, Frame Generation is unavailable."
+    },
+    {
+      "q": "Do Intel Arc graphics cards support it?",
+      "a": "Intel says Arc B-Series graphics cards support it on Windows 11 22H2 and newer builds, and that it is currently not supported on Arc A-Series graphics cards."
+    },
+    {
+      "q": "What driver version does hardware-accelerated GPU scheduling need?",
+      "a": "Microsoft's DirectX blog says you need a WDDM 2.7 driver that exposes support to Windows, on a GPU with the necessary hardware. GPU makers announce which driver versions add support, so install the current driver for your card."
+    }
+  ],
+  "sources": [
+    "Microsoft DirectX Developer Blog: Hardware Accelerated GPU Scheduling",
+    "Microsoft DirectX Developer Blog: Navigating the redesigned graphics settings page",
+    "Microsoft Learn: WDDM Overview",
+    "Microsoft Support: Optimizations for windowed games in Windows 11",
+    "Intel Support: Hardware-accelerated GPU scheduling support on Intel graphics",
+    "NVIDIA Streamline (GitHub): DLSS Frame Generation programming guide"
+  ],
+  "related": [
+    "how-to-update-nvidia-drivers",
+    "how-to-update-amd-drivers",
+    "how-to-update-intel-graphics-drivers",
+    "how-to-check-what-graphics-card-i-have",
+    "nvidia-control-panel-settings",
+    "intel-arc-drivers",
+    "memory-integrity",
+    "windows-graphics-settings"
+  ]
+}

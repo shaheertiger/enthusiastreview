@@ -1,0 +1,185 @@
+{
+  "slug": "how-to-enter-surface-uefi",
+  "published": "2026-12-19",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Enter Surface UEFI: 2 Ways, the Menus and USB Boot",
+  "h1": "How to Enter Surface UEFI on a Microsoft Surface",
+  "query": "surface uefi",
+  "description": "There are 2 ways into Surface UEFI: hold Volume Up and press Power, or restart into UEFI Firmware Settings from Windows. Volume Down boots from USB.",
+  "dek": "The Volume Up and Power button method, the Windows Advanced startup route, what each Surface UEFI page contains, and how to boot a Surface from a USB drive, all per Microsoft's Surface documentation.",
+  "quickAnswer": "Surface has no BIOS key. Shut the Surface down and wait about 10 seconds, then press and hold Volume Up, press and release Power, and keep holding Volume Up until the Surface UEFI screen appears. From Windows 11, open Settings, System, Recovery, click Restart now next to Advanced startup, then choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart. To boot from a USB drive instead, hold Volume Down while you press Power.",
+  "intro": [
+    "Microsoft Surface devices use a UEFI that Microsoft built for them in place of a traditional BIOS, so searches for Surface BIOS and Surface UEFI lead to the same screens. This guide covers both ways in, the button combination and the Windows Advanced startup route, on Surface Pro, Surface Laptop, Surface Book, Surface Studio, Surface Laptop Studio and Surface Go. It is based on Microsoft's Surface support articles, the Surface UEFI documentation on Microsoft Learn and Microsoft's Windows documentation.",
+    "It also explains what each Surface UEFI page contains, from PC information and Security to Boot configuration, and how to boot a Surface from a USB drive with Volume Down. Some pages, such as Devices and Management, appear only on business (commercial) models, so we say where Microsoft draws that line."
+  ],
+  "stepsHeading": "How to Enter Surface UEFI With the Volume Up Button, Step by Step",
+  "steps": [
+    {
+      "h": "Shut the Surface down fully",
+      "body": [
+        "Save your work and shut the Surface down from the Start menu. Microsoft's steps say to wait about 10 seconds after shutting down so the device is fully off before you continue."
+      ]
+    },
+    {
+      "h": "Press and hold Volume Up",
+      "body": [
+        "Press and hold the Volume Up button on the Surface. Keep holding it for the next two steps."
+      ]
+    },
+    {
+      "h": "Press and release Power",
+      "body": [
+        "While you hold Volume Up, press and release the Power button once. Do not hold Power down."
+      ]
+    },
+    {
+      "h": "Keep holding Volume Up until the UEFI screen appears",
+      "body": [
+        "The Microsoft or Surface logo appears first. Keep holding Volume Up through the logo, and release it when the Surface UEFI screen appears. If Windows starts instead, shut down and try again, or use the Windows route below."
+      ]
+    },
+    {
+      "h": "Leave with Exit and Restart Now",
+      "body": [
+        "When you are done, open the Exit page and select Restart Now to leave UEFI and restart the device. Microsoft's own advice is that the default, out-of-the-box settings suit most users, and that changes can affect your Surface's security and functionality."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Does a Surface Have a BIOS Key?",
+      "body": [
+        "No. Surface devices do not use a function key such as F2 or Delete. Microsoft says Surface devices use a UEFI interface in place of BIOS, and you reach it with the volume buttons, which works the same with or without a keyboard attached. Volume Up opens Surface UEFI; Volume Down starts the Surface from a USB drive or USB Ethernet adapter.",
+        "Microsoft's support article lists the devices that use this Surface UEFI: Surface Pro 4 and later, Surface Pro X, every Surface Laptop, Surface Laptop Go, Surface Laptop Studio, Surface Laptop SE, every Surface Studio, every Surface Go and every Surface Book. Microsoft Learn notes that the original Surface Go uses a third-party UEFI."
+      ],
+      "table": {
+        "caption": "Surface start-up button combinations, per Microsoft support",
+        "head": ["Buttons", "What it does", "When to use it"],
+        "rows": [
+          ["Volume Up + Power", "Opens Surface UEFI", "Changing Secure Boot, boot order, the UEFI password or other settings"],
+          ["Volume Down + Power", "Starts from a USB drive or USB Ethernet adapter", "Booting a Windows installer, recovery drive or another operating system once"],
+          ["Settings, Recovery, Advanced startup, UEFI Firmware Settings", "Restarts into Surface UEFI from Windows", "When the button method does not work"],
+          ["Settings, Recovery, Advanced startup, Use a device", "Restarts from a USB drive from Windows", "When Volume Down does not start from USB"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Open Surface UEFI From Windows 11?",
+      "body": [
+        "Use Advanced startup. Open Settings, then System, then Recovery. Next to Advanced startup, click Restart now and confirm. On the blue Choose an option screen, select Troubleshoot, then Advanced options, then UEFI Firmware Settings, then Restart. The Surface restarts straight into Surface UEFI, no buttons needed. Our [Advanced startup guide](/advanced-startup/) and [UEFI Firmware Settings guide](/uefi-firmware-settings/) cover this menu in more detail.",
+        "Microsoft describes UEFI Firmware Settings as the Windows Recovery Environment option that restarts the device into its firmware settings screen, where you can change settings such as boot order and Secure Boot. Do not confuse it with Startup Settings, which is for Windows options such as Safe Mode."
+      ]
+    },
+    {
+      "h": "How Do You Open Surface UEFI From Windows 10?",
+      "body": [
+        "The steps are the same apart from where the button lives: Settings, Update and Security, Recovery, then Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart.",
+        "On Windows 10 or 11 you can also hold Shift while you select Power, then Restart, to reach the same blue menu. Or open Terminal or Command Prompt as administrator and run shutdown /r /fw /t 0. Microsoft's shutdown reference says /fw combined with a shutdown option makes the next restart go to the firmware user interface, and /t 0 sets the countdown to zero seconds."
+      ]
+    },
+    {
+      "h": "What Is in the Surface UEFI Menu?",
+      "body": [
+        "Surface UEFI is a short list of pages down the left side. Consumer models show PC information, Security, Boot configuration, Date and time, About and Exit. Microsoft Learn says commercial models (Surface for Business, which ship with Windows Pro or Enterprise) are the only ones with the Devices and Management pages."
+      ],
+      "table": {
+        "caption": "Surface UEFI pages, per Microsoft Learn and Microsoft support",
+        "head": ["Page", "What it contains", "Models"],
+        "rows": [
+          ["PC information", "Model, System UUID, serial number, asset tag and firmware versions for components such as System UEFI and the touch, keyboard and trackpad controllers", "All"],
+          ["Security", "UEFI password, Secure Boot configuration and, on some devices, TPM status", "All"],
+          ["Devices", "On and Off switches for components such as cameras, audio, Wi-Fi and Bluetooth, and USB ports", "Commercial models only"],
+          ["Boot configuration", "Boot order and on or off for Windows Boot Manager, USB Storage, PXE Network and Internal Storage", "All"],
+          ["Management", "Zero-Touch UEFI Management (DFCI) through Microsoft Intune", "Commercial models only"],
+          ["Date and time", "Set the date and time manually", "All"],
+          ["About", "Regulatory information", "All"],
+          ["Exit", "Restart Now, to leave UEFI and restart", "All"]
+        ]
+      }
+    },
+    {
+      "h": "PC Information: Serial Number and Firmware Versions",
+      "body": [
+        "The PC information page shows the model, the System UUID, the serial number and, where one has been assigned, the asset tag. Microsoft notes it does not show the exact configuration, such as processor, storage or memory size.",
+        "It also lists firmware versions for the Surface's internal components, which vary by device: System UEFI, SMF Controller, SAM Controller, Intel Management Engine, PD Controller, Keyboard Controller, Trackpad Controller and Touch Firmware. Microsoft says the serial number and firmware versions are useful for troubleshooting and warranty support. Surface firmware updates arrive through Windows Update and are applied at the next restart, with a progress screen for each component."
+      ]
+    },
+    {
+      "h": "Security: UEFI Password, Secure Boot and TPM",
+      "body": [
+        "The Security page lets you set a password that must be entered to open Surface UEFI. Microsoft Learn says it must be at least six characters and is case-sensitive. Microsoft's support article warns that you cannot reset this password and Microsoft cannot retrieve it, so record it somewhere safe; on a work device, ask your IT administrator.",
+        "The same page controls Secure Boot. Microsoft says Secure Boot stops unauthorized boot code from running, which protects against bootkit and rootkit malware, and that you can turn it off to boot other operating systems or bootable media, or configure it to use custom third-party certificates. With Secure Boot off, the Surface shows a warning on its start-up screen. Microsoft also notes that some first-party Secure Boot certificates expire in 2026. For background, see [what Secure Boot is](/what-is-secure-boot/) and [how to disable Secure Boot](/how-to-disable-secure-boot/).",
+        "Depending on the device, the Security page may also show whether the TPM is enabled. If you do not see an Enable TPM setting, Microsoft says to open tpm.msc in Windows to check its status. The TPM is what BitLocker uses to protect your encrypted drive, so know where your BitLocker recovery key is before you change security settings. Our [TPM 2.0 guide](/how-to-enable-tpm-2-0/) covers the Windows side."
+      ]
+    },
+    {
+      "h": "Devices and Management on Business Models",
+      "body": [
+        "On commercial Surface models, the Devices page has an On and Off slider for each built-in component. Microsoft's list includes the docking USB port, front, rear and IR cameras, on-board audio, SD card, Wi-Fi and Bluetooth, Bluetooth, and the Type Cover port; the exact list varies by device.",
+        "The Management page controls Zero-Touch UEFI Management, which lets an organization manage UEFI settings remotely with a Device Firmware Configuration Interface (DFCI) profile in Microsoft Intune. If nobody changes it, the setting is Ready; choosing Opt-Out prevents DFCI management. Microsoft Learn notes the original Surface Go does not support DFCI, and Surface Go 2 supports it only on commercial models."
+      ]
+    },
+    {
+      "h": "Boot Configuration: Changing the Boot Order",
+      "body": [
+        "The Boot configuration page lists Windows Boot Manager, USB Storage, PXE Network and Internal Storage, and lets you turn each one on or off and change their order. On newer models, Microsoft's support article says to drag USB Storage to the top of the list to boot from USB first, then choose Exit and Restart Now. Swiping left on an entry with the touchscreen boots from that device once, without changing the order.",
+        "Microsoft Learn says the order you set only takes effect when Enable Alternate Boot Sequence is On. Microsoft's support article also lists an Enable Boot from USB devices option under Advanced options that must be On for USB boot to work. Business users deploying Windows over the network can turn Enable IPv6 for PXE Network Boot on or off here."
+      ]
+    },
+    {
+      "h": "How Do You Boot a Surface From a USB Drive?",
+      "body": [
+        "Use Volume Down. Microsoft's steps: shut down the Surface, insert the bootable USB drive, then press and hold Volume Down and press and release Power. Keep holding Volume Down until the logo appears with spinning dots beneath it, then release it and follow the on-screen prompts. Disconnect other USB devices first, including mice, keyboards and storage drives, because Microsoft says the Surface will try to boot from any other connected USB device.",
+        "If that does not work, start from Windows: insert the drive, open Settings, Recovery (System, Recovery on Windows 11; Update and Security, Recovery on Windows 10), click Restart now next to Advanced startup, then choose Use a device and USB Storage. Microsoft notes booting from USB does not refresh or reset the Surface; it just starts Windows or another operating system from the drive.",
+        "Microsoft's article says the drive should be at least 16 GB and formatted as FAT32, and its diskpart steps erase everything on it, so back it up first. To make a recovery drive from a Surface image, see Microsoft's Surface recovery image download, and for other brands' one-time boot keys see our [boot menu key table](/boot-menu-key/)."
+      ],
+      "list": [
+        "Disconnect every other USB device, then hold Volume Down and press Power",
+        "Check Enable Boot from USB devices is On in Boot configuration, Advanced options",
+        "If you set a boot order, check Enable alternate boot sequence is On",
+        "After a Windows Insider build, Microsoft suggests turning Secure Boot off and then on again",
+        "Try a different USB drive"
+      ]
+    },
+    {
+      "h": "What About Older Surface Models?",
+      "body": [
+        "Microsoft's USB boot article lists different steps for the oldest models. On Surface Pro 3 and Surface 3, the boot order lives under Configure Alternate System Boot Order (USB then SSD on the Pro 3; Network, USB, SSD on the Surface 3), and you leave with Exit Setup and save. On the first Surface Pro and Surface Pro 2, you set Secure Boot Control to Disable so the Surface searches other devices, which Microsoft says may change the splash screen. Microsoft's Surface UEFI article covers Surface Pro 4 and later."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced startup route works the same on every Windows PC; only the start-up keys differ. Dell uses F2, covered in [how to enter Dell BIOS](/how-to-enter-dell-bios/), and HP uses F10 or Esc, covered in [how to enter HP BIOS](/how-to-enter-hp-bios/). For every brand in one place, read [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Releasing Volume Up too early", "Keep holding Volume Up through the Microsoft or Surface logo and let go only when the UEFI screen appears. Releasing early lets Windows start normally."],
+    ["Holding the Power button down", "Microsoft's steps say to press and release Power while you hold the volume button. Only the volume button is held."],
+    ["Picking Startup Settings instead of UEFI Firmware Settings", "In Advanced options, Startup Settings is for Windows options such as Safe Mode. UEFI Firmware Settings is the one that opens Surface UEFI."],
+    ["Leaving other USB devices plugged in for a USB boot", "Microsoft says the Surface will try to boot from any connected USB device, so unplug mice, keyboards and other drives before holding Volume Down."],
+    ["Setting a UEFI password you might forget", "Microsoft says the Surface UEFI password cannot be reset and Microsoft cannot retrieve it. Write it down somewhere safe before you set it."]
+  ],
+  "bottomLine": "To open Surface UEFI, shut the Surface down, wait about 10 seconds, hold Volume Up, press and release Power, and keep holding Volume Up until the UEFI screen appears. From Windows, go to Settings, Recovery, Advanced startup, Troubleshoot, Advanced options, UEFI Firmware Settings, or run shutdown /r /fw /t 0 as administrator. Hold Volume Down instead to boot from a USB drive. Microsoft says the default settings suit most users, and a forgotten UEFI password cannot be recovered.",
+  "faqs": [
+    {"q": "How do I get into the BIOS on a Surface?", "a": "Surface uses Surface UEFI instead of a BIOS. Shut it down, hold Volume Up, press and release Power, and keep holding Volume Up until the UEFI screen appears."},
+    {"q": "How do I open Surface UEFI from Windows?", "a": "Open Settings, System, Recovery (Update and Security, Recovery on Windows 10), click Restart now next to Advanced startup, then choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart."},
+    {"q": "How do I boot a Surface from USB?", "a": "Shut it down, insert the drive and unplug other USB devices, then hold Volume Down, press and release Power, and keep holding Volume Down until the logo and spinning dots appear."},
+    {"q": "Why does my Surface not boot from the USB drive?", "a": "Check that Enable Boot from USB devices is On in Boot configuration, that other USB devices are unplugged, and that the drive is bootable and FAT32. Microsoft also suggests trying another drive."},
+    {"q": "Does this work on Surface Go and Surface Laptop?", "a": "Yes. Microsoft lists every Surface Go, Surface Laptop, Surface Book and Surface Studio, plus Surface Pro 4 and later and Surface Pro X, as using the volume button method."},
+    {"q": "Why is there no Devices or Management page in my Surface UEFI?", "a": "Microsoft says only commercial (Surface for Business) models have the Devices and Management pages. Consumer models running Windows Home do not."},
+    {"q": "Can Microsoft reset a Surface UEFI password?", "a": "No. Microsoft says the password cannot be reset and Microsoft cannot retrieve it. On a work device, contact your IT administrator."},
+    {"q": "Where do I find my Surface serial number in UEFI?", "a": "On the PC information page, along with the model, System UUID and firmware versions for each internal component."}
+  ],
+  "sources": [
+    "Microsoft support: How to use Surface UEFI (Volume Up and Power, Windows route, supported devices, PC information, Security, Boot configuration, Date and time, About, Exit, UEFI password warning)",
+    "Microsoft support: Boot Surface from a USB device (Volume Down and Power, Use a device from Advanced startup, boot order on newer and older models, USB troubleshooting, FAT32 and 16 GB drive requirement)",
+    "Microsoft Learn: Manage Surface UEFI settings (supported models, commercial-only Devices and Management pages, PC information, Security, TPM, Devices, Boot configuration, Management and DFCI, Exit, firmware update screens)",
+    "Microsoft support: Windows recovery environment (Advanced startup in Windows 11 and Windows 10, Shift and Restart, UEFI Firmware Settings)",
+    "Microsoft Learn: shutdown command reference (/r, /fw and /t options)"
+  ],
+  "related": ["how-to-enter-bios", "uefi-firmware-settings", "advanced-startup", "boot-menu-key", "how-to-enable-secure-boot", "how-to-disable-secure-boot", "how-to-enable-tpm-2-0"]
+}

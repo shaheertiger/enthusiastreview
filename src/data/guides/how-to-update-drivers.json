@@ -1,0 +1,188 @@
+{
+  "slug": "how-to-update-drivers",
+  "published": "2026-12-19",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Update Drivers in Windows 11: 4 Ways That Work",
+  "h1": "How to Update Drivers",
+  "query": "how to update drivers",
+  "description": "Update drivers 4 ways in Windows 11 and 10: Windows Update optional updates, Device Manager, your PC maker's tool or a download. Plus how to roll back.",
+  "dek": "The 4 ways to update drivers in Windows 11 and Windows 10: Windows Update and its Optional updates page, Device Manager's Update driver, your PC or motherboard maker's update tool, and a manual download from the manufacturer. Plus where chipset and graphics drivers fit, how to roll back or reinstall a driver, and why Microsoft says to download drivers only from the manufacturer.",
+  "quickAnswer": "Microsoft says the best way to update drivers is Windows Update, which installs recommended drivers automatically. For more, open Settings, Windows Update, Advanced options, Optional updates, select the driver updates and install them, then restart. To update one device, open Device Manager, right-click it, select Update driver and search automatically, or Browse my computer for drivers to install a file you downloaded from the device maker. On a branded PC, the maker's update app is often the easiest route.",
+  "intro": [
+    "A driver is, in Intel's words, a software program that tells your computer's operating system how to communicate with a particular piece of hardware. Every graphics card, Wi-Fi adapter, sound chip, chipset and printer in a Windows PC needs one, and updating them can fix bugs, add features and improve compatibility. Windows handles most of this on its own, but not all of it.",
+    "This guide covers the 4 ways to update drivers in Windows 11 and Windows 10, in the order Microsoft recommends them: Windows Update (including the Optional updates page that most people miss), Device Manager's Update driver, your PC or motherboard maker's update tool, and a manual download from the manufacturer. It also covers chipset and graphics drivers, how to roll back or reinstall a driver that causes trouble, and where not to download drivers from. Menu names follow Microsoft's own support pages."
+  ],
+  "stepsHeading": "How to Update Drivers With Windows Update Optional Updates, Step by Step",
+  "steps": [
+    {
+      "h": "Open Windows Update's Advanced options",
+      "body": [
+        "In Windows 11, open Settings, select Windows Update, then Advanced options. In Windows 10, open Settings, select Update & Security, Windows Update, then Advanced options. Microsoft says Windows already installs recommended drivers automatically through Windows Update; this route finds the optional ones it does not install."
+      ]
+    },
+    {
+      "h": "Turn on Receive updates for other Microsoft products",
+      "body": [
+        "Switch on the setting to receive updates for other Microsoft products when you update Windows. Microsoft's driver article includes this as the first step on both Windows 11 and Windows 10. In Windows 10, go back to the Windows Update page and select Check for updates."
+      ]
+    },
+    {
+      "h": "Open Optional updates",
+      "body": [
+        "In Windows 11, select Optional updates under Additional options on the Advanced options page. In Windows 10, select View optional updates on the Windows Update page if it appears. If no driver updates are listed, there are none on offer for your PC right now."
+      ]
+    },
+    {
+      "h": "Select the driver updates and install them",
+      "body": [
+        "Expand the driver updates section, tick the drivers you want and install them. Microsoft notes that optional drivers are not installed automatically, so nothing on this list arrives unless you select it. Read each name first and pick the ones for hardware you actually have a problem with or want updated."
+      ]
+    },
+    {
+      "h": "Restart the PC",
+      "body": [
+        "Restart when the installs finish. Microsoft's instruction is to restart the Windows device even if none of the updates required a restart. Then check the device in Device Manager or try the feature that was not working."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are the 4 Ways to Update Drivers?",
+      "body": [
+        "Microsoft's support pages and the hardware makers' own advice line up into 4 routes, from least to most hands-on:"
+      ],
+      "list": [
+        "Windows Update: Microsoft calls it the best way to get driver updates. It installs recommended drivers automatically and lists extra ones under Optional updates.",
+        "Device Manager, Update driver, search automatically: updates one device at a time. If it finds nothing, Microsoft points you back to Windows Update.",
+        "Your PC or motherboard maker's update tool: Dell, HP, Lenovo, ASUS and MSI each have one, and it offers the maker's drivers for your exact model.",
+        "Manual download from the manufacturer's official site, installed with the maker's installer or Device Manager's Browse my computer for drivers."
+      ],
+      "table": {
+        "caption": "Which driver update route fits which job",
+        "head": ["Route", "Best for", "Where"],
+        "rows": [
+          ["Windows Update", "Everyday driver updates with no effort", "Settings, Windows Update"],
+          ["Optional updates", "Extra drivers Windows does not install on its own", "Settings, Windows Update, Advanced options, Optional updates"],
+          ["Device Manager", "Updating, reinstalling or rolling back one device", "Windows key + X, Device Manager"],
+          ["PC or board maker's tool", "Branded laptops and desktops, motherboard drivers", "Dell, HP, Lenovo, ASUS or MSI app"],
+          ["Manual download", "A specific version, or hardware Windows does not find", "The device maker's official support site"]
+        ]
+      }
+    },
+    {
+      "h": "How to Update Drivers With Windows Update",
+      "body": [
+        "Usually you do nothing. Microsoft says Windows 11 and Windows 10 use Windows Update to install recommended drivers automatically, and that this is the best way to get driver updates. To make sure it has run, open Settings, Windows Update (Update & Security, Windows Update in Windows 10) and select Check for updates.",
+        "The drivers Windows Update does not install on its own sit under Optional updates; the steps at the top of this page cover that screen. Microsoft says optional drivers are not installed automatically, and that if Windows Update cannot find a driver, you should check the hardware manufacturer's website for the latest driver that matches your Windows version. Note that Microsoft's Windows 10 page carries a notice that support for Windows 10 ended on October 14, 2025."
+      ]
+    },
+    {
+      "h": "How to Update a Driver in Device Manager",
+      "body": [
+        "Device Manager updates one device at a time, which is useful when a single part such as a Wi-Fi adapter or sound device misbehaves. Microsoft's steps for an automatic search are:"
+      ],
+      "list": [
+        "Open Device Manager: search for it from the Start menu, or press Windows key + X and select Device Manager.",
+        "Expand the category for your device, such as Display adapters, Network adapters or Sound, video and game controllers.",
+        "Right-click the device and select Update driver.",
+        "Select Search automatically for updated driver software (the wording in Windows varies slightly between versions).",
+        "If Windows does not find a newer driver, Microsoft suggests checking Windows Update for driver updates, or the device manufacturer's website."
+      ]
+    },
+    {
+      "h": "How to Install a Downloaded Driver With Browse My Computer",
+      "body": [
+        "Use this when you have downloaded a driver from the manufacturer that comes as files rather than an installer, or when an installer will not run. Microsoft's manual steps are:"
+      ],
+      "list": [
+        "Download the driver from the manufacturer's website. Microsoft says to make sure it matches the version and architecture of your Windows install. Unzip it if it arrives as a .zip.",
+        "Open Device Manager, expand the device's category, right-click the device and select Update driver.",
+        "Select Browse my computer for drivers, then browse to the folder where you saved the driver.",
+        "Confirm the path and select Next. Windows installs the driver if it is newer. If it is not, Windows shows The best drivers for your device are already installed.",
+        "Select Close, and restart if asked."
+      ]
+    },
+    {
+      "h": "How to Update Drivers With Your PC or Motherboard Maker's Tool",
+      "body": [
+        "On a branded laptop or prebuilt desktop, the maker's own update app is often the easiest complete route, because it checks for the maker's own versions of the drivers for your exact model in one scan. Intel recommends this source when it is available: it says computer manufacturers may preinstall customized drivers with altered features and may have verified them for the devices in that system, while Intel's generic drivers are not customized for each maker's hardware.",
+        "Each maker has its own tool, and we cover them separately:"
+      ],
+      "list": [
+        "Dell: SupportAssist on home PCs and Dell Command | Update on business PCs. The old Dell Update app is retired; see our [Dell Update guide](/dell-update/) and [Dell drivers guide](/dell-drivers/).",
+        "HP: HP Support Assistant or HP's Software and Drivers pages; see our [HP drivers guide](/hp-drivers/).",
+        "Lenovo: Lenovo System Update for ThinkPad, ThinkCentre and ThinkStation business PCs; see our [Lenovo System Update guide](/lenovo-system-update/).",
+        "ASUS: ASUS DriverHub for ASUS desktop motherboards and MyASUS for ASUS laptops and desktops; see our [ASUS Driver Hub guide](/asus-driver-hub/) and [MyASUS guide](/myasus/).",
+        "MSI: the MSI Driver Utility Installer BIOS option on recent MSI motherboards; see our [MSI Driver Utility Installer guide](/msi-driver-utility-installer/)."
+      ]
+    },
+    {
+      "h": "How to Update Chipset and Graphics Drivers",
+      "body": [
+        "These two need a little more thought than the rest. The chipset package tells Windows what each part of the motherboard is, and it matters most after a clean Windows install. On an AMD system, follow our [AMD chipset driver guide](/how-to-update-amd-chipset-drivers/). On an Intel system, our [Intel drivers guide](/intel-drivers/) covers the chipset package along with Intel's Wi-Fi, Bluetooth and Management Engine drivers. On a branded PC, take the chipset package from the PC maker.",
+        "Graphics drivers are the ones gamers update most, and each GPU maker publishes its own. Our [graphics driver update guide](/how-to-update-graphics-driver/) covers all three, or see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/), [how to update AMD drivers](/how-to-update-amd-drivers/) and [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/). On a laptop, Intel recommends the PC maker's customized graphics driver when one is available. Not sure which card you have? See [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "How to Roll Back a Driver",
+      "body": [
+        "If a device starts misbehaving after a driver update, roll it back. Microsoft says you must be signed in with administrator permissions, and that if the problem began after a Windows Update, reinstalling the previous driver often fixes it. The steps are:"
+      ],
+      "list": [
+        "Open Device Manager and expand the device's category.",
+        "Right-click the device and select Properties.",
+        "Open the Driver tab and select Roll Back Driver.",
+        "Choose a reason when prompted, confirm with Yes, and restart if prompted."
+      ]
+    },
+    {
+      "h": "What If Roll Back Driver Is Greyed Out?",
+      "body": [
+        "Intel's rollback article gives the two usual reasons: no previous driver was ever installed for that device, or Windows did not keep the driver files from the original version. In either case, download the older version from the hardware maker's site, or your PC maker's support site, and install it manually.",
+        "Intel adds a caution for its newer Windows DCH graphics drivers: do not use Device Manager to install or uninstall them in place of Intel's installer, since that bypasses the installer and can cause system instability. NVIDIA owners can follow our [NVIDIA rollback guide](/how-to-roll-back-nvidia-drivers/), and for a stubborn graphics driver a full clean-up with [DDU](/how-to-use-ddu/) is the usual last resort."
+      ]
+    },
+    {
+      "h": "How to Reinstall a Driver",
+      "body": [
+        "Reinstalling is Microsoft's first fix for a device that has stopped working. Close your apps, open Device Manager, expand the device's category, right-click the device, select Uninstall device and confirm. Then restart the PC; Microsoft says Windows will try to reinstall the driver. Some devices, such as printers, may need to be reinstalled manually.",
+        "If none of this works, Microsoft's last step is to contact the device manufacturer for the latest compatible driver or further support."
+      ]
+    },
+    {
+      "h": "Where Should You Not Download Drivers From?",
+      "body": [
+        "Microsoft's advice is to avoid downloading drivers from any website other than the manufacturer's official site. Third-party driver download sites are not the manufacturer's official site, so stick to the routes on this page.",
+        "Stick to Windows Update, Device Manager, your PC or motherboard maker's own tool, and the support pages of NVIDIA, AMD, Intel and the other hardware makers. Between them they cover every driver a Windows PC needs."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using a third-party driver updater or download site", "Microsoft says to avoid downloading drivers from any website other than the manufacturer's official site. Use Windows Update, Device Manager, your PC maker's tool or the hardware maker's support page."],
+    ["Installing every optional driver at once", "Optional drivers are not installed automatically for a reason. Pick the ones for hardware you want updated, so that if something breaks you know which driver to roll back."],
+    ["Downloading the wrong version", "Microsoft says to match the driver to your Windows version and architecture. On a laptop, check the PC maker's page first; Intel recommends the maker's customized drivers when they are available."],
+    ["Skipping the restart", "Microsoft's driver steps end with a restart, even when no update asks for one. A driver may not fully load until Windows restarts."],
+    ["Uninstalling a driver to roll it back", "If an update caused the problem, use Roll Back Driver on the Driver tab first. Uninstall device removes the driver, and Windows then installs whatever version it can find."]
+  ],
+  "bottomLine": "Let Windows Update install recommended drivers, which Microsoft calls the best way to get them, and check Settings, Windows Update, Advanced options, Optional updates for the drivers it does not install on its own. Use Device Manager's Update driver to update, reinstall or roll back one device, your PC or motherboard maker's tool for chipset, BIOS and model-specific drivers, and the GPU maker's site for graphics drivers. Download drivers only from the manufacturer's official site, and roll back from the Driver tab if an update causes trouble.",
+  "faqs": [
+    {"q": "How do I update all my drivers at once in Windows 11?", "a": "Run Windows Update, then open Settings, Windows Update, Advanced options, Optional updates and install the driver updates listed. On a branded PC, also run the maker's tool, such as Dell SupportAssist or HP Support Assistant, which checks chipset, BIOS and other model-specific drivers in one scan."},
+    {"q": "Does Windows update drivers automatically?", "a": "Yes, for recommended drivers. Microsoft says Windows 11 and Windows 10 install recommended drivers automatically through Windows Update. Optional drivers are not installed automatically; you select them under Optional updates."},
+    {"q": "Where are optional driver updates in Windows 11?", "a": "Open Settings, select Windows Update, then Advanced options, and select Optional updates under Additional options. Expand the driver updates section, select the drivers you want and install them, then restart."},
+    {"q": "How do I update a driver in Device Manager?", "a": "Open Device Manager, expand the device's category, right-click the device, select Update driver and choose Search automatically for updated driver software. To install a file you downloaded, choose Browse my computer for drivers and point it to the folder instead."},
+    {"q": "What does The best drivers for your device are already installed mean?", "a": "It means Windows did not find a newer driver than the one you have, in its own search or in the folder you pointed it to. Check Windows Update's Optional updates and the device maker's website if you expected a newer version."},
+    {"q": "How do I roll back a driver in Windows 11?", "a": "Open Device Manager, right-click the device, select Properties, open the Driver tab and select Roll Back Driver. Choose a reason, confirm with Yes and restart if prompted. You need administrator permissions."},
+    {"q": "Why is Roll Back Driver greyed out?", "a": "Intel says it usually means no previous driver was installed for that device, or Windows did not keep the files from the original version. Download the older driver from the hardware maker or your PC maker and install it manually."},
+    {"q": "Are driver updater programs safe?", "a": "Microsoft's advice is to avoid downloading drivers from any website other than the manufacturer's official site. Windows Update, Device Manager and your PC or hardware maker's own tools are the official routes."}
+  ],
+  "sources": [
+    "Microsoft support: Automatically get recommended and updated hardware drivers (Windows Update, Advanced options, Optional updates for Windows 11 and Windows 10; optional drivers not installed automatically; restart; Windows 10 end of support notice)",
+    "Microsoft support: Update drivers through Device Manager in Windows (reinstall, roll back, update automatically, update manually, contact the manufacturer)",
+    "Microsoft support: Update drivers manually in Windows (Browse my computer for drivers steps, roll back reason prompt, warning to download only from the manufacturer's official site)",
+    "Intel support: An Introduction to Drivers (definition of a driver, generic vs computer manufacturer drivers, recommendation)",
+    "Intel support: How to Roll Back a Driver to a Previous Version in Windows 10 and Windows 11 (article 000008628: steps, greyed-out Roll Back Driver, DCH warning)"
+  ],
+  "related": ["intel-drivers", "how-to-update-amd-chipset-drivers", "how-to-update-nvidia-drivers", "how-to-update-amd-drivers", "dell-drivers", "hp-drivers", "lenovo-system-update"]
+}
