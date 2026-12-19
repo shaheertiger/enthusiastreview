@@ -40,7 +40,7 @@
     {
       "h": "Switch it on or off and restart",
       "body": [
-        "Set Hardware-accelerated GPU scheduling to On, or Off to disable it, then restart the PC. NVIDIA's DLSS Frame Generation guide tells testers to turn the setting on and restart the PC before checking that Frame Generation is available. Turning it off uses the same switch and also needs a restart."
+        "Set Hardware-accelerated GPU scheduling to On, or Off to disable it, then restart the PC. NVIDIA's DLSS Frame Generation guide tells testers to turn the setting on and restart the PC before checking that Frame Generation is available. Turning it off uses the same switch."
       ]
     }
   ],
@@ -194,7 +194,7 @@
     },
     {
       "q": "Do I need to restart after changing it?",
-      "a": "Yes. Restart the PC after turning hardware-accelerated GPU scheduling on or off. NVIDIA's DLSS Frame Generation guide includes a restart after switching it on."
+      "a": "Yes. Restart the PC after turning hardware-accelerated GPU scheduling on. NVIDIA's DLSS Frame Generation guide includes a restart after switching it on."
     },
     {
       "q": "Does DLSS Frame Generation need hardware-accelerated GPU scheduling?",
@@ -224,6 +224,7 @@
     "how-to-check-what-graphics-card-i-have",
     "nvidia-control-panel-settings",
     "intel-arc-drivers",
-    "memory-integrity"
+    "memory-integrity",
+    "windows-graphics-settings"
   ]
 }

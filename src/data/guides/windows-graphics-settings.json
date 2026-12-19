@@ -137,7 +137,7 @@
     {
       "h": "What Is Hardware-Accelerated GPU Scheduling?",
       "body": [
-        "Hardware-accelerated GPU scheduling (HAGS) is under Advanced graphics settings. Microsoft's DirectX team says it moves most GPU scheduling work from a high-priority CPU thread to a dedicated scheduling processor on the GPU, and that the switch only appears if both the GPU and its driver support it. It arrived with the Windows 10 May 2020 Update and needs a WDDM 2.7 driver.",
+        "Hardware-accelerated GPU scheduling (HAGS) is under Advanced graphics settings. Microsoft's DirectX team says it moves most GPU scheduling work from a high-priority CPU thread to a dedicated scheduling processor on the GPU, and that the switch only appears if both the GPU and its driver support it. It arrived with the Windows 10 May 2020 Update and needs a WDDM 2.7 driver. For requirements and when to use it, see [hardware accelerated GPU scheduling](/hardware-accelerated-gpu-scheduling/).",
         "Microsoft launched it as an opt-in feature, off by default, and said users should not notice significant changes, since most applications already hide scheduling costs through buffering. Microsoft gave no frame rate figure for it, so treat it as a switch to try, not a guaranteed speed-up."
       ]
     },
@@ -257,6 +257,7 @@
     "how-to-enable-g-sync",
     "how-to-check-what-graphics-card-i-have",
     "amd-adrenalin",
-    "intel-graphics-command-center"
+    "intel-graphics-command-center",
+    "hardware-accelerated-gpu-scheduling"
   ]
 }
