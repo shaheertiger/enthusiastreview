@@ -139,7 +139,7 @@
       "h": "How Do You Boot a USB Installer in the Right Mode?",
       "body": [
         "Pick the boot menu entry that names UEFI. Microsoft's boot-mode guide says to select the command that identifies both the firmware mode and the device, such as UEFI: USB Drive, and explains that UEFI USB Drive and BIOS USB Drive use the same media but boot in different firmware modes. Starting Windows Setup from the UEFI entry installs Windows in UEFI mode, which is what you want with CSM off.",
-        "Disabling CSM before a fresh install removes the choice entirely: only the UEFI entry can boot. If you want to force a mode, Microsoft notes you can remove the bootmgr file from the root of the setup media so it can only start in UEFI mode. The [how to enter the BIOS](/how-to-enter-bios/) guide lists the boot menu keys by brand."
+        "Disabling CSM before a fresh install removes the choice entirely: only the UEFI entry can boot. If you want to force a mode, Microsoft notes you can remove the bootmgr file from the root of the setup media so it can only start in UEFI mode. The [how to enter the BIOS](/how-to-enter-bios/) guide lists the boot menu keys by brand, and [how to boot from USB](/how-to-boot-from-usb/) covers the rest of the process."
       ]
     }
   ],
