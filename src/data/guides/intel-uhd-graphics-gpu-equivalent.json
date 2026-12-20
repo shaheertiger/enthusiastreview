@@ -1,0 +1,163 @@
+{
+  "slug": "intel-uhd-graphics-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-20",
+  "title": "Intel UHD Graphics Equivalent: 620, 630, 730 and 770 Compared",
+  "h1": "Intel UHD Graphics Equivalent",
+  "query": "intel uhd graphics equivalent",
+  "description": "Intel UHD 620, 630 and 730 have 24 execution units and UHD 770 has 32, a quarter to a third of Iris Xe. See the specs, the NVIDIA match and what each runs.",
+  "dek": "What Intel UHD Graphics is, the execution units and clocks Intel lists for the UHD 620, 630, 730 and 770, roughly where each lands against NVIDIA and AMD, and what it can and cannot run.",
+  "quickAnswer": "Intel UHD Graphics is Intel's basic integrated graphics. Intel lists 24 execution units (EUs) for the UHD 620, 630 and 730 and 32 for the UHD 770, against 96 in the full Iris Xe. Notebookcheck places the UHD 620 between a laptop GeForce 910M and 920M. All of them sit well below a desktop GT 1030 or a laptop MX350 in games: fine for video, office work, several displays and light older games at low settings, not for demanding new games.",
+  "intro": [
+    "Intel UHD Graphics is the integrated graphics built into most Intel Core processors that are not sold as Iris Xe or Arc: the UHD 620 in 8th gen and later Core i5 and i7 laptops, the UHD 630 in 8th to 10th gen desktop chips, and the UHD 730 and UHD 770 in 12th to 14th gen desktop chips. It uses system memory instead of its own video memory and is meant mainly for driving displays, video and everyday apps.",
+    "This page lists the specs Intel publishes for each version on its ARK product pages, then matches each one roughly to NVIDIA and AMD graphics. The matches are approximate. They come from comparing Intel's published execution-unit counts and clocks and from Notebookcheck's GPU pages, not from hands-on use, and this page gives no frame-rate figures. To find out which UHD version your PC has, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+  ],
+  "sections": [
+    {
+      "h": "What Is Intel UHD Graphics?",
+      "body": [
+        "UHD Graphics is the name Intel gives its smaller integrated GPUs. The number after it identifies the version: the 600 series (UHD 610, 620, 630) belongs to 8th to 10th gen Core chips, and the 700 series (UHD 730, 750, 770) to 11th to 14th gen desktop chips. A higher number within the same generation usually means more execution units or higher clocks, but a UHD number is not a direct performance score across generations.",
+        "The graphics borrow system RAM as video memory. Intel ARK lists a maximum shared video memory of 32 GB for the UHD 620 in the Core i5-8250U and 64 GB for the UHD 630 in the Core i7-8700K, but that is a ceiling, not memory reserved for graphics. Speed depends heavily on the system's memory, so two PCs with the same UHD version can perform differently.",
+        "UHD Graphics can also appear on laptops that should have Iris Xe. Intel's support article on 11th gen Core chips says that in a single-channel memory configuration these chips default to fewer than 80 execution units, which matches UHD branding, and that the system must run dual-channel memory to fully enable Iris Xe. Our [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page covers that case in detail."
+      ]
+    },
+    {
+      "h": "Intel UHD Graphics Specs by Version (Intel ARK)",
+      "body": [
+        "The table below lists the execution units and maximum graphics clock that Intel ARK shows for example processors with each UHD version. Where ARK does not list an execution-unit count, the table says so and gives the figure from another source. The clock depends on the processor, so the same UHD name can run at slightly different speeds in different chips."
+      ],
+      "table": {
+        "caption": "Intel UHD Graphics specs from Intel ARK, by example processor",
+        "head": ["Graphics", "Example processor", "Launch", "Execution units", "Max dynamic frequency", "Displays"],
+        "rows": [
+          ["UHD 620", "Core i5-8250U (15 W laptop)", "Q3 2017", "24 (Intel support article; not on the ARK page)", "1.10 GHz", "3"],
+          ["UHD for 10th gen", "Core i7-10610U (15 W laptop)", "Q2 2020", "24", "1.15 GHz", "Not listed in the fields read"],
+          ["UHD 630", "Core i7-8700K (desktop)", "Q4 2017", "Not listed on ARK; 24 per Notebookcheck", "1.20 GHz", "3"],
+          ["UHD 630", "Core i5-10400 (desktop)", "Q2 2020", "Not listed on ARK; 24 per Notebookcheck", "1.10 GHz", "Not listed in the fields read"],
+          ["UHD 730", "Core i5-12400 (desktop)", "Q1 2022", "24", "1.45 GHz", "4"],
+          ["UHD 730", "Core i5-14400 (desktop)", "Q1 2024", "24", "1.55 GHz", "Not listed in the fields read"],
+          ["UHD 770", "Core i7-12700K (desktop)", "Q4 2021", "32", "1.50 GHz", "4"],
+          ["UHD 770", "Core i5-13600K (desktop)", "Q4 2022", "32", "1.50 GHz", "Not listed in the fields read"]
+        ]
+      }
+    },
+    {
+      "h": "Intel UHD Graphics Equivalent: NVIDIA and AMD Match",
+      "body": [
+        "For a reference point, the full Iris Xe with 96 execution units lands roughly at a desktop GT 1030 or a laptop MX350, as our [Iris Xe page](/intel-iris-xe-gpu-equivalent/) explains. The UHD 620, 630 and 730 have a quarter of those execution units, and the UHD 770 a third, at similar or lower clocks. That is why every UHD version below sits well under the GT 1030 tier.",
+        "For the UHD 620, Notebookcheck's GPU page says it should be positioned between a GeForce 910M and a 920M, both old entry-level NVIDIA laptop GPUs. Notebookcheck describes the UHD 630 as performing fairly similar to the older HD Graphics 530 and HD Graphics 630. The rows for the UHD 630, 730 and 770 are our estimates from the spec comparison, so treat them as tiers, not exact matches. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel UHD Graphics against NVIDIA and Iris Xe, gaming tier, approximate",
+        "head": ["UHD version", "Execution units", "Closest NVIDIA laptop GPU", "Against a desktop GT 1030", "Against Iris Xe 96 EU"],
+        "rows": [
+          ["UHD 620", "24", "Between GeForce 910M and 920M (Notebookcheck)", "Well below", "Far slower"],
+          ["UHD 630", "24", "Same low tier as UHD 620, helped by desktop power (estimate)", "Well below", "Far slower"],
+          ["UHD 730", "24", "Same low tier, higher clocks (estimate)", "Well below", "Far slower"],
+          ["UHD 770", "32", "A little above the 24 EU versions (estimate)", "Well below", "Clearly slower"],
+          ["Iris Xe in single-channel mode (shown as UHD)", "Fewer than 80 (Intel)", "Below the dual-channel Iris Xe match", "Below", "Slower"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel UHD 620 Equivalent?",
+      "body": [
+        "The UHD 620 is the graphics in a huge number of 8th gen Core i5 and i7 U-series laptops, such as the Core i5-8250U, where Intel ARK lists it at a 300 MHz base and 1.10 GHz maximum dynamic frequency in a 15 W processor. Intel's support article comparing it with Iris Xe counts 24 execution units, against 96 in the full Iris Xe.",
+        "Notebookcheck places the UHD 620 between a GeForce 910M and a 920M laptop GPU and says it is best suited to casual games such as Team Fortress 2, Rocket League or Farming Simulator 17. In desktop terms, it is far below a GT 1030. Intel's own comparison lists its dynamic frequency at 1.00 to 1.15 GHz depending on the processor, with Quick Sync Video, DirectX 12 and support for three displays.",
+        "The 10th gen U-series chips such as the Core i7-10610U carry a version Intel names UHD Graphics for 10th Gen Intel Processors, which ARK lists with the same 24 execution units and a 1.15 GHz maximum frequency. It belongs in the same tier."
+      ]
+    },
+    {
+      "h": "What Is the Intel UHD 630 Equivalent?",
+      "body": [
+        "The UHD 630 is the graphics in most 8th, 9th and 10th gen desktop Core i3, i5, i7 and i9 chips, such as the Core i7-8700K and Core i5-10400. Intel ARK lists its maximum dynamic frequency at 1.20 GHz in the i7-8700K and 1.10 GHz in the i5-10400. ARK does not list an execution-unit count on those pages; Notebookcheck gives 24 for the standard GT2 version.",
+        "That is the same unit count as the UHD 620, so the UHD 630 sits in the same low tier, helped somewhat by desktop power limits. Notebookcheck says it performs fairly similar to the HD Graphics 530 and 630 and is only suited to low-demanding games such as Overwatch or Farming Simulator 2017 at low details. It is far below a GT 1030, and any desktop graphics card from the GTX 1050 class upward is a large step up.",
+        "Outside games, Notebookcheck notes hardware decoding of H.265/HEVC Main10 at 10-bit color and HDCP 2.2 support for protected 4K streams such as Netflix 4K. For a desktop used for office work and video, the UHD 630 is adequate."
+      ]
+    },
+    {
+      "h": "What Is the Intel UHD 770 and UHD 730 Equivalent?",
+      "body": [
+        "The UHD 770 is in 12th and 13th gen desktop chips such as the Core i7-12700K and Core i5-13600K. Intel ARK lists 32 execution units and a 1.50 GHz maximum dynamic frequency for both. The UHD 730 is in desktop chips such as the Core i5-12400 and Core i5-14400, with 24 execution units and 1.45 to 1.55 GHz.",
+        "Both have more units or higher clocks than the UHD 630, so expect them to be somewhat faster, but they stay in the same entry tier, well below a GT 1030. Notebookcheck says that even on fast models the UHD 770 is only suited to low-demanding games at 720p and low detail, and that demanding games such as Cyberpunk 2077 and Dying Light 2 did not run well on it. The UHD 730, with fewer units, sits a little lower.",
+        "Where these chips do better is displays. Intel ARK lists support for four displays and up to 7680 x 4320 at 60 Hz over DisplayPort for both the UHD 730 and the UHD 770, and memory support up to DDR5. If you bought a 12th to 14th gen Intel desktop to game, plan on a graphics card."
+      ],
+      "table": {
+        "caption": "Intel desktop UHD Graphics by generation, from Intel ARK",
+        "head": ["Generation", "Example chip", "Graphics", "Execution units", "Max dynamic frequency", "Memory support"],
+        "rows": [
+          ["8th gen", "Core i7-8700K", "UHD 630", "Not listed (24 per Notebookcheck)", "1.20 GHz", "DDR4-2666"],
+          ["10th gen", "Core i5-10400", "UHD 630", "Not listed (24 per Notebookcheck)", "1.10 GHz", "DDR4-2666"],
+          ["12th gen", "Core i5-12400", "UHD 730", "24", "1.45 GHz", "DDR5-4800, DDR4-3200"],
+          ["12th gen", "Core i7-12700K", "UHD 770", "32", "1.50 GHz", "DDR5-4800, DDR4-3200"],
+          ["13th gen", "Core i5-13600K", "UHD 770", "32", "1.50 GHz", "DDR5-5600, DDR4-3200"],
+          ["14th gen", "Core i5-14400", "UHD 730", "24", "1.55 GHz", "DDR5-4800, DDR4-3200"]
+        ]
+      }
+    },
+    {
+      "h": "Intel UHD Graphics vs Iris Xe: Which Is Faster?",
+      "body": [
+        "Iris Xe is much faster. Intel's support article puts the full Iris Xe at 96 execution units, four times the 24 in the UHD Graphics it compares against. The 80 EU Iris Xe in most Core i5 laptops is still more than three times the unit count of a UHD 620.",
+        "If your laptop has an 11th gen or later Core i5 or i7 but Windows shows Intel UHD Graphics, the likely cause is single-channel memory. Intel says these chips fall back to fewer than 80 execution units and UHD branding in that configuration, and need dual-channel memory for full Iris Xe. Adding a matching second memory module, where the laptop has a free slot, is the fix. Intel's article also suggests installing the latest graphics driver; our guide on [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) covers the steps."
+      ]
+    },
+    {
+      "h": "What Can Intel UHD Graphics Run?",
+      "body": [
+        "UHD Graphics handles everyday work well: web browsing, office apps, video calls, streaming video and several monitors. Intel lists Quick Sync Video on the UHD 620, and Notebookcheck notes hardware HEVC 10-bit and VP9 decoding on the 600 series, which keeps video playback light on the processor.",
+        "For games, the sources point to older and lighter titles at low settings. Notebookcheck names Team Fortress 2, Rocket League and Farming Simulator 17 for the UHD 620, Overwatch and Farming Simulator 2017 at low details for the UHD 630, and low-demanding games at 720p low for the UHD 770, with Cyberpunk 2077 and Dying Light 2 not running well. Demanding new games are not a realistic target on any UHD version.",
+        "For gaming, the realistic upgrade on a desktop is a graphics card; current entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are in a different class entirely."
+      ]
+    },
+    {
+      "h": "Graphics Card to UHD: What Beats Intel UHD Graphics?",
+      "body": [
+        "The reverse lookup. Because the full Iris Xe already roughly matches a GT 1030, and UHD Graphics has a quarter to a third of its execution units, almost any dedicated graphics card and any recent integrated GPU above UHD beats it. The table is a rough guide, not a benchmark."
+      ],
+      "table": {
+        "caption": "Where Intel UHD Graphics lands against other graphics, games, approximate",
+        "head": ["Option", "Versus Intel UHD 620 or 630"],
+        "rows": [
+          ["GeForce 910M to 920M", "About level with UHD 620 (Notebookcheck)"],
+          ["UHD 730, UHD 770", "Same entry tier, somewhat faster"],
+          ["Iris Xe 80 EU and 96 EU, GT 1030, MX350", "Much faster"],
+          ["Intel Arc and AMD Radeon 680M or 780M integrated graphics", "Much faster (see the integrated graphics chart)"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "In a different class"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Reading the UHD number as a performance score", "The numbers 620, 630, 730 and 770 do not scale with speed. Intel lists 24 execution units for the UHD 620 and 730 and 32 for the UHD 770, all in the same entry tier. Compare execution units and clocks, not the model number."],
+    ["Assuming a desktop chip's graphics can game", "The UHD 730 and 770 in 12th to 14th gen desktop chips are built for display output and media. Notebookcheck rates even the UHD 770 for low-demanding games at 720p low. Budget for a graphics card if you want to play new games."],
+    ["Ignoring UHD on an Iris Xe laptop", "If an 11th gen or later Core i5 or i7 laptop shows Intel UHD Graphics, Intel says it is running single-channel memory with fewer than 80 execution units enabled. A matching second memory module, where there is a free slot, restores Iris Xe."],
+    ["Expecting video memory to help", "Intel ARK lists maximum video memory of 32 or 64 GB for UHD 620 and 630, but that is shared system RAM, not dedicated graphics memory. More RAM does not make the GPU faster; dual-channel memory and memory speed matter more."]
+  ],
+  "bottomLine": "Intel UHD Graphics is Intel's entry integrated graphics. Intel lists 24 execution units for the UHD 620, UHD 630 (per Notebookcheck) and UHD 730 and 32 for the UHD 770, a quarter to a third of the 96 in the full Iris Xe. Notebookcheck places the UHD 620 between a laptop GeForce 910M and 920M, and every UHD version sits well below a desktop GT 1030. It is fine for office work, video and several displays, and for light older games at low settings. For new games, you need Iris Xe at minimum, better integrated graphics or a dedicated card.",
+  "faqs": [
+    {"q": "What GPU is Intel UHD Graphics equivalent to?", "a": "Roughly old entry-level NVIDIA laptop GPUs. Notebookcheck places the UHD 620 between a GeForce 910M and a 920M. The UHD 630, 730 and 770 are in the same entry tier and all sit well below a desktop GT 1030."},
+    {"q": "How many execution units does Intel UHD Graphics have?", "a": "Intel ARK lists 24 execution units for the UHD 730 and the UHD for 10th gen laptops, and 32 for the UHD 770. Intel's support article counts 24 for the UHD Graphics it compares with Iris Xe, and Notebookcheck lists 24 for the UHD 630."},
+    {"q": "Is Intel UHD 630 better than UHD 620?", "a": "A little, in desktop PCs. Both have 24 execution units, but the UHD 630 runs in desktop chips with higher power limits and up to 1.20 GHz in the Core i7-8700K, against 1.10 GHz for the UHD 620 in the Core i5-8250U. They are in the same tier."},
+    {"q": "Is Intel UHD 770 good for gaming?", "a": "Only for light games. Notebookcheck says even fast UHD 770 models are suited only to low-demanding games at 720p and low detail, and that Cyberpunk 2077 and Dying Light 2 did not run well. It is built for display output and media."},
+    {"q": "Is Intel UHD Graphics better than Iris Xe?", "a": "No. The full Iris Xe has 96 execution units, four times the 24 in UHD Graphics, and the 80 EU version still has more than three times as many. Iris Xe is much faster in games."},
+    {"q": "Why does my laptop say Intel UHD Graphics instead of Iris Xe?", "a": "Intel says 11th gen Core chips running single-channel memory default to fewer than 80 execution units and UHD branding. The system needs dual-channel memory to fully enable Iris Xe. Updating the graphics driver is Intel's other suggestion."},
+    {"q": "Can Intel UHD Graphics run 4K video?", "a": "Yes. Notebookcheck notes hardware decoding for HEVC Main10 at 10-bit color on the UHD 600 series and HDCP 2.2 for protected 4K streams on the UHD 630. Intel ARK lists 4K output on UHD 620 and 630 and up to 7680 x 4320 at 60 Hz over DisplayPort on UHD 730 and 770."},
+    {"q": "Can Intel UHD Graphics run Fortnite or GTA 5?", "a": "Our sources do not give results for those two games on UHD Graphics. Notebookcheck lists lighter titles such as Team Fortress 2, Rocket League and Overwatch at low settings, so expect demanding games to need the lowest settings and resolution."}
+  ],
+  "sources": [
+    "Intel ARK specifications: Core i5-8250U (UHD Graphics 620)",
+    "Intel ARK specifications: Core i7-10610U (UHD Graphics for 10th Gen Intel Processors)",
+    "Intel ARK specifications: Core i7-8700K and Core i5-10400 (UHD Graphics 630)",
+    "Intel ARK specifications: Core i5-12400 and Core i5-14400 (UHD Graphics 730)",
+    "Intel ARK specifications: Core i7-12700K and Core i5-13600K (UHD Graphics 770)",
+    "Intel support: Does Intel Iris Xe Graphics Have More Work-Items than Intel UHD Graphics 620? (article 000059718)",
+    "Intel support: What Is the Difference between the Intel UHD Graphics 620 and the Intel Iris Plus Graphics 640? (article 000056370)",
+    "Intel support: 11th Gen processors with Iris Xe Graphics shown as UHD Graphics (article 000059744)",
+    "Notebookcheck GPU pages: Intel UHD Graphics 620, UHD Graphics 630 and UHD Graphics 770"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": ["intel-iris-xe-gpu-equivalent", "integrated-graphics-equivalents", "how-to-update-intel-graphics-drivers", "how-to-check-what-graphics-card-i-have", "intel-arc-gpu-equivalents", "laptop-gpu-equivalents", "intel-graphics-command-center"]
+}

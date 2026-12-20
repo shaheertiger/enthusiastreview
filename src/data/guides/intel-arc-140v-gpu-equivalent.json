@@ -1,0 +1,185 @@
+{
+  "slug": "intel-arc-140v-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-20",
+  "title": "Intel Arc 140V Equivalent: GTX 1650 Class With 8 Xe2 Cores",
+  "h1": "Intel Arc 140V GPU Equivalent",
+  "query": "intel arc 140v equivalent",
+  "description": "The Intel Arc 140V, with 8 Xe2 cores at up to 2.05 GHz, plays roughly like a GTX 1650. See the 130V, 140T, 130T and Meteor Lake Arc matches and specs.",
+  "dek": "The closest NVIDIA and AMD graphics to the Intel Arc GPUs built into Core Ultra laptops: Arc 140V and 130V, Arc 140T and 130T, and Meteor Lake Arc graphics, with Intel's specs for each.",
+  "quickAnswer": "The Intel Arc 140V in Core Ultra 200V (Lunar Lake) laptops has 8 Xe2 cores at up to 1.95 to 2.05 GHz and plays games roughly like a GTX 1650, a little ahead of AMD's Radeon 890M at similar power. The 7-core Arc 130V sits a step lower. The Arc 140T in Core Ultra 200H chips and the 8-core Meteor Lake Arc land between a GTX 1050 Ti and a GTX 1650. All are far behind an RTX 3050.",
+  "intro": [
+    "Intel's Core Ultra laptop chips carry integrated graphics under the Arc name: the Arc 140V and 130V in Core Ultra 200V (Lunar Lake), the Arc 140T and 130T in Core Ultra 200H (Arrow Lake H), and plain Intel Arc graphics in Core Ultra Series 1 H-series chips (Meteor Lake). This page lists Intel's specs for each and matches them to the desktop and laptop graphics that perform most like them in games.",
+    "Specs come from Intel's product pages. The matches are estimates from those specs and from independent laptop reviews listed in the sources, rounded to the nearest card. We have not tested these laptops. Like all integrated graphics, results move with the laptop's power limit and memory, so read the first section before comparing two machines."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Chart, and Why Two Arc Laptops Differ",
+      "body": [
+        "Integrated Arc graphics have no memory of their own. They share the laptop's RAM, and Intel's spec pages make the Arc name for H-series chips conditional on it: Arc graphics are only available on H-series systems with at least 16 GB of system memory in a dual-channel configuration, and OEM enablement is required. A Core Ultra H laptop with a single memory channel or less RAM does not qualify for the Arc branding.",
+        "Lunar Lake (Core Ultra 200V) works differently. Intel lists LPDDR5X-8533 memory in two channels for every 200V chip, with a maximum of 32 GB (16 GB on some models such as the Core Ultra 5 226V), so memory speed is the same across 140V laptops. What varies is the amount: Notebookcheck found that a 16 GB Lunar Lake laptop gave the GPU only 8 GB and recommends 32 GB for gaming.",
+        "Power is the other factor. The same Core Ultra 7 258V has a 17 W base power and up to 37 W turbo power, and thin or quiet laptops sit at the low end. The matches below assume a well-configured laptop on mains power. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ]
+    },
+    {
+      "h": "Intel Arc Integrated Graphics Equivalents: Desktop and Laptop",
+      "body": [
+        "The closest desktop card, laptop GPU and AMD integrated GPU for each Core Ultra Arc version, in games, estimated. The dedicated Arc A-series and B-series cards are a different, much faster family; see the [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/) for those."
+      ],
+      "table": {
+        "caption": "Intel Arc integrated graphics to desktop, laptop and AMD integrated graphics, gaming, estimated",
+        "head": ["Intel iGPU", "Found in", "Closest desktop card", "Closest laptop GPU", "Closest AMD iGPU"],
+        "rows": [
+          ["Arc 140V (8 Xe2 cores)", "Core Ultra 7 258V, Core Ultra 9 288V", "GTX 1650 class (roughly)", "GTX 1650 Laptop (roughly)", "Radeon 890M, often a little ahead"],
+          ["Arc 130V (7 Xe2 cores)", "Core Ultra 5 226V", "A step below GTX 1650", "A step below GTX 1650 Laptop", "Between Radeon 780M and 890M"],
+          ["Arc 140T (8 Xe cores)", "Core Ultra 7 255H, Core Ultra 9 285H", "Between GTX 1050 Ti and GTX 1650", "Near GTX 1650 Laptop in fast laptops", "Radeon 780M to 890M"],
+          ["Arc 130T (7 Xe cores)", "Core Ultra 5 225H", "Between GTX 1050 Ti and GTX 1650, lower end", "A step below the 140T", "Around Radeon 780M"],
+          ["Arc graphics, Meteor Lake (8 Xe cores)", "Core Ultra 7 155H, Core Ultra 7 165H", "Between GTX 1050 Ti and GTX 1650", "Around GTX 1650 Laptop, lower end", "Radeon 780M, often a little behind"],
+          ["Arc graphics, Meteor Lake (7 Xe cores)", "Core Ultra 5 125H", "Nearer GTX 1050 Ti", "A step below the 8-core version", "Radeon 760M class"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc 140V Equivalent?",
+      "body": [
+        "The Arc 140V plays games roughly like a GTX 1650, desktop or laptop. That is an approximate match based on its specs and on independent reviews: Notebookcheck's Lunar Lake analysis found the 140V generally outperforms AMD's Radeon 890M under similar power limits and beats the older 8-core Meteor Lake Arc clearly, and it called the 140V capable of running demanding titles at 1080p with reduced settings.",
+        "In practice, that means esports games at 1080p with room to spare, and many recent games at 1080p low or with XeSS or FSR upscaling. It does not reach entry dedicated laptop GPUs such as an RTX 3050 Laptop or RTX 4050 Laptop, which remain a clear step faster.",
+        "The 140V is also strong per watt. Lunar Lake chips have a 17 W base power, against 28 W for Core Ultra H-series chips, which is why the 140V suits thin laptops and handhelds better than the H-series Arc graphics."
+      ]
+    },
+    {
+      "h": "Intel Arc 140V and 130V Specs (Core Ultra 200V)",
+      "body": [
+        "Intel introduced the Core Ultra 200V family on September 3, 2024, as the debut of its Xe2 graphics architecture, with laptops on sale from September 24, 2024. Intel says the built-in Arc GPU has up to eight 2nd Gen Xe-cores, eight enhanced ray tracing units and XMX AI engines rated at up to 67 TOPS, and supports up to three 4K monitors.",
+        "The 140V has all 8 Xe-cores and the 130V has 7. Intel's spec pages list the following for representative chips."
+      ],
+      "table": {
+        "caption": "Intel Arc 140V and 130V specifications, from Intel's product pages",
+        "head": ["Processor", "GPU", "Xe-cores", "Max GPU clock", "GPU peak TOPS (Int8)", "Memory", "Base / max turbo power"],
+        "rows": [
+          ["Core Ultra 9 288V", "Arc 140V", "8", "2.05 GHz", "67", "LPDDR5X-8533, up to 32 GB", "30 W / 37 W"],
+          ["Core Ultra 7 258V", "Arc 140V", "8", "1.95 GHz", "64", "LPDDR5X-8533, up to 32 GB", "17 W / 37 W"],
+          ["Core Ultra 5 226V", "Arc 130V", "7", "1.85 GHz", "53", "LPDDR5X-8533, up to 16 GB", "17 W / 37 W"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc 140T Equivalent?",
+      "body": [
+        "The Arc 140T in Core Ultra 200H (Arrow Lake H) laptops lands between a GTX 1050 Ti and a GTX 1650, and near a GTX 1650 Laptop in a laptop that lets the chip run at high power. That is an approximate match. Notebookcheck's 140T analysis found fast implementations about 11 to 17 percent ahead of the older 8-core Meteor Lake Arc graphics, roughly level with AMD's Radeon 890M overall, but behind the faster Arc 140V laptops in its gaming tests, even though the 140T scored well in synthetic benchmarks.",
+        "The Arc 130T in the Core Ultra 5 225H has 7 Xe-cores instead of 8 and sits a step below. Both carry the same Arc branding condition as Meteor Lake: at least 16 GB of dual-channel memory.",
+        "Most Core Ultra 200H laptops are larger machines, often with a dedicated GPU as well. If a 200H laptop has an RTX card, the Arc 140T mainly handles the desktop and video, and games run on the dedicated GPU."
+      ],
+      "table": {
+        "caption": "Intel Arc 140T and 130T specifications, from Intel's product pages",
+        "head": ["Processor", "GPU", "Xe-cores", "Max GPU clock", "GPU peak TOPS (Int8)", "Memory", "Base / max turbo power"],
+        "rows": [
+          ["Core Ultra 7 255H", "Arc 140T", "8", "2.25 GHz", "74", "LPDDR5/X-8400 or DDR5-6400", "28 W / 115 W"],
+          ["Core Ultra 5 225H", "Arc 130T", "7", "2.2 GHz", "63", "LPDDR5/X-8400 or DDR5-6400", "28 W / 115 W"]
+        ]
+      }
+    },
+    {
+      "h": "What Is Intel Arc Graphics (Meteor Lake) Equivalent To?",
+      "body": [
+        "The integrated Intel Arc graphics in Core Ultra Series 1 H-series laptops, such as the Core Ultra 7 155H, perform between a desktop GTX 1050 Ti and a GTX 1650 with qualifying dual-channel memory. This is the GPU that Windows simply calls Intel Arc Graphics. It sits close to AMD's Radeon 780M, and Notebookcheck notes the 780M frequently outpaced it, especially soon after launch. Treat the two as roughly level.",
+        "Intel launched Core Ultra Series 1 on December 14, 2023. It describes the built-in Arc GPU as having up to eight Xe-cores, DirectX 12 Ultimate support, hardware-accelerated ray tracing, mesh shading, AV1 encode and decode, and AI-based XeSS, with up to double the graphics performance of the previous generation, based on the Core Ultra 7 165H.",
+        "Core Ultra Series 1 U-series chips, such as the Core Ultra 7 155U, are a different case. Intel lists their GPU as Intel Graphics with 4 Xe-cores at up to 1.95 GHz and a 15 W base power, about half the GPU of the H-series. That lands only a little above Iris Xe."
+      ],
+      "table": {
+        "caption": "Meteor Lake Intel Arc graphics specifications, from Intel's product pages",
+        "head": ["Processor", "GPU", "Xe-cores", "Max GPU clock", "GPU peak TOPS (Int8)", "Memory", "Base power"],
+        "rows": [
+          ["Core Ultra 7 155H", "Intel Arc graphics", "8", "2.25 GHz", "18", "LPDDR5/X-7467 or DDR5-5600", "28 W"],
+          ["Core Ultra 5 125H", "Intel Arc graphics", "7", "2.2 GHz", "18", "LPDDR5/X-7467 or DDR5-5600", "28 W"],
+          ["Core Ultra 7 155U", "Intel Graphics", "4", "1.95 GHz", "Not listed here", "Not listed here", "15 W"]
+        ]
+      }
+    },
+    {
+      "h": "Intel Arc Graphics vs Iris Xe: What Changed?",
+      "body": [
+        "Iris Xe, in 11th to 13th gen Core laptops, uses the older Xe-LP design with up to 96 execution units. Intel's page for the Core i7-1255U, for example, lists 96 EUs at up to 1.25 GHz and DirectX 12.1. The Core Ultra Arc GPUs list DirectX 12.2, clocks of 1.85 to 2.25 GHz, and dedicated ray tracing hardware, and they land roughly twice as fast or more in games. Iris Xe plays like a GT 1030 or MX350; see the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page for its full chart.",
+        "Upscaling support differs too. Intel's XeSS developer page lists Lunar Lake and Arrow Lake H with the Arc GPUs that have XMX matrix engines, and Meteor Lake separately as Intel Arc Graphics; all of them support XeSS Super Resolution, XeSS Frame Generation and Xe Low Latency in DirectX 12. Iris Xe supports XeSS Super Resolution only.",
+        "The memory rule carries over. Intel's Iris Xe branding needs dual-channel memory just as the Arc branding does, so on either generation a single-channel laptop is noticeably slower."
+      ],
+      "table": {
+        "caption": "Intel Arc integrated graphics against Iris Xe, from Intel's pages and estimated gaming tier",
+        "head": ["", "Iris Xe 96 EU", "Meteor Lake Arc (8 Xe)", "Arc 140T", "Arc 140V"],
+        "rows": [
+          ["Example chip", "Core i7-1255U", "Core Ultra 7 155H", "Core Ultra 7 255H", "Core Ultra 7 258V"],
+          ["GPU size", "96 EUs", "8 Xe-cores", "8 Xe-cores", "8 Xe2-cores"],
+          ["Max GPU clock", "1.25 GHz", "2.25 GHz", "2.25 GHz", "1.95 GHz"],
+          ["DirectX", "12.1", "12.2", "12.2", "12.2"],
+          ["XeSS features (DirectX 12)", "Super Resolution", "SR, Frame Generation, Low Latency", "SR, Frame Generation, Low Latency (XMX)", "SR, Frame Generation, Low Latency (XMX)"],
+          ["Gaming tier, estimated", "GT 1030 to MX350", "Between GTX 1050 Ti and GTX 1650", "Between GTX 1050 Ti and GTX 1650", "GTX 1650 class"]
+        ]
+      }
+    },
+    {
+      "h": "Intel Arc 140V vs Radeon 780M and 890M",
+      "body": [
+        "The Arc 140V is a little faster than AMD's Radeon 890M in most games at the same power, by Notebookcheck's testing, and so faster than the Radeon 780M. The 890M can pull level or ahead in some titles and in laptops that run it at higher power. The Meteor Lake Arc and the Arc 140T sit closer to the 780M.",
+        "For the AMD side in detail, see the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page. The practical gap between all of these is small next to the jump to any dedicated RTX laptop GPU."
+      ]
+    },
+    {
+      "h": "Graphics Card to Arc 140V: What Beats It?",
+      "body": [
+        "The reverse lookup. Any current desktop card is far faster than the Arc 140V; entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are several times faster. Among laptop graphics, the table shows where the 140V lands."
+      ],
+      "table": {
+        "caption": "Where the Intel Arc 140V lands against other graphics, games, estimated",
+        "head": ["Option", "Versus Arc 140V"],
+        "rows": [
+          ["Iris Xe 96 EU, Intel Graphics (4 Xe cores)", "Much slower, about half or less"],
+          ["Radeon 780M, Meteor Lake Arc, Arc 140T, Arc 130V", "A little slower"],
+          ["Radeon 890M, GTX 1650", "About level"],
+          ["Laptop RTX 3050", "Faster"],
+          ["Laptop RTX 4050 or RTX 5050", "Much faster"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "Several times faster"]
+        ]
+      }
+    },
+    {
+      "h": "Is Intel Arc 140V Good for Gaming?",
+      "body": [
+        "For an integrated GPU, yes. Esports, indie and older games run well, and many recent games are playable at 1080p low or with upscaling. Use XeSS where a game offers it, plug the laptop in, and pick the best performance power mode.",
+        "Keep the graphics driver current. The [Intel Graphics Software](/intel-graphics-software/) app handles driver updates and graphics settings, and the [Intel Arc drivers](/intel-arc-drivers/) page covers manual installs.",
+        "If you are buying a laptop mainly for new games, an RTX 4050 or RTX 5050 laptop is still several tiers faster than any of these integrated GPUs."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Assuming every Core Ultra laptop has Arc graphics", "Core Ultra U-series chips such as the 155U have Intel Graphics with 4 Xe-cores, about half the GPU of the H-series. H-series chips only carry the Arc name with at least 16 GB of dual-channel memory."],
+    ["Buying a 16 GB Lunar Lake laptop for gaming", "Intel lists a maximum of 32 GB of memory for Lunar Lake chips, and 16 GB for some models such as the Core Ultra 5 226V. Notebookcheck found a 16 GB model gave the GPU only 8 GB and recommends 32 GB for gaming."],
+    ["Treating the Arc 140T as the same GPU as the 140V", "The names are close but the 140V uses the newer Xe2 design. In Notebookcheck's gaming tests the 140T trailed the faster 140V laptops, despite strong synthetic scores."],
+    ["Confusing integrated Arc with Arc graphics cards", "The Arc A-series and B-series desktop and laptop cards, such as the B580, are dedicated GPUs and many times faster than integrated Arc graphics."]
+  ],
+  "bottomLine": "The Intel Arc 140V in Core Ultra 200V laptops, with 8 Xe2 cores at up to 1.95 to 2.05 GHz, plays games roughly like a GTX 1650 and a little ahead of the Radeon 890M at similar power. The 7-core Arc 130V is a step lower. The Arc 140T and the 8-core Meteor Lake Arc land between a GTX 1050 Ti and a GTX 1650, near the Radeon 780M. All are well ahead of Iris Xe, and all are well behind an RTX 3050 Laptop. Check memory: dual-channel for H-series Arc, 32 GB for Lunar Lake gaming.",
+  "faqs": [
+    {"q": "What GPU is the Intel Arc 140V equivalent to?", "a": "Roughly a GTX 1650, desktop or laptop, in games. Independent reviews put it a little ahead of AMD's Radeon 890M at similar power limits. It remains well behind an RTX 3050 Laptop."},
+    {"q": "Is the Intel Arc 140V better than the Arc 140T?", "a": "For gaming, usually yes. The 140V uses the newer Xe2 design, and Notebookcheck found the 140T behind the faster 140V laptops in its gaming tests. The 140T has a higher listed clock, 2.25 GHz, and does well in synthetic tests."},
+    {"q": "How many Xe cores does the Arc 140V have?", "a": "Eight Xe2 cores, with eight ray tracing units, at up to 1.95 GHz in the Core Ultra 7 258V and 2.05 GHz in the Core Ultra 9 288V, per Intel. The Arc 130V has seven at up to 1.85 GHz."},
+    {"q": "Is Intel Arc Graphics better than Iris Xe?", "a": "Yes, much better. The Arc graphics in Core Ultra H-series and 200V laptops land between a GTX 1050 Ti and a GTX 1650, roughly double the 96 EU Iris Xe or more. The 4-core Intel Graphics in Core Ultra U-series chips is only a little faster than Iris Xe."},
+    {"q": "Is the Intel Arc 140V better than the Radeon 780M?", "a": "Yes, by a modest margin in most games. Notebookcheck found the 140V generally ahead of the newer Radeon 890M at similar power, and the 890M is faster than the 780M."},
+    {"q": "Does the Arc 140V support ray tracing and XeSS?", "a": "Yes. Intel lists eight ray tracing units and XMX AI engines for the Core Ultra 200V GPU, and its XeSS page lists Lunar Lake with support for XeSS Super Resolution, Frame Generation and Low Latency in DirectX 12."},
+    {"q": "Why does my Core Ultra laptop say Intel Graphics instead of Intel Arc?", "a": "Either the chip is a U-series model, which has Intel Graphics rather than Arc, or it is an H-series laptop that does not meet Intel's condition for the Arc name: at least 16 GB of system memory in a dual-channel configuration."},
+    {"q": "Can the Intel Arc 140V run modern games?", "a": "Many of them, at 1080p low settings or with XeSS or FSR upscaling. Esports and older games run comfortably. The most demanding new games are better on a laptop with a dedicated RTX GPU."}
+  ],
+  "sources": [
+    "Intel Core Ultra 7 258V, Core Ultra 9 288V and Core Ultra 5 226V specifications (Intel ARK)",
+    "Intel Core Ultra 7 255H and Core Ultra 5 225H specifications (Intel ARK)",
+    "Intel Core Ultra 7 155H, Core Ultra 5 125H and Core Ultra 7 155U specifications (Intel ARK)",
+    "Intel Core i7-1255U specifications (Intel ARK)",
+    "Intel Newsroom: Core Ultra 200V series launch (September 2024)",
+    "Intel Newsroom: Intel Core Ultra Ushers in the Age of the AI PC (December 2023)",
+    "Intel XeSS developer page, hardware support table (intel.com)",
+    "Notebookcheck: Intel Lunar Lake iGPU analysis, Arc Graphics 140V is faster and more efficient than Radeon 890M",
+    "Notebookcheck: Intel Arc Graphics 140T analysis, the Arrow Lake H iGPU now supports frame generation (February 2025)"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": ["intel-iris-xe-gpu-equivalent", "intel-arc-gpu-equivalents", "integrated-graphics-equivalents", "radeon-780m-gpu-equivalent", "intel-graphics-software", "laptop-gpu-equivalents", "intel-arc-drivers"]
+}

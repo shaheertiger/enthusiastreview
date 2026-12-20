@@ -1,0 +1,176 @@
+{
+  "slug": "what-is-csm",
+  "published": "2026-12-20",
+  "type": "article",
+  "kind": "explainer",
+  "category": "motherboards",
+  "title": "What Is CSM in BIOS: CSM Support and 5 Steps to Turn It Off",
+  "h1": "What Is CSM in the BIOS? CSM Support Explained",
+  "query": "what is csm",
+  "description": "CSM is 1 BIOS setting that lets a UEFI PC boot the old Legacy BIOS way. When to turn it off for Windows 11 and Secure Boot, and why it can be greyed out.",
+  "dek": "What the Compatibility Support Module in your BIOS does, what CSM Support and Launch CSM mean, how CSM ties to the BIOS Mode line in Windows, when to switch it off for Windows 11, Secure Boot and GPT disks, when you may still need it, and why the option is sometimes greyed out.",
+  "quickAnswer": "CSM, short for Compatibility Support Module, is a setting in UEFI firmware that lets the PC boot the old Legacy BIOS way, from MBR disks and with legacy devices. Microsoft calls Legacy BIOS boot CSM mode. With CSM turned off, the PC boots in pure UEFI mode, which Secure Boot, a GPT system disk and Windows 11 expect. Leave it on only if you boot an MBR install or a device that needs legacy boot. Before turning it off on an existing Windows install, check BIOS Mode in msinfo32: if it reads Legacy, convert the disk to GPT with MBR2GPT first, or Windows will not boot.",
+  "intro": [
+    "This page explains what CSM, the Compatibility Support Module, is in a PC's BIOS or UEFI firmware, what the CSM Support and Launch CSM options do, and how they relate to the BIOS Mode line in Windows System Information. It is for anyone who found CSM in their firmware menus, was told to disable it for Windows 11, Secure Boot or a new graphics card, or found the option greyed out.",
+    "Everything below comes from Microsoft's documentation, ASUS support FAQs and Intel support articles. For the full Legacy to UEFI conversion, see [BIOS Mode: UEFI vs Legacy](/bios-mode/); for what Secure Boot itself does, see [what is Secure Boot](/what-is-secure-boot/)."
+  ],
+  "stepsHeading": "How to Turn Off CSM Without Breaking Windows, Step by Step",
+  "steps": [
+    {
+      "h": "Check BIOS Mode in System Information",
+      "body": [
+        "Press Windows + R, type msinfo32 and press Enter. On System Summary, read the BIOS Mode line. UEFI means Windows already boots without CSM, so turning CSM off will not change how Windows starts. Legacy means Windows boots through Legacy BIOS, which Microsoft also calls CSM mode, and you need the next 2 steps before touching the firmware."
+      ]
+    },
+    {
+      "h": "Check the system disk's partition style",
+      "body": [
+        "Microsoft documents 3 ways to see it. In PowerShell, run Get-Disk | ft -Auto and read the Partition Style column. In Disk Management (diskmgmt.msc), right-click the disk, select Properties, open the Volumes tab and read Partition style. Or run diskpart, then list disk: an asterisk in the Gpt column means GPT, a blank means MBR. Windows does not support booting UEFI from an MBR disk, so an MBR system disk has to be converted first."
+      ]
+    },
+    {
+      "h": "Convert an MBR system disk with MBR2GPT",
+      "body": [
+        "Back up first and suspend BitLocker if it is on; Microsoft says MBR2GPT converts BitLocker volumes only while protection is suspended, and the protectors have to be deleted and recreated afterward. Open Command Prompt as administrator and run mbr2gpt /validate /allowFullOS, then mbr2gpt /convert /allowFullOS. ASUS gives the same 2 commands. Microsoft's tool output warns that after a successful conversion the disk can only be booted in GPT mode and the changes cannot be undone."
+      ]
+    },
+    {
+      "h": "Open the UEFI firmware settings",
+      "body": [
+        "In Windows, go to Settings, System, Recovery, and select Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings, Restart. You can also press the setup key at power-on; Microsoft lists Esc, Delete, F1, F2, F10, F11 and F12 as the common ones, and ASUS boards use Delete. The [how to enter the BIOS](/how-to-enter-bios/) guide and the [UEFI Firmware Settings guide](/uefi-firmware-settings/) cover both routes."
+      ]
+    },
+    {
+      "h": "Disable CSM, save, and check again",
+      "body": [
+        "On ASUS motherboards, open Advanced Mode and go to Boot, then CSM (Compatibility Support Module), then Launch CSM, and set it to Disabled. Other makers may call it CSM Support or Legacy Mode, or offer UEFI and Legacy as boot mode choices; Microsoft says that where firmware offers both, UEFI should be the first or only option. Save and exit. Back in Windows, msinfo32 should show BIOS Mode: UEFI, and you can then [enable Secure Boot](/how-to-enable-secure-boot/)."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is CSM in the BIOS?",
+      "body": [
+        "CSM stands for Compatibility Support Module. ASUS describes it as an item under Boot in the BIOS, and Intel explains what it is for: CSM lets some legacy devices boot in legacy BIOS mode on UEFI systems. In other words, it is the part of modern UEFI firmware that imitates the old PC BIOS so that older boot methods keep working.",
+        "Microsoft uses the names Legacy BIOS, PC/AT and CSM mode for the same thing. In its support article on Windows 11 and Secure Boot, Microsoft calls Legacy BIOS CSM mode, and in its December 2026 article on removing Legacy BIOS boot support from future Windows releases it writes Legacy BIOS (also called PC/AT or CSM mode). So when a guide says to switch from Legacy to UEFI, and another says to disable CSM, they usually mean the same change.",
+        "UEFI itself is the newer firmware interface. Microsoft advises installing Windows in UEFI mode in general because it includes more security features than legacy BIOS mode. CSM exists so that a UEFI motherboard can still start operating systems, disks and devices built for the older BIOS."
+      ]
+    },
+    {
+      "h": "What Do CSM Support and Launch CSM Mean?",
+      "body": [
+        "They are the switch that turns the Compatibility Support Module on or off. ASUS names the setting Launch CSM and gives the path as Boot, then CSM (Compatibility Support Module), then Launch CSM. Other firmware uses labels such as CSM Support or Legacy Mode; Intel's Arc graphics guide, for example, refers to Compatibility Support Module (CSM) or Legacy Mode as the setting to disable.",
+        "With CSM enabled, the firmware can boot the legacy way. ASUS notes that CSM can also support UEFI boot, so turning it on does not by itself switch an existing UEFI install to Legacy. You may simply see more boot options: Microsoft explains that the boot menu can list the same device twice, for example UEFI USB Drive and BIOS USB Drive, each starting the same media in a different firmware mode.",
+        "With CSM disabled, only UEFI boot is left. ASUS says that when CSM is disabled, the board becomes pure UEFI boot and fully supports Secure Boot. For the rest of the firmware's menus, see the [BIOS settings guide](/bios-settings/)."
+      ]
+    },
+    {
+      "h": "How Does CSM Relate to BIOS Mode Legacy vs UEFI?",
+      "body": [
+        "The BIOS Mode line in msinfo32 tells you which path Windows actually booted through. UEFI means Windows started through UEFI firmware. Legacy means it started through Legacy BIOS, that is, through CSM on a modern board. The [BIOS Mode guide](/bios-mode/) explains both values in detail.",
+        "Microsoft notes that after Windows is installed, the device boots automatically using the same mode it was installed with. That is why a PC with UEFI firmware can still read Legacy: Windows was installed while CSM was on and the setup USB was started in BIOS mode. The firmware setting and the installed Windows have to agree, which is the reason turning CSM off on its own can stop a Legacy install from booting."
+      ],
+      "table": {
+        "caption": "CSM on vs CSM off, from Microsoft, ASUS and Intel",
+        "head": ["", "CSM enabled", "CSM disabled"],
+        "rows": [
+          ["Boot paths available", "Legacy BIOS (CSM mode), and ASUS says UEFI as well", "UEFI only"],
+          ["System disk", "Can boot an MBR install, such as Windows 7 per ASUS", "Needs GPT; Windows does not boot UEFI from MBR"],
+          ["Secure Boot", "Not available while booting in Legacy mode", "Fully supported, per ASUS"],
+          ["BIOS Mode in msinfo32", "Legacy if Windows was installed in that mode", "UEFI"],
+          ["Intel Arc Resizable BAR", "Intel says CSM must be off", "Supported setup per Intel"]
+        ]
+      }
+    },
+    {
+      "h": "Should You Disable CSM for Windows 11?",
+      "body": [
+        "For most current PCs, yes. Microsoft lists UEFI, Secure Boot capable firmware as a Windows 11 requirement, and its Windows 11 and Secure Boot article says that to switch from Legacy BIOS (CSM mode) to UEFI you change the PC's boot mode, with UEFI set as the first or only option where both exist. Microsoft adds that upgrading from Windows 10 needs the PC only to be Secure Boot capable, meaning UEFI is enabled; actually turning Secure Boot on is recommended but optional.",
+        "The case gets stronger in 2027. In Legacy BIOS boot support removal from future Windows releases, first published December 12, 2026, Microsoft says the next Windows 11 and Windows Server releases support only devices that start with UEFI firmware, with the Legacy BIOS (CSM mode) boot components removed. Insider Preview builds become UEFI-only from January 2027. Existing Windows releases are not affected and keep getting updates under their lifecycle.",
+        "Microsoft's advice is to move devices to UEFI on current releases where the hardware supports it, rather than waiting, and to check BIOS Mode in msinfo32: Legacy means the PC is affected."
+      ]
+    },
+    {
+      "h": "Do You Need CSM Off for Secure Boot?",
+      "body": [
+        "Yes. Secure Boot is a UEFI feature, and it cannot work while the PC boots through Legacy BIOS. Microsoft's Windows 11 and Secure Boot article treats the switch from Legacy BIOS, also called CSM mode, to UEFI as the change you make before Secure Boot, and its Legacy BIOS removal article says Legacy BIOS cannot support Secure Boot. ASUS puts it from the board side: with CSM disabled, the system is pure UEFI boot and fully supports Secure Boot.",
+        "ASUS's Secure Boot FAQ lays out the order: switch the firmware to UEFI mode (disable Legacy/CSM), then in Boot, Secure Boot set OS Type to Windows UEFI mode and Secure Boot Mode to Standard. It warns not to switch to UEFI or enable Secure Boot while the disk is MBR or the firmware is in Legacy/CSM mode until the disk has been converted to GPT, or Windows may fail to boot. The [how to enable Secure Boot](/how-to-enable-secure-boot/) guide walks through it, and [Secure Boot State](/secure-boot-state/) explains what msinfo32 shows afterward."
+      ]
+    },
+    {
+      "h": "Does CSM Affect Graphics Cards and Resizable BAR?",
+      "body": [
+        "It can. Intel's Arc graphics desktop quick start guide says that for Resizable BAR, Compatibility Support Module (CSM) or Legacy Mode must be disabled and UEFI boot mode must be enabled, with Above 4G Decoding and Re-Size BAR Support set to Enabled (or Auto). Intel adds that the operating system should use UEFI boot mode and GPT partition style, and points to MBR2GPT for Windows PCs that need to switch.",
+        "Intel notes that the Resizable BAR option may be labelled Re-Size BAR, Smart Access Memory or Clever Access Memory, and that on some systems Above 4G Decoding has to be enabled, saved and the PC restarted before the Resizable BAR option appears. It suggests the Intel Driver and Support Assistant to confirm Resizable BAR is on afterward."
+      ]
+    },
+    {
+      "h": "When Might You Still Need CSM?",
+      "body": [
+        "The official cases are narrow. ASUS says that if you need to start a traditional MBR system, such as installing Windows 7, you need to enable CSM. Microsoft says that if you are booting from a network that only supports BIOS, you will need to boot to legacy BIOS mode. And Intel describes PCs where CSM was enabled automatically because a legacy discrete graphics card was installed.",
+        "An existing Windows install that reads Legacy in msinfo32 also depends on CSM until its disk is converted. Turning CSM off there, without MBR2GPT, leaves Windows unable to start. Microsoft says offline conversion of Windows 7, 8 or 8.1 disks is not officially supported and recommends upgrading to a supported version of Windows before converting.",
+        "Outside those cases, leaving CSM on buys nothing for a current Windows 10 or 11 install in UEFI mode, and it keeps Secure Boot unavailable whenever the PC boots the legacy way."
+      ]
+    },
+    {
+      "h": "Why Is the CSM Option Greyed Out?",
+      "body": [
+        "On many newer Intel boards it is greyed out because the board cannot use legacy display output from the integrated graphics. ASUS's FAQ on the topic says Intel 500 series and newer chipsets do not support VBIOS display, so the integrated graphics cannot support legacy boot and the CSM option appears grey. ASUS's fix is to use a graphics card that supports VBIOS, after which the CSM option can be selected; its examples are NVIDIA GTX 1000 series or newer and AMD RX 5000 series or newer cards.",
+        "Intel describes a related case. On a PC with Intel UHD Graphics 750, after a legacy discrete graphics card is removed, CSM changes to disabled automatically and cannot be re-enabled, and Windows stops with A bootable device cannot be detected even though the drive shows in the BIOS. Intel's explanation is that on some platforms CSM is enabled automatically when a legacy device is installed, and changing CSM without reinstalling the operating system can make the bootloader disappear. Its options are to reinstall Windows with CSM disabled, or to enable CSM again; if it cannot be enabled, contact the motherboard maker. On a Windows 10 or 11 install that can be converted, MBR2GPT is the alternative to reinstalling."
+      ],
+      "table": {
+        "caption": "CSM support by Intel chipset and CPU, per ASUS FAQ 1045467",
+        "head": ["Motherboard chipset", "With a Comet Lake CPU", "With a Rocket Lake or newer CPU"],
+        "rows": [
+          ["Intel 400 series", "CSM supported", "CSM not supported"],
+          ["Intel 500 series or newer", "CSM not supported", "CSM not supported"]
+        ]
+      }
+    },
+    {
+      "h": "What Happens If You Disable CSM on a Legacy Install?",
+      "body": [
+        "Windows will not boot. A Legacy install lives on an MBR disk, and Microsoft's Windows and GPT FAQ says Windows does not support booting UEFI from MBR disks; systems that boot in UEFI need the boot partition on a GPT disk. With CSM off, the firmware no longer offers the legacy path and finds nothing it can start, which matches the A bootable device cannot be detected error in Intel's article.",
+        "The fix is to turn CSM back on, which restores the old path, and then convert properly. MBR2GPT converts the system disk from MBR to GPT without modifying or deleting data, creates the EFI system partition and installs the UEFI boot files. Microsoft stresses that after the conversion the firmware must be reconfigured to boot in UEFI mode, and that you should make sure the device supports UEFI before converting.",
+        "Only the boot disk matters. Microsoft says other drives in a UEFI system can be either MBR or GPT."
+      ]
+    },
+    {
+      "h": "How Do You Boot a USB Installer in the Right Mode?",
+      "body": [
+        "Pick the boot menu entry that names UEFI. Microsoft's boot-mode guide says to select the command that identifies both the firmware mode and the device, such as UEFI: USB Drive, and explains that UEFI USB Drive and BIOS USB Drive use the same media but boot in different firmware modes. Starting Windows Setup from the UEFI entry installs Windows in UEFI mode, which is what you want with CSM off.",
+        "Disabling CSM before a fresh install removes the choice entirely: only the UEFI entry can boot. If you want to force a mode, Microsoft notes you can remove the bootmgr file from the root of the setup media so it can only start in UEFI mode. The [how to enter the BIOS](/how-to-enter-bios/) guide lists the boot menu keys by brand, and [how to boot from USB](/how-to-boot-from-usb/) covers the rest of the process."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Turning off CSM before converting the disk", "On a Legacy install the system disk is MBR, and Windows does not boot UEFI from MBR. Run MBR2GPT first, then disable CSM. If you already turned it off and Windows will not start, turn CSM back on."],
+    ["Thinking CSM on means Legacy mode", "ASUS says CSM can also support UEFI boot. What decides the mode is how Windows was installed; msinfo32's BIOS Mode line is the check."],
+    ["Converting with BitLocker still protecting the disk", "MBR2GPT stops with return code 6 when volumes are encrypted. Suspend BitLocker, save the recovery key, and recreate the protectors after conversion as Microsoft describes."],
+    ["Expecting Secure Boot to work with CSM in use", "Secure Boot needs UEFI boot. ASUS says pure UEFI boot with CSM disabled is what fully supports Secure Boot."],
+    ["Fighting a greyed-out CSM on a new Intel board", "ASUS says Intel 500 series and newer chipsets cannot do VBIOS display from integrated graphics, so CSM is unavailable by design. A modern Windows install does not need it."]
+  ],
+  "bottomLine": "CSM, the Compatibility Support Module, is the part of UEFI firmware that boots a PC the old Legacy BIOS way. Microsoft calls that path CSM mode, and its upcoming Windows 11 releases drop it. Turn CSM off for Windows 11, Secure Boot, GPT disks and Intel Arc Resizable BAR; keep it only for MBR installs, BIOS-only network boot or legacy devices. Check BIOS Mode in msinfo32 first: if it reads Legacy, convert the disk with MBR2GPT before disabling CSM. If the option is greyed out on an Intel 500 series or newer board, that is by design.",
+  "faqs": [
+    {"q": "What does CSM stand for in the BIOS?", "a": "Compatibility Support Module. It lets UEFI firmware boot the old Legacy BIOS way, for MBR disks and legacy devices. On ASUS boards it is under Boot, CSM (Compatibility Support Module), Launch CSM."},
+    {"q": "Should CSM be enabled or disabled?", "a": "Disabled, for a current Windows 10 or 11 PC installed in UEFI mode. That gives pure UEFI boot with Secure Boot support. Keep it enabled only if BIOS Mode reads Legacy and you have not converted the disk, or you need to boot an MBR system such as Windows 7."},
+    {"q": "Is CSM the same as Legacy mode?", "a": "Close to it. Microsoft calls Legacy BIOS boot CSM mode. On the board itself, ASUS notes that CSM enabled can also allow UEFI boot, so CSM on makes Legacy boot possible rather than forcing it."},
+    {"q": "Does Windows 11 need CSM disabled?", "a": "Windows 11 needs UEFI, Secure Boot capable firmware, so Windows has to boot in UEFI mode rather than through CSM. Microsoft says the next Windows 11 releases remove Legacy BIOS (CSM mode) boot support entirely."},
+    {"q": "Why can't I enable CSM on my motherboard?", "a": "ASUS says Intel 500 series and newer chipsets do not support VBIOS display, so with integrated graphics the CSM option is greyed out. A graphics card with VBIOS support makes it selectable again, per ASUS."},
+    {"q": "Will disabling CSM delete my files?", "a": "No, it does not touch the disk. But if Windows was installed in Legacy mode, it will not boot until you turn CSM back on or convert the disk with MBR2GPT, which Microsoft says works without modifying or deleting data."},
+    {"q": "Do I need CSM disabled for Resizable BAR?", "a": "For Intel Arc graphics, yes: Intel says CSM or Legacy Mode must be disabled and UEFI boot mode enabled, along with Above 4G Decoding and Re-Size BAR Support."},
+    {"q": "How do I know if my PC is using CSM?", "a": "Press Windows + R, type msinfo32 and press Enter. If BIOS Mode reads Legacy, Windows boots through Legacy BIOS, which is CSM mode on a UEFI board. UEFI means it does not."}
+  ],
+  "sources": [
+    "ASUS support FAQ: Why the CSM option is gray on Intel 500 series motherboards with integrated graphics (FAQ 1045467)",
+    "ASUS support FAQ: Fix FPS Game Launch Errors: Enable Secure Boot and Update TPM 2.0 (fTPM) on Windows PCs (FAQ 1055973)",
+    "Intel support: A Bootable Device Cannot Be Detected during Boot after Removing the Legacy Discrete Graphics Card (article 000089467)",
+    "Intel support: Intel Arc Graphics Desktop Quick Start Guide (article 000091128)",
+    "Microsoft support: Windows 11 and Secure Boot",
+    "Microsoft support: Legacy BIOS boot support removal from future Windows releases (support.microsoft.com/help/5143468, published December 12, 2026)",
+    "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode",
+    "Microsoft Learn: Windows and GPT FAQ",
+    "Microsoft Learn: MBR2GPT"
+  ],
+  "related": ["bios-mode", "what-is-secure-boot", "how-to-enable-secure-boot", "bios-settings", "uefi-firmware-settings", "how-to-enter-bios", "secure-boot-state"]
+}
