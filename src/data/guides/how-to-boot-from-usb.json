@@ -1,0 +1,158 @@
+{
+  "slug": "how-to-boot-from-usb",
+  "published": "2026-12-20",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "How to Boot From USB: 4 Ways and Fixes If the Drive Is Missing",
+  "h1": "How to Boot From USB",
+  "query": "how to boot from usb",
+  "description": "There are 4 ways to boot from USB: the boot menu key, Use a device in Windows, the BIOS boot order or Surface volume-down. Here is each, plus fixes that work.",
+  "dek": "How to make a bootable USB drive with Microsoft's Media Creation Tool, the four ways to start a PC from it, and what Microsoft and ASUS say to check when the drive does not show up.",
+  "quickAnswer": "Plug the bootable USB drive in, then restart and tap the one-time boot menu key right after power-on (often F12, F11, F8 or Esc; Microsoft lists Esc, F10 and F12 as examples) and pick the USB entry. If Windows still runs, open Settings > System > Recovery, select Restart now next to Advanced startup and choose Use a device. You can also move the USB drive to the top of the boot order in the BIOS or UEFI setup. If the drive is not listed, check Secure Boot, Fast Boot and UEFI vs legacy mode.",
+  "intro": [
+    "Booting from a USB drive is how you install or reinstall Windows, run a recovery drive or start another operating system. It takes two things: a USB drive that is actually bootable, and a way to tell the PC to start from it instead of the internal SSD. This guide covers both, using Microsoft's own instructions for Windows 11 and Windows 10 and the ASUS support FAQ for the firmware side.",
+    "There are four ways to pick the USB drive: the firmware's one-time boot menu, Use a device in Windows Advanced startup, the boot order in the BIOS or UEFI setup, and on a Surface, holding volume-down. The last part covers why a USB drive can be missing from the list. For the key on each brand, see the [boot menu key](/boot-menu-key/) table."
+  ],
+  "stepsHeading": "How to Boot From a USB Drive, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Make a bootable USB drive",
+      "body": [
+        "For Windows, the simplest route is Microsoft's Media Creation Tool from the Windows 11 download page. Microsoft asks for an internet connection and a blank USB flash drive of at least 8GB, and warns that any content on the drive will be deleted. Run the tool as an administrator, accept the license terms, choose Create installation media for another PC, pick the language, edition and 64-bit architecture, then choose USB flash drive.",
+        "Microsoft notes the tool makes media only for x64 processors, so it does not cover Arm-based PCs. For a Linux installer or another tool, use the creation method its maker documents."
+      ]
+    },
+    {
+      "h": "Step 2: Plug the drive in, then restart",
+      "body": [
+        "Connect the USB drive before you restart. Microsoft's installation steps start with attaching the drive and then restarting the PC. If the PC goes straight back into Windows, Microsoft says it may not have fully shut down: select the power button on the sign-in screen or Start menu and choose Shut down, then power on again."
+      ]
+    },
+    {
+      "h": "Step 3: Open the boot menu and pick the USB drive",
+      "body": [
+        "Right after power-on, press the key that opens the boot-device menu. Microsoft gives Esc, F10 and F12 as examples, and the [boot menu key](/boot-menu-key/) guide lists the key by brand. Select the USB drive and press Enter.",
+        "If the drive is listed twice, Microsoft explains that entries such as UEFI USB Drive and BIOS USB Drive use the same drive but boot the PC in a different firmware mode. Microsoft recommends installing Windows in UEFI mode, so choose the UEFI entry."
+      ]
+    },
+    {
+      "h": "Step 4: Follow the setup screens",
+      "body": [
+        "The Windows installer or tool loads from the USB drive. For a Windows install, Microsoft's steps are to set your language, time and keyboard on the Install Windows page, select Next, then select Install Windows. Remove the drive when setup is done."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Are the 4 Ways to Boot From USB?",
+      "body": [
+        "All four start from the same bootable drive. The difference is whether you need Windows running, and whether the choice applies once or sticks."
+      ],
+      "table": {
+        "caption": "Ways to boot a PC from a USB drive",
+        "head": ["Method", "How to start it", "Needs Windows?", "Changes boot order?"],
+        "rows": [
+          ["One-time boot menu", "Press the boot menu key right after power-on, such as Esc, F8, F10, F11 or F12", "No", "No"],
+          ["Advanced startup > Use a device", "Settings > System > Recovery > Restart now, or Shift + Restart, then Use a device", "Yes", "No"],
+          ["BIOS or UEFI boot order", "Enter the firmware setup and move the USB drive to the top, or use a boot override entry", "No", "Yes, unless you use boot override"],
+          ["Surface volume-down", "Shut down, hold volume-down, press and release power", "No", "No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Make a Bootable USB Drive for Windows?",
+      "body": [
+        "Microsoft's Media Creation Tool builds the drive for you. Its download page lists what you need: an internet connection, enough storage for the download, a blank USB flash drive of at least 8GB, and a PC with a 64-bit CPU. The tool can also save an ISO file instead, which you can burn to a DVD.",
+        "Microsoft also documents a manual method for PC makers: format the USB drive as FAT32, mark the partition active and copy the whole contents of the Windows ISO onto it. Microsoft says FAT32 lets the drive boot both BIOS-based and UEFI-based PCs. FAT32 has a 4GB file size limit, so if the Windows image file (sources\\install.wim) is larger, Microsoft splits it into smaller .swm files with DISM. That manual route needs at least 5GB free on the drive.",
+        "Other makers state the FAT32 rule too. The ASUS FAQ on booting from a USB flash drive says the drive must be formatted as FAT32, and Microsoft's Surface page says to format the drive as FAT32 and use one of at least 16GB."
+      ]
+    },
+    {
+      "h": "How Do You Use the Boot Menu Key?",
+      "body": [
+        "The one-time boot menu is the fastest way and works even when Windows will not start. Restart the PC and press the key as soon as the screen lights up. Microsoft lists Esc, Delete, F1, F2, F10, F11 and F12 as common keys for the firmware menus, and on tablets volume-up or volume-down. During startup there is often a screen that mentions the key; if not, Microsoft says to check the maker's site.",
+        "ASUS gives its own examples. On ASUS laptops, all-in-ones and handhelds, hold Esc while you press the power button and release it when the Boot menu appears. On ASUS desktops, press F8 for the Boot Menu. Keys for Dell, HP, Lenovo, MSI, Gigabyte and other brands are in the [boot menu key](/boot-menu-key/) table.",
+        "The choice applies to that one boot. The saved boot order stays as it was, so the PC goes back to the internal drive on the next restart."
+      ]
+    },
+    {
+      "h": "How Do You Boot From USB From Windows With Use a Device?",
+      "body": [
+        "If Windows still starts, you do not need to catch a key at all. Plug the USB drive in, open Settings > System > Recovery on Windows 11 (Settings > Update & security > Recovery on Windows 10) and select Restart now next to Advanced startup. Holding Shift while you select Power > Restart, from the Start menu or the sign-in screen, opens the same menu.",
+        "On the blue Choose an option screen, select Use a device and pick the USB drive. Microsoft's Surface instructions name the entry USB Storage. Microsoft's technical reference marks boot from a device as UEFI only, so the option is missing on a PC running in legacy BIOS mode; check yours with the [BIOS mode](/bios-mode/) guide. The rest of the menu is covered in [Advanced startup](/advanced-startup/)."
+      ]
+    },
+    {
+      "h": "How Do You Change the Boot Order in the BIOS or UEFI?",
+      "body": [
+        "Changing the boot order makes the PC try the USB drive first on every start. Microsoft's download page gives this as the fix when the PC does not boot from the media: open the boot menu, or change the boot order in the BIOS or UEFI settings, usually by pressing a key such as F2, F12, Delete or Esc right after power-on. To get into the setup from Windows, use Troubleshoot > Advanced options > UEFI Firmware Settings in Advanced startup, or see [how to enter the BIOS](/how-to-enter-bios/).",
+        "On ASUS laptops with MyASUS in UEFI mode, ASUS says to press F7 for Advanced Settings, go to Boot and set Boot Option #1 to the USB drive, then save with F10. In legacy mode, ASUS uses the Boot Override list on the Save & Exit screen, which boots the selected drive without changing the saved order.",
+        "Microsoft warns about one side effect: if you changed the boot order, the Install Windows page can appear again after installation finishes. Put the internal drive back first so Windows starts normally."
+      ]
+    },
+    {
+      "h": "How Do You Boot a Surface From USB?",
+      "body": [
+        "Surface devices have no boot menu key. Microsoft's steps: shut the Surface down, insert the USB drive, then press and hold volume-down while you press and release the power button. Keep holding volume-down until spinning dots appear under the logo. Microsoft says to disconnect other USB devices first, because the Surface may try to boot from them.",
+        "You can also use Use a device > USB Storage from Advanced startup, or open Surface UEFI by holding volume-up while you press power. On newer models, Boot configuration lets you drag USB Storage to the top, or swipe left on it to boot once without changing the order. Full details are in [how to enter Surface UEFI](/how-to-enter-surface-uefi/)."
+      ]
+    },
+    {
+      "h": "Why Is My USB Drive Not Showing Up?",
+      "body": [
+        "ASUS says Fast Boot, Secure Boot and CSM settings are the usual reasons a USB drive does not appear. Microsoft points to the same areas. Work through these checks in order."
+      ],
+      "list": [
+        "Secure Boot. Microsoft's download page says that if the USB drive is not listed, you may need to temporarily disable Secure Boot in the BIOS settings, and to contact the PC maker for instructions. ASUS laptops set Secure Boot Control to Disabled; ASUS desktops set the Secure Boot OS Type to Other OS. Turn it back on afterwards; see [how to disable Secure Boot](/how-to-disable-secure-boot/).",
+        "Fast Boot. ASUS says to set Fast Boot to Disabled under the Boot tab (Boot > Boot Configuration on desktops), save with F10 and restart. The [Fast Boot](/fast-boot/) guide shows where the setting lives.",
+        "UEFI vs legacy. Microsoft explains that some devices support only UEFI or only BIOS mode, and some allow BIOS mode only after you disable Secure Boot. For a drive in legacy mode, ASUS also enables Launch CSM. For a Windows install, Microsoft recommends UEFI mode, so prefer the UEFI entry over turning on CSM.",
+        "FAT32. ASUS requires a FAT32 drive, and Microsoft formats Windows install drives as FAT32 so they boot on both BIOS and UEFI PCs. A drive formatted another way may not be listed.",
+        "Full shutdown. If the PC keeps going straight into Windows, Microsoft says it may not have fully shut down: select the power button on the sign-in screen or Start menu and choose Shut down.",
+        "The drive and the setup. Microsoft's Surface page says to confirm that booting from USB devices is enabled in the UEFI, and to try a different USB drive if you can. Microsoft's general advice is to check the maker's instructions if the boot menu method does not work."
+      ]
+    },
+    {
+      "h": "Should You Pick the UEFI or the Legacy USB Entry?",
+      "body": [
+        "Pick UEFI for a Windows 10 or Windows 11 install. Microsoft says to install Windows in UEFI mode in general because it includes more security features than legacy BIOS mode, and that after Windows is installed the PC boots in the same mode it was installed with. Starting the installer from the legacy entry therefore leaves you with a legacy install.",
+        "Microsoft adds that if you need to switch modes after installing, you may be able to use the MBR2GPT tool. On some older PCs that support UEFI but show no UEFI entry, Microsoft says to look for a Boot from file option and browse to \\EFI\\BOOT\\BOOTX64.EFI on the USB drive."
+      ]
+    },
+    {
+      "h": "What If Windows Will Not Start at All?",
+      "body": [
+        "Then the two firmware routes are the ones that work: the boot menu key or the boot order. Windows recovery media behaves the same way. Microsoft says you can boot from a USB recovery drive, or connect Windows installation media and turn the PC on, to reach the Windows Recovery Environment. The [Advanced startup](/advanced-startup/) guide covers the repair path from there.",
+        "If you do not see the setup screen, Microsoft's recovery page says your PC might not be set up to boot from a drive, and to check the maker's website for how to change the boot order. The steps are the same as in the sections above."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Plugging the USB drive in too late", "Microsoft's installation steps attach the drive first and then restart. Insert it before you power on or restart, so the firmware can list it."],
+    ["Picking the legacy entry for a Windows install", "When the drive appears as both UEFI and BIOS entries, the BIOS entry boots the installer in legacy mode, and Windows then keeps booting that way. Microsoft recommends UEFI mode, so choose the UEFI entry."],
+    ["Leaving the USB drive first in the boot order", "Microsoft notes the Install Windows page can come back after installation if you changed the boot order. Use the one-time boot menu, or put the internal drive back first once setup is done."],
+    ["Leaving Secure Boot off", "Microsoft describes turning off Secure Boot to list the USB drive as temporary. Turn it back on in the firmware once the drive has done its job."],
+    ["Using a drive with files you need", "Both the Media Creation Tool and the Surface instructions erase the USB drive. Copy anything important off it first."]
+  ],
+  "bottomLine": "To boot from USB, make the drive bootable first; for Windows, Microsoft's Media Creation Tool and a blank drive of at least 8GB do the job. Then plug it in, restart and press the boot menu key, or use Advanced startup > Use a device from Windows, or put the USB drive first in the BIOS or UEFI boot order. On a Surface, hold volume-down while you press power. If the drive is missing, check Secure Boot, Fast Boot, UEFI vs legacy mode and that the drive is FAT32, and pick the UEFI entry for a Windows install.",
+  "faqs": [
+    {"q": "How do I boot from USB in Windows 11?", "a": "Plug the drive in, open Settings > System > Recovery and select Restart now next to Advanced startup. On the Choose an option screen, select Use a device and pick the USB drive. Microsoft marks this option as UEFI only."},
+    {"q": "What key do I press to boot from USB?", "a": "It depends on the PC maker. Microsoft lists Esc, F10 and F12 as examples of boot menu keys, and ASUS uses Esc on laptops and F8 on desktops. The boot menu key guide has a table by brand."},
+    {"q": "How big does the USB drive need to be?", "a": "Microsoft asks for a blank USB flash drive of at least 8GB for the Windows 11 Media Creation Tool. Its Surface instructions ask for at least 16GB. Everything on the drive is erased."},
+    {"q": "Does the USB drive have to be FAT32?", "a": "For booting, usually yes. ASUS says the drive must be FAT32, and Microsoft formats Windows install drives as FAT32 so they boot both BIOS and UEFI PCs. FAT32 has a 4GB file limit, which Microsoft works around by splitting the Windows image."},
+    {"q": "Why does my PC skip the USB drive and load Windows?", "a": "Microsoft says the PC may not have fully shut down. Choose Shut down from the power button and start again, or use the boot menu key or Use a device instead. Also check that Fast Boot is off."},
+    {"q": "Do I need to disable Secure Boot to boot from USB?", "a": "Not always. Microsoft says that if the USB drive is not listed, you may need to temporarily disable Secure Boot. If you do, turn it back on afterwards."},
+    {"q": "Should I choose UEFI or legacy when booting from USB?", "a": "Choose UEFI for Windows 10 or 11. Microsoft recommends UEFI mode because it has more security features, and Windows keeps booting in whatever mode it was installed with."},
+    {"q": "Will booting from USB change my boot order?", "a": "Not if you use the boot menu key, Use a device or a Boot Override entry; those apply once. Moving the USB drive to the top of the boot order in the BIOS changes it until you move it back."}
+  ],
+  "sources": [
+    "Microsoft: Download Windows 11 (Create Windows 11 Installation Media, Media Creation Tool requirements and steps, boot menu, boot order and Secure Boot notes)",
+    "Microsoft Learn: Install Windows from a Flash Drive (FAT32, 4GB file limit, boot-device selection keys)",
+    "Microsoft Learn: Boot to UEFI Mode or Legacy BIOS mode (firmware keys, UEFI and BIOS boot entries, Secure Boot, Boot from file)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE) technical reference (entry points, Advanced startup menu, boot from a device UEFI only)",
+    "Microsoft support: Windows recovery environment (Advanced startup, recovery drive and installation media, boot order)",
+    "Microsoft support: Boot Surface from a USB device (FAT32 and size, volume-down, Use a device, Surface UEFI boot configuration)",
+    "ASUS support FAQ: How to Boot from a USB Flash Drive/CD-ROM (Changing Boot Options)"
+  ],
+  "related": ["boot-menu-key", "advanced-startup", "how-to-enter-bios", "fast-boot", "how-to-disable-secure-boot", "bios-mode", "how-to-enter-surface-uefi"]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "intel-iris-xe-graphics-driver",
+  "published": "2026-12-20",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Iris Xe Graphics Driver: Download and Install in 5 Steps",
+  "h1": "Intel Iris Xe Graphics Driver: Download, Install and Fix",
+  "query": "intel iris xe graphics driver",
+  "description": "5 steps to get the Intel Iris Xe graphics driver on Windows 11 and 10: the right Intel package, Driver and Support Assistant, laptop maker drivers and fixes.",
+  "dek": "Which Intel download covers Iris Xe on 11th to 14th gen Core laptops, how to install it, what to do about the locked-to-manufacturer error, and how to check, roll back or clean install the driver.",
+  "quickAnswer": "Iris Xe graphics on 11th to 14th gen Core processors use Intel's 11th - 14th Gen Processor Graphics - Windows package, not the Arc driver. Get it from Intel's Download Center or let Intel Driver & Support Assistant find it, run the .exe and restart. It supports Windows 10 22H2 and Windows 11. On a laptop, check the maker's support page first: Intel's generic driver overwrites the maker's customized one. Since September 2025 Intel updates this package quarterly, for critical fixes and security issues only.",
+  "intro": [
+    "This page is for anyone with Intel Iris Xe graphics: the integrated graphics in Iris Xe eligible 11th to 14th gen Core processors, and Intel's Iris Xe MAX (DG1) dedicated graphics. It covers which driver package to download, the five install steps, laptop maker drivers and the locked-to-manufacturer error, how to check the version, roll back, clean install, and the common case where Iris Xe shows up as UHD Graphics.",
+    "For Intel graphics in general, including Arc cards, Core Ultra and older UHD graphics, see our [guide to updating Intel graphics drivers](/how-to-update-intel-graphics-drivers/). Intel renames pages and apps often, so where a label may change we describe what to look for."
+  ],
+  "stepsHeading": "How to Download and Install the Intel Iris Xe Graphics Driver",
+  "steps": [
+    {
+      "h": "Confirm your processor and Windows version",
+      "body": [
+        "Press the Windows key, type System and open System information to read your processor number. Iris Xe on 11th to 14th gen Core uses Intel's 11th to 14th gen package. Intel lists Windows 10 version 22H2 and Windows 11 versions 21H2 through 25H2, 64-bit only, as supported."
+      ]
+    },
+    {
+      "h": "Open the 11th - 14th Gen Processor Graphics page",
+      "body": [
+        "In Intel's Download Center, search for graphics drivers and your processor number, or for Intel 11th - 14th Gen Processor Graphics - Windows (download ID 864990). Its supported-products list includes Intel Iris Xe Graphics eligible processors and Iris Xe MAX Graphics. If you would rather not choose, install [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) and let it detect the right package."
+      ]
+    },
+    {
+      "h": "Download the installer",
+      "body": [
+        "Download the .exe for the newest version. At the time of writing it was version 32.0.101.7095, dated 4 December 2026, a WHQL Certified file of about 740 MB. The page lists a SHA512 checksum if you want to verify the download, along with release notes and a readme."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Close games and video apps, run the .exe, agree to Intel's license and start the install. Tick Execute a clean installation only if you are fixing a problem, not for a routine update."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Restart when asked. Then right-click Start, open Device Manager, expand Display adapters, right-click the Intel Iris Xe Graphics entry, choose Properties and read Driver Version on the Driver tab. It should match the version you downloaded."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Intel driver package covers Iris Xe graphics?",
+      "body": [
+        "Intel used to ship one driver, titled Intel Arc and Iris Xe Graphics, for both Arc and Iris Xe. Since 19 September 2025, Intel has moved 11th to 14th gen processor graphics, including Iris Xe, onto a legacy support model with its own package. Intel's list of drivers for Intel graphics maps each family to its download, so match your chip to the right row before downloading."
+      ],
+      "table": {
+        "caption": "Intel graphics driver packages for Windows 11 and 10",
+        "head": ["Your graphics", "Processors", "Package to download"],
+        "rows": [
+          ["Iris Xe and UHD graphics", "11th to 14th gen Core, plus related Atom, Pentium and Celeron", "Intel 11th - 14th Gen Processor Graphics - Windows"],
+          ["Iris Xe MAX (DG1)", "Intel Iris Xe dedicated graphics family", "Intel 11th - 14th Gen Processor Graphics - Windows"],
+          ["Arc graphics", "Core Ultra processors and Arc graphics cards", "Intel Arc Graphics - Windows"],
+          ["UHD and HD graphics", "7th to 10th gen Core", "Intel 7th - 10th Gen Processor Graphics - Windows"],
+          ["HD and Iris graphics", "6th gen Core", "Intel 6th Gen Processor Graphics - Windows"]
+        ]
+      }
+    },
+    {
+      "h": "What does Intel's legacy support mean for Iris Xe?",
+      "body": [
+        "Intel's support notice says that for 11th to 14th gen processor graphics it now provides software support for critical fixes and security vulnerabilities only. Updates come quarterly, with extra critical releases as needed, and Day 0 game support, the driver updates timed for big game launches, is no longer offered on these chips. Newer processors stay on a monthly schedule.",
+        "In practice, if Driver & Support Assistant says your Iris Xe driver is current, you are probably on the newest release and nothing is wrong. A new game will not get a dedicated Iris Xe driver on launch day, so for a sense of what the graphics can handle, see our [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "How do you install the Iris Xe driver with Driver & Support Assistant?",
+      "body": [
+        "Intel recommends its Driver & Support Assistant (DSA) as the automatic method. Download it from Intel's support site, run the installer, then open it to see the driver and software updates it found for your Intel hardware. Pick the graphics driver, install it, and restart.",
+        "If DSA shows the message that installing this graphics driver from Intel may remove customizations from your computer manufacturer, it has detected a laptop maker's driver. Read the next section before continuing. Our [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) guide covers the app itself in more detail."
+      ]
+    },
+    {
+      "h": "Laptop maker's driver or Intel's generic driver?",
+      "body": [
+        "On laptops, the maker ships Intel graphics drivers they have tuned for their own hardware. Intel's download page says its generic driver has the latest features and fixes, but installing it overwrites the maker's customized driver. Intel recommends corporate customers use the maker's driver, and its install guides say to check with your computer maker first.",
+        "A sensible order: install the latest driver from your laptop maker's support page, and use Intel's package only when the maker's version is old and you need a fix. If brightness, external displays, sleep or flickering problems appear afterward, reinstall the maker's latest driver."
+      ]
+    },
+    {
+      "h": "How do you fix the locked to manufacturer specification error?",
+      "body": [
+        "Intel's installer can stop with the message Your system has a driver that is locked to manufacturer specification, with Exit code 1, or say the driver being installed is not validated for this computer. Intel says this most often happens because a non-DCH driver from the computer maker is installed; current Intel DCH drivers only install over DCH drivers. Intel warns its fix removes the maker's customizations, so try a newer driver from the maker first."
+      ],
+      "list": [
+        "Download the 11th - 14th Gen Processor Graphics package for your Iris Xe processor.",
+        "Disconnect from the internet so Windows Update cannot reinstall the maker's driver.",
+        "Run the .exe and, at the install stage, click Customize.",
+        "Leave Execute a clean installation unticked.",
+        "When it finishes, click the Optional reboot button.",
+        "Reconnect, open Windows Update and check for updates, which can restore the maker's customizations where a DCH version exists.",
+        "If you then see flickering, a blue screen or TDR errors, reinstall the latest driver from your laptop maker."
+      ]
+    },
+    {
+      "h": "How do you check your Iris Xe driver version?",
+      "body": [
+        "Intel gives two ways. In Device Manager, expand Display adapters, right-click the Intel graphics entry, choose Properties and read Driver Version on the Driver tab; some laptops list more than one adapter. In Driver & Support Assistant, expand the Intel graphics entry under Devices and Drivers.",
+        "If the adapter shows as Microsoft Basic Display Adapter, no Intel driver is loaded, so install one using the steps above. Recent releases of the 11th to 14th gen package are numbered 32.0.101 followed by four digits, such as 32.0.101.7095."
+      ]
+    },
+    {
+      "h": "Why does Iris Xe show as Intel UHD Graphics?",
+      "body": [
+        "This is a memory setting, not a driver fault. Intel says Iris Xe graphics need dual-channel memory. With only one memory channel filled, such as a single 8 GB module, an Iris Xe eligible processor runs its graphics as Intel UHD Graphics, and that is the name Device Manager and Intel Graphics Command Center show.",
+        "Updating the driver will not change it. Intel's advice is to install the latest driver and Command Center anyway, and to contact the computer maker about the memory configuration, since whether a second module can be added depends on the model."
+      ]
+    },
+    {
+      "h": "How do you roll back the Iris Xe driver?",
+      "body": [
+        "Microsoft's steps: open Device Manager, expand Display adapters, right-click the Intel graphics, choose Properties, open the Driver tab, select Roll Back Driver, give a reason and confirm with Yes, then restart if asked. You need administrator rights, and the button is greyed out if Windows has no previous version stored. In that case, download an older release from the previous versions listed on Intel's 11th to 14th gen download page and install it.",
+        "If Windows Update rolls your driver back to an older one, Intel's fix is to install the newest driver over it without uninstalling the Windows Update version: run the installer, choose Customize, leave Execute a clean installation unticked and click Optional reboot. Intel notes you may need to repeat this after a major Windows upgrade."
+      ]
+    },
+    {
+      "h": "Iris Xe driver problems: when to clean install",
+      "body": [
+        "Intel suggests a clean installation when you get an error installing its graphics driver. Intel says a clean install removes old drivers, resets Intel settings to their defaults and clears the shader cache, so you may need to redo your display settings afterward."
+      ],
+      "list": [
+        "Light reset: run the installer and tick Execute a clean installation.",
+        "If that checkbox is missing: disconnect from the internet, uninstall the Intel graphics in Device Manager with the option to delete the driver software ticked, restart, and confirm it now shows as Microsoft Basic Display Adapter before installing.",
+        "If that still fails: Intel points to Display Driver Uninstaller (DDU); see [how to use DDU](/how-to-use-ddu/) and [how to boot into Safe Mode](/how-to-boot-into-safe-mode/).",
+        "If a laptop also has an NVIDIA or AMD graphics chip, update that driver too; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "Which app changes Iris Xe display settings?",
+      "body": [
+        "On Iris Xe, display settings such as resolution, refresh rate and video options live in [Intel Graphics Command Center](/intel-graphics-command-center/), which Intel distributes through the Microsoft Store. It needs a working Intel graphics driver, so if it will not open or shows the wrong graphics, install the driver first and then update Command Center from the Store."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading the Arc driver for Iris Xe", "The Intel Arc Graphics package is for Arc cards and Core Ultra. Iris Xe on 11th to 14th gen Core uses the separate 11th - 14th Gen Processor Graphics package."],
+    ["Overwriting a laptop maker's driver blindly", "Intel's generic driver replaces the maker's customized version. Check the maker's support page first and keep its driver to reinstall."],
+    ["Ticking clean installation for every fix", "Intel's fixes for the locked-to-manufacturer error and for Windows Update rollbacks both say to leave Execute a clean installation unticked."],
+    ["Blaming the driver for Iris Xe showing as UHD", "That is single-channel memory. No driver changes it; dual-channel memory does."],
+    ["Expecting launch-day game drivers", "Since September 2025 Iris Xe gets quarterly critical and security updates only, with no Day 0 game support."]
+  ],
+  "bottomLine": "For Iris Xe on an 11th to 14th gen Core laptop, download Intel's 11th - 14th Gen Processor Graphics - Windows package or let Intel Driver & Support Assistant install it, then restart and check the version in Device Manager. Try your laptop maker's driver first, since Intel's overwrites it. If the installer says the driver is locked to the manufacturer, use Customize with clean installation unticked while offline. Expect quarterly, fixes-only updates, and fix a UHD Graphics label with dual-channel memory, not a driver.",
+  "faqs": [
+    {"q": "Where do I download the Intel Iris Xe graphics driver?", "a": "From Intel's Download Center: the Intel 11th - 14th Gen Processor Graphics - Windows page, download ID 864990. Intel Driver & Support Assistant can also find and install it, and your laptop maker's support page has its own version."},
+    {"q": "Is the Iris Xe driver the same as the Intel Arc driver?", "a": "Not any more. Since September 2025, 11th to 14th gen processor graphics, including Iris Xe, use a separate package. The Arc package covers Arc cards and Core Ultra processors."},
+    {"q": "Does the Iris Xe driver work on Windows 11?", "a": "Yes. Intel lists Windows 11 versions 21H2 through 25H2 and Windows 10 version 22H2, 64-bit only."},
+    {"q": "Why is my Iris Xe driver not updating?", "a": "You may already have the latest one. Intel now updates 11th to 14th gen graphics quarterly, for critical fixes and security issues only. A laptop maker's customized driver can also make DSA point you back to the maker."},
+    {"q": "What does locked to manufacturer specification mean?", "a": "The installer found a non-DCH driver from your laptop maker. Try the maker's latest driver first. Intel's workaround is to install offline, choose Customize, leave clean installation unticked and click Optional reboot."},
+    {"q": "Why does Device Manager say UHD Graphics instead of Iris Xe?", "a": "Intel says Iris Xe needs dual-channel memory. With a single memory module or channel, the graphics run as UHD Graphics. A new driver will not change that."},
+    {"q": "How do I uninstall and reinstall the Iris Xe driver?", "a": "Disconnect from the internet, uninstall the Intel graphics in Device Manager with the delete-driver option ticked, restart, check it shows as Microsoft Basic Display Adapter, then run Intel's or the maker's installer."},
+    {"q": "Does Iris Xe get Day 0 game drivers?", "a": "No. Intel ended Day 0 game support for 11th to 14th gen processor graphics when it moved them to legacy support in September 2025."}
+  ],
+  "sources": [
+    "Intel Download Center: Intel 11th - 14th Gen Processor Graphics - Windows (download ID 864990), supported OS, supported products, previous versions and OEM driver notes",
+    "Intel support: Graphics Driver Support Update for 11th Generation through 14th Generation Intel Processor Graphics (article 000101986)",
+    "Intel support: List of Drivers for Intel Graphics (article 000090440)",
+    "Intel support: How to Install an Intel Graphics Driver in Windows 10 and Windows 11 (article 000005629)",
+    "Intel support: How to Identify Your Intel Graphics Driver Version in Windows 10 and Windows 11 (article 000005589)",
+    "Intel support: Graphics Driver Installation Error: Your system has a driver that is locked to manufacturer specification (article 000056629)",
+    "Intel support: Error Message: Computer Manufacturer Graphics Driver Detected (article 000005469)",
+    "Intel support: Windows Update Rolling Back Graphics Driver to a Previous Version (article 000087834)",
+    "Intel support: Clean Installation of Intel Graphics Drivers in Windows (article 000057389)",
+    "Intel support: Intel Iris Xe Graphics Shows As Intel UHD Graphics in the Intel Graphics Command Center and Device Manager (article 000059744)",
+    "Intel support: Why Does an Intel Iris Xe Graphics Eligible System Show It Is Using Intel UHD Graphics? (article 000094617)",
+    "Intel support: Differences Between Intel Arc Control, Intel Graphics Command Center, and the Intel Graphics Control Panel (article 000088086)",
+    "Intel Driver & Support Assistant page (intel.com/support/detect)",
+    "Microsoft support: Update, reinstall and roll back drivers through Device Manager in Windows"
+  ],
+  "related": ["how-to-update-intel-graphics-drivers", "intel-driver-and-support-assistant", "intel-iris-xe-gpu-equivalent", "intel-graphics-command-center", "how-to-update-graphics-driver", "intel-arc-drivers", "how-to-use-ddu"]
+}
