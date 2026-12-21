@@ -1,0 +1,218 @@
+{
+  "slug": "intel-arc-control",
+  "published": "2026-12-21",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Arc Control: End of Life, 5 Fixes and What Replaced It",
+  "h1": "Intel Arc Control: End of Life, Replacement, Fixes and Removal",
+  "query": "intel arc control",
+  "description": "No, Intel Arc Control gets no more updates. Intel calls it end of life. What it did, how to move to Intel Graphics Software, and Intel's fixes for it.",
+  "dek": "What Intel Arc Control was, what Intel says about its end-of-life status, whether you can still use it, how to move to Intel Graphics Software, and the fixes Intel lists for Arc Control that will not open, keeps popping up or will not go away.",
+  "quickAnswer": "Intel Arc Control is Intel's March 2022 app for Intel Arc graphics cards and 11th Gen or newer Intel integrated graphics, used for driver downloads, performance tuning, a telemetry overlay, game streaming and screen capture. Intel now lists it as end of life with no further changes: feature and stability updates come only through Intel Graphics Software, released in November 2024, which installs with Intel graphics driver 32.0.101.6325 or later. You can keep using Arc Control if it is installed, but nothing new will arrive there, so the practical move is to install a current Intel driver and use Intel Graphics Software.",
+  "intro": [
+    "Arc Control arrived with Intel's Arc graphics cards as the gamer-focused side of Intel's graphics software. Intel moved game profiles, global game settings and screen capture out of the Intel Graphics Command Center and into Arc Control, and it became the app most Arc owners saw after installing a driver. Intel's own overview called it an all-in-one app that automatically updates drivers, tunes game and system performance and handles streaming.",
+    "That has changed. Intel's FAQ for Intel Graphics Software says Arc Control is end of life and that Intel Graphics Software is its successor. This page covers what Arc Control did, what end of life means for you, how to switch, how to uninstall Arc Control and the fixes Intel lists for its common problems. The new app's own setup and settings are covered in our [Intel Graphics Software guide](/intel-graphics-software/). Everything here comes from Intel support articles."
+  ],
+  "stepsHeading": "How to Move From Arc Control to Intel Graphics Software",
+  "steps": [
+    {
+      "h": "Check that your graphics are supported",
+      "body": [
+        "Intel's FAQ lists the new app's minimums as Intel Xe graphics from 11th Gen processors (Intel calls it Xe Plus Graphics v11) or an Intel Arc dedicated graphics card, the same range Arc Control covered, plus Windows 10 or Windows 11 version 22H2 or higher, which is newer than the Windows 10 version 2004 that Arc Control needed, so update Windows first if you are on an older release. Not sure what you have? Our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) page lists the Arc cards and integrated GPUs."
+      ]
+    },
+    {
+      "h": "Install Intel graphics driver 32.0.101.6325 or later",
+      "body": [
+        "Intel says Intel Graphics Software is installed with graphics driver 32.0.101.6325 WHQL or later, so there is no separate app to hunt for. Get the current Intel Arc and Iris Xe graphics driver from the Intel Download Center or let the [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) find it. Our [Intel Arc drivers](/intel-arc-drivers/) page covers the driver itself, and [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) has the full process."
+      ]
+    },
+    {
+      "h": "Restart and open Intel Graphics Software",
+      "body": [
+        "Intel's install steps for its graphics apps end with a restart after the driver finishes. Then open Intel Graphics Software from the Start menu or the system tray. If it did not install with the driver, the fixes Intel lists for that are in our [Intel Graphics Software guide](/intel-graphics-software/)."
+      ]
+    },
+    {
+      "h": "Remove Arc Control if it is still listed",
+      "body": [
+        "Open Settings, Apps, Apps and features, and search the list for Intel Arc Control. If it is there and you have moved to Intel Graphics Software, select it and choose Uninstall. This is Intel's own uninstall procedure for Arc Control, and it does not remove the graphics driver."
+      ]
+    },
+    {
+      "h": "Set up your profiles and overlay again",
+      "body": [
+        "Intel does not say whether Arc Control settings move across, so check your per-game profiles, display options and overlay in Intel Graphics Software. The new app has a Performance Overlay from version 26.18.2353.2; update the app if you do not see it."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Was Intel Arc Control?",
+      "body": [
+        "Intel Arc Control is a Windows app Intel released in March 2022. Intel's comparison article describes its job as automatically downloading drivers, tuning performance, streaming games and more, and at the time it called Arc Control the future user interface for Intel graphics. It was installed with Intel's Windows DCH graphics driver rather than downloaded on its own.",
+        "It took over the gaming side of the older Intel Graphics Command Center. Intel's support article on Command Center version 1.100.4232.0 says game profiles, global settings and capture were removed from the Command Center and moved to Arc Control, and a separate article says screen recording was removed from the Command Center because it had been added to Arc Control. The Command Center kept display settings such as resolution, refresh rate and video options; see our [Intel Graphics Command Center](/intel-graphics-command-center/) page for that app."
+      ],
+      "list": [
+        "Driver updates: Arc Control could find and install new Intel graphics drivers automatically.",
+        "Performance tuning: settings for game and system performance, per Intel's overview.",
+        "Intel Performance Telemetry overlay: an on-screen metrics overlay switched on from the Performance tab, with a choice of which metrics to show.",
+        "Game profiles and global game settings, moved over from the Command Center.",
+        "Screen and game capture: screen recording on 11th Gen or newer integrated graphics and on Arc cards.",
+        "Streaming and a virtual camera: Intel's overview article links guides for both.",
+        "Alt+I: the keyboard shortcut Intel gives for opening Arc Control."
+      ]
+    },
+    {
+      "h": "Is Intel Arc Control Discontinued?",
+      "body": [
+        "Yes, in the sense that matters. Intel's Intel Graphics Software FAQ lists Arc Control as end of life and says it has no further changes. Intel will only provide feature and stability updates through Intel Graphics Software, which it released in November 2024 and describes as including many of Arc Control's features plus more detailed overclocking control and a low latency mode.",
+        "End of life does not mean the app stops working on the day. Intel's FAQ says you can still use Arc Control, but any new feature, game fix or stability fix will only show up in Intel Graphics Software. The Intel Graphics Command Center is in a similar position: Intel says it only gets critical legacy fixes."
+      ],
+      "table": {
+        "caption": "Intel's graphics apps and their status, per Intel's FAQ and comparison articles",
+        "head": ["Item", "Intel Arc Control", "Intel Graphics Software", "Intel Graphics Command Center"],
+        "rows": [
+          ["Released", "March 2022", "November 2024", "November 2018 (Microsoft Store)"],
+          ["Installs with", "Intel DCH driver 30.0.101.1325", "Intel driver 32.0.101.6325 or later", "Microsoft Store"],
+          ["Hardware", "11th Gen Intel or newer, or Arc graphics", "11th Gen Intel or newer, or Arc graphics", "6th Gen Intel or newer (8th Gen or newer on Windows 11)"],
+          ["Status", "End of life, no further changes", "Feature and stability updates", "Critical legacy fixes only"]
+        ]
+      }
+    },
+    {
+      "h": "What Were the Arc Control Requirements?",
+      "body": [
+        "Intel's install article for Arc Control lists these minimums. They are worth knowing if you are still running it or troubleshooting an older install."
+      ],
+      "list": [
+        "An 11th Gen or newer Intel Core processor, or an Intel Arc dedicated graphics card.",
+        "Windows 10 version 2004 or later, or Windows 11 version 21H2 or later, 64-bit.",
+        "Intel graphics driver 30.0.101.1325 or newer; the install steps in the same article ask for 31.0.101.3277 or newer.",
+        "Intel Driver & Support Assistant 22.1.8.8 or newer.",
+        "An internet connection."
+      ]
+    },
+    {
+      "h": "Why Isn't Arc Control on 10th Gen or Older Intel Graphics?",
+      "body": [
+        "Intel moved 7th to 10th Gen Intel processor graphics, and related Atom, Pentium and Celeron graphics, to a legacy software support model, where it only provides critical fixes and security fixes. Arc Control was bundled only with drivers for 11th Gen and newer platforms and Arc graphics, so older laptops never got it. Those PCs use the Intel Graphics Command Center instead, and Intel Graphics Software does not support them either."
+      ]
+    },
+    {
+      "h": "Is Arc Control Available on Linux?",
+      "body": [
+        "No. Intel's install article states that the Intel Arc Control application is not supported on Linux. It was a Windows 10 and Windows 11 app only."
+      ]
+    },
+    {
+      "h": "Can You Still Download Intel Arc Control?",
+      "body": [
+        "Arc Control never had its own download: Intel's install steps are to download and install an Intel graphics driver, which adds both the driver and the Arc Control components, then restart. Intel's FAQ says driver 32.0.101.6325 and later install Intel Graphics Software, the app Intel still updates.",
+        "Because Arc Control is end of life, installing an old driver just to get it back means giving up newer driver fixes. If you want a specific Arc Control feature, check whether Intel Graphics Software has it first; our [Intel Graphics Software guide](/intel-graphics-software/) lists what the new app covers. If you relied on Arc Control's screen recording, Intel's FAQ for the new app does not list recording among its features, so check the app before you rely on it for capture."
+      ]
+    },
+    {
+      "h": "Intel's Fixes for Arc Control Not Opening",
+      "body": [
+        "Intel has several support articles for Arc Control failing to launch. They apply if you are still on Arc Control, and the same clean-driver approach applies when you move to Intel Graphics Software."
+      ],
+      "list": [
+        "Arc Control fails to launch and cannot be reopened: disconnect from the internet, remove other graphics drivers in Device Manager (Display adapters, Uninstall, tick the option to delete the driver software) and restart until only Microsoft Basic Display Driver remains, or use Display Driver Uninstaller. Then install Intel Arc driver 31.0.101.4502 or newer, choosing Customize and the clean installation option.",
+        "The tray icon shows but the window will not open, and Arc Control runs in Task Manager: Intel blames third-party software. Disable or uninstall antivirus and firewall software and, if needed, motherboard suites such as ASUS Armoury Crate or MSI Center, remove the driver and Arc Control with DDU in Safe Mode, restart and install driver 31.0.101.5522 or newer while those apps are still off.",
+        "Arc Control will not open, or settings cannot be changed, on a PC with Intel integrated graphics and a third-party graphics card after updating to Arc Control 1.70.5084.2: install graphics driver 31.0.101.4824 or newer.",
+        "Arc Control is not available at all on a 10th Gen or older Intel processor: this is by design, per Intel's legacy support model."
+      ]
+    },
+    {
+      "h": "How to Stop Arc Control Pop-ups and the Overlay",
+      "body": [
+        "Two Arc Control annoyances have their own Intel articles."
+      ],
+      "list": [
+        "Home screen keeps popping up after a driver update: open Task Manager (Ctrl+Shift+Esc), go to Startup and disable Intel Arc Control. Or open Arc Control, Settings, App Preferences, Notification and turn off Show notification, then restart. If neither helps, uninstall Arc Control and do a clean install of the latest Intel Arc and Iris Xe driver.",
+        "Telemetry overlay stays on screen even after Arc Control is closed: press Alt+I to open Arc Control, go to the Performance tab and switch the telemetry overlay off, or pick which metrics it shows."
+      ]
+    },
+    {
+      "h": "How to Uninstall Intel Arc Control",
+      "body": [
+        "Intel's steps: press the Windows key, open Settings, go to Apps, then Apps and features, search for Intel Arc Control, select it and choose Uninstall. Removing the app leaves the graphics driver in place, so the GPU keeps working.",
+        "For a full clean-out, Intel confirms that Display Driver Uninstaller removes Intel Arc Control together with the Intel Arc graphics driver. Intel notes that DDU runs in Safe Mode without network access, so check for driver and software updates in normal mode afterwards. Our [how to use DDU](/how-to-use-ddu/) guide walks through it."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Rolling back a driver just to keep Arc Control",
+      "Arc Control is end of life, and Intel puts new features and stability fixes only into Intel Graphics Software and current drivers. Going back to an older driver for the old app means missing those fixes."
+    ],
+    [
+      "Using Arc Control guides for the new app",
+      "Alt+I, the Performance tab telemetry switch and screen recording belong to Arc Control. Intel Graphics Software has a different layout and its own Performance Overlay from version 26.18.2353.2."
+    ],
+    [
+      "Reinstalling the app instead of cleaning the driver",
+      "Most of Intel's Arc Control launch fixes start with removing old or third-party drivers, often with DDU, then a clean install of a newer Intel driver. Reinstalling the app on top of a broken driver rarely helps."
+    ],
+    [
+      "Expecting it on older Intel graphics",
+      "Arc Control, like Intel Graphics Software, needs an 11th Gen or newer Intel processor or an Arc card. 6th to 10th Gen Intel graphics use the Intel Graphics Command Center."
+    ]
+  ],
+  "bottomLine": "Intel Arc Control was Intel's March 2022 app for Arc cards and 11th Gen or newer Intel graphics, covering drivers, tuning, the telemetry overlay, capture and streaming. Intel now lists it as end of life with no further changes, and all new features and stability updates go into Intel Graphics Software, which installs with driver 32.0.101.6325 or later. Install a current driver, set your profiles up again in the new app, uninstall Arc Control from Apps if it is still listed, and use a separate tool for recording.",
+  "faqs": [
+    {
+      "q": "Is Intel Arc Control still supported?",
+      "a": "No. Intel's FAQ lists Arc Control as end of life with no further changes, and says feature and stability updates come only through Intel Graphics Software."
+    },
+    {
+      "q": "What replaced Intel Arc Control?",
+      "a": "Intel Graphics Software, released in November 2024. Intel says it includes many of Arc Control's features plus more detailed overclocking control and a low latency mode, and it installs with Intel graphics driver 32.0.101.6325 or later."
+    },
+    {
+      "q": "Can I still use Arc Control?",
+      "a": "Yes, if it is already installed. Intel's FAQ says you can keep using it, but it gets no further changes, so newer features and fixes only appear in Intel Graphics Software."
+    },
+    {
+      "q": "Is it safe to uninstall Intel Arc Control?",
+      "a": "Yes. Intel's uninstall steps remove the app through Settings, Apps, Apps and features, and the graphics driver stays installed. DDU removes Arc Control together with the driver if you want a full clean-out."
+    },
+    {
+      "q": "Why won't Intel Arc Control open?",
+      "a": "Intel lists old or third-party graphics drivers, outdated Intel drivers and interference from antivirus, firewall or motherboard software. Its fixes are a clean driver removal, sometimes with DDU in Safe Mode, then a newer Intel driver."
+    },
+    {
+      "q": "What is the Intel Arc Control shortcut?",
+      "a": "Intel gives Alt+I for opening Arc Control. From there the Performance tab has the telemetry overlay switch."
+    },
+    {
+      "q": "Does Arc Control work on Linux?",
+      "a": "No. Intel states that the Intel Arc Control application is not supported on Linux. It was a Windows 10 and Windows 11 app."
+    },
+    {
+      "q": "Why don't I have Arc Control on my 10th Gen laptop?",
+      "a": "Intel moved 7th to 10th Gen processor graphics to a legacy support model, and Arc Control was only bundled with drivers for 11th Gen and newer or Arc graphics. Use the Intel Graphics Command Center on those PCs."
+    }
+  ],
+  "sources": [
+    "Intel Graphics Software - Frequently Asked Questions (FAQ), Intel support article 000100501 (Arc Control end of life, release dates, successor, requirements)",
+    "Differences Between Intel Arc Control, Intel Graphics Command Center and Intel Graphics Control Panel, Intel support article 000088086",
+    "How to Install Intel Arc Control, Intel support article 000089899 (requirements, install steps, Linux note)",
+    "Information on Intel Arc Control, Intel support article 000090099",
+    "Why Is Intel Arc Control Not Supported with Intel 10th Generation Processors?, Intel support article 000095438",
+    "Intel Arc Control Fails to Launch, Intel support article 000091851",
+    "Intel Arc Control Software Fails to Launch after Installation, Intel support article 000098970",
+    "Intel Arc Control won't open on IGPU + 3rd Party DGPU system, Intel support article 000096094",
+    "Resolving Continuous Intel Arc Control Home Screen Pop-up Issue, Intel support article 000097370",
+    "How to Enable, Disable, or Customize the Performance Metrics Using Intel Performance Telemetry in Intel Arc Control, Intel support article 000095875",
+    "How to Uninstall Intel Arc Control, Intel support article 000092609",
+    "Does Display Driver Uninstaller (DDU) Work on Intel Arc Control?, Intel support article 000091852",
+    "Intel Graphics Command Center Missing Capture and Game Related Features, Intel support article 000093350",
+    "Screen Recording Feature to be Removed from the Intel Graphics Command Center, Intel support article 000091812",
+    "Performance Overlay Is Not Available on Intel Graphics Software, Intel support article 000100253"
+  ],
+  "products": ["arc-b580"],
+  "related": ["intel-graphics-software", "intel-arc-drivers", "intel-graphics-command-center", "intel-arc-gpu-equivalents", "how-to-update-intel-graphics-drivers", "intel-driver-and-support-assistant", "how-to-use-ddu"]
+}

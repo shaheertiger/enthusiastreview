@@ -1,0 +1,173 @@
+{
+  "slug": "intel-uhd-graphics-driver",
+  "published": "2026-12-21",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel UHD Graphics Driver: 3 Intel Packages and How to Install",
+  "h1": "Intel UHD Graphics Driver: Download, Install and Fix",
+  "query": "intel uhd graphics driver",
+  "description": "3 Intel packages cover UHD and HD graphics on Windows 11 and 10. Which fits your chip, how to install it, laptop maker drivers, version checks and rollback.",
+  "dek": "Which Intel download covers UHD 620 and 630 on 7th to 10th gen, UHD 730 and 770 on 11th to 14th gen, and older HD Graphics, plus the locked-to-manufacturer error, version checks and rollback.",
+  "quickAnswer": "Intel splits its UHD and HD drivers by processor generation. UHD 600, 620 and 630 on 7th to 10th gen Core use the Intel 7th-10th Gen Processor Graphics - Windows package. UHD 710, 730, 750 and 770 and other UHD graphics on 11th to 14th gen use the 11th - 14th Gen Processor Graphics package. HD 520 and other 6th gen graphics use the 6th Gen package, which reached end of life in December 2022. Download from Intel's Download Center or let Intel Driver & Support Assistant pick, run the .exe and restart. On a laptop, try the maker's driver first.",
+  "intro": [
+    "This page is for anyone with Intel UHD Graphics or older Intel HD Graphics built into the processor: UHD 600, 620 and 630 on 7th to 10th gen Core, UHD 710 to 770 on 11th to 14th gen desktop chips, UHD Graphics on 11th to 14th gen laptops, and legacy HD Graphics such as HD 520 and HD 620. It covers which package to download, the install steps, laptop maker drivers and the locked-to-manufacturer error, checking the version and rolling back.",
+    "If your laptop has Iris Xe graphics, see our [Intel Iris Xe graphics driver](/intel-iris-xe-graphics-driver/) guide; for Intel graphics in general, including Arc cards and Core Ultra, see [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/). Intel renames pages and apps often, so where a label may change we describe what to look for."
+  ],
+  "stepsHeading": "How to Download and Install the Intel UHD Graphics Driver",
+  "steps": [
+    {
+      "h": "Find your processor generation",
+      "body": [
+        "Press the Windows key, type System and open System Information to read your processor number. In a Core name such as Core i5-8250U, the digits after the dash give the generation: 8250 is 8th gen, 10400 is 10th gen, 12400 is 12th gen. Device Manager, under Display adapters, shows the graphics name, such as Intel UHD Graphics 620."
+      ]
+    },
+    {
+      "h": "Open the package for your generation",
+      "body": [
+        "In Intel's Download Center, search for graphics drivers and your processor number, or open the package by name: Intel 7th-10th Gen Processor Graphics - Windows (download ID 776137) for 7th to 10th gen, Intel 11th - 14th Gen Processor Graphics - Windows (ID 864990) for 11th to 14th gen, or Intel 6th Gen Processor Graphics - Windows (ID 762755) for 6th gen. If you would rather not choose, install [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) and let it detect the right package."
+      ]
+    },
+    {
+      "h": "Download the installer",
+      "body": [
+        "Download the .exe marked Latest. At the time of writing, the 7th to 10th gen package was version 31.0.101.2145, dated 22 September 2026, about 278 MB. The 11th to 14th gen package was version 32.0.101.7095, dated 4 December 2026, about 740 MB. Each page lists a checksum, release notes and the supported Windows versions."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Close games and video apps, run the .exe, accept Intel's license agreement and start the install. Tick Execute a clean installation only if you are fixing a problem, not for a routine update."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Restart when asked. Then right-click Start, open Device Manager, expand Display adapters, right-click the Intel UHD or HD Graphics entry, choose Properties and read Driver Version on the Driver tab. Intel says it should match the version you downloaded."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Intel driver package covers your UHD or HD graphics?",
+      "body": [
+        "Intel's List of Drivers for Intel Graphics article maps each processor family to its download. The UHD name spans several generations, so UHD 630 on a 9th gen desktop and UHD 730 on a 12th gen desktop need different packages. Match your processor generation, not just the graphics name, to the right row."
+      ],
+      "table": {
+        "caption": "Intel driver packages for UHD and HD graphics on Windows 11 and 10",
+        "head": ["Your graphics", "Processors", "Package to download"],
+        "rows": [
+          ["UHD 710, 730, 750, 770 and UHD Graphics for 11th to 14th gen", "11th to 14th gen Core", "Intel 11th - 14th Gen Processor Graphics - Windows (ID 864990)"],
+          ["UHD 600, 605, 610, 615, 620, 630; HD 610 to 630; Iris Plus 640 to 655", "7th to 10th gen Core, plus related Atom, Pentium and Celeron", "Intel 7th-10th Gen Processor Graphics - Windows (ID 776137)"],
+          ["HD 515, 520, 530; Iris 550; Iris Pro 580", "6th gen Core", "Intel 6th Gen Processor Graphics - Windows (ID 762755), end of life"],
+          ["HD Graphics on 4th and 5th gen", "4th and 5th gen Core", "Intel Graphics Driver for Windows 10 [15.40], Windows 10 only"],
+          ["Arc graphics", "Core Ultra and Arc graphics cards", "Intel Arc Graphics - Windows (ID 785597)"]
+        ]
+      }
+    },
+    {
+      "h": "What does Intel's legacy support mean for UHD graphics?",
+      "body": [
+        "Since 27 July 2022, Intel has treated 6th to 10th gen processor graphics, which includes UHD 620 and UHD 630, as legacy. Intel's notice says it now provides software support for critical fixes and security vulnerabilities only, with quarterly releases or releases as needed, and no Day 0 game support. Since 19 September 2025 the same model applies to 11th to 14th gen graphics, including UHD 730 and UHD 770, on their own package.",
+        "6th gen graphics such as HD 520 reached end of life on 30 December 2022. Its last package, version 31.0.101.2115, is still downloadable, but Intel says it does not plan security updates for it. So if Driver & Support Assistant says your UHD or HD driver is current, you are probably already on the last release for your chip. For what the graphics can handle in games, see our [Intel UHD Graphics GPU equivalent](/intel-uhd-graphics-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "Intel HD Graphics driver for older PCs",
+      "body": [
+        "Intel's driver list shows the older HD Graphics packages under Windows 10, not Windows 11. On Windows 10, 6th gen chips with HD 520 or 530 also have the older Intel Graphics Driver for Windows [15.45], and 4th and 5th gen Core chips use Intel Graphics Driver for Windows 10 [15.40]. Intel says no newer graphics drivers will be released for Windows 7 and 8.1.",
+        "For these older chips, the laptop or PC maker's driver is often the better choice. Intel says that on 5th gen and older, a maker's driver can block the generic Intel driver, and forcing it with a clean install can cause instability or lost features."
+      ]
+    },
+    {
+      "h": "How do you install the UHD driver with Driver & Support Assistant?",
+      "body": [
+        "Intel calls Driver & Support Assistant (DSA) its recommended, automatic method. Download it from Intel's support site, run it, and it scans your PC and offers the matching graphics driver. Pick it, install it and restart.",
+        "If DSA shows Installing this Graphics driver from Intel may remove customizations from your computer manufacturer (OEM), it has found a laptop maker's driver. Read the next section before continuing. Our [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) guide covers the app in more detail."
+      ]
+    },
+    {
+      "h": "Laptop maker's driver or Intel's generic driver?",
+      "body": [
+        "Intel's install guide starts with: install the latest graphics driver from your computer manufacturer. Intel's download pages say its generic driver overwrites the maker's customized one, which may include platform-specific fixes and features, and that corporate customers should use the maker's driver.",
+        "A sensible order: install the newest driver from your laptop maker's support page, and use Intel's package only when the maker's version is old and you need a fix. If brightness, external displays, sleep or flickering problems appear afterward, reinstall the maker's latest driver."
+      ]
+    },
+    {
+      "h": "How do you fix the locked to manufacturer specification error?",
+      "body": [
+        "Intel's installer can stop with Your system has a driver that is locked to manufacturer specification and Exit code 1, or with The driver being installed is not validated for this computer. On 6th gen and newer, Intel says the cause is a non-DCH driver from the computer maker. Intel warns its fix removes the maker's customizations, so try a newer driver from the maker first."
+      ],
+      "list": [
+        "Download the Intel package for your processor generation from the table above.",
+        "Disconnect from the internet so Windows Update cannot reinstall the maker's driver.",
+        "Run the .exe and, at the install stage, click Customize.",
+        "Leave Execute a clean installation unticked.",
+        "When it finishes, click Optional reboot.",
+        "Reconnect, open Windows Update and check for updates, which can restore the maker's customizations if the maker has a DCH driver.",
+        "If you then see flickering, a blue screen or TDR errors, reinstall the latest driver from your laptop maker."
+      ]
+    },
+    {
+      "h": "How do you check your UHD driver version?",
+      "body": [
+        "Intel gives two ways. In Device Manager, expand Display adapters, right-click the Intel graphics entry, choose Properties and read Driver Version on the Driver tab; if more than one adapter is listed, check each. In Driver & Support Assistant, expand the Intel graphics entry under Devices and Drivers.",
+        "If the adapter shows as Microsoft Basic Display Adapter, no Intel driver is loaded, so install one using the steps above. Recent 7th to 10th gen releases are numbered 31.0.101 followed by four digits, such as 31.0.101.2145, while the 11th to 14th gen package uses 32.0.101 numbers."
+      ]
+    },
+    {
+      "h": "How do you roll back the UHD Graphics driver?",
+      "body": [
+        "Microsoft's steps: right-click Start, open Device Manager, expand Display adapters, right-click the Intel graphics, choose Properties, open the Driver tab, select Roll Back Driver, pick a reason, confirm with Yes and restart if asked. You need administrator rights, and the button only works if Windows kept the previous version.",
+        "Older downloads are limited. Since April 2026, Intel has removed 7th to 10th gen package versions older than 31.0.101.2141 from its Download Center, so the maker's support page may be the only source for an older driver. If Windows Update replaces your driver with an older one, Intel's fix is to install the newest driver over it: run the installer, choose Customize, leave Execute a clean installation unticked and click Optional reboot."
+      ]
+    },
+    {
+      "h": "UHD driver problems: when to clean install",
+      "body": [
+        "Intel suggests a clean installation when you get an error installing its graphics driver. It removes existing graphics drivers, resets Intel graphics settings to their defaults and clears the shader cache."
+      ],
+      "list": [
+        "Light reset: run the installer and tick Execute a clean installation.",
+        "If that checkbox is missing: disconnect from the internet, uninstall the Intel graphics in Device Manager with the delete-driver option ticked, restart, and confirm it shows as Microsoft Basic Display Adapter before installing.",
+        "If that still fails: Intel points to Display Driver Uninstaller (DDU); see [how to use DDU](/how-to-use-ddu/).",
+        "If a laptop also has an NVIDIA or AMD graphics chip, update that driver too; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Picking a package by the UHD name alone", "UHD 630 (7th to 10th gen) and UHD 730 (12th gen and later) use different Intel packages. Match the processor generation."],
+    ["Downloading the Arc driver for UHD graphics", "The Intel Arc Graphics package covers Arc cards and Core Ultra. UHD graphics on 7th to 14th gen use the generation packages."],
+    ["Overwriting a laptop maker's driver blindly", "Intel's generic driver replaces the maker's customized version. Check the maker's support page first."],
+    ["Ticking clean installation for every fix", "Intel's fixes for the locked-to-manufacturer error and Windows Update rollbacks both say to leave Execute a clean installation unticked."],
+    ["Expecting frequent updates", "UHD graphics on 6th to 14th gen are on Intel's legacy model: critical and security fixes only, with no Day 0 game drivers."]
+  ],
+  "bottomLine": "Match your processor generation to Intel's package: 7th to 10th gen UHD 620 and 630 use the 7th-10th Gen Processor Graphics driver, 11th to 14th gen UHD 730 and 770 use the 11th - 14th Gen package, and 6th gen HD 520 uses the end-of-life 6th Gen package. Or let Intel Driver & Support Assistant choose. Try your laptop maker's driver first, since Intel's overwrites it, and if the installer says the driver is locked to the manufacturer, install offline with Customize and clean installation unticked.",
+  "faqs": [
+    {"q": "Where do I download the Intel UHD Graphics 620 driver?", "a": "UHD 620 is on 7th to 10th gen Core processors, so it uses Intel's 7th-10th Gen Processor Graphics - Windows package, download ID 776137. Driver & Support Assistant can also install it, and your laptop maker's support page has its own version."},
+    {"q": "Which driver does Intel UHD Graphics 630 use?", "a": "UHD 630 on 8th to 10th gen Core uses the same 7th-10th Gen Processor Graphics package. Intel lists UHD 630 on that package's supported-products list."},
+    {"q": "Which driver does UHD Graphics 730 or 770 use?", "a": "These are on 12th to 14th gen processors, so they use the Intel 11th - 14th Gen Processor Graphics - Windows package, download ID 864990."},
+    {"q": "Does the Intel UHD Graphics driver work on Windows 11?", "a": "Yes. Intel lists Windows 11 versions 21H2 through 25H2 for both the 7th to 10th gen and the 11th to 14th gen packages. The 7th to 10th gen package also supports Windows 10 from version 1809."},
+    {"q": "Where is the Intel HD Graphics 520 driver?", "a": "HD 520 is 6th gen graphics. Intel's 6th Gen Processor Graphics - Windows package, version 31.0.101.2115, covers it, but it reached end of life on 30 December 2022 with no planned security updates."},
+    {"q": "Why is my UHD driver not updating?", "a": "You may already have the last release. Intel updates 6th to 14th gen graphics only for critical fixes and security issues. A laptop maker's customized driver can also make DSA warn about removing the maker's customizations."},
+    {"q": "What does locked to manufacturer specification mean?", "a": "Intel says a non-DCH driver from the computer maker is installed. Try the maker's latest driver first. Intel's workaround is to install offline, choose Customize, leave clean installation unticked and click Optional reboot."},
+    {"q": "Can I download an older 7th to 10th gen driver from Intel?", "a": "Only recent ones. In April 2026 Intel removed 7th to 10th gen package versions older than 31.0.101.2141 from its Download Center. Your laptop maker's support page may still offer older drivers."}
+  ],
+  "sources": [
+    "Intel support: List of Drivers for Intel Graphics (article 000090440)",
+    "Intel Download Center: Intel 7th-10th Gen Processor Graphics - Windows (download ID 776137), supported OS, supported products and OEM driver notes",
+    "Intel Download Center: Intel 11th - 14th Gen Processor Graphics - Windows (download ID 864990), supported OS and supported products",
+    "Intel Download Center: Intel 6th Gen Processor Graphics - Windows (download ID 762755), end-of-life notice and supported products",
+    "Intel support: Graphics Driver Support Update for 10th Generation and Older Intel Processor Graphics (article 000091662)",
+    "Intel support: Graphics Driver Support Update for 11th Generation through 14th Generation Intel Processor Graphics (article 000101986)",
+    "Intel support: removal of older Intel Arc and 7th-10th Gen graphics drivers from the Download Center (article 000102734)",
+    "Intel support: How to Install an Intel Graphics Driver in Windows 10 and Windows 11 (article 000005629)",
+    "Intel support: How to Identify Your Intel Graphics Driver Version in Windows 10 and Windows 11 (article 000005589)",
+    "Intel support: Graphics Driver Installation Error: Your system has a driver that is locked to manufacturer specification (article 000056629)",
+    "Intel support: Error Message: Computer Manufacturer Graphics Driver Detected (article 000005469)",
+    "Intel support: Windows Update Rolling Back Graphics Driver to a Previous Version (article 000087834)",
+    "Intel support: Clean Installation of Intel Graphics Drivers in Windows (article 000057389)",
+    "Microsoft support: Update, reinstall and roll back drivers through Device Manager in Windows"
+  ],
+  "related": ["intel-iris-xe-graphics-driver", "intel-uhd-graphics-gpu-equivalent", "how-to-update-intel-graphics-drivers", "intel-driver-and-support-assistant", "how-to-update-graphics-driver", "how-to-use-ddu", "intel-arc-drivers"]
+}
