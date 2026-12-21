@@ -1,0 +1,277 @@
+{
+  "slug": "intel-graphics-control-panel",
+  "published": "2026-12-21",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Graphics Control Panel: 3 Apps and How to Open Each",
+  "h1": "Intel Graphics Control Panel: Which App You Have and How to Open It",
+  "query": "intel graphics control panel",
+  "description": "Intel graphics settings live in 1 of 3 apps, by PC age and driver: Graphics Control Panel, Command Center or Graphics Software. How to open and get yours.",
+  "dek": "Intel has replaced its graphics control panel twice. Here is which of the 3 apps your PC uses, how to open it from Start or a hotkey, how to get it back when it is missing, and where the display, scaling, color and power settings are.",
+  "quickAnswer": "The Intel graphics control panel is now one of three apps. PCs with processors older than 6th Gen Intel Core and legacy drivers (15.45 and older) use the Intel Graphics Control Panel, which Intel lists as opening from Start or with Ctrl+Alt+F12. 6th Gen and newer PCs use Intel Graphics Command Center, a free Microsoft Store app. 11th Gen and newer processors and Intel Arc cards get Intel Graphics Software, installed automatically with driver 32.0.101.6325 or later. On any of them, press the Windows key and type Intel Graphics to find it.",
+  "intro": [
+    "Searching for the Intel graphics control panel usually means you want to change something simple: resolution, refresh rate, scaling for a game or monitor, colors or a battery setting. The catch is that Intel has changed the app twice. The classic Intel Graphics Control Panel was replaced by Intel Graphics Command Center on 6th Gen and newer processors, and Intel Graphics Software is now the app Intel develops for 11th Gen and newer processors and Arc graphics.",
+    "This page is about finding the right one and opening it. For full setup of the newer apps, see our guides to [Intel Graphics Command Center](/intel-graphics-command-center/) and [Intel Graphics Software](/intel-graphics-software/). If the app is missing because the driver is old or broken, [update the Intel graphics driver](/how-to-update-intel-graphics-drivers/) first."
+  ],
+  "stepsHeading": "How to Open the Intel Graphics Control Panel, Step by Step",
+  "steps": [
+    {
+      "h": "Search for it in Start",
+      "body": [
+        "Press the Windows key and type Intel Graphics. Depending on your PC, Start shows Intel Graphics Control Panel, Intel Graphics Command Center or Intel Graphics Software. Intel calls Start the method that is always available. If two Intel apps appear, the table below shows which one your hardware is meant to use."
+      ]
+    },
+    {
+      "h": "If Start finds nothing, check Installed apps",
+      "body": [
+        "Open Settings, Apps and search the list for Graphics. Intel's tip for the Command Center: search for Graphics, not Intel, because the registered trademark symbol in the app name stops a search for intel from matching. If the app is listed, try the Start search again; if it is not, install the right app as described below."
+      ]
+    },
+    {
+      "h": "Try the keyboard shortcut",
+      "body": [
+        "On the legacy Intel Graphics Control Panel, Intel lists Ctrl+Alt+F12. Intel Graphics Command Center uses Ctrl+Alt+F1, but its hotkey is off by default: open the app, go to System and turn on Enable System Hotkey first. Intel notes that PC makers can disable some hotkey functions, so a shortcut that does nothing is not proof the app is missing."
+      ]
+    },
+    {
+      "h": "Turn on the tray icon for next time",
+      "body": [
+        "In Intel Graphics Command Center, open Preferences, turn on System Tray and restart the PC. After that, right-click the Intel icon by the clock and choose Open App. You can also right-click any of the three apps in Start and choose Pin to Start or Pin to taskbar."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Intel Graphics Control Panel Does Your PC Use?",
+      "body": [
+        "It depends on the processor (or Arc card) and the graphics driver installed. To check the driver, right-click Start, open Device Manager, expand Display adapters, right-click the Intel adapter, choose Properties and read Driver Version on the Driver tab. [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) shows the same version under Devices and Drivers. Then match it against Intel's requirements:"
+      ],
+      "table": {
+        "caption": "The three Intel graphics settings apps, from Intel's support articles",
+        "head": [
+          "",
+          "Intel Graphics Control Panel",
+          "Intel Graphics Command Center",
+          "Intel Graphics Software"
+        ],
+        "rows": [
+          [
+            "Hardware",
+            "Older Intel graphics on legacy drivers",
+            "6th Gen Intel Core or newer (8th Gen or newer on Windows 11)",
+            "11th Gen Intel processor or newer, or an Intel Arc graphics card"
+          ],
+          [
+            "Driver",
+            "Legacy 15.45 series or older",
+            "25.20.100.6618 or newer",
+            "32.0.101.6325 WHQL or later"
+          ],
+          [
+            "Windows",
+            "Windows 7, 8.1 and 10",
+            "Windows 10 version 1709 or higher, Windows 11 version 21H2 or higher",
+            "Windows 10 and Windows 11 (see our Intel Graphics Software guide)"
+          ],
+          [
+            "Where it comes from",
+            "Bundled with the legacy driver",
+            "Microsoft Store (released November 2018)",
+            "Installed automatically with the driver (released November 2024)"
+          ],
+          [
+            "Status",
+            "No new features",
+            "Critical legacy fixes only",
+            "Active development"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Happened to the Old Intel Graphics Control Panel?",
+      "body": [
+        "Intel replaced it on 6th Gen and newer processors. Intel's support article on the missing control panel explains that after installing a Windows DCH graphics driver, the Intel Graphics Control Panel is gone and cannot be opened from the context menu or tray icon, because Intel Graphics Command Center has replaced it on those systems. Intel also says the Intel Graphics Settings desktop right-click option and the tray icon are no longer available with DCH drivers.",
+        "That is why the old right-click route stopped working for most people. The other points from Intel's notices:"
+      ],
+      "list": [
+        "Intel removed the Intel Graphics Control Panel from the Microsoft Store on March 16, 2021. PCs that already had it from the Store keep it.",
+        "PCs on legacy drivers labelled 15.45, 15.40, 15.36 or 15.33 are not affected, because the control panel is bundled with those driver packages.",
+        "The Store may still show a Redeem Code option for it. Intel says the option is not active and Intel is not providing codes.",
+        "The Command Center and the old control panel can sit on the same PC, but Intel encourages uninstalling the old one unless you need a feature only it has. The old layout cannot be restored inside the Command Center."
+      ]
+    },
+    {
+      "h": "How Do You Get the Intel Graphics Control Panel If It Is Missing?",
+      "body": [
+        "Install the app that matches your PC, not the old control panel:"
+      ],
+      "list": [
+        "6th Gen or newer Intel Core processor on a 25.x to 31.x driver: install Intel Graphics Command Center free from the Microsoft Store. Our [Intel Graphics Command Center guide](/intel-graphics-command-center/) has the install steps and fixes for an app that will not open.",
+        "11th Gen or newer processor or an Intel Arc card: install a current Intel graphics driver, version 32.0.101.6325 or later, and Intel says Intel Graphics Software installs with it automatically on supported systems. If it still does not appear, see our [Intel Graphics Software guide](/intel-graphics-software/).",
+        "Older processor on a legacy driver: the Intel Graphics Control Panel comes with the legacy driver package, so reinstall that driver. It is no longer offered in the Store.",
+        "Any PC: get drivers from Intel or your PC maker, not from third-party download sites. [How to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) covers both routes."
+      ]
+    },
+    {
+      "h": "Is Intel Graphics Settings the Same Thing?",
+      "body": [
+        "Mostly yes. Intel Graphics Settings is the name of the old desktop right-click entry, and many people use it for whichever Intel app they have. Intel says that right-click option is not available with DCH drivers, so on a modern PC, Intel graphics settings means Intel Graphics Command Center or Intel Graphics Software, opened from Start.",
+        "Windows also has its own Graphics page under Settings, System, Display, separate from Intel's apps. Our [Windows graphics settings guide](/windows-graphics-settings/) covers what is on it."
+      ]
+    },
+    {
+      "h": "Where Are the Common Settings?",
+      "body": [
+        "Menu names differ between the three apps. The paths below are the ones Intel documents for Intel Graphics Command Center, which most Intel laptops from the last several years use. Intel notes that what you see depends on your hardware and configuration."
+      ],
+      "table": {
+        "caption": "Common settings in Intel Graphics Command Center, per Intel support",
+        "head": [
+          "Setting",
+          "Where",
+          "What Intel says it does"
+        ],
+        "rows": [
+          [
+            "Resolution and refresh rate",
+            "Display",
+            "Sets each display's resolution and refresh rate, one of the jobs Intel lists for the app."
+          ],
+          [
+            "Scaling",
+            "Display, Scale",
+            "Options are Maintain Display Scaling, Custom, Centered, Stretched and Maintain Aspect Ratio. Centered, Stretched and Maintain Aspect Ratio only appear when you pick a resolution below the display's recommended one."
+          ],
+          [
+            "Color",
+            "Display, Color tab",
+            "Brightness, Color, Hue and Saturation sliders. The Default profile is locked, so click Custom first; Restore to Original Colors undoes it."
+          ],
+          [
+            "Dynamic Refresh Rate Switching",
+            "System, Power tab",
+            "Lowers the built-in screen's refresh rate to save power and battery. Needs a 10th Gen processor or newer and an embedded DisplayPort (eDP) panel."
+          ],
+          [
+            "Hotkey",
+            "System, Enable System Hotkey",
+            "Turns on the Ctrl+Alt+F1 shortcut that opens the app."
+          ],
+          [
+            "Tray icon",
+            "Preferences, System Tray",
+            "Adds the Intel icon by the clock after a restart."
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Stretch or Scale the Screen With Intel Graphics?",
+      "body": [
+        "In Intel Graphics Command Center, open Display and pick a resolution lower than the display's recommended one, then open the Scale menu and choose Stretched, Centered or Maintain Aspect Ratio. Intel removed those three options at the recommended resolution in build 1.100.2765.0, because they made no valid change there; only Maintain Display Scaling and Custom remain at that resolution.",
+        "Custom is for correcting overscan on an external display, such as a TV that crops the edges of the picture. Intel says Custom is not available for built-in laptop screens."
+      ]
+    },
+    {
+      "h": "What Does Intel Graphics Software Add?",
+      "body": [
+        "Intel Graphics Software is the app Intel actively develops. Intel says Arc Control is end of life and Intel Graphics Command Center gets only critical legacy fixes, so new features land in Intel Graphics Software. On its product page Intel lists display settings (display information, variable refresh rate, display color, display scaling modes and display power-saving features), per-game profiles, graphics tuning such as image sharpening, live telemetry, access to the latest drivers and, on select Arc cards, overclocking.",
+        "Intel warns that changing clock frequency or voltage may damage or shorten the life of components, and that warranties may not apply beyond specification. Its support contact is under Settings, Support, Contact Intel Support. Full setup, game profiles and fixes are in our [Intel Graphics Software guide](/intel-graphics-software/)."
+      ]
+    },
+    {
+      "h": "What About 11th to 14th Gen Intel Processors?",
+      "body": [
+        "Intel moved 11th through 14th Gen Intel processor graphics, including Tiger Lake, Alder Lake and Raptor Lake, to a legacy software support model on September 19, 2025. Intel says these get a separate driver package with quarterly releases and only critical fixes and security updates, while newer processors keep monthly updates. Use the driver Intel lists for your processor; on these PCs the settings app you see depends on which driver package is installed, so search Start for Intel Graphics to check."
+      ]
+    },
+    {
+      "h": "How Does It Compare With the NVIDIA Control Panel?",
+      "body": [
+        "NVIDIA has followed the same path: the classic [NVIDIA Control Panel](/nvidia-control-panel/) is retiring for GeForce drivers in favor of the NVIDIA App. On a laptop with Intel graphics plus an NVIDIA GPU, you can have both an Intel app and an NVIDIA app installed, each for its own graphics."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Hunting for the old control panel on a new PC",
+      "On 6th Gen and newer processors with a DCH driver, Intel says Intel Graphics Command Center has replaced the Intel Graphics Control Panel. Install the Command Center, or use Intel Graphics Software on 11th Gen and newer or Arc."
+    ],
+    [
+      "Trying to redeem the control panel in the Store",
+      "Intel removed it from the Microsoft Store on March 16, 2021. The Redeem Code button that may still show is not active, and Intel gives out no codes."
+    ],
+    [
+      "Assuming a dead hotkey means the app is missing",
+      "The Command Center hotkey is off by default, and Intel says PC makers can disable hotkey functions. Search Start for Intel Graphics before reinstalling anything."
+    ],
+    [
+      "Downloading a control panel from a mirror site",
+      "Intel's apps come with the driver or from the Microsoft Store. Repackaged copies from download sites can be old or tampered with."
+    ]
+  ],
+  "bottomLine": "The Intel graphics control panel is now one of three apps. The legacy Intel Graphics Control Panel only comes with legacy 15.45-series and older drivers; 6th Gen and newer PCs use Intel Graphics Command Center from the Microsoft Store; 11th Gen and newer processors and Arc cards get Intel Graphics Software with driver 32.0.101.6325 or later. Open any of them by typing Intel Graphics in Start. Resolution, scaling and color are under Display, and power options such as Dynamic Refresh Rate Switching are under System, Power in the Command Center.",
+  "faqs": [
+    {
+      "q": "How do I open the Intel Graphics Control Panel?",
+      "a": "Press the Windows key and type Intel Graphics. Intel lists Start and the Ctrl+Alt+F12 shortcut for the legacy control panel. On 6th Gen and newer PCs, Start opens Intel Graphics Command Center or Intel Graphics Software instead."
+    },
+    {
+      "q": "Why is the Intel Graphics Control Panel missing?",
+      "a": "On 6th Gen and newer processors, Intel says the control panel is replaced by Intel Graphics Command Center once a Windows DCH driver is installed, and its right-click entry and tray icon go with it. Install the Command Center from the Microsoft Store, or use Intel Graphics Software on 11th Gen and newer or Arc."
+    },
+    {
+      "q": "Can I still download the Intel Graphics Control Panel?",
+      "a": "Not from the Microsoft Store. Intel removed it on March 16, 2021. It still comes bundled with legacy drivers in the 15.45, 15.40, 15.36 and 15.33 series, and PCs that installed it from the Store earlier keep it."
+    },
+    {
+      "q": "What is the Intel Graphics Command Center shortcut key?",
+      "a": "Ctrl+Alt+F1, but it is off by default. Open the app, go to System and turn on Enable System Hotkey. Intel notes PC makers can disable hotkey functions."
+    },
+    {
+      "q": "Does Ctrl+Alt+F12 still work?",
+      "a": "Intel lists Ctrl+Alt+F12 for the Intel Graphics Control Panel. On PCs that use Intel Graphics Command Center or Intel Graphics Software, open the app from Start instead, and PC makers can disable hotkeys."
+    },
+    {
+      "q": "Which Intel graphics app do I need for Arc graphics?",
+      "a": "Intel Graphics Software. Intel says it installs automatically with driver 32.0.101.6325 or later on 11th Gen and newer processors and Intel Arc cards, and it is the app Intel still adds features to."
+    },
+    {
+      "q": "Why can I not choose Stretched or Maintain Aspect Ratio?",
+      "a": "In Intel Graphics Command Center build 1.100.2765.0 and later, those options only appear when the display is set below its recommended resolution. Pick a lower resolution in Display, then open the Scale menu."
+    },
+    {
+      "q": "Is the Intel Graphics Control Panel free?",
+      "a": "Yes. All three Intel apps are free: the control panel comes with legacy drivers, the Command Center is free in the Microsoft Store and Intel Graphics Software installs with the driver."
+    }
+  ],
+  "sources": [
+    "Intel support: Differences Between Intel Arc Control, Intel Graphics Command Center, and the Intel Graphics Control Panel (000088086)",
+    "Intel support: Intel Graphics Control Panel Missing After Updating to a Windows DCH Graphics Driver (000037170)",
+    "Intel support: Discontinuation of the Intel Graphics Control Panel from the Microsoft Store (000058733)",
+    "Intel support: How to Open the Intel Graphics Command Center in Windows 10/11 (000058396)",
+    "Intel support: Intel Graphics Command Center frequently asked questions (000032768)",
+    "Intel support: Intel Graphics Software frequently asked questions (000100501)",
+    "Intel support: What are the minimum requirements to install the Intel Graphics Software? (000102230)",
+    "Intel Graphics Software product page (features and overclocking warning)",
+    "Intel support: Scale Options Are No Longer Available After Updating the Intel Graphics Command Center (000057700)",
+    "Intel support: How to Adjust Color Settings Using the Intel Graphics Command Center (000058395)",
+    "Intel support: How to Enable Dynamic Refresh Rate Switching (000057188)",
+    "Intel support: How to Identify Your Intel Graphics Driver Version in Windows 10 and Windows 11 (000005589)",
+    "Intel support: Graphics Driver Support Update for 11th Generation through 14th Generation Intel Processor Graphics (000101986)"
+  ],
+  "products": [
+    "arc-b580"
+  ],
+  "related": [
+    "intel-graphics-command-center",
+    "intel-graphics-software",
+    "how-to-update-intel-graphics-drivers",
+    "nvidia-control-panel",
+    "windows-graphics-settings",
+    "intel-driver-and-support-assistant",
+    "how-to-check-what-graphics-card-i-have"
+  ]
+}

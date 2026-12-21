@@ -1,0 +1,254 @@
+{
+  "slug": "shared-gpu-memory",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-21",
+  "title": "Shared GPU Memory: What the 2 Task Manager Numbers Mean",
+  "h1": "Shared GPU Memory",
+  "query": "shared gpu memory",
+  "description": "Shared GPU memory is system RAM, up to 50% of it, that Windows lets a GPU use. Dedicated memory is VRAM. Here is what Intel says about getting more of it.",
+  "dek": "What Shared GPU memory and Dedicated GPU memory mean in Task Manager and DxDiag, how Intel integrated graphics borrow system RAM, why a graphics card with its own VRAM also lists shared memory, and what Intel says about increasing VRAM.",
+  "quickAnswer": "Shared GPU memory is ordinary system RAM that the GPU can use when it needs it. Microsoft says Windows lets a GPU use up to half of physical memory at any instant, so a PC with 16GB of RAM shows about 8GB of shared GPU memory. That figure is a limit, not RAM taken away from Windows. Dedicated GPU memory is memory reserved for the GPU: the VRAM on a graphics card, or, on Intel integrated graphics, a small nominal figure (128MB by default) that Intel says the driver reports for compatibility. Intel says integrated graphics has no dedicated memory of its own, and that adding RAM or a BIOS option, where offered, is how the limit changes.",
+  "intro": [
+    "This guide is for anyone who opened Task Manager, clicked a GPU on the Performance tab and wondered why it lists both Dedicated GPU memory and Shared GPU memory, or why a laptop with Intel graphics seems to have only 128MB of video memory. It is also for anyone searching for how to increase VRAM on integrated graphics.",
+    "We explain the two numbers the way Microsoft's DirectX team defines them, how Intel integrated graphics share system RAM according to Intel's support pages, why a discrete graphics card also shows shared memory, and what Intel says you can and cannot change. To find out which GPU you have first, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+  ],
+  "stepsHeading": "How to Check Shared and Dedicated GPU Memory, Step by Step",
+  "steps": [
+    {
+      "h": "Open the GPU page in Task Manager",
+      "body": [
+        "Right-click the taskbar and select Task Manager, then open the Performance tab. Each GPU appears as GPU 0, GPU 1 and so on; Microsoft says GPUs are ordered by their physical location (PCI bus, device and function). A laptop with Intel graphics and a GeForce or Radeon chip shows two GPUs.",
+        "Select a GPU to see Dedicated GPU memory and Shared GPU memory, each shown as the amount in use against the amount available. Microsoft says Task Manager's GPU data needs a driver that supports WDDM 2.0 or later, so a very old or missing driver can hide the GPU page."
+      ]
+    },
+    {
+      "h": "Check the driver model and memory in DxDiag",
+      "body": [
+        "Microsoft's support page says to type dxdiag in the taskbar search box and select it. On the Display tab, the Drivers section lists the Driver Model, which is where Microsoft says to check your WDDM version.",
+        "Intel says the way to verify current VRAM on Intel graphics is the Dedicated Memory value in the Display Devices section of the DxDiag report. Select Save All Information to save that report as a text file if a support agent asks for it."
+      ]
+    },
+    {
+      "h": "See which apps use GPU memory",
+      "body": [
+        "In Task Manager's Details tab, right-click a column header, select Show columns and add Dedicated GPU memory or Shared GPU memory. Microsoft warns that per-process figures count memory shared between processes for each of them, so adding up the column overstates real use, and that system processes such as dwm.exe can look larger than they are.",
+        "For an accurate total, use the Performance tab. Microsoft Learn documents a known Windows 10 issue where the per-process Dedicated GPU memory value in Details can climb by about 100MB each time an app rebuilds its resources, while the Performance tab keeps showing the expected value."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is Shared GPU Memory?",
+      "body": [
+        "Microsoft's DirectX team defines shared memory as normal system memory that can be used by either the GPU or the CPU. It is flexible: the same RAM serves Windows and apps when the GPU does not need it.",
+        "Windows sets a ceiling. Microsoft says the GPU is only allowed to use half of physical memory at any given instant, and that the shared figure in Task Manager is the shared system memory the GPU is currently using against that limit. That is why the Shared GPU memory total is almost always half of the RAM Windows sees: 8GB on a 16GB PC, 16GB on a 32GB PC.",
+        "The total is not reserved. Intel says the same of its Shared System Memory figure: it is the limit of how much system memory Windows allows graphics to use at one time, not memory permanently set aside. Seeing 8GB of shared GPU memory does not mean Windows has lost 8GB of RAM."
+      ]
+    },
+    {
+      "h": "What Is Dedicated GPU Memory?",
+      "body": [
+        "Microsoft defines dedicated memory as memory that is exclusively reserved for use by the GPU and managed by the Windows video memory manager. On a discrete graphics card, Microsoft says this is the VRAM on the card, so an 8GB card shows about 8GB of dedicated GPU memory.",
+        "On integrated graphics it is different. Microsoft notes that some integrated GPUs reserve memory from main RAM in the firmware or during driver start-up, and that many integrated GPUs rely on shared memory instead. Intel says its integrated graphics has no separate memory bank; the driver works with Windows to share system memory between the CPU and GPU as the workload changes."
+      ],
+      "table": {
+        "caption": "Dedicated and shared GPU memory, per Microsoft and Intel",
+        "head": [
+          "Term",
+          "What it is",
+          "Typical value",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Dedicated GPU memory (graphics card)",
+            "VRAM on the card, reserved for the GPU",
+            "The card's VRAM size",
+            "Microsoft DirectX blog"
+          ],
+          [
+            "Dedicated video memory (Intel integrated)",
+            "A nominal figure the driver reports for compatibility",
+            "128MB by default",
+            "Intel graphics memory FAQ"
+          ],
+          [
+            "Shared GPU memory",
+            "System RAM the GPU or CPU can use",
+            "Half of physical RAM (limit, not reserved)",
+            "Microsoft DirectX blog, Intel"
+          ],
+          [
+            "Per-process GPU memory (Details tab)",
+            "Private plus cross-process shared memory",
+            "Sums to more than real use",
+            "Microsoft DirectX blog"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Intel Integrated Graphics Use System RAM",
+      "body": [
+        "Intel Iris Xe, UHD Graphics and the Arc graphics built into Core Ultra processors all draw on system RAM. Intel's graphics memory FAQ says integrated graphics does not use a separate memory bank, and that the driver and Windows divide memory between the CPU and GPU based on current demand.",
+        "The 128MB figure that confuses many owners is explained by Intel directly. By default, Intel says the driver reports 128MB of Dedicated Video Memory, which Intel calls fictitious, for compatibility with applications that do not handle unified memory correctly.",
+        "Intel's limit table for current processors reads the same for every recent generation: limited by the OS to one-half of system memory. That covers Core Ultra Series 1 and Series 2 graphics, Iris Xe, UHD Graphics for 10th and 11th Gen and later, UHD 600 to 770 and the older HD 500 and HD 600 parts. Older chips had fixed caps, such as up to 2048MB for HD 4600 and Iris Pro 5200, and up to 1792MB for HD 4000. Intel adds that your PC maker can change features that lower the real maximum.",
+        "Intel also says you cannot set how much graphics memory a single app gets. Memory is allocated dynamically to balance the needs of Windows and every running app. Where a PC lets you change the maximum, Intel says the BIOS option is usually called VRAM or Dynamic Video Memory Technology (DVMT). For how much gaming performance that memory delivers, see our [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) and [Intel UHD Graphics GPU equivalent](/intel-uhd-graphics-gpu-equivalent/) pages."
+      ],
+      "table": {
+        "caption": "Maximum graphics memory on Intel integrated graphics, per Intel",
+        "head": [
+          "Intel graphics",
+          "Maximum graphics memory"
+        ],
+        "rows": [
+          [
+            "Core Ultra Series 1 and 2 (including Arc graphics), Iris Xe, UHD 710 to 770, UHD for 10th and 11th Gen",
+            "Limited by OS to half of system memory"
+          ],
+          [
+            "UHD 600 to 630, Iris Plus 640 to 655, HD 610 to 630, Iris Pro 580, HD 515 to 530, HD 5500 and 6000",
+            "Limited by OS to half of system memory"
+          ],
+          [
+            "Iris Pro 5200, Iris 5100, HD 4200 to 5000",
+            "Up to 2048MB"
+          ],
+          [
+            "HD 2500 and HD 4000",
+            "Up to 1792MB"
+          ],
+          [
+            "Atom Z2700, E3800, Z3700 and N3000 series",
+            "Up to 748.5MB"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Can You Increase VRAM on Integrated Graphics? 3 Things Intel Says",
+      "body": [
+        "There is no Windows setting for it. Intel says there is no way to preset VRAM to a specific value on Intel graphics; you can only limit the maximum memory it can take. Intel also says users cannot control how much graphics memory a single application uses.",
+        "1. Add RAM. Intel says adding physical memory increases graphics memory on processor graphics from 5th-generation Intel Core processors onward, because the limit is half of system memory. Earlier generations usually reached their ceiling at 4GB of system memory.",
+        "2. Check the BIOS, if your PC offers the option. Intel says the option to adjust maximum graphics memory is usually in the BIOS, typically named VRAM or Dynamic Video Memory Technology (DVMT), with values that can typically be set to 128MB, 256MB or maximum DVMT. Other values depend on the motherboard maker and installed RAM, and not every system has the option, so Intel points you to your motherboard or PC maker. Our guide on [how to enter the BIOS](/how-to-enter-bios/) covers getting into the firmware menu. Leave settings you do not recognize, such as IGD Aperture Size, at their defaults: Intel says that one is an address window, not the total graphics memory, and that changing it may result in varied system performance.",
+        "3. Use dual-channel memory. This does not add VRAM, but it matters for how integrated graphics perform. Intel says Iris Xe Graphics capability requires dual-channel memory and that on a single-channel system Iris Xe functions as Intel UHD Graphics. Intel says the same kind of thing about Arc graphics on Core Ultra, where its graphics memory FAQ notes select H-series systems need at least 16GB of dual-channel memory and PC maker enablement. Intel's gaming troubleshooting article also lists using dual memory channels to maximize performance on Intel graphics."
+      ],
+      "table": {
+        "caption": "Ways to get more graphics memory on Intel integrated graphics",
+        "head": [
+          "Option",
+          "What Intel says",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Add system RAM",
+            "Increases graphics memory on 5th Gen Core and later",
+            "Raises the half-of-RAM limit"
+          ],
+          [
+            "BIOS VRAM or DVMT option",
+            "Usually in the BIOS; typically 128MB, 256MB or maximum DVMT; not on all systems",
+            "Changes the maximum, where offered"
+          ],
+          [
+            "Dual-channel memory",
+            "Required for Iris Xe; single-channel runs as UHD Graphics",
+            "Performance and feature level, not more VRAM"
+          ],
+          [
+            "A Windows or driver setting",
+            "No per-app control; no way to preset VRAM",
+            "Not available"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Does a Graphics Card Also Show Shared GPU Memory?",
+      "body": [
+        "Microsoft says both discrete and integrated GPUs can make use of shared memory. A GeForce, Radeon or Arc card has its own VRAM, shown as Dedicated GPU memory, but Windows still lets it use system RAM up to the same half-of-physical-memory limit. So a PC with a 12GB card and 32GB of RAM shows about 12GB dedicated and about 16GB shared for that GPU.",
+        "Microsoft also explains that video memory is fully virtualized on Windows and limited only by the system commit limit, so apps can allocate more video memory than the shared limit; the video memory manager moves pages in and out to keep the GPU within its budget. Shared memory is ordinary RAM, so it is not a substitute for VRAM on the card. If a game needs more VRAM than your card has, the fix is a card with more memory, which our [integrated graphics equivalents](/integrated-graphics-equivalents/) and GPU equivalents pages can help you compare.",
+        "A shared GPU memory figure that is not zero on a graphics card is normal. It does not mean the card is faulty or that Windows is using the integrated GPU instead. To choose which GPU an app uses, see our [Windows graphics settings](/windows-graphics-settings/) guide."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Thinking shared GPU memory is RAM you have lost",
+      "Microsoft and Intel both describe the shared figure as a limit on how much RAM the GPU may use, not memory set aside. Windows and apps use that RAM whenever the GPU does not need it."
+    ],
+    [
+      "Treating 128MB as the real limit on Intel graphics",
+      "Intel says the 128MB Dedicated Video Memory figure is a nominal value reported for compatibility. Intel integrated graphics on current processors can use up to half of system memory."
+    ],
+    [
+      "Adding up the Details tab to measure GPU memory",
+      "Microsoft says per-process figures count shared memory once for each process that uses it, so the column total is higher than real use. Use the Performance tab for the GPU's actual usage."
+    ],
+    [
+      "Running one stick of RAM in a laptop with Iris Xe",
+      "Intel says Iris Xe Graphics needs dual-channel memory and runs as UHD Graphics on single-channel systems. Adding a second module, where the laptop has a free slot, matters more than any memory setting."
+    ],
+    [
+      "Changing unfamiliar BIOS graphics options",
+      "Intel says only some systems offer a VRAM or DVMT option, and that IGD Aperture Size is not the total graphics memory. Check your PC maker's documentation before changing firmware settings."
+    ]
+  ],
+  "bottomLine": "Shared GPU memory is system RAM the GPU may use, capped by Windows at half of physical memory, and it is a limit rather than RAM taken away. Dedicated GPU memory is the VRAM on a graphics card, or a nominal 128MB that Intel's driver reports for integrated graphics. Intel says you cannot set VRAM directly in Windows: adding RAM raises the limit on 5th Gen Core and later, some BIOSes offer a VRAM or DVMT maximum, and dual-channel memory is needed for Iris Xe to run as Iris Xe. A graphics card showing shared memory is normal.",
+  "faqs": [
+    {
+      "q": "What is shared GPU memory?",
+      "a": "It is normal system RAM that the GPU or CPU can use. Microsoft says Windows lets a GPU use up to half of physical memory at any instant, and Task Manager shows how much of that limit the GPU is currently using."
+    },
+    {
+      "q": "Why is my shared GPU memory half of my RAM?",
+      "a": "Because that is the Windows limit. Microsoft says the GPU is only allowed to use half of physical memory at any given instant, so a 16GB PC shows about 8GB of shared GPU memory."
+    },
+    {
+      "q": "Does shared GPU memory take RAM away from Windows?",
+      "a": "No. Intel describes the shared figure as the limit of how much system memory graphics can use at one time, not a permanent reservation. The RAM stays available to Windows and apps when the GPU does not need it."
+    },
+    {
+      "q": "What is the difference between dedicated and shared GPU memory?",
+      "a": "Microsoft says dedicated memory is reserved for the GPU, which on a graphics card is its VRAM, while shared memory is ordinary system RAM that either the GPU or the CPU can use."
+    },
+    {
+      "q": "How do I increase VRAM on Intel integrated graphics?",
+      "a": "Intel says there is no way to preset VRAM to a specific value. On 5th Gen Core and later, adding RAM raises the half-of-RAM limit, and some BIOSes offer a VRAM or DVMT option with values such as 128MB, 256MB or maximum DVMT."
+    },
+    {
+      "q": "Why does Intel graphics show only 128MB of dedicated memory?",
+      "a": "Intel says its driver reports 128MB of Dedicated Video Memory by default for compatibility with applications that do not handle unified memory correctly. The graphics can actually use up to half of system memory on current processors."
+    },
+    {
+      "q": "Why does my NVIDIA or AMD card show shared GPU memory?",
+      "a": "Microsoft says both discrete and integrated GPUs can use shared system memory. The card's own VRAM is listed as dedicated memory, and Windows also allows it to use RAM up to half of physical memory."
+    },
+    {
+      "q": "Why is there no GPU page in Task Manager?",
+      "a": "Microsoft says Task Manager's GPU data needs a driver that supports WDDM 2.0 or later. Check the Driver Model on DxDiag's Display tab and install the current driver from your GPU maker."
+    }
+  ],
+  "sources": [
+    "Microsoft DirectX Developer Blog: GPUs in the Task Manager",
+    "Microsoft Learn: GPU Process Memory counters report incorrect value",
+    "Microsoft Support: Open and run DxDiag.exe",
+    "Intel Support: How to Adjust Dedicated Video Memory for Intel Graphics",
+    "Intel Support: Frequently Asked Questions for Intel Graphics Memory on Windows 10 and Windows 11",
+    "Intel Support: What is IGD Aperture Size?",
+    "Intel Support: Why Does an Intel Iris Xe Graphics Eligible System Show It Is Using Intel UHD Graphics?",
+    "Intel Support: Performance Issues Encountered While Gaming with Intel Graphics"
+  ],
+  "related": [
+    "integrated-graphics-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "intel-uhd-graphics-gpu-equivalent",
+    "how-to-check-what-graphics-card-i-have",
+    "windows-graphics-settings",
+    "how-to-enter-bios",
+    "how-to-update-intel-graphics-drivers"
+  ]
+}
