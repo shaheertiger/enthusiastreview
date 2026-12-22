@@ -1,0 +1,174 @@
+{
+  "slug": "intel-hd-graphics-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-22",
+  "title": "Intel HD Graphics Equivalent: 620, 520, 630 and 4000 Compared",
+  "h1": "Intel HD Graphics Equivalent",
+  "query": "intel hd graphics",
+  "description": "Intel HD Graphics 620 has 24 execution units, a quarter of Iris Xe, and plays roughly like a GeForce 910M to 920M. See HD 520, 530, 630 and 4000 specs too.",
+  "dek": "What Intel HD Graphics is, the clocks Intel lists for the HD 620, 520, 530, 630 and 4000, which processors have them, roughly where each lands against NVIDIA, and what it can and cannot run.",
+  "quickAnswer": "Intel HD Graphics is the integrated graphics in 6th and 7th gen Intel Core processors (HD 520, 530, 620, 630) and in older chips such as 3rd gen Core (HD 4000). The HD 520, 530, 620 and 630 all have 24 execution units (EUs), a quarter of the 96 in the full Iris Xe, and Intel ARK lists them at 1.00 to 1.15 GHz. Notebookcheck places the HD 620 between a laptop GeForce 910M and 920M. All of them sit well below a desktop GT 1030: fine for office work, video and light older games at low settings, not for demanding new games.",
+  "intro": [
+    "Intel HD Graphics is the integrated GPU built into most Intel Core processors up to the 7th generation. The best-known version is the HD Graphics 620, found in 7th gen Core i3, i5 and i7 U-series laptops such as the Core i5-7200U and Core i7-7500U. Desktop chips of the same era carry the HD 530 (6th gen) and HD 630 (7th gen), and many 3rd gen laptops and desktops carry the older HD 4000. Like all integrated graphics, it uses system memory instead of its own video memory.",
+    "This page lists the specs Intel publishes on its ARK product pages for example processors with each version, then matches each one roughly to NVIDIA graphics. The matches are approximate. They come from Intel's published execution-unit counts and clocks and from Notebookcheck's GPU pages, not from hands-on use, and this page gives no frame-rate figures. To find out which version your PC has, see [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+  ],
+  "sections": [
+    {
+      "h": "What Is Intel HD Graphics?",
+      "body": [
+        "HD Graphics is the name Intel used for its mainstream integrated GPUs before it switched to UHD Graphics with most 8th gen chips. The number identifies the version: four-digit names such as HD 4000 belong to older generations, while three-digit names arrived with 6th gen Skylake, where Intel's own Gen9 architecture whitepaper notes that graphics product naming changed from four digits to three. The 500 series (HD 510, 520, 530) belongs to 6th gen Core and the 600 series (HD 610, 615, 620, 630) to 7th gen Core.",
+        "A higher number within one generation usually means a faster or higher-clocked version, but the number is not a performance score across generations. The HD 620 is not much faster than the HD 520: Notebookcheck says its performance is very similar. Both are the 24 EU GT2 configuration, and Intel ARK lists a 1.00 GHz maximum graphics clock for both the HD 520 in the Core i5-6200U and the HD 620 in the Core i5-7200U.",
+        "The graphics borrow system RAM. Intel ARK lists a maximum graphics video memory of 32 GB for the HD 520 and HD 620 in laptop chips and 64 GB for the HD 530 and HD 630 in the Core i7-6700K and i7-7700K, but that is a ceiling, not memory set aside for graphics. Speed depends heavily on the memory in the PC, so two laptops with the same HD 620 can perform differently, especially if one runs a single memory module. Our [shared GPU memory](/shared-gpu-memory/) guide explains how that sharing works."
+      ]
+    },
+    {
+      "h": "Intel HD Graphics Specs by Version (Intel ARK)",
+      "body": [
+        "The table lists the graphics clocks and display support that Intel ARK shows for example processors with each HD version. ARK does not list an execution-unit count on these pages, so the EU column comes from Intel's Gen9 architecture whitepaper (24 EUs for the HD 530), Intel's Kaby Lake graphics developer reference (24 EUs for the GT2 configuration) and Notebookcheck's GPU pages. The clock depends on the processor, so the same HD name can run at slightly different speeds in different chips."
+      ],
+      "table": {
+        "caption": "Intel HD Graphics specs from Intel ARK, by example processor",
+        "head": ["Graphics", "Example processor", "Launch", "Execution units", "Base / max dynamic frequency", "Displays"],
+        "rows": [
+          ["HD 620", "Core i5-7200U (15 W laptop)", "Q3 2016", "24 (Notebookcheck; Intel Kaby Lake GT2)", "300 MHz / 1.00 GHz", "3"],
+          ["HD 620", "Core i7-7500U (15 W laptop)", "Q3 2016", "24 (Notebookcheck; Intel Kaby Lake GT2)", "300 MHz / 1.05 GHz", "3"],
+          ["HD 520", "Core i5-6200U (15 W laptop)", "Q3 2015", "24 (Notebookcheck)", "300 MHz / 1.00 GHz", "3"],
+          ["HD 530", "Core i7-6700K (desktop)", "Q3 2015", "24 (Intel Gen9 whitepaper)", "350 MHz / 1.15 GHz", "3"],
+          ["HD 630", "Core i7-7700K (desktop)", "Q1 2017", "24 (Notebookcheck; Intel Kaby Lake GT2)", "350 MHz / 1.15 GHz", "3"],
+          ["HD 4000", "Core i7-3770K (desktop)", "Q2 2012", "16 (Notebookcheck)", "650 MHz / 1.15 GHz", "3"],
+          ["HD 4000", "Core i5-3210M (35 W laptop)", "Q2 2012", "16 (Notebookcheck)", "650 MHz / 1.10 GHz", "3"]
+        ]
+      }
+    },
+    {
+      "h": "Intel HD Graphics Equivalent: NVIDIA Match by Version",
+      "body": [
+        "For a reference point, the full Iris Xe with 96 execution units lands roughly at a desktop GT 1030 or a laptop MX350, as our [Iris Xe page](/intel-iris-xe-gpu-equivalent/) explains. The HD 520, 530, 620 and 630 have a quarter of those execution units at similar or lower clocks, and the HD 4000 has 16 units on an older design. That is why every HD version sits well under the GT 1030 tier.",
+        "The NVIDIA matches below come from Notebookcheck's GPU pages, which compare against old laptop GeForce chips rather than current cards. The HD 630 row is our estimate from Notebookcheck's note that it should be fairly similar to the HD 530. Treat all of them as tiers, not exact matches. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel HD Graphics against NVIDIA and Iris Xe, gaming tier, approximate",
+        "head": ["HD version", "Execution units", "Closest NVIDIA GPU (Notebookcheck)", "Against a desktop GT 1030", "Against Iris Xe 96 EU"],
+        "rows": [
+          ["HD 620", "24", "Between GeForce 910M and 920M", "Well below", "Far slower"],
+          ["HD 520", "24", "Similar to GeForce 820M (in the Core i7-6600U)", "Well below", "Far slower"],
+          ["HD 530", "24", "Fastest desktop versions compete with GeForce 920M", "Well below", "Far slower"],
+          ["HD 630", "24", "Fairly similar to HD 530, so about the 920M tier (estimate)", "Well below", "Far slower"],
+          ["HD 4000", "16", "Fast quad-core desktop versions on a level with GeForce GT 330M", "Far below", "Far slower"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel HD Graphics 620 Equivalent?",
+      "body": [
+        "The HD Graphics 620 is the graphics in 7th gen (Kaby Lake) U-series laptop processors. Intel ARK lists it in the Core i5-7200U at a 300 MHz base and 1.00 GHz maximum dynamic frequency, and in the Core i7-7500U at up to 1.05 GHz, both 15 W chips. Notebookcheck describes it as the GT2 version of the Kaby Lake GPU with 24 unified pipelines, clocked at up to 1050 MHz depending on the processor.",
+        "Notebookcheck places the HD 620 between a GeForce 910M and a 920M, both old entry-level NVIDIA laptop GPUs, and says only some less demanding games such as Farming Simulator 17 run fluently at low detail. In desktop terms, it is far below a GT 1030. Intel ARK lists DirectX 12, OpenGL 4.5, Quick Sync Video, 4K output at 60 Hz over DisplayPort and support for three displays.",
+        "Its direct successor is the UHD Graphics 620 in 8th gen laptops. Intel's support article comparing the UHD 620 with Iris Plus lists the UHD 620 at 1.00 to 1.15 GHz, a little above the 1.00 to 1.05 GHz ARK lists for the HD 620 chips above, and Intel counts 24 execution units in UHD Graphics, the same as the HD 620. The two are in the same tier; our [Intel UHD Graphics equivalent](/intel-uhd-graphics-gpu-equivalent/) page covers the UHD versions."
+      ]
+    },
+    {
+      "h": "What Is the Intel HD 520, 530 and 630 Equivalent?",
+      "body": [
+        "The HD 520 is the 6th gen (Skylake) laptop version, in chips such as the Core i5-6200U, where Intel ARK lists a 1.00 GHz maximum frequency. Notebookcheck says it offers 24 execution units and should perform similar to a dedicated GeForce 820M in the Core i7-6600U, handling games of its era at low settings.",
+        "The HD 530 is in 6th gen desktop chips such as the Core i7-6700K, where ARK lists 350 MHz base and 1.15 GHz maximum. Intel's Gen9 architecture whitepaper describes the HD 530 in the i7-6700K as a one-slice design with three subslices of eight EUs, 24 EUs in total. Notebookcheck says the fastest desktop versions can compete with a dedicated GeForce 920M.",
+        "The HD 630 is the 7th gen desktop and quad-core laptop version, in chips such as the Core i7-7700K, where ARK also lists 350 MHz base and 1.15 GHz maximum. Notebookcheck counts 24 execution units, says it should be fairly similar to the HD 530 and calls it suited only to low-demanding games such as Overwatch or Farming Simulator 2017 at low details."
+      ],
+      "table": {
+        "caption": "Intel HD Graphics by generation, from Intel ARK",
+        "head": ["Generation", "Example chip", "Graphics", "Max dynamic frequency", "DirectX (ARK)", "Memory support"],
+        "rows": [
+          ["3rd gen (Ivy Bridge)", "Core i7-3770K", "HD 4000", "1.15 GHz", "Not listed (DirectX 11 per Notebookcheck)", "DDR3 1333/1600"],
+          ["6th gen (Skylake)", "Core i5-6200U", "HD 520", "1.00 GHz", "12", "DDR4-2133, LPDDR3-1866, DDR3L-1600"],
+          ["6th gen (Skylake)", "Core i7-6700K", "HD 530", "1.15 GHz", "12", "DDR4-1866/2133, DDR3L-1333/1600"],
+          ["7th gen (Kaby Lake)", "Core i5-7200U", "HD 620", "1.00 GHz", "12", "DDR4-2133, LPDDR3-1866, DDR3L-1600"],
+          ["7th gen (Kaby Lake)", "Core i7-7700K", "HD 630", "1.15 GHz", "12", "DDR4-2133/2400, DDR3L-1333/1600"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel HD Graphics 4000 Equivalent?",
+      "body": [
+        "The HD 4000 is the graphics in many 3rd gen (Ivy Bridge) Core i5 and i7 chips from 2012, such as the desktop Core i7-3770K and the laptop Core i5-3210M. Intel ARK lists a 650 MHz base clock and a maximum dynamic frequency of 1.15 GHz in the i7-3770K and 1.10 GHz in the i5-3210M, with support for three displays.",
+        "Notebookcheck lists 16 unified pipelines and says the first benchmarks put the HD 4000 in a fast quad-core desktop CPU on a level with a dedicated GeForce GT 330M. That is an old laptop GPU, and the HD 4000 is the slowest version on this page: below the HD 520 and HD 620 and far below a GT 1030.",
+        "Notebookcheck lists DirectX 11 support for the HD 4000, where Intel ARK lists DirectX 12 for the 6th and 7th gen HD versions. Games that require DirectX 12 are therefore not a target for it, and it is best kept to desktop work, video and very old or light games."
+      ]
+    },
+    {
+      "h": "Intel HD Graphics vs UHD Graphics and Iris Xe",
+      "body": [
+        "HD and UHD Graphics are the same entry tier. Intel renamed its mainstream integrated graphics UHD Graphics with most 8th gen chips; the UHD 620 and UHD 630 keep the 24 execution units of the HD 620 and HD 630 with similar or slightly higher clocks. Moving from an HD 620 laptop to a UHD 620 laptop is not a graphics upgrade worth paying for on its own.",
+        "Iris Xe is much faster. Intel's support article on OpenCL work-items puts Iris Xe at 96 execution units, four times the 24 in UHD Graphics, and the HD 520, 530, 620 and 630 have the same 24. The 80 EU Iris Xe in most Core i5 laptops still has more than three times the unit count, on a newer design. If you are replacing an HD Graphics laptop and want light gaming, Iris Xe or better is the minimum worth looking at; our [Iris Xe equivalent](/intel-iris-xe-gpu-equivalent/) page explains where it lands."
+      ],
+      "table": {
+        "caption": "Intel HD Graphics against UHD Graphics and Iris Xe",
+        "head": ["Graphics", "Generation", "Execution units", "Tier"],
+        "rows": [
+          ["HD 4000", "3rd gen Core", "16 (Notebookcheck)", "Below HD 620"],
+          ["HD 520, HD 530", "6th gen Core", "24", "Entry"],
+          ["HD 620, HD 630", "7th gen Core", "24", "Entry, similar to HD 520 and 530"],
+          ["UHD 620, UHD 630", "8th to 10th gen Core", "24", "Same entry tier"],
+          ["Iris Xe (80 or 96 EU)", "11th to 13th gen Core", "80 or 96", "Much faster"]
+        ]
+      }
+    },
+    {
+      "h": "What Can Intel HD Graphics Run?",
+      "body": [
+        "HD Graphics handles everyday work: web browsing, office apps, video calls, streaming video and up to three displays. Intel ARK lists Quick Sync Video on every version on this page, and 4K output at 60 Hz over DisplayPort on the HD 520, 530, 620 and 630. Notebookcheck notes that the 7th gen video engine added hardware decoding of H.265/HEVC Main10 at 10-bit color and VP9, which keeps 4K video playback light on the processor.",
+        "For games, the sources point to older and lighter titles at low settings. Notebookcheck names Farming Simulator 17 at low detail for the HD 620, Overwatch and Farming Simulator 2017 at low details for the HD 630, and games of 2015 at low settings for the HD 520. Demanding new games are not a realistic target on any HD version, and the HD 4000 is more limited still.",
+        "Keeping the driver current helps with stability and video features but will not move the GPU into a higher tier; our guide on [how to update Intel graphics drivers](/how-to-update-intel-graphics-drivers/) covers the steps. For gaming on a desktop, the realistic upgrade is a graphics card; current entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are in a different class entirely."
+      ]
+    },
+    {
+      "h": "Graphics Card to HD Graphics: What Beats Intel HD Graphics?",
+      "body": [
+        "The reverse lookup. Because the full Iris Xe already roughly matches a GT 1030, and HD Graphics has a quarter of its execution units or fewer, almost any dedicated graphics card and any recent integrated GPU beats it. The table is a rough guide, not a benchmark."
+      ],
+      "table": {
+        "caption": "Where Intel HD Graphics lands against other graphics, games, approximate",
+        "head": ["Option", "Versus Intel HD 620 or 630"],
+        "rows": [
+          ["GeForce 910M to 920M", "About level with HD 620 (Notebookcheck)"],
+          ["HD 4000, GeForce GT 330M", "Slower"],
+          ["UHD 620, UHD 630", "Same entry tier"],
+          ["Iris Xe 80 EU and 96 EU, GT 1030, MX350", "Much faster"],
+          ["Intel Arc and AMD Radeon 680M or 780M integrated graphics", "Much faster (see the integrated graphics chart)"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "In a different class"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Reading the HD number as a performance score", "The HD 520, 530, 620 and 630 all have 24 execution units and similar clocks, so the 600 series is not meaningfully faster than the 500 series. Notebookcheck calls the HD 620 very similar to the HD 520. Compare execution units and clocks, not the model number."],
+    ["Treating shared video memory as graphics memory", "Intel ARK lists up to 32 GB or 64 GB of graphics video memory, but that is borrowed system RAM, not dedicated memory. More RAM does not make the GPU faster; a second matching memory module for dual-channel operation matters more."],
+    ["Expecting a desktop HD 630 to game", "Even in a 91 W Core i7-7700K, the HD 630 is in the same 24 EU tier as the laptop HD 620. Notebookcheck rates it for low-demanding games at low details. Budget for a graphics card if you want to play new games."],
+    ["Assuming the HD 4000 runs DirectX 12 games", "Notebookcheck lists DirectX 11 for the HD 4000, while Intel ARK lists DirectX 12 for the 6th and 7th gen HD versions. Check a game's requirements before assuming an Ivy Bridge PC can start it."]
+  ],
+  "bottomLine": "Intel HD Graphics is Intel's older entry integrated graphics. The HD 520, 530, 620 and 630 all have 24 execution units, a quarter of the 96 in the full Iris Xe, and Intel ARK lists them at 1.00 to 1.15 GHz; the older HD 4000 has 16. Notebookcheck places the HD 620 between a laptop GeForce 910M and 920M, and every HD version sits well below a desktop GT 1030. It is fine for office work, video and several displays, and for light older games at low settings. For new games, you need Iris Xe at minimum, better integrated graphics or a dedicated card.",
+  "faqs": [
+    {"q": "What GPU is Intel HD Graphics 620 equivalent to?", "a": "Roughly an old entry-level NVIDIA laptop GPU. Notebookcheck places the HD 620 between a GeForce 910M and a 920M. It is well below a desktop GT 1030 and far below current graphics cards."},
+    {"q": "How many execution units does Intel HD Graphics 620 have?", "a": "24. Intel ARK does not list the count on its processor pages, but Notebookcheck lists 24 for the HD 620, and Intel's Kaby Lake graphics developer reference lists 24 EUs for the GT2 configuration it belongs to."},
+    {"q": "Is Intel HD Graphics 620 good for gaming?", "a": "Only for light and older games. Notebookcheck says only some less demanding games such as Farming Simulator 17 run fluently at low detail. Demanding new games are not a realistic target."},
+    {"q": "Is Intel HD 630 better than HD 620?", "a": "A little, in desktop PCs. Both have 24 execution units, but the HD 630 runs in desktop chips with higher power limits and up to 1.15 GHz in the Core i7-7700K, against 1.00 to 1.05 GHz for the HD 620 in the Core i5-7200U and i7-7500U. They are in the same tier."},
+    {"q": "Is Intel HD Graphics better than UHD Graphics?", "a": "No, they are the same tier. UHD Graphics replaced HD Graphics with most 8th gen chips. The UHD 620 keeps the 24 execution units of the HD 620 with a slightly higher maximum clock of up to 1.15 GHz."},
+    {"q": "Is Intel HD Graphics better than Iris Xe?", "a": "No. Iris Xe has up to 96 execution units, four times the 24 in the HD 520, 530, 620 and 630, on a newer design. Iris Xe is much faster in games."},
+    {"q": "What is Intel HD Graphics 4000 equivalent to?", "a": "Notebookcheck says the HD 4000 in a fast quad-core desktop CPU performs on a level with a dedicated GeForce GT 330M, an old laptop GPU. It has 16 execution units and is slower than the HD 520 and HD 620."},
+    {"q": "Can Intel HD Graphics play 4K video?", "a": "Yes on the 6th and 7th gen versions. Intel ARK lists 4K support at 60 Hz for the HD 520, 530, 620 and 630, and Notebookcheck notes hardware HEVC Main10 10-bit and VP9 decoding on the 7th gen HD 620 and 630."}
+  ],
+  "sources": [
+    "Intel ARK specifications: Core i5-7200U and Core i7-7500U (HD Graphics 620)",
+    "Intel ARK specifications: Core i5-6200U (HD Graphics 520)",
+    "Intel ARK specifications: Core i7-6700K (HD Graphics 530)",
+    "Intel ARK specifications: Core i7-7700K (HD Graphics 630)",
+    "Intel ARK specifications: Core i7-3770K and Core i5-3210M (HD Graphics 4000)",
+    "Intel: The Compute Architecture of Intel Processor Graphics Gen9 (whitepaper)",
+    "Intel Open Source HD Graphics programmer's reference for Kaby Lake, Volume 4: Configurations",
+    "Intel support: Does Intel Iris Xe Graphics Have More Work-Items than Intel UHD Graphics? (article 000059718)",
+    "Intel support: What Is the Difference between the Intel UHD Graphics 620 and the Intel Iris Plus Graphics 640? (article 000056370)",
+    "Notebookcheck GPU pages: Intel HD Graphics 620, HD Graphics 520, HD Graphics 530, HD Graphics 630 and HD Graphics 4000"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": ["intel-uhd-graphics-gpu-equivalent", "intel-iris-xe-gpu-equivalent", "integrated-graphics-equivalents", "how-to-update-intel-graphics-drivers", "how-to-check-what-graphics-card-i-have", "shared-gpu-memory", "laptop-gpu-equivalents"]
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "how-to-disable-integrated-graphics",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "published": "2026-12-22",
+  "title": "How to Disable Integrated Graphics: 3 Ways and How to Undo It",
+  "h1": "How to Disable Integrated Graphics",
+  "query": "how to disable integrated graphics",
+  "description": "3 ways to disable integrated graphics: Device Manager, the BIOS iGPU setting or a per-app GPU choice in Windows. Plus the laptop warning and how to undo it.",
+  "dek": "How to turn off the processor's built-in graphics on a Windows PC with Device Manager or the BIOS or UEFI setup, why setting a game to High performance in Windows is usually the better fix, why laptops with hybrid graphics need extra care, and how to turn the iGPU back on.",
+  "quickAnswer": "On a desktop with a graphics card, open Device Manager (Windows key + X, Device Manager), expand Display adapters, right-click the integrated GPU (for example Intel UHD Graphics or AMD Radeon Graphics) and select Disable device. For a permanent change, enter the BIOS or UEFI setup and turn off the integrated or onboard graphics option; the name and menu differ by motherboard. Before you do either, plug the monitor into the graphics card. If you only want games on the dedicated GPU, set them to High performance in Settings, System, Display, Graphics instead. On a laptop, do not disable the iGPU: it usually drives the built-in screen.",
+  "intro": [
+    "Most people who search for how to disable integrated graphics want one thing: a game that runs on the dedicated graphics card instead of the slower GPU built into the processor. Windows has a switch for exactly that, and it is usually the safer fix. Turning the integrated GPU (iGPU) off entirely is also possible, through Device Manager or the BIOS or UEFI setup, and this guide covers both, using Microsoft, Intel and NVIDIA's own documentation.",
+    "We also cover why laptops with hybrid graphics are a special case, why the monitor cable has to go into the graphics card, and how to turn the iGPU back on if something goes wrong. If you are not sure which graphics hardware the PC has, start with [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/)."
+  ],
+  "stepsHeading": "How to Disable Integrated Graphics in Device Manager, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Plug the monitor into the graphics card",
+      "body": [
+        "On a desktop, check where the monitor cable goes before you change anything. It should be in one of the HDMI or DisplayPort outputs on the graphics card, in the expansion slot area at the back of the case, not in the video ports on the motherboard's rear panel. Intel says that adding a PCI Express graphics card disables the processor's graphics unless the BIOS offers a way to use both, so a monitor on the motherboard's ports can be the one that goes dark."
+      ]
+    },
+    {
+      "h": "Step 2: Open Device Manager",
+      "body": [
+        "Select Start, type device manager and select Device Manager in the results. Microsoft also gives a shortcut: press Windows logo key + X and select Device Manager from the menu."
+      ]
+    },
+    {
+      "h": "Step 3: Find the integrated GPU under Display adapters",
+      "body": [
+        "Select the arrow next to Display adapters. A PC with a graphics card and active processor graphics lists two entries, such as Intel UHD Graphics or AMD Radeon Graphics for the iGPU and an NVIDIA GeForce, AMD Radeon RX or Intel Arc entry for the card. If only one adapter is listed, the iGPU is already off or the processor has none, and there is nothing to disable."
+      ]
+    },
+    {
+      "h": "Step 4: Select Disable device",
+      "body": [
+        "Right-click the integrated GPU and select Disable device, then confirm. Microsoft describes Disable device as turning the device off without removing it, and a disabled device shows a down arrow on its icon. To undo it, right-click the same entry and select Enable device. Close and reopen any game that was running so it starts on the remaining GPU."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Should You Disable Integrated Graphics at All?",
+      "body": [
+        "Often you do not need to. Intel notes that some desktop computers automatically disable integrated graphics when they detect a discrete graphics card, so on many gaming desktops the iGPU is already off and only the card appears under Display adapters. If two adapters are listed and a game picks the wrong one, a per-app setting in Windows fixes that without touching the hardware.",
+        "Integrated graphics is a GPU built into the processor. Intel explains that it has no separate memory bank and uses system memory shared with the CPU, while a discrete GPU is separate from the processor and has its own dedicated memory. That shared memory is the [shared GPU memory](/shared-gpu-memory/) figure Task Manager shows. For a sense of how much slower a typical iGPU is than a card, see [integrated graphics equivalents](/integrated-graphics-equivalents/).",
+        "Keeping the iGPU on also has uses: Intel says integrated and discrete graphics adapters can work in parallel, which lets some desktops run extra monitors from the motherboard's ports once the right BIOS option is enabled."
+      ],
+      "table": {
+        "caption": "Ways to stop a PC using integrated graphics",
+        "head": [
+          "Method",
+          "What it does",
+          "Best for",
+          "How to undo it"
+        ],
+        "rows": [
+          [
+            "Windows Graphics settings, High performance",
+            "Runs one app on the dedicated GPU; the iGPU stays on",
+            "Games on desktops and laptops",
+            "Set the app back to Let Windows decide, or Reset"
+          ],
+          [
+            "Device Manager, Disable device",
+            "Turns the iGPU off in Windows without removing it",
+            "Desktops with the monitor on the graphics card",
+            "Right-click the iGPU and select Enable device"
+          ],
+          [
+            "BIOS or UEFI integrated graphics option",
+            "Turns the iGPU off at the firmware level",
+            "Desktops where you never want the iGPU",
+            "Turn the option back on, or load the BIOS defaults"
+          ],
+          [
+            "Laptop discrete-GPU-only mode (where offered)",
+            "Connects the screen to the dedicated GPU through a MUX",
+            "Gaming laptops that have the option",
+            "Switch the mode back in the maker's app or firmware"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Make Games Use the Dedicated GPU Instead?",
+      "body": [
+        "This is the fix Microsoft builds into Windows 11. Open Settings, go to System, Display, Graphics, select the game under Custom options for apps and select Options. Microsoft says that if your PC has more than one GPU you can choose Let Windows decide (Power saving), Power saving or High performance. Choose High performance, select Save and restart the game.",
+        "If the game is not in the list, add it with Add desktop app and pick the game's .exe file. Our [Windows graphics settings](/windows-graphics-settings/) guide covers the whole page, including Auto HDR and the windowed games switch.",
+        "The integrated GPU stays enabled, so the desktop, the browser and video playback can keep using it while the game runs on the card. On a laptop, that is also what keeps battery life reasonable when you are not gaming."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA Control Panel Setting Still Work?",
+      "body": [
+        "Only as a fallback. NVIDIA's Control Panel help says that beginning with Windows 10 20H1, Windows assigns the graphics processor for applications and overrides the Preferred graphics processor setting in NVIDIA Control Panel, Manage 3D settings. NVIDIA says to change the GPU preference in Windows Graphics settings, and that the Control Panel setting applies only when Windows has no GPU preference for the app.",
+        "So if a game ignores the NVIDIA setting, set it to High performance in Windows first. The [NVIDIA Control Panel](/nvidia-control-panel/) is still where you set frame rate limits, low latency modes and G-SYNC for the card itself."
+      ]
+    },
+    {
+      "h": "How Do You Disable Integrated Graphics in the BIOS?",
+      "body": [
+        "The BIOS or UEFI setup turns the iGPU off before Windows starts, so it stays off whatever Windows does. Restart the PC and press the setup key shown during startup; Intel's examples are messages such as Press F2 to access BIOS or Press DEL to enter setup. See [how to enter the BIOS](/how-to-enter-bios/) for the key on each brand and the route from inside Windows.",
+        "Inside the setup, look for the graphics options. Intel's own steps for the reverse job say to go to the Advanced tab and set the onboard graphics or built-in graphics option, and to check the motherboard manual to find it. The exact wording and menu differ by motherboard maker. Expect an entry that mentions the iGPU, internal or integrated graphics, onboard graphics, or a primary or initial display output that chooses between the processor graphics and the PCIe slot. Intel recommends contacting your motherboard manufacturer to find the setting.",
+        "Set the integrated graphics option to disabled, or set the primary display to the PCIe graphics card, then save and exit; Intel's example uses F10 to save and reboot. Make sure the monitor is connected to the graphics card first, because with the processor graphics off, the motherboard's video ports may show nothing."
+      ]
+    },
+    {
+      "h": "Why Not Disable Integrated Graphics on a Laptop?",
+      "body": [
+        "Most gaming laptops use hybrid graphics. NVIDIA explains that on an Optimus laptop the internal panel is connected to the integrated GPU: the NVIDIA GPU renders the game and the integrated GPU displays the result. On those laptops the iGPU is part of the path to the screen, so turning it off in Device Manager or firmware can leave the built-in display without the adapter that drives it.",
+        "The supported ways to favour the dedicated GPU on a laptop are the per-app High performance setting in Windows and, as a fallback, the GPU maker's control panel. Some laptops also have a MUX: NVIDIA says it can connect the internal panel directly to the NVIDIA GPU, either automatically with Advanced Optimus or through a discrete GPU only mode in the firmware setup. NVIDIA describes Advanced Optimus as a hardware display switch that lets the GeForce GPU drive the display directly instead of routing through the integrated graphics, switching as needed based on the app.",
+        "If your laptop offers a discrete-GPU-only or similar mode in its firmware or the maker's control app, that is the way to take the iGPU out of the display path. Intel's switchable graphics FAQ makes the same general point: how you switch between Intel graphics and the discrete GPU depends on how the computer manufacturer designed the system, so check the maker's help documentation."
+      ]
+    },
+    {
+      "h": "How Do You Turn Integrated Graphics Back On?",
+      "body": [
+        "If you disabled it in Device Manager, open Device Manager, expand Display adapters, right-click the integrated GPU (it shows a down arrow) and select Enable device. If the screen stays blank after disabling it, Microsoft's external monitor troubleshooting suggests pressing Windows logo key + Ctrl + Shift + B to reset the graphics driver, then restarting. If you still have no picture, start Windows in [Safe Mode](/how-to-boot-into-safe-mode/), which Microsoft says uses a limited set of files and drivers, and enable the device from Device Manager there.",
+        "If you disabled it in the BIOS, go back into the setup and set the integrated or onboard graphics option to enabled. Intel's troubleshooting for an iGPU that will not come back starts with loading the BIOS factory defaults (F9 or the assigned key in its example, then F10 to save), and then checking the Advanced tab for the onboard graphics option.",
+        "To use both GPUs at once on a desktop, Intel says to enable iGPU multi-monitor in the BIOS, and notes that different motherboards have different names for that option. Intel also lists Code 45 (This hardware device is not connected to the computer) in Device Manager and the driver installer's Exit Code 8 (No driver was found that can be installed on the current device) as signs that the BIOS is still keeping the integrated graphics off."
+      ],
+      "table": {
+        "caption": "Signs the integrated GPU is turned off, and what Intel and Microsoft say to do",
+        "head": [
+          "What you see",
+          "Likely reason",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Down arrow on the iGPU in Device Manager",
+            "Disabled in Windows",
+            "Right-click it and select Enable device"
+          ],
+          [
+            "Only the graphics card under Display adapters",
+            "Off in the BIOS, often automatically with a card installed",
+            "Enable the integrated or onboard graphics option in the BIOS"
+          ],
+          [
+            "Code 45 on the Intel graphics entry",
+            "Motherboard keeps the built-in graphics off",
+            "Load BIOS defaults, then enable onboard graphics on the Advanced tab"
+          ],
+          [
+            "Intel driver installer shows Exit Code 8",
+            "Processor graphics disabled with a PCIe card installed",
+            "Enable iGPU multi-monitor or the equivalent option in the BIOS"
+          ],
+          [
+            "Blank screen after disabling the iGPU",
+            "Monitor on the motherboard ports, or a laptop screen wired to the iGPU",
+            "Move the cable to the graphics card, or enable the iGPU again from Safe Mode"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Does the Monitor Cable Matter?",
+      "body": [
+        "On a desktop, the video outputs on the motherboard's rear panel are for the processor's integrated graphics, and the outputs on the graphics card belong to the card. Intel says installing a PCI Express graphics card disables Intel integrated graphics unless the BIOS has an option to choose or use both, so plugging the monitor into the motherboard with a card installed is a common reason for a blank screen, and it also means a game can never run on the card for that display.",
+        "Microsoft's monitor troubleshooting gives the same practical advice from the other side: if the system has more than one video output port, try plugging the monitor into another one, and if it has more than one display adapter, try switching the default display adapter. In practice, connect every monitor you game on to the graphics card's HDMI or DisplayPort outputs."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Disabling the iGPU on a laptop",
+      "On hybrid-graphics laptops NVIDIA says the integrated GPU drives the internal panel. Use High performance in Windows Graphics settings, or the laptop's discrete-GPU-only mode if it has one."
+    ],
+    [
+      "Leaving the monitor on the motherboard",
+      "With a graphics card installed, Intel says the processor graphics is disabled unless the BIOS allows otherwise. Connect the monitor to the card before you disable anything."
+    ],
+    [
+      "Using Uninstall device instead of Disable device",
+      "Microsoft says Uninstall device removes the device and its driver, and Windows reinstalls it after a restart. Disable device turns it off without removing it and is easy to reverse."
+    ],
+    [
+      "Relying only on the NVIDIA Control Panel",
+      "From Windows 10 20H1, NVIDIA says Windows overrides the Control Panel's Preferred graphics processor. Set the game to High performance in Windows first."
+    ],
+    [
+      "Guessing at BIOS menu names",
+      "Intel says the option's name and location differ by motherboard maker. Check the board's manual instead of changing unfamiliar settings."
+    ]
+  ],
+  "bottomLine": "If your goal is a game that runs on the graphics card, set it to High performance in Settings, System, Display, Graphics and leave the integrated GPU alone. On a desktop with the monitor plugged into the card, you can turn the iGPU off with Disable device in Device Manager, which Microsoft says turns it off without removing it, or with the integrated graphics option in the BIOS, whose name varies by motherboard. Do not disable it on a hybrid-graphics laptop, where NVIDIA says the iGPU drives the built-in screen. To undo either change, select Enable device or turn the BIOS option back on.",
+  "faqs": [
+    {
+      "q": "How do I disable integrated graphics in Windows 11?",
+      "a": "Open Device Manager (Windows key + X, Device Manager), expand Display adapters, right-click the integrated GPU and select Disable device. Microsoft says this turns the device off without removing it. Make sure the monitor is connected to the graphics card first."
+    },
+    {
+      "q": "Is it safe to disable integrated graphics?",
+      "a": "On a desktop with the monitor on the graphics card, Disable device is reversible with Enable device. On a laptop with hybrid graphics it is risky, because NVIDIA says the integrated GPU drives the internal panel on Optimus laptops."
+    },
+    {
+      "q": "Will disabling integrated graphics improve gaming performance?",
+      "a": "Only if a game was running on the iGPU, and setting that game to High performance in Windows Graphics settings fixes it without disabling anything. Neither Microsoft nor Intel promises a speed-up from turning the iGPU off."
+    },
+    {
+      "q": "How do I make a game use my dedicated GPU instead of integrated graphics?",
+      "a": "Go to Settings, System, Display, Graphics, select the game under Custom options for apps (or add its .exe), select Options, choose High performance, select Save and restart the game."
+    },
+    {
+      "q": "What is the BIOS setting for integrated graphics called?",
+      "a": "It depends on the motherboard. Intel says the name and location differ by maker and suggests checking the manual. Look for wording about the iGPU, onboard, internal or integrated graphics, or a primary display output option, often on an Advanced tab."
+    },
+    {
+      "q": "Why don't I see integrated graphics in Device Manager?",
+      "a": "Intel says some desktops automatically disable integrated graphics when a discrete card is installed, so it may already be off in the BIOS. If you never see it, check the processor's specifications to confirm it has integrated graphics."
+    },
+    {
+      "q": "How do I re-enable integrated graphics?",
+      "a": "In Device Manager, right-click the disabled iGPU and select Enable device. If it was turned off in the BIOS, enable the integrated or onboard graphics option there; Intel suggests loading BIOS defaults first if it will not come back."
+    },
+    {
+      "q": "Can I use integrated graphics and a graphics card at the same time?",
+      "a": "Yes, on many desktops. Intel says integrated and discrete adapters can work in parallel, and that you enable iGPU multi-monitor in the BIOS, under whatever name your motherboard uses for it."
+    }
+  ],
+  "sources": [
+    "Microsoft Support: Open Device Manager (Disable device, Enable device, Uninstall device, down-arrow icon)",
+    "Microsoft Support: Optimizations for windowed games in Windows 11 (Graphics page, GPU preference options)",
+    "Microsoft Support: Troubleshoot external monitor connections in Windows (video output ports, default display adapter, Windows + Ctrl + Shift + B)",
+    "Microsoft Support: Windows startup settings (Safe Mode)",
+    "Intel Support: How To Enable Intel Integrated Graphics on Desktop Computers with a Discrete Graphics Card",
+    "Intel Support: Exit Code 8, No driver was found that can be installed on the current device (iGPU multi-monitor)",
+    "Intel Support: Error This Hardware Device Is Not Connected (Code 45) in Device Manager",
+    "Intel Support: What Is the Difference Between Integrated Graphics and Discrete Graphics?",
+    "Intel Support: Frequently Asked Questions for Multiple Displays",
+    "Intel Support: Frequently Asked Questions for Switchable Graphics Feature",
+    "NVIDIA Control Panel Help: Setting the Preferred Graphics Processor",
+    "NVIDIA Driver Installation Guide: Optimus Laptops and Multi-GPU Desktop Systems",
+    "NVIDIA GeForce News: How Advanced Optimus Delivers Max Performance With Optimal Battery Life"
+  ],
+  "related": [
+    "windows-graphics-settings",
+    "how-to-enter-bios",
+    "shared-gpu-memory",
+    "integrated-graphics-equivalents",
+    "nvidia-control-panel",
+    "how-to-check-what-graphics-card-i-have",
+    "how-to-boot-into-safe-mode"
+  ]
+}

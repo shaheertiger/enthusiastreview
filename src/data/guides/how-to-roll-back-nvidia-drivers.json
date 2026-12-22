@@ -3,10 +3,10 @@
   "type": "article",
   "kind": "howto",
   "category": "graphics-cards",
-  "title": "How to Roll Back NVIDIA Drivers: Device Manager or NVIDIA App",
+  "title": "How to Rollback NVIDIA Drivers: 5 Steps in Device Manager",
   "h1": "How to Roll Back NVIDIA Drivers",
   "query": "how to roll back nvidia drivers",
-  "description": "Roll back an NVIDIA driver in 5 steps: Device Manager, Display adapters, Properties, Driver, Roll Back Driver. Grayed out? Clean-install an older driver.",
+  "description": "How to rollback NVIDIA drivers in 5 steps: Device Manager, Display adapters, Properties, Driver tab, Roll Back Driver. Grayed out? Install an older driver.",
   "dek": "Go back to the previous GeForce driver in under five minutes with Device Manager, or install any older version cleanly, and stop Windows from putting the new one back.",
   "quickAnswer": "Press Windows + X, open Device Manager, expand Display adapters, right-click your GeForce card, choose Properties, open the Driver tab and click Roll Back Driver. If that button is grayed out, download the older driver from NVIDIA's driver archive and install it with Custom installation and the clean installation box checked. The NVIDIA App is built to install the newest driver, not to roll back.",
   "intro": [
@@ -136,6 +136,7 @@
   "bottomLine": "To roll back an NVIDIA driver, open Device Manager, expand Display adapters, open your GeForce card's Properties and click Roll Back Driver on the Driver tab. If it is grayed out, download the older version from NVIDIA's driver archive and install it with Custom installation and a clean install. The NVIDIA App is for updating rather than rolling back, though switching to the Studio driver can help. Afterward, stop Windows Update from reinstalling the newer driver until a fixed release arrives.",
   "faqs": [
     {"q": "How do I roll back drivers through the NVIDIA App?", "a": "The NVIDIA App does not reliably offer a one-click rollback to older versions; it is built to install the newest driver. Check the options menu next to the installed driver, and if no older version is listed, use Device Manager's Roll Back Driver or install an older driver from NVIDIA's archive."},
+    {"q": "How do I revert to a previous NVIDIA driver?", "a": "Use Device Manager: expand Display adapters, right-click your GeForce card, choose Properties, open the Driver tab and click Roll Back Driver. If the button is grayed out, Windows has no previous driver saved, so download the older version from NVIDIA's driver archive and install it with Custom installation and Perform a clean installation ticked."},
     {"q": "Why can't I roll back my NVIDIA driver?", "a": "Roll Back Driver is grayed out when Windows has no previous driver stored, which happens after a clean install, after using DDU, or on a fresh Windows install. Download the older version from NVIDIA's archive and install it with the clean installation option."},
     {"q": "Does rolling back NVIDIA drivers delete my settings?", "a": "Device Manager's rollback usually keeps NVIDIA Control Panel settings. Installing an older driver with the clean installation option resets them to defaults, so note any custom settings first."},
     {"q": "How do I install an older NVIDIA driver?", "a": "Open NVIDIA's driver archive or advanced driver search, pick your card and Windows version, download the version you want, and run it with Custom installation and Perform a clean installation ticked. Restart afterward."},
