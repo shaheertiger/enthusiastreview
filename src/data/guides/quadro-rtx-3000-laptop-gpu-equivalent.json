@@ -58,14 +58,14 @@
       "h": "What Is the Quadro RTX 3000 For?",
       "body": [
         "It was built for professional work in mobile workstations. NVIDIA's line card describes its professional laptop GPUs as aimed at the visual computing needs of designers, scientists and artists, and NVIDIA's professional laptop page lists design and engineering, simulation, rendering and visualization as the main workloads.",
-        "What a Quadro GPU adds over a GeForce one with the same core count is mainly the software side. NVIDIA says its professional GPUs are tested across design and engineering workflows, run enterprise drivers tuned for compatibility and stability, and carry certifications for professional applications such as CAD, simulation and rendering software. Some CAD and engineering vendors only support certified GPU and driver combinations, which is why companies bought laptops with this chip instead of a GeForce RTX 2060 laptop.",
+        "What a Quadro GPU adds over a GeForce one with the same core count is mainly the software side. NVIDIA says its professional GPUs are tested across design and engineering workflows, run enterprise drivers tuned for compatibility and stability, and carry certifications for professional applications such as CAD, simulation and rendering software.",
         "The 1,920 CUDA cores and 6 GB of memory are the same as a desktop RTX 2060, so the Quadro badge does not mean more raw speed. NVIDIA's line card also gives a 42.9 TFLOPS peak Tensor figure for it, which matters for apps that use its Tensor cores for AI denoising and similar features."
       ]
     },
     {
       "h": "Which Driver Does the Quadro RTX 3000 Use?",
       "body": [
-        "It uses NVIDIA's professional driver, not the GeForce Game Ready driver. NVIDIA once called this the Quadro driver; it now ships as the NVIDIA RTX Enterprise driver. NVIDIA's driver download page lists separate branches for RTX workstation and Quadro cards, including a Production Branch, which NVIDIA says most users select for optimal stability and performance. Our [NVIDIA drivers guide](/nvidia-drivers/) explains the branches.",
+        "It uses NVIDIA's professional driver, not the GeForce Game Ready driver. NVIDIA's driver download page lists separate branches for RTX workstation and Quadro cards, including a Production Branch, which NVIDIA says most users select for optimal stability and performance. Our [NVIDIA drivers guide](/nvidia-drivers/) explains the branches.",
         "In a mobile workstation, the laptop maker's support site is the safest place to start, because its driver package is matched to that model's display wiring and power settings. If you use NVIDIA's own driver page, pick the professional Quadro or RTX workstation listing for your exact GPU rather than a GeForce one.",
         "Some companies keep these laptops on a specific certified driver version for their CAD or simulation software. If the laptop is managed by an IT department, check with them before updating."
       ]
@@ -74,7 +74,7 @@
       "h": "Can the Quadro RTX 3000 Play Games?",
       "body": [
         "Yes. It is the same Turing generation and class of hardware as an RTX 2060 laptop GPU, with RT cores for hardware ray tracing and Tensor cores, which NVIDIA uses for DLSS on its RTX 20 series GPUs. Expect gaming at roughly the level of an RTX 2060 laptop running at similar power, as an estimate from the specs.",
-        "Its 6 GB of [VRAM](/glossary/vram/) is the main limit in new games. It is enough for many games at 1080p with medium settings, but new releases at high texture settings can run short. It is a 1080p GPU, not a 1440p one.",
+        "Its 6 GB of [VRAM](/glossary/vram/) is the main limit in new games. If a game stutters, lower the texture setting first.",
         "NVIDIA aimed it and its professional driver at work apps, so a GeForce laptop is the simpler pick if gaming is the main use. For a newer laptop in the same broad class, see the [RTX 4050 Laptop GPU equivalent](/rtx-4050-laptop-gpu-equivalent/) page."
       ]
     },
@@ -83,7 +83,7 @@
       "body": [
         "NVIDIA notes that CUDA core counts cannot be compared directly across GPU generations, so the core counts below only show where each chip sits in its own lineup. NVIDIA's peak single precision figures still show the scale of the gap: 5.4 TFLOPS for the Quadro RTX 3000, 14.5 TFLOPS for the RTX 2000 Ada Generation Laptop GPU and 19.9 TFLOPS for the RTX 3000 Ada Generation Laptop GPU. These are peak theoretical figures, not benchmarks.",
         "The RTX 2000 Ada has 3,072 CUDA cores and 8 GB of GDDR6 on a 128-bit bus at 35 to 140 W, the same core, memory and bus figures as the GeForce RTX 4060 Laptop. Our [RTX 2000 Ada laptop GPU equivalent](/rtx-2000-ada-laptop-gpu-equivalent/) page puts it roughly at a desktop RTX 3060 12GB at high power, which is a clear step above the Quadro RTX 3000.",
-        "The RTX 3000 Ada has 4,608 CUDA cores and 8 GB of ECC GDDR6 on a 128-bit bus at 35 to 140 W, the same core, memory and bus figures as the GeForce RTX 4070 Laptop. Despite the shared 3000 in the name, it is several tiers faster than the Quadro RTX 3000, with newer RT and Tensor cores. Between the two generations, NVIDIA's Ampere RTX A3000 laptop GPU held the 3000 tier with 4,096 CUDA cores and 6 GB on a 192-bit bus at 60 to 130 W."
+        "The RTX 3000 Ada has 4,608 CUDA cores and 8 GB of ECC GDDR6 on a 128-bit bus at 35 to 140 W, the same core, memory and bus figures as the GeForce RTX 4070 Laptop. Despite the shared 3000 in the name, it is several tiers faster than the Quadro RTX 3000, with newer RT and Tensor cores. Between the two generations, NVIDIA's Ampere RTX A3000 laptop GPU had 4,096 CUDA cores and 6 GB on a 192-bit bus at 60 to 130 W."
       ],
       "table": {
         "caption": "The 3000 tier of NVIDIA laptop workstation GPUs across generations, NVIDIA published specs",
@@ -129,10 +129,10 @@
     {"q": "What desktop GPU is the Quadro RTX 3000 equivalent to?", "a": "It shares its core count and memory with a desktop RTX 2060, but its 60 to 80 W limit means it should land below that card. As a rough guide, it is likely closer to a desktop RTX 3050 8GB."},
     {"q": "Is the Quadro RTX 3000 like an RTX 2070?", "a": "No. The RTX 2070 has 2,304 CUDA cores and 8 GB on a 256-bit bus, against 1,920 cores and 6 GB on a 192-bit bus for the Quadro RTX 3000. The Turing Quadro with 8 GB on a 256-bit bus is the Quadro RTX 4000."},
     {"q": "How many CUDA cores does the Quadro RTX 3000 have?", "a": "NVIDIA lists 1,920 CUDA cores, 30 RT cores and 240 Tensor cores, with 6 GB of GDDR6 on a 192-bit bus, 336 GB/s of bandwidth and a 60 to 80 W power range."},
-    {"q": "Is the Quadro RTX 3000 good for gaming?", "a": "It can game at roughly the level of an RTX 2060 laptop at similar power, with ray tracing and Tensor cores. Its 6 GB of memory is the main limit in new games, and it is best at 1080p."},
+    {"q": "Is the Quadro RTX 3000 good for gaming?", "a": "It can game at roughly the level of an RTX 2060 laptop at similar power, with ray tracing and Tensor cores. Its 6 GB of memory is the main limit in new games."},
     {"q": "Is the RTX 3000 Ada the same as the Quadro RTX 3000?", "a": "No. The RTX 3000 Ada Generation Laptop GPU is a much newer chip with 4,608 CUDA cores and 8 GB of ECC GDDR6, matching the GeForce RTX 4070 Laptop on core count and memory. NVIDIA rates it at 19.9 TFLOPS of peak FP32 against 5.4 for the Quadro RTX 3000."},
     {"q": "Is the RTX 2000 Ada better than the Quadro RTX 3000?", "a": "Yes, on paper by a wide margin. NVIDIA lists the RTX 2000 Ada with 3,072 newer Ada CUDA cores, 8 GB of GDDR6 and 14.5 TFLOPS of peak FP32, against 5.4 TFLOPS for the Quadro RTX 3000."},
-    {"q": "Which driver does the Quadro RTX 3000 use?", "a": "NVIDIA's professional driver, once called the Quadro driver and now the NVIDIA RTX Enterprise driver, not the GeForce Game Ready driver. Get it from the laptop maker's support site or NVIDIA's driver download page."}
+    {"q": "Which driver does the Quadro RTX 3000 use?", "a": "NVIDIA's professional (enterprise) driver, not the GeForce Game Ready driver. Get it from the laptop maker's support site or NVIDIA's driver download page."}
   ],
   "sources": [
     "NVIDIA Professional Graphics Solutions mobile workstation line card, including Quadro RTX 3000, Quadro RTX 4000, Quadro RTX 5000 and RTX A3000 (nvidia.com PDF)",
