@@ -37,13 +37,13 @@
     {
       "h": "Download and run the installer",
       "body": [
-        "Click Download. When we checked NVIDIA's search, the newest driver for both the desktop RTX 3050 and the RTX 3050 Laptop GPU was version 621.47, released 1 December 2026, as both a Game Ready Driver and a Studio Driver, and the download was listed at 1.04 GB. NVIDIA's release notes say you need free disk space of about 1.5 times the download size. Run the file, accept or change the extraction folder, and the NVIDIA Installer launches automatically; click Agree and Continue at the license agreement and follow the prompts."
+        "Click Download. At the time of writing, the newest driver in NVIDIA's search for both the desktop RTX 3050 and the RTX 3050 Laptop GPU was version 621.47, released 1 December 2026, as both a Game Ready Driver and a Studio Driver, and the download was listed at 1.04 GB. NVIDIA's release notes say you need free disk space of about 1.5 times the download size. Run the file, accept or change the extraction folder, and the NVIDIA Installer launches automatically; click Agree and Continue at the license agreement and follow the prompts."
       ]
     },
     {
       "h": "Restart and confirm it worked",
       "body": [
-        "Restart if the installer asks. Then open Device Manager again: the card should be listed under its NVIDIA name rather than as Microsoft Basic Display Adapter. To compare your installed driver with the newest one, open the Drivers tab in the NVIDIA App or repeat the search above. Our [NVIDIA drivers](/nvidia-drivers/) guide shows where NVIDIA says to read the version number."
+        "Restart if the installer asks. Then open Device Manager again and check that the card is listed under its NVIDIA GeForce RTX 3050 name. To compare your installed driver with the newest one, open the Drivers tab in the NVIDIA App or repeat the search above. Our [NVIDIA drivers](/nvidia-drivers/) guide shows where NVIDIA says to read the version number."
       ]
     }
   ],
@@ -96,7 +96,7 @@
       "h": "Game Ready or Studio Driver for an RTX 3050?",
       "body": [
         "NVIDIA's guidance applies to the RTX 3050 like any GeForce card: choose Game Ready Drivers if you are a gamer who prioritizes day-of-launch support for the latest games, patches and DLCs, and Studio Drivers if you are a content creator who prioritizes reliability for video editing, animation, photography, graphic design and livestreaming. NVIDIA adds that either can run the best games and creative apps, and its Drivers page says both types are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
-        "The two types can share a version number. When we checked, the newest Game Ready and Studio downloads for the desktop RTX 3050 were both version 621.47. NVIDIA describes Studio Drivers as going through extensive testing against multi-app creator workflows and multiple revisions of top creative apps. You can switch between them later in the NVIDIA App or by choosing the other Download Type in the search."
+        "The two types can share a version number. At the time of writing, the newest Game Ready and Studio downloads for the desktop RTX 3050 were both version 621.47. NVIDIA describes Studio Drivers as going through extensive testing against multi-app creator workflows and multiple revisions of top creative apps. You can switch between them later in the NVIDIA App or by choosing the other Download Type in the search."
       ]
     },
     {
@@ -110,7 +110,7 @@
       "h": "RTX 3050 Laptop GPU and 3050 Ti: NVIDIA's Driver or the Laptop Maker's?",
       "body": [
         "You can install NVIDIA's own notebook driver on an RTX 3050 or 3050 Ti laptop: both are on the supported notebook GPU list in NVIDIA's current release notes. NVIDIA's notebook driver page adds a caveat, though: Game Ready and Studio Drivers can be installed on supported notebook GPUs, but the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes call NVIDIA's version a reference driver and warn that laptop makers may not provide technical support for issues that arise from using it.",
-        "NVIDIA lists a few exceptions on its notebook driver page. Notebooks with NVIDIA Optimus technology are supported, but notebooks with Hybrid Power technology are not, and Fujitsu notebooks are not included. Before installing, NVIDIA's release notes say to check that your notebook has a supported GPU and recommend backing up your system configuration. If brightness, sleep, external display or battery behavior goes wrong after a generic driver, go back to the driver on your laptop maker's support page. For what these laptop chips can do, see our [RTX 3050 Laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) and [RTX 3050 Ti Laptop GPU equivalent](/rtx-3050-ti-laptop-gpu-equivalent/) pages."
+        "NVIDIA lists a few exceptions on its notebook driver page. Notebooks with NVIDIA Optimus technology are supported, but notebooks with Hybrid Power technology are not, and Fujitsu notebooks are not included. Before installing, NVIDIA's release notes say to check that your notebook has a supported GPU and recommend backing up your system configuration. If brightness, sleep or external displays misbehave after a generic driver, go back to the driver on your laptop maker's support page. For what these laptop chips can do, see our [RTX 3050 Laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) and [RTX 3050 Ti Laptop GPU equivalent](/rtx-3050-ti-laptop-gpu-equivalent/) pages."
       ]
     },
     {
@@ -127,8 +127,8 @@
       ],
       "list": [
         "Download the RTX 3050 driver you want first, using the settings in the table above.",
-        "Open Settings, then Apps, and uninstall the NVIDIA Graphics Driver entry (Add and Remove Programs is the method NVIDIA recommends).",
-        "Restart. Windows may show the card as Microsoft Basic Display Adapter until a driver is installed.",
+        "Uninstall the NVIDIA graphics driver with Add and Remove Programs, the method NVIDIA recommends, not with Device Manager.",
+        "Restart the PC.",
         "Run the downloaded installer and restart again.",
         "If that does not fix it, many owners use Display Driver Uninstaller, a third-party tool NVIDIA does not make or support; see [how to use DDU](/how-to-use-ddu/)."
       ]
