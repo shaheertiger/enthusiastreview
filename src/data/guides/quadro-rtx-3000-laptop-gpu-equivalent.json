@@ -1,0 +1,147 @@
+{
+  "slug": "quadro-rtx-3000-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-23",
+  "title": "NVIDIA Quadro RTX 3000 Laptop GPU: GeForce Equivalent",
+  "h1": "Quadro RTX 3000 Laptop GPU Equivalent",
+  "query": "nvidia quadro rtx 3000",
+  "description": "The Quadro RTX 3000 has 1,920 CUDA cores and 6 GB on a 192-bit bus, the same as a desktop RTX 2060. See the GeForce laptop match, power and RTX Ada specs.",
+  "dek": "Which GeForce GPU the NVIDIA Quadro RTX 3000 mobile workstation GPU roughly matches, how it compares with the RTX 2060 and RTX 2070 laptop class and the newer RTX 2000 and RTX 3000 Ada laptop GPUs, and which driver it uses.",
+  "quickAnswer": "On NVIDIA's published specs, the Quadro RTX 3000 laptop GPU lines up with the GeForce RTX 2060: it has the same 1,920 CUDA cores and 6 GB of GDDR6 on a 192-bit bus as the desktop RTX 2060, on the same Turing generation. Its 60 to 80 W power limit puts it in the RTX 2060 Laptop class, below a desktop RTX 2060 and below the 8 GB RTX 2070 tier. The newer RTX 2000 Ada and RTX 3000 Ada laptop GPUs are much faster on paper.",
+  "intro": [
+    "The NVIDIA Quadro RTX 3000 is a mobile workstation GPU from NVIDIA's Turing generation, the same generation as the GeForce RTX 20 series. It still turns up in used and refurbished business laptops, and its name says nothing about which GeForce chip it lines up with. It is not related to the GeForce RTX 30 series either: 3000 is its tier in NVIDIA's old Quadro professional lineup.",
+    "This page lines its official specs up against the GeForce RTX 2060 and RTX 2070, gives the closest GeForce laptop and desktop match, explains what the professional driver is for, and compares it with the newer RTX 2000 Ada and RTX 3000 Ada laptop GPUs. Matches are approximate and based on the spec comparison, not on benchmarks of these laptops; we have not bench-tested them."
+  ],
+  "sections": [
+    {
+      "h": "Quadro RTX 3000 Laptop Specs vs GeForce RTX 2060 and RTX 2070",
+      "body": [
+        "NVIDIA's mobile workstation line card lists the Quadro RTX 3000 with 1,920 CUDA cores, 30 RT cores, 240 Tensor cores and 6 GB of GDDR6 memory on a 192-bit bus with 336 GB/s of peak bandwidth. Its listed maximum power is 60 to 80 W, and NVIDIA tells buyers to check with the laptop maker for the exact figure in a given system. NVIDIA rates it at 5.4 TFLOPS of peak single precision performance.",
+        "NVIDIA's GeForce RTX 20 series spec table lists the desktop GeForce RTX 2060 with the same 1,920 CUDA cores in its 6 GB version, with 6 GB of GDDR6 on a 192-bit bus, on the same Turing architecture, with what NVIDIA calls first generation RT cores and second generation Tensor cores. The desktop RTX 2070 steps up to 2,304 CUDA cores and 8 GB on a 256-bit bus.",
+        "NVIDIA's current website no longer carries a spec page for the GeForce RTX 20 series laptop GPUs. Its January 2019 launch article lists the RTX 2060 laptop GPU with 6 GB of GDDR6 and the RTX 2070 laptop GPU with 8 GB. That memory split puts the Quadro RTX 3000 with the RTX 2060 on the laptop side too, not with the RTX 2070."
+      ],
+      "table": {
+        "caption": "Quadro RTX 3000 laptop GPU against desktop GeForce RTX 2060 and RTX 2070, NVIDIA published specs",
+        "head": ["Spec", "Quadro RTX 3000 Laptop", "GeForce RTX 2060 (desktop, 6 GB)", "GeForce RTX 2070 (desktop)"],
+        "rows": [
+          ["Architecture", "Turing", "Turing", "Turing"],
+          ["CUDA cores", "1,920", "1,920", "2,304"],
+          ["VRAM", "6 GB GDDR6", "6 GB GDDR6", "8 GB GDDR6"],
+          ["Memory bus", "192-bit", "192-bit", "256-bit"],
+          ["RT and Tensor cores", "30 RT, 240 Tensor", "1st gen RT, 2nd gen Tensor", "1st gen RT, 2nd gen Tensor"],
+          ["Power", "60 to 80 W, set by laptop maker", "Desktop board power", "Desktop board power"],
+          ["Driver", "NVIDIA professional (Quadro / RTX Enterprise) driver", "GeForce Game Ready or Studio", "GeForce Game Ready or Studio"]
+        ]
+      }
+    },
+    {
+      "h": "What GeForce GPU Is the Quadro RTX 3000 Equivalent To?",
+      "body": [
+        "The closest GeForce match is the RTX 2060. On the laptop side that means the GeForce RTX 2060 Laptop GPU, which NVIDIA lists with the same 6 GB of GDDR6. On the desktop side it means a GeForce RTX 2060 6GB with the same core count and memory bus. This is an estimate from the specs; drivers, clocks and each laptop's cooling can move it either way.",
+        "Power is what separates it from the desktop card. A laptop GPU capped at 60 to 80 W cannot hold the clocks of a desktop RTX 2060 with its own board power and full-size cooler, so expect the Quadro RTX 3000 to land below a desktop RTX 2060. Our [older NVIDIA GPU chart](/old-nvidia-gpu-equivalents/) places the desktop RTX 2060 between a desktop RTX 3050 8GB and RTX 3060 12GB; a Quadro RTX 3000 laptop is likely closer to the RTX 3050 8GB end of that range, as a rough guide. A current desktop [RTX 4060](/gear/rtx-4060/) sits well above both.",
+        "It is not an RTX 2070 class GPU. The RTX 2070 has 384 more CUDA cores, 2 GB more memory and a wider 256-bit bus. In NVIDIA's own Turing workstation lineup, the Quadro RTX 4000 laptop GPU is the one with 2,560 CUDA cores and 8 GB on a 256-bit bus, a tier above the RTX 3000."
+      ],
+      "table": {
+        "caption": "Turing Quadro laptop GPUs and the desktop GeForce RTX 20 card with the same core count, NVIDIA published specs, approximate",
+        "head": ["Quadro laptop GPU", "CUDA cores, memory, bus", "Listed power", "Desktop GeForce with same core count"],
+        "rows": [
+          ["Quadro RTX 5000", "3,072, 16 GB, 256-bit", "80 to 110 W", "RTX 2080 Super (3,072, 8 GB, 256-bit)"],
+          ["Quadro RTX 4000", "2,560, 8 GB, 256-bit", "80 to 110 W", "RTX 2070 Super (2,560, 8 GB, 256-bit)"],
+          ["Quadro RTX 3000", "1,920, 6 GB, 192-bit", "60 to 80 W", "RTX 2060 6GB (1,920, 6 GB, 192-bit)"],
+          ["Quadro T2000", "1,024, 4 GB, 128-bit", "40 to 60 W", "No RTX match; no RT or Tensor cores listed"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Quadro RTX 3000 For?",
+      "body": [
+        "It was built for professional work in mobile workstations. NVIDIA's line card describes its professional laptop GPUs as aimed at the visual computing needs of designers, scientists and artists, and NVIDIA's professional laptop page lists design and engineering, simulation, rendering and visualization as the main workloads.",
+        "What a Quadro GPU adds over a GeForce one with the same core count is mainly the software side. NVIDIA says its professional GPUs are tested across design and engineering workflows, run enterprise drivers tuned for compatibility and stability, and carry certifications for professional applications such as CAD, simulation and rendering software. Some CAD and engineering vendors only support certified GPU and driver combinations, which is why companies bought laptops with this chip instead of a GeForce RTX 2060 laptop.",
+        "The 1,920 CUDA cores and 6 GB of memory are the same as a desktop RTX 2060, so the Quadro badge does not mean more raw speed. NVIDIA's line card also gives a 42.9 TFLOPS peak Tensor figure for it, which matters for apps that use its Tensor cores for AI denoising and similar features."
+      ]
+    },
+    {
+      "h": "Which Driver Does the Quadro RTX 3000 Use?",
+      "body": [
+        "It uses NVIDIA's professional driver, not the GeForce Game Ready driver. NVIDIA once called this the Quadro driver; it now ships as the NVIDIA RTX Enterprise driver. NVIDIA's driver download page lists separate branches for RTX workstation and Quadro cards, including a Production Branch, which NVIDIA says most users select for optimal stability and performance. Our [NVIDIA drivers guide](/nvidia-drivers/) explains the branches.",
+        "In a mobile workstation, the laptop maker's support site is the safest place to start, because its driver package is matched to that model's display wiring and power settings. If you use NVIDIA's own driver page, pick the professional Quadro or RTX workstation listing for your exact GPU rather than a GeForce one.",
+        "Some companies keep these laptops on a specific certified driver version for their CAD or simulation software. If the laptop is managed by an IT department, check with them before updating."
+      ]
+    },
+    {
+      "h": "Can the Quadro RTX 3000 Play Games?",
+      "body": [
+        "Yes. It is the same Turing generation and class of hardware as an RTX 2060 laptop GPU, with RT cores for hardware ray tracing and Tensor cores, which NVIDIA uses for DLSS on its RTX 20 series GPUs. Expect gaming at roughly the level of an RTX 2060 laptop running at similar power, as an estimate from the specs.",
+        "Its 6 GB of [VRAM](/glossary/vram/) is the main limit in new games. It is enough for many games at 1080p with medium settings, but new releases at high texture settings can run short. It is a 1080p GPU, not a 1440p one.",
+        "NVIDIA aimed it and its professional driver at work apps, so a GeForce laptop is the simpler pick if gaming is the main use. For a newer laptop in the same broad class, see the [RTX 4050 Laptop GPU equivalent](/rtx-4050-laptop-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "Quadro RTX 3000 vs RTX 2000 Ada and RTX 3000 Ada Laptop GPUs",
+      "body": [
+        "NVIDIA notes that CUDA core counts cannot be compared directly across GPU generations, so the core counts below only show where each chip sits in its own lineup. NVIDIA's peak single precision figures still show the scale of the gap: 5.4 TFLOPS for the Quadro RTX 3000, 14.5 TFLOPS for the RTX 2000 Ada Generation Laptop GPU and 19.9 TFLOPS for the RTX 3000 Ada Generation Laptop GPU. These are peak theoretical figures, not benchmarks.",
+        "The RTX 2000 Ada has 3,072 CUDA cores and 8 GB of GDDR6 on a 128-bit bus at 35 to 140 W, the same core, memory and bus figures as the GeForce RTX 4060 Laptop. Our [RTX 2000 Ada laptop GPU equivalent](/rtx-2000-ada-laptop-gpu-equivalent/) page puts it roughly at a desktop RTX 3060 12GB at high power, which is a clear step above the Quadro RTX 3000.",
+        "The RTX 3000 Ada has 4,608 CUDA cores and 8 GB of ECC GDDR6 on a 128-bit bus at 35 to 140 W, the same core, memory and bus figures as the GeForce RTX 4070 Laptop. Despite the shared 3000 in the name, it is several tiers faster than the Quadro RTX 3000, with newer RT and Tensor cores. Between the two generations, NVIDIA's Ampere RTX A3000 laptop GPU held the 3000 tier with 4,096 CUDA cores and 6 GB on a 192-bit bus at 60 to 130 W."
+      ],
+      "table": {
+        "caption": "The 3000 tier of NVIDIA laptop workstation GPUs across generations, NVIDIA published specs",
+        "head": ["Spec", "Quadro RTX 3000", "RTX A3000", "RTX 3000 Ada", "RTX 2000 Ada"],
+        "rows": [
+          ["Architecture", "Turing", "Ampere", "Ada Lovelace", "Ada Lovelace"],
+          ["CUDA cores", "1,920", "4,096", "4,608", "3,072"],
+          ["VRAM", "6 GB GDDR6", "6 GB GDDR6", "8 GB GDDR6 ECC", "8 GB GDDR6"],
+          ["Memory bus", "192-bit", "192-bit", "128-bit", "128-bit"],
+          ["Peak bandwidth", "336 GB/s", "264 GB/s", "256 GB/s", "256 GB/s"],
+          ["Power", "60 to 80 W", "60 to 130 W", "35 to 140 W", "35 to 140 W"],
+          ["Peak FP32 (NVIDIA figure)", "5.4 TFLOPS", "12.8 TFLOPS", "19.9 TFLOPS", "14.5 TFLOPS"],
+          ["Closest GeForce on specs", "RTX 2060", "No exact match listed here", "RTX 4070 Laptop", "RTX 4060 Laptop"]
+        ]
+      }
+    },
+    {
+      "h": "Quadro RTX 3000 vs RTX 4050 Laptop",
+      "body": [
+        "The GeForce RTX 4050 Laptop GPU is a newer Ada Lovelace chip that NVIDIA lists with 2,560 CUDA cores and 6 GB of GDDR6 on a 96-bit bus at 35 to 115 W. Both have 6 GB of memory, but the RTX 4050 Laptop has newer third generation RT cores and fourth generation Tensor cores and can run at higher power in many laptops.",
+        "Our [RTX 4050 Laptop page](/rtx-4050-laptop-gpu-equivalent/) places it a little above a desktop RTX 3050 8GB at typical power, which is around where a 60 to 80 W Quadro RTX 3000 likely sits too. Treat the two as the same broad tier, with the RTX 4050 Laptop likely ahead in newer games and in power efficiency. This is an estimate, not a benchmark result.",
+        "The workstation chip that lines up with the RTX 4050 Laptop on specs is the RTX 1000 Ada, which NVIDIA lists with the same 2,560 CUDA cores and 6 GB on a 96-bit bus. The [laptop GPU equivalents chart](/laptop-gpu-equivalents/) covers the GeForce laptop chips around all of these."
+      ]
+    },
+    {
+      "h": "How Do You Check Your Quadro RTX 3000's Power Limit?",
+      "body": [
+        "NVIDIA lists the Quadro RTX 3000 at 60 to 80 W and says the exact power depends on the laptop maker's system design. Look for the GPU's maximum graphics power or TGP in the laptop's spec sheet or a review of that exact model.",
+        "On the laptop itself, Task Manager's Performance tab shows the exact GPU name and its 6 GB of dedicated memory, and the NVIDIA Control Panel's System Information panel lists the GPU and its details. Our guide on [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/) covers other ways.",
+        "Plugged in and set to the maker's performance mode, the GPU can use its full rated power. On battery or in a quiet profile, it runs well below it, and none of the matches above apply."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Reading it as a GeForce RTX 30 series card", "The 3000 is a tier in NVIDIA's old Quadro lineup, not a generation. It is a Turing chip, the same generation as the GeForce RTX 20 series, and it lines up with the RTX 2060 on specs."],
+    ["Assuming the Quadro badge means more speed", "It has the same 1,920 CUDA cores and 6 GB on a 192-bit bus as a desktop RTX 2060. The difference is certified professional drivers and workstation support, not extra gaming speed."],
+    ["Confusing it with the RTX 3000 Ada", "The RTX 3000 Ada Generation Laptop GPU is a much newer chip with 4,608 CUDA cores and 8 GB, in the RTX 4070 Laptop class. NVIDIA rates it at 19.9 TFLOPS against 5.4 for the Quadro RTX 3000."],
+    ["Comparing it with a desktop RTX 2060 one to one", "The core count matches, but the laptop chip is limited to 60 to 80 W. Expect it to land below a desktop RTX 2060."]
+  ],
+  "bottomLine": "The NVIDIA Quadro RTX 3000 is the workstation version of an RTX 2060 on paper, with 1,920 CUDA cores and 6 GB of GDDR6 on a 192-bit bus on the Turing architecture. At its 60 to 80 W it lands in the RTX 2060 Laptop class, below a desktop RTX 2060 and below the RTX 2070. It runs NVIDIA's professional driver for certified work apps. The newer RTX 2000 Ada and RTX 3000 Ada laptop GPUs are much faster on paper.",
+  "faqs": [
+    {"q": "What GeForce GPU is the Quadro RTX 3000 equivalent to?", "a": "The GeForce RTX 2060. NVIDIA lists the Quadro RTX 3000 laptop GPU with 1,920 CUDA cores and 6 GB of GDDR6 on a 192-bit bus, the same as the desktop RTX 2060 6GB, on the same Turing generation. On the laptop side that makes it roughly an RTX 2060 Laptop. This is an estimate from the specs, not a benchmark."},
+    {"q": "What desktop GPU is the Quadro RTX 3000 equivalent to?", "a": "It shares its core count and memory with a desktop RTX 2060, but its 60 to 80 W limit means it should land below that card. As a rough guide, it is likely closer to a desktop RTX 3050 8GB."},
+    {"q": "Is the Quadro RTX 3000 like an RTX 2070?", "a": "No. The RTX 2070 has 2,304 CUDA cores and 8 GB on a 256-bit bus, against 1,920 cores and 6 GB on a 192-bit bus for the Quadro RTX 3000. The Turing Quadro with 8 GB on a 256-bit bus is the Quadro RTX 4000."},
+    {"q": "How many CUDA cores does the Quadro RTX 3000 have?", "a": "NVIDIA lists 1,920 CUDA cores, 30 RT cores and 240 Tensor cores, with 6 GB of GDDR6 on a 192-bit bus, 336 GB/s of bandwidth and a 60 to 80 W power range."},
+    {"q": "Is the Quadro RTX 3000 good for gaming?", "a": "It can game at roughly the level of an RTX 2060 laptop at similar power, with ray tracing and Tensor cores. Its 6 GB of memory is the main limit in new games, and it is best at 1080p."},
+    {"q": "Is the RTX 3000 Ada the same as the Quadro RTX 3000?", "a": "No. The RTX 3000 Ada Generation Laptop GPU is a much newer chip with 4,608 CUDA cores and 8 GB of ECC GDDR6, matching the GeForce RTX 4070 Laptop on core count and memory. NVIDIA rates it at 19.9 TFLOPS of peak FP32 against 5.4 for the Quadro RTX 3000."},
+    {"q": "Is the RTX 2000 Ada better than the Quadro RTX 3000?", "a": "Yes, on paper by a wide margin. NVIDIA lists the RTX 2000 Ada with 3,072 newer Ada CUDA cores, 8 GB of GDDR6 and 14.5 TFLOPS of peak FP32, against 5.4 TFLOPS for the Quadro RTX 3000."},
+    {"q": "Which driver does the Quadro RTX 3000 use?", "a": "NVIDIA's professional driver, once called the Quadro driver and now the NVIDIA RTX Enterprise driver, not the GeForce Game Ready driver. Get it from the laptop maker's support site or NVIDIA's driver download page."}
+  ],
+  "sources": [
+    "NVIDIA Professional Graphics Solutions mobile workstation line card, including Quadro RTX 3000, Quadro RTX 4000, Quadro RTX 5000 and RTX A3000 (nvidia.com PDF)",
+    "NVIDIA RTX PRO Laptop GPUs compare specs, including RTX 3000 Ada and RTX 2000 Ada Generation (nvidia.com/en-us/products/workstations/professional-laptops/compare/)",
+    "NVIDIA RTX PRO in Laptops page (nvidia.com/en-us/design-visualization/quadro-in-laptops/)",
+    "NVIDIA GeForce graphics cards compare specs, RTX 20 series (nvidia.com/en-us/geforce/graphics-cards/compare/)",
+    "NVIDIA GeForce laptop GPU compare specs (nvidia.com/en-us/geforce/laptops/compare/)",
+    "NVIDIA GeForce news: GeForce RTX laptops launch article, January 2019 (nvidia.com/en-us/geforce/news/geforce-rtx-20-series-laptops/)"
+  ],
+  "products": ["rtx-4060"],
+  "related": ["laptop-gpu-equivalents", "rtx-2000-ada-laptop-gpu-equivalent", "rtx-4050-laptop-gpu-equivalent", "rtx-4060-laptop-gpu-equivalent", "rtx-4070-laptop-gpu-equivalent", "old-nvidia-gpu-equivalents", "nvidia-drivers"]
+}

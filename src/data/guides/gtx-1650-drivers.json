@@ -1,0 +1,165 @@
+{
+  "slug": "gtx-1650-drivers",
+  "published": "2026-12-23",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1650 Drivers: 3 Ways to Get the Right NVIDIA Driver",
+  "h1": "GTX 1650 Drivers: Download, Install and Fix",
+  "query": "gtx 1650 drivers",
+  "description": "GTX 1650 drivers sit under 2 NVIDIA menus: GeForce 16 Series for desktop and Super cards, GTX 16 Series (Notebooks) for laptops. Install, roll back and fix.",
+  "dek": "Which menu entries to pick in NVIDIA's driver search for a desktop GTX 1650, a GTX 1650 SUPER or a GTX 1650 laptop GPU, Game Ready vs Studio, supported Windows versions, laptop maker drivers, rolling back and fixing failed installs.",
+  "quickAnswer": "Open NVIDIA's driver search on nvidia.com and choose Product Category GeForce. For a desktop GTX 1650 or GTX 1650 SUPER, pick Product Series GeForce 16 Series. For a laptop, pick GeForce GTX 16 Series (Notebooks), which lists GeForce GTX 1650 and GTX 1650 Ti. Then choose Windows 11 or Windows 10 64-bit and Game Ready (gaming) or Studio (creative apps). On 23 December 2026 the newest driver NVIDIA listed for all of these was version 621.47 from 1 December 2026, a 1.04 GB download, with separate desktop and notebook installers.",
+  "intro": [
+    "The GeForce GTX 1650 is a Turing GPU that NVIDIA sold as a desktop card, as a faster GTX 1650 SUPER desktop card, and as a laptop GPU, with a GTX 1650 Ti laptop part alongside. All of them still get current Game Ready and Studio drivers. The catch is that NVIDIA builds separate desktop and notebook driver packages, so the menu entry you pick in the driver search matters. This page covers which entries to choose, the Windows versions NVIDIA supports, the install steps, laptop maker drivers, rolling back and what to do when an install fails.",
+    "For NVIDIA drivers in general, including Windows Update and older GPUs, see our [NVIDIA drivers](/nvidia-drivers/) overview. For the full click-by-click update routine on any GeForce card, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). Version numbers and dates below were read on NVIDIA's driver search on 23 December 2026; NVIDIA releases new drivers often, so check the search for the current one."
+  ],
+  "stepsHeading": "How to Download and Install a GTX 1650 Driver, Step by Step",
+  "steps": [
+    {
+      "h": "Check which GTX 1650 you have",
+      "body": [
+        "Right-click Start, open Device Manager and expand Display adapters to read the GPU name, such as GeForce GTX 1650 or GeForce GTX 1650 SUPER. If the PC is a laptop, you have the notebook version. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide covers other ways to find it."
+      ]
+    },
+    {
+      "h": "Pick the right entries in NVIDIA's driver search",
+      "body": [
+        "Open the Drivers page on nvidia.com and use the manual driver search. Select Product Category: GeForce. For Product Series, pick GeForce 16 Series for a desktop card or GeForce GTX 16 Series (Notebooks) for a laptop. For Product, pick GeForce GTX 1650, GeForce GTX 1650 SUPER (desktop only) or GeForce GTX 1650 Ti (notebooks only). Then choose Windows 11 or Windows 10 64-bit and your language."
+      ]
+    },
+    {
+      "h": "Choose Game Ready or Studio and find drivers",
+      "body": [
+        "Pick Game Ready if you mainly play games, or Studio if you mainly use creative apps, then click Find Drivers. For the GTX 1650, NVIDIA's search listed both a GeForce Game Ready Driver and an NVIDIA Studio Driver at version 621.47, dated 1 December 2026, both marked WHQL."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Click Download. The desktop file is named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop file 621.47-notebook-win10-win11-64bit-international-dch-whql.exe; each is listed at 1.04 GB. NVIDIA's release notes say you need free disk space of about 1.5 times the download size. Run the file, accept or change the extraction folder, and the NVIDIA Installer starts by itself. Click Agree and Continue at the license agreement and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm the driver",
+      "body": [
+        "Restart if asked. Then open Device Manager again, right-click the GTX 1650 under Display adapters, choose Properties and check the Driver tab, or open NVIDIA Control Panel and click System Information in the bottom left corner, which NVIDIA says shows the graphics card and driver installed."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA driver search entries fit your GTX 1650?",
+      "body": [
+        "NVIDIA's search splits the 16 series into a desktop list and a notebook list. The desktop GeForce 16 Series list includes the GTX 1660 SUPER, GTX 1650 SUPER, GTX 1660 Ti, GTX 1660, GTX 1650 and GTX 1630. The GeForce GTX 16 Series (Notebooks) list includes the GTX 1660 Ti, GTX 1650 Ti and GTX 1650. Both lists returned the same version number on 23 December 2026, but they point to different installer files."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search entries for GTX 1650 models, as listed on nvidia.com",
+        "head": ["Your GPU", "Product Series", "Product", "Installer it returns"],
+        "rows": [
+          ["GTX 1650 desktop card", "GeForce 16 Series", "GeForce GTX 1650", "Desktop package"],
+          ["GTX 1650 SUPER desktop card", "GeForce 16 Series", "GeForce GTX 1650 SUPER", "Desktop package"],
+          ["GTX 1650 laptop GPU", "GeForce GTX 16 Series (Notebooks)", "GeForce GTX 1650", "Notebook package"],
+          ["GTX 1650 Ti laptop GPU", "GeForce GTX 16 Series (Notebooks)", "GeForce GTX 1650 Ti", "Notebook package"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows versions does the GTX 1650 driver support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. The current driver's details list Windows 10 64-bit and Windows 11, and NVIDIA's Release 620 notes list Microsoft Windows 11 and Microsoft Windows 10 64-bit, with Windows 10 support from version 1803 onward. The same notes say drivers for Turing GPUs, which includes the GTX 1650, will not install on Windows 10 RS2 or earlier.",
+        "On 23 December 2026 NVIDIA's search returned the same 621.47 Game Ready and Studio drivers for the GTX 1650 on Windows 10 64-bit as on Windows 11. There is no 32-bit package in the current driver's OS list, so a 32-bit Windows install needs to move to 64-bit Windows to use it."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio driver for a GTX 1650?",
+      "body": [
+        "For most GTX 1650 owners, Game Ready. NVIDIA's GeForce drivers page says to choose Game Ready Drivers if you want day-of-launch support for the latest games, and Studio Drivers if you prioritize reliability in creative work, adding that either type can run the best games and creative apps. The GTX 1650 gets both: the search lists Game Ready and Studio releases side by side.",
+        "Game Ready releases come more often. In NVIDIA's search results for the GTX 1650, 621.47, 621.40, 621.14 and 617.42 each came in both Game Ready and Studio versions, while 621.01 and 617.14 were Game Ready only. NVIDIA describes Studio drivers as tested against multi-app creator workflows and multiple revisions of top creative applications. You can switch types later by downloading the other one."
+      ],
+      "table": {
+        "caption": "Newest GTX 1650 drivers in NVIDIA's search on 23 December 2026",
+        "head": ["Version", "Date", "Game Ready", "Studio"],
+        "rows": [
+          ["621.47", "1 December 2026", "Yes", "Yes"],
+          ["621.40", "24 November 2026", "Yes", "Yes"],
+          ["621.14", "4 November 2026", "Yes", "Yes"],
+          ["621.01", "21 October 2026", "Yes", "No"],
+          ["617.42", "6 October 2026", "Yes", "Yes"]
+        ]
+      }
+    },
+    {
+      "h": "Can you use the NVIDIA App with a GTX 1650?",
+      "body": [
+        "Possibly, but NVIDIA does not list it. NVIDIA's GeForce 16 Series page promotes the NVIDIA App as keeping your PC up to date with the latest drivers, and the 621.47 release notes include an NvApp component in the driver. However, the NVIDIA App's own system requirements page lists only GeForce RTX 20, 30, 40 and 50 Series GPUs, plus Windows 10 or 11 and driver 551.52 or later.",
+        "So on a GTX 1650, the manual driver search is the route NVIDIA clearly supports. If you want to try the app for automatic updates anyway, our [NVIDIA App guide](/nvidia-app/) covers setup, and you can always fall back to the manual download above."
+      ]
+    },
+    {
+      "h": "GTX 1650 laptop: NVIDIA's driver or the laptop maker's?",
+      "body": [
+        "NVIDIA's notebook package installs on supported laptop GPUs, including the GTX 1650 and, per the driver search, the GTX 1650 Ti. But NVIDIA's release notes describe it as a reference driver under the NVIDIA Notebook Driver Program and say your notebook maker provides certified drivers for your specific notebook on its website. NVIDIA recommends checking with the maker about recommended updates and warns that makers may not provide technical support for issues caused by NVIDIA's reference driver.",
+        "Before installing on a laptop, NVIDIA says to check the notebook has a supported GPU and to back up your current system configuration. A practical order: use NVIDIA's notebook driver for game updates, and if something laptop-specific breaks afterward, such as external displays or sleep, install the maker's driver from its support page. If your laptop also has integrated graphics (NVIDIA's release notes call these Optimus notebooks), keep that driver current too; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "Do you need a clean install for a GTX 1650 driver?",
+      "body": [
+        "Not for a routine update. Run the new installer over the old driver. Save a full removal for problems such as a failed install or crashes that started after an update.",
+        "If you remove the driver, NVIDIA's release notes say uninstalling it through Windows Device Manager may not remove associated files or applications, and recommend Add and Remove Programs instead. For a deeper cleanup many owners use Display Driver Uninstaller, a third-party tool not made by NVIDIA; see [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How do you roll back a GTX 1650 driver?",
+      "body": [
+        "NVIDIA's release notes say not to use the Windows rollback feature for NVIDIA graphics drivers, because it will not reliably restore all the previous driver files. NVIDIA's method is to remove the current driver with Add and Remove Programs, then install the older driver with its setup program. Older GTX 1650 drivers appear further down the same driver search results, such as 621.40 or 617.42.",
+        "Microsoft's generic method is still there: in Device Manager, right-click the GPU, choose Properties, open the Driver tab, select Roll Back Driver, pick a reason and confirm with Yes. Microsoft says you must be signed in with administrator permissions. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each method in detail."
+      ]
+    },
+    {
+      "h": "GTX 1650 driver will not install or the GPU shows an error",
+      "body": [
+        "Work through these in order:"
+      ],
+      "list": [
+        "Check the menu entries: desktop cards use GeForce 16 Series, laptops use GeForce GTX 16 Series (Notebooks). A desktop package on a laptop, or the reverse, points at the wrong product list.",
+        "Check Windows: NVIDIA supports Windows 11 and 64-bit Windows 10 from version 1803, and says Turing drivers will not install on Windows 10 RS2 or earlier.",
+        "Check disk space: NVIDIA says you need about 1.5 times the download size, so roughly 1.6 GB free for the 1.04 GB installer.",
+        "If the installer says Install failed or Install Failed, could not find compatible graphics hardware on a PC with a GTX 1650, NVIDIA's release notes name a corrupt WMI service as a possible cause, which must be repaired before NVIDIA drivers install.",
+        "If Device Manager shows Windows has stopped this device because it has reported problems. (Code 43), Microsoft says a driver reported that the device failed. Microsoft's fix is to reinstall the driver; for an NVIDIA GPU, remove it with Add and Remove Programs as NVIDIA recommends, restart and run the NVIDIA installer again. If it persists, Microsoft points to the hardware maker.",
+        "On a laptop, try the laptop maker's driver, which NVIDIA says is certified for your notebook.",
+        "For stubborn cases, remove the driver completely with [DDU](/how-to-use-ddu/) and reinstall."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Picking GeForce 16 Series on a laptop", "Laptop GTX 1650 GPUs are under GeForce GTX 16 Series (Notebooks) in NVIDIA's search, which returns the notebook installer. The desktop list is for desktop cards."],
+    ["Looking for a laptop GTX 1650 SUPER or a desktop GTX 1650 Ti", "NVIDIA's search lists the GTX 1650 SUPER only under the desktop series and the GTX 1650 Ti only under the notebook series."],
+    ["Trying to install on 32-bit Windows", "The current GTX 1650 driver lists Windows 11 and Windows 10 64-bit only."],
+    ["Using Windows Roll Back Driver as the first choice", "NVIDIA says Windows rollback will not reliably restore all previous driver files. Remove the driver with Add and Remove Programs and install the older version instead."],
+    ["Uninstalling from Device Manager", "NVIDIA says a Device Manager uninstall may leave files and applications behind and recommends Add and Remove Programs."]
+  ],
+  "bottomLine": "For a GTX 1650 driver, use NVIDIA's driver search: GeForce, then GeForce 16 Series for a desktop GTX 1650 or GTX 1650 SUPER, or GeForce GTX 16 Series (Notebooks) for a laptop GTX 1650 or 1650 Ti. Pick Windows 11 or Windows 10 64-bit and Game Ready for gaming. On 23 December 2026 that returned driver 621.47 from 1 December 2026. On a laptop, keep the maker's certified driver as a fallback, and to go back a version, remove the driver with Add and Remove Programs and install the older one.",
+  "faqs": [
+    {"q": "Where do I download GTX 1650 drivers?", "a": "From NVIDIA's driver search on nvidia.com. Choose GeForce, then GeForce 16 Series for a desktop card or GeForce GTX 16 Series (Notebooks) for a laptop, then GeForce GTX 1650 and your Windows version. Laptop owners can also use the maker's support page."},
+    {"q": "What is the latest GTX 1650 driver?", "a": "On 23 December 2026 NVIDIA's search listed version 621.47, released 1 December 2026, as both a Game Ready and a Studio driver for the desktop and notebook GTX 1650. NVIDIA releases drivers often, so check the search for anything newer."},
+    {"q": "Is the GTX 1650 SUPER driver the same as the GTX 1650 driver?", "a": "Yes. Both are under GeForce 16 Series in NVIDIA's search and return the same desktop package; select GeForce GTX 1650 SUPER as the product so the search matches your card."},
+    {"q": "Which driver does a GTX 1650 laptop need?", "a": "The notebook package. Choose GeForce GTX 16 Series (Notebooks) and GeForce GTX 1650 or GTX 1650 Ti. NVIDIA calls it a reference driver and says your laptop maker provides certified drivers for your specific notebook."},
+    {"q": "Does the GTX 1650 driver work on Windows 10?", "a": "Yes, on 64-bit Windows 10. NVIDIA's current driver lists Windows 10 64-bit and Windows 11, and its release notes support Windows 10 from version 1803. On 23 December 2026 the Windows 10 search returned the same 621.47 driver as Windows 11."},
+    {"q": "Does the GTX 1650 still get new Game Ready drivers?", "a": "Yes. NVIDIA's 621.47 Game Ready release notes list the GTX 1650 and GTX 1650 SUPER among supported desktop Turing GPUs and the GTX 1650 among supported notebook GPUs."},
+    {"q": "Does the NVIDIA App support the GTX 1650?", "a": "NVIDIA does not list it. The NVIDIA App system requirements page names GeForce RTX 20, 30, 40 and 50 Series GPUs only, so the manual driver search is the supported route for a GTX 1650."},
+    {"q": "Should I use Game Ready or Studio on a GTX 1650?", "a": "Game Ready if you mainly play games, Studio if you mainly use creative apps. NVIDIA says either can run games and creative apps, and both are offered for the GTX 1650."}
+  ],
+  "sources": [
+    "NVIDIA: driver search on nvidia.com, product lists for GeForce 16 Series and GeForce GTX 16 Series (Notebooks), and results for GeForce GTX 1650, GTX 1650 SUPER and GTX 1650 (notebook) on Windows 11 and Windows 10 64-bit",
+    "NVIDIA: GeForce Game Ready Driver 621.47 download details, desktop and notebook (supported products, OS list, file size)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported OS and products, Notebook Driver Program, installation, rollback, uninstall and WMI guidance)",
+    "NVIDIA: GeForce drivers page (manual driver search, Game Ready vs Studio guidance)",
+    "NVIDIA: GeForce GTX 16 Series page",
+    "NVIDIA: NVIDIA App page and NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Error codes in Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "how-to-use-ddu", "how-to-check-what-graphics-card-i-have", "nvidia-control-panel"]
+}
