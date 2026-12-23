@@ -1,0 +1,263 @@
+{
+  "slug": "rtx-4060-drivers",
+  "published": "2026-12-23",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 4060 Drivers: The 2 NVIDIA Packages and How to Install",
+  "h1": "RTX 4060 Drivers: Download, Install and Fix",
+  "query": "rtx 4060 drivers",
+  "description": "2 NVIDIA driver packages cover the RTX 4060 family: desktop for the 4060 and 4060 Ti, notebook for the Laptop GPU. Which to pick and how to install it.",
+  "dek": "Which Product Series to pick in NVIDIA's driver search for a desktop RTX 4060, RTX 4060 Ti or RTX 4060 Laptop GPU, Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs, rollback and install errors.",
+  "quickAnswer": "The RTX 4060 family uses 2 NVIDIA driver packages. For a desktop RTX 4060 or RTX 4060 Ti, pick Product Type GeForce, Product Series GeForce RTX 40 Series, then your card. For an RTX 4060 Laptop GPU, pick GeForce RTX 40 Series (Notebooks), then GeForce RTX 4060 Laptop GPU. Choose Windows 11 or Windows 10 64-bit, Game Ready for gaming or Studio for creative apps, download and run the installer. The NVIDIA App does the same automatically. On a laptop, NVIDIA says the laptop maker provides certified drivers too.",
+  "intro": [
+    "This page is for anyone with a GeForce RTX 4060 graphics card, an RTX 4060 Ti (8GB or 16GB), or a laptop with the GeForce RTX 4060 Laptop GPU. All three are NVIDIA Ada Lovelace GPUs, and NVIDIA's product page lists both Game Ready and NVIDIA Studio drivers as supported on the desktop RTX 4060 and 4060 Ti (our [RTX 4060 page](/gear/rtx-4060/) covers the card itself). The catch is that NVIDIA's driver search files the desktop cards and the laptop GPU under different series, and each gets its own download.",
+    "Below: the exact driver search settings for each RTX 4060 model, Game Ready vs Studio, the NVIDIA App, which Windows versions NVIDIA's current driver supports, what NVIDIA says about laptop maker drivers, and how to reinstall, roll back or fix a failed install. For NVIDIA drivers in general, see our [NVIDIA drivers](/nvidia-drivers/) overview; for the update process on any GeForce card, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Install the RTX 4060 Driver From NVIDIA",
+  "steps": [
+    {
+      "h": "Confirm which RTX 4060 you have",
+      "body": [
+        "Right-click the Start button, select Device Manager and expand Display adapters. A desktop card shows as NVIDIA GeForce RTX 4060 or NVIDIA GeForce RTX 4060 Ti; a laptop shows NVIDIA GeForce RTX 4060 Laptop GPU. The word Laptop decides which series you pick in the next step. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide covers other ways to find it."
+      ]
+    },
+    {
+      "h": "Open NVIDIA's manual driver search",
+      "body": [
+        "Go to the Drivers page on nvidia.com and use Manual Driver Search. Set Product Type to GeForce. For a desktop card, set Product Series to GeForce RTX 40 Series and Product to NVIDIA GeForce RTX 4060 or NVIDIA GeForce RTX 4060 Ti. For a laptop, set Product Series to GeForce RTX 40 Series (Notebooks) and Product to GeForce RTX 4060 Laptop GPU."
+      ]
+    },
+    {
+      "h": "Pick Windows, driver type and download type",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit, then your Language. Leave Windows Driver Type on DCH: the RTX 4060 packages NVIDIA's search returns are DCH files, and the Standard option returned no RTX 4060 driver when we checked. Under Download Type, choose Game Ready Driver for gaming or Studio Driver for creative apps, then click Find Drivers. If you see No Drivers Found, NVIDIA asks you to select a different combination, which usually means the wrong series or Windows version."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Click Download and accept NVIDIA's license. NVIDIA's release notes describe the rest: run the file, click OK to accept the default extraction folder (or pick another), and the NVIDIA Installer launches automatically. Click Agree and Continue at the License Agreement page and follow the prompts. NVIDIA says you need free disk space of about 1.5 times the download size; the current RTX 4060 package is listed at 1.04 GB."
+      ]
+    },
+    {
+      "h": "Restart and check the driver",
+      "body": [
+        "Restart if the installer asks. To see what is installed, open NVIDIA Control Panel and click System Information in the bottom left corner, which NVIDIA says shows technical information about the graphics card and driver installed. The NVIDIA App also lists what's new and what's fixed in each driver."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Settings Fit Each RTX 4060?",
+      "body": [
+        "Match the series to the product, not just the number. NVIDIA's driver search has separate desktop and notebook series for the RTX 40 generation, and its release notes keep separate supported product lists: the desktop table names the NVIDIA GeForce RTX 4060, RTX 4060 Ti (8GB) and RTX 4060 Ti (16GB), and the notebook table names the GeForce RTX 4060 Laptop GPU. The settings are:"
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for the RTX 4060 family",
+        "head": [
+          "Your GPU",
+          "Product Type",
+          "Product Series",
+          "Product",
+          "Package NVIDIA returns"
+        ],
+        "rows": [
+          [
+            "Desktop RTX 4060",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4060",
+            "Desktop (file name contains desktop)"
+          ],
+          [
+            "Desktop RTX 4060 Ti (8GB or 16GB)",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4060 Ti",
+            "Same desktop package as the RTX 4060"
+          ],
+          [
+            "RTX 4060 Laptop GPU",
+            "GeForce",
+            "GeForce RTX 40 Series (Notebooks)",
+            "GeForce RTX 4060 Laptop GPU",
+            "Notebook (file name contains notebook)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is the RTX 4060 Ti Driver the Same as the RTX 4060 Driver?",
+      "body": [
+        "Yes. When we checked NVIDIA's driver search on 23 December 2026, picking the RTX 4060 or the RTX 4060 Ti returned the same download for each release, down to the same driver details page. There is no separate driver for the 8GB and 16GB versions of the RTX 4060 Ti; both are listed in the same release notes.",
+        "The newest Game Ready result for both desktop cards that day was version 621.47, released December 1, 2026, from NVIDIA's Release 620 driver family, listed at 1.04 GB. Driver versions change often, so treat that as a reference point and let the search or the NVIDIA App show you what is current."
+      ]
+    },
+    {
+      "h": "RTX 4060 Laptop GPU Drivers: NVIDIA or Your Laptop Maker?",
+      "body": [
+        "Both work, and NVIDIA explains the difference. The notebook package carries the same version number as the desktop one (621.47 for both on the day we checked) but is a separate file. NVIDIA's release notes call it a reference driver, part of the NVIDIA Notebook Driver Program, that can be installed on supported NVIDIA notebook GPUs, but add that your notebook maker provides certified drivers for your specific notebook on its website. NVIDIA recommends checking with the maker about recommended software updates and warns that the maker may not provide technical support for issues that arise from using NVIDIA's driver.",
+        "Before installing NVIDIA's notebook driver, NVIDIA's notes say to check that your notebook has a supported GPU and to back up your current system configuration. If something laptop-specific breaks after an update, the driver on your laptop maker's support page is the fallback. NVIDIA's RTX 40 Series laptop page also notes that performance varies by laptop model. To see where the RTX 4060 Laptop GPU sits against desktop cards, see our [RTX 4060 Laptop GPU equivalent](/rtx-4060-laptop-gpu-equivalent/) guide."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 4060?",
+      "body": [
+        "Game Ready if you mostly play, Studio if you mostly create. NVIDIA's GeForce drivers page says to choose Game Ready Drivers if you prioritize day of launch support for the latest games, patches and DLCs, and Studio Drivers if you prioritize reliability for video editing, animation, photography, graphic design and livestreaming, adding that either can run the best games and creative apps. NVIDIA says both types are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "For the RTX 4060 family both types track closely: on 23 December 2026, NVIDIA's search listed Game Ready and Studio version 621.47 for the desktop cards and the Laptop GPU, both dated December 1, 2026. You can switch at any time by picking the other Download Type in the search, or in the NVIDIA App."
+      ],
+      "table": {
+        "caption": "Game Ready vs Studio on the RTX 4060, as NVIDIA describes them",
+        "head": [
+          "",
+          "Game Ready Driver",
+          "Studio Driver"
+        ],
+        "rows": [
+          [
+            "NVIDIA's pitch",
+            "Day of launch support for new games, patches and DLCs",
+            "Reliability in creative apps"
+          ],
+          [
+            "Testing focus (per NVIDIA)",
+            "Games from early access through each DLC",
+            "Top creative applications"
+          ],
+          [
+            "WHQL-certified",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Listed for RTX 4060 and 4060 Ti",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Should You Use the NVIDIA App for RTX 4060 Drivers?",
+      "body": [
+        "For most RTX 4060 owners, yes. NVIDIA's driver pages present the NVIDIA App under Get Automatic Driver Updates, and its FAQ says the app keeps your PC updated with the latest Game Ready and Studio drivers, recommending it as the way to download drivers. The FAQ also lists easy-to-scan what's new and what's fixed bullet points for each driver and the ability to roll back to previously installed drivers.",
+        "NVIDIA lists the app's requirements as Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later, with GeForce RTX 20, 30, 40 and 50 Series GPUs supported. Login is optional; NVIDIA says it is only for redeeming GPU bundles and rewards. See our [NVIDIA App guide](/nvidia-app/) for setup and settings."
+      ]
+    },
+    {
+      "h": "Which Windows Versions Does the RTX 4060 Driver Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. NVIDIA's current RTX 4060 downloads list both, the file names read win10-win11-64bit, and the Release 620 notes say the driver supports Windows 10 version 1803 and later. NVIDIA's search returned no RTX 4060 driver for 32-bit Windows 10, Windows 8.1 or Windows 7 when we checked, so a PC on one of those cannot use an NVIDIA driver for this card.",
+        "Windows Update can also install an NVIDIA driver. Microsoft says driver updates for most hardware, including video cards, are downloaded and installed automatically through Windows Update, and that this is the best way to get driver updates in Windows. That driver is a working baseline; for the newest Game Ready or Studio release on an RTX 4060, use NVIDIA's search or the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Do You Need a Clean Install of the RTX 4060 Driver?",
+      "body": [
+        "Not for a normal update. NVIDIA's release notes describe installing a new driver by simply running its installer. A clean reinstall is a fix for problems that started after an update, a driver that will not install, or a move from another graphics card to an RTX 4060.",
+        "If you do remove the driver, use NVIDIA's method. Its release notes say uninstalling the NVIDIA driver through Windows Device Manager may not remove associated files or applications, which Microsoft has confirmed is by design, and recommend Add and Remove Programs instead. For a deeper cleanup, many owners use [Display Driver Uninstaller](/how-to-use-ddu/) or build a slimmer package with [NVCleanstall](/nvcleanstall/); neither tool is made or supported by NVIDIA."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 4060 Driver?",
+      "body": [
+        "Use the NVIDIA App or NVIDIA's own method, not Windows' rollback. The NVIDIA App can roll back to a driver previously installed through it. NVIDIA's release notes say not to use the Windows rollback feature to reinstall an older NVIDIA graphics driver because it will not reliably restore all the previous driver files; instead, remove the current driver with Add and Remove Programs, then install the older driver with its setup program. Older RTX 4060 drivers appear in NVIDIA's manual search results below the newest one.",
+        "Microsoft's generic method still exists: in Device Manager, right-click the device, select Properties, open the Driver tab and select Roll Back Driver, signed in with administrator permissions. Given NVIDIA's warning, keep that as a last resort. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide walks through each route."
+      ]
+    },
+    {
+      "h": "What If the RTX 4060 Driver Will Not Install?",
+      "body": [
+        "Work through these, using only what NVIDIA's release notes cover:"
+      ],
+      "list": [
+        "Check the series. A Laptop GPU needs GeForce RTX 40 Series (Notebooks); a desktop card needs GeForce RTX 40 Series. No Drivers Found in the search means NVIDIA wants a different combination.",
+        "Check Windows. NVIDIA's RTX 4060 packages are for Windows 11 and 64-bit Windows 10, version 1803 or later.",
+        "Check free disk space. NVIDIA says the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "If you see Install failed or Install Failed, could not find compatible graphics hardware on a PC with an RTX 4060, NVIDIA's notes name a corrupt WMI service as one cause; the WMI service must be repaired before the driver installs.",
+        "A Navigation to the webpage was cancelled message during an offline install can be ignored; NVIDIA says it does not affect the installation.",
+        "On a laptop, try the driver from the laptop maker's support page, which NVIDIA says is certified for your specific notebook.",
+        "Still stuck: remove the current driver with Add and Remove Programs, restart and run the installer again, or see our [DDU guide](/how-to-use-ddu/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Picking GeForce RTX 40 Series for an RTX 4060 Laptop GPU",
+      "NVIDIA files the laptop GPU under GeForce RTX 40 Series (Notebooks) and returns a separate notebook package. Check Device Manager for the word Laptop before you search."
+    ],
+    [
+      "Looking for a separate RTX 4060 Ti 16GB driver",
+      "There is none. NVIDIA's search returns the same desktop package for the RTX 4060 and RTX 4060 Ti, and its release notes list both 4060 Ti memory versions together."
+    ],
+    [
+      "Searching for a Windows 7 or 32-bit driver",
+      "NVIDIA's RTX 4060 packages cover Windows 11 and 64-bit Windows 10 only. Its search returned nothing for 32-bit Windows 10, Windows 8.1 or Windows 7."
+    ],
+    [
+      "Rolling back with Device Manager",
+      "NVIDIA's release notes say Windows rollback will not reliably restore all previous driver files. Use the NVIDIA App, or remove the driver with Add and Remove Programs and install the older one."
+    ],
+    [
+      "Ignoring the laptop maker's driver",
+      "NVIDIA calls its notebook driver a reference driver and says your laptop maker provides certified drivers for your notebook. If a laptop feature misbehaves after an update, go back to the maker's version."
+    ]
+  ],
+  "bottomLine": "Every RTX 4060 uses one of 2 NVIDIA packages: the desktop driver for the RTX 4060 and RTX 4060 Ti (GeForce RTX 40 Series), and the notebook driver for the RTX 4060 Laptop GPU (GeForce RTX 40 Series (Notebooks)). Pick Windows 11 or Windows 10 64-bit, Game Ready for gaming or Studio for creative work, and run the installer, or let the NVIDIA App handle it. On a laptop, keep the maker's certified driver as a fallback, and roll back through the NVIDIA App or Add and Remove Programs rather than Windows' rollback.",
+  "faqs": [
+    {
+      "q": "Where do I download RTX 4060 drivers?",
+      "a": "From NVIDIA's driver search on nvidia.com or the NVIDIA App. For a desktop card, pick GeForce, then GeForce RTX 40 Series, then NVIDIA GeForce RTX 4060. Laptop owners can also use the laptop maker's support page, which NVIDIA says provides certified drivers for your specific notebook."
+    },
+    {
+      "q": "Do the RTX 4060 and RTX 4060 Ti use the same driver?",
+      "a": "Yes. NVIDIA's driver search returns the same desktop package for both cards, and the release notes list the RTX 4060, RTX 4060 Ti (8GB) and RTX 4060 Ti (16GB) in the same supported products table."
+    },
+    {
+      "q": "Is the RTX 4060 Laptop GPU driver different from the desktop driver?",
+      "a": "It is a separate download. Pick GeForce RTX 40 Series (Notebooks) and GeForce RTX 4060 Laptop GPU in NVIDIA's search. The notebook package carries the same version number as the desktop one but its own file, and NVIDIA calls it a reference driver under its Notebook Driver Program."
+    },
+    {
+      "q": "Should I install Game Ready or Studio drivers on an RTX 4060?",
+      "a": "Game Ready if gaming comes first, Studio if you mainly use creative apps such as video editing or livestreaming. NVIDIA says both are WHQL-certified and either can run games and creative apps, and its RTX 4060 page lists both as supported."
+    },
+    {
+      "q": "Does the RTX 4060 driver work on Windows 10?",
+      "a": "Yes, on 64-bit Windows 10. NVIDIA's current RTX 4060 downloads list Windows 10 64-bit and Windows 11, and the release notes say Windows 10 version 1803 and later is supported. NVIDIA's search offers no RTX 4060 driver for 32-bit Windows 10, Windows 8.1 or Windows 7."
+    },
+    {
+      "q": "Do I need the NVIDIA App for my RTX 4060?",
+      "a": "No, but NVIDIA recommends it for downloading drivers. It keeps Game Ready or Studio drivers up to date and can roll back to a previously installed driver. You can download the same drivers by hand from NVIDIA's driver search instead. Login is optional."
+    },
+    {
+      "q": "How do I roll back an RTX 4060 driver?",
+      "a": "Use the NVIDIA App's rollback to a previously installed driver, or remove the current driver with Add and Remove Programs and install an older one from NVIDIA's search. NVIDIA's release notes advise against Windows' own rollback because it does not reliably restore all previous driver files."
+    },
+    {
+      "q": "Why does the RTX 4060 driver say Install failed?",
+      "a": "First check that you picked the right series and a supported Windows version, and that you have about 1.5 times the download size free. If the message is Install Failed, could not find compatible graphics hardware, NVIDIA's release notes name a corrupt WMI service as one cause, which must be repaired first."
+    }
+  ],
+  "sources": [
+    "NVIDIA: GeForce drivers page on nvidia.com (Manual Driver Search fields, Download Type options, Game Ready vs Studio guidance, WHQL certification, NVIDIA App automatic updates)",
+    "NVIDIA: Drivers page on nvidia.com (manual driver search, NVIDIA App)",
+    "NVIDIA: driver search results for NVIDIA GeForce RTX 4060, RTX 4060 Ti and GeForce RTX 4060 Laptop GPU, checked 23 December 2026 (Game Ready and Studio 621.47, supported Windows versions, file names and sizes)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, Windows 10 version support, Notebook Driver Program, installation steps, disk space, WMI issue, rollback and Device Manager uninstall guidance, System Information window)",
+    "NVIDIA: GeForce RTX 4060 Ti and 4060 graphics cards product page (Ada Lovelace architecture, Game Ready and Studio driver support, specs)",
+    "NVIDIA: GeForce RTX 40 Series laptops page",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App FAQ (driver updates, rollback, optional login, requirements)",
+    "NVIDIA: NVIDIA App system requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": [
+    "rtx-4060-laptop-gpu-equivalent",
+    "nvidia-drivers",
+    "how-to-update-nvidia-drivers",
+    "how-to-roll-back-nvidia-drivers",
+    "nvidia-app",
+    "how-to-use-ddu",
+    "nvidia-control-panel"
+  ]
+}
