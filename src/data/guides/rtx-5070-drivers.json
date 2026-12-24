@@ -1,0 +1,188 @@
+{
+  "slug": "rtx-5070-drivers",
+  "published": "2026-12-24",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 5070 Drivers: Which of 4 NVIDIA Entries Fits Your GPU",
+  "h1": "RTX 5070 Drivers: Get the Right NVIDIA Driver for Desktop or Laptop",
+  "query": "rtx 5070 drivers",
+  "description": "4 entries in NVIDIA's driver search cover the RTX 5070 family: desktop 5070 and 5070 Ti plus both Laptop GPUs. Which to pick, Game Ready vs Studio, rollback.",
+  "dek": "The exact Product Series and Product to select in NVIDIA's driver search for the desktop RTX 5070 and RTX 5070 Ti and the RTX 5070 and 5070 Ti Laptop GPU, plus Game Ready vs Studio, the NVIDIA App, Windows support, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "In NVIDIA's manual driver search, set Product Type to GeForce. For a desktop card, choose Product Series GeForce RTX 50 Series, then NVIDIA GeForce RTX 5070 or NVIDIA GeForce RTX 5070 Ti. For a gaming laptop, choose GeForce RTX 50 Series (Notebooks), then NVIDIA GeForce RTX 5070 Laptop GPU or NVIDIA GeForce RTX 5070 Ti Laptop GPU. Pick Windows 11 or Windows 10 64-bit and Game Ready (games) or Studio (creative apps). The 5070 and 5070 Ti share one desktop package; both laptop chips share one notebook package. The NVIDIA App can install and update the same drivers for you, and laptop owners also have the maker's certified driver as a fallback.",
+  "intro": [
+    "The GeForce RTX 5070 name covers four different GPUs: the desktop RTX 5070 and RTX 5070 Ti, both built on NVIDIA's Blackwell architecture, and the RTX 5070 Laptop GPU and RTX 5070 Ti Laptop GPU found in gaming notebooks. NVIDIA's driver search splits them across two Product Series menus, and every RTX 50 Series entry starts with the word NVIDIA, so the product you want is listed as NVIDIA GeForce RTX 5070 rather than plain GeForce RTX 5070. Choosing the desktop series on a laptop, or the other way round, gets you the wrong package.",
+    "This guide covers the menu choices for each of the four GPUs, what changes between Game Ready and Studio, how the NVIDIA App fits in, which Windows versions NVIDIA's current driver supports, when a laptop owner should use the maker's driver instead, and how NVIDIA says to clean install and roll back. For the bigger picture on GeForce drivers, start with our [NVIDIA drivers](/nvidia-drivers/) guide."
+  ],
+  "stepsHeading": "How to Download and Install RTX 5070 Drivers",
+  "steps": [
+    {
+      "h": "Check whether you have a 5070, a 5070 Ti or a Laptop GPU",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. A desktop card is listed as an NVIDIA GeForce RTX 5070 or RTX 5070 Ti; a notebook adds Laptop GPU to the name. If Windows only shows a basic display adapter because no NVIDIA driver is installed yet, look at the card or the laptop's spec sheet instead, or use the other methods in [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's manual driver search",
+      "body": [
+        "On nvidia.com, open Drivers and scroll down to Manual Driver Search. Set Product Type to GeForce. Desktop owners pick GeForce RTX 50 Series and then NVIDIA GeForce RTX 5070 or NVIDIA GeForce RTX 5070 Ti. Laptop owners pick GeForce RTX 50 Series (Notebooks) and then NVIDIA GeForce RTX 5070 Laptop GPU or NVIDIA GeForce RTX 5070 Ti Laptop GPU."
+      ]
+    },
+    {
+      "h": "Choose Windows version and driver type",
+      "body": [
+        "For Operating System, pick Windows 11 or Windows 10 64-bit; for the RTX 50 Series menus, NVIDIA offers no 32-bit or Windows 7 option. Leave the Windows Driver Type on DCH unless you have a reason not to, then set Download Type to Game Ready Driver or Studio Driver, or All to see both. Click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the package",
+      "body": [
+        "At the time of writing, NVIDIA's search returned driver 621.47, dated 1 December 2026, as the newest Game Ready and Studio driver for all four RTX 5070 family GPUs, with a listed download size of 1.04 GB. The desktop file name contains desktop-win10-win11 and the laptop one notebook-win10-win11, which is a quick way to confirm you grabbed the right one. NVIDIA's release notes ask for roughly 1.5 times the download size in free disk space. Run the file, keep or change the extraction folder, then click Agree and Continue in the NVIDIA Installer and follow its prompts."
+      ]
+    },
+    {
+      "h": "Reboot and check the result",
+      "body": [
+        "Restart when the installer asks you to. Device Manager should now show the full NVIDIA GeForce RTX 5070 family name instead of a generic adapter. To see whether a newer release is out later, check the Drivers tab in the NVIDIA App or run the same search again; [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) covers each route."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Driver Search Entry Matches Your RTX 5070?",
+      "body": [
+        "NVIDIA's lookup lists GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks) as separate Product Series, and each RTX 5070 model is its own Product. In practice the choice of series is what matters: at the time of writing, the RTX 5070 and RTX 5070 Ti desktop entries returned exactly the same desktop download, and the two Laptop GPU entries returned the same notebook download.",
+        "There is one wrinkle for laptops. NVIDIA's laptop specs list the RTX 5070 Laptop GPU with either 12 GB or 8 GB of GDDR7, and the current release notes name a GeForce RTX 5070 (12GB) Laptop GPU as a separate supported product. The driver search has no separate 12GB entry, so pick NVIDIA GeForce RTX 5070 Laptop GPU for either version; it leads to the same notebook package. If the search answers No Drivers Found, NVIDIA's page asks you to select a different combination, which usually means a desktop product was paired with the notebook series or vice versa."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each RTX 5070 family GPU",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 5070 (desktop)", "GeForce", "GeForce RTX 50 Series", "NVIDIA GeForce RTX 5070"],
+          ["RTX 5070 Ti (desktop)", "GeForce", "GeForce RTX 50 Series", "NVIDIA GeForce RTX 5070 Ti"],
+          ["RTX 5070 Laptop GPU (8 GB or 12 GB)", "GeForce", "GeForce RTX 50 Series (Notebooks)", "NVIDIA GeForce RTX 5070 Laptop GPU"],
+          ["RTX 5070 Ti Laptop GPU", "GeForce", "GeForce RTX 50 Series (Notebooks)", "NVIDIA GeForce RTX 5070 Ti Laptop GPU"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 5070 vs 5070 Ti: Same Driver, Different Hardware",
+      "body": [
+        "The desktop [RTX 5070](/gear/rtx-5070/) and RTX 5070 Ti use one driver, and NVIDIA's spec table marks Game Ready Drivers, Studio Drivers and the NVIDIA App as supported on both. Swapping one card for the other does not call for a new download. The hardware is where they part ways, as NVIDIA's own specs show below; the laptop chips are a separate, smaller design, which our [RTX 5070 Laptop GPU equivalent](/rtx-5070-laptop-gpu-equivalent/) and [RTX 5070 Ti Laptop GPU equivalent](/rtx-5070-ti-laptop-gpu-equivalent/) pages explain."
+      ],
+      "table": {
+        "caption": "RTX 5070 family specs from NVIDIA's product pages",
+        "head": ["", "RTX 5070 Ti", "RTX 5070", "RTX 5070 Ti Laptop GPU", "RTX 5070 Laptop GPU"],
+        "rows": [
+          ["CUDA cores", "8960", "6144", "5888", "4608"],
+          ["Memory", "16 GB GDDR7, 256-bit", "12 GB GDDR7, 192-bit", "12 GB GDDR7", "12 GB or 8 GB GDDR7"],
+          ["Boost clock", "2.45 GHz", "2.51 GHz", "1447 - 2220 MHz", "1425 - 2347 MHz"],
+          ["Total graphics power", "300 W", "250 W", "Not listed", "Not listed"],
+          ["NVENC encoders", "2x ninth gen", "1x ninth gen", "Not listed", "Not listed"],
+          ["Driver package", "Desktop", "Desktop", "Notebook", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "What Windows Versions Do RTX 5070 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10 only. The Release 620 release notes list exactly those two operating systems, and a footnote says Windows 10 support starts at version 1803. NVIDIA's driver search agrees: for both RTX 50 Series menus, the Operating System list offers Windows 10 64-bit and Windows 11, with no Windows 7 or 32-bit choice.",
+        "The same menu also offers Linux 64-bit, Linux aarch64 and FreeBSD x64. Linux users should know NVIDIA's Drivers page points out that many distributions package the NVIDIA driver themselves, and that the distribution's package may fit the rest of the system better than NVIDIA's own installer."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver on an RTX 5070?",
+      "body": [
+        "NVIDIA's Drivers page describes Game Ready Drivers as providing the best possible gaming experience for all major games and Studio Drivers as providing the best possible experience for key creative applications. Both are certified by Microsoft's Windows Hardware Quality Labs. For an RTX 5070 or 5070 Ti that mostly games, Game Ready is the natural pick; if it spends its days in creative apps, Studio is aimed at that.",
+        "The two tracks often share a version. At the time of writing, both the newest Game Ready and newest Studio downloads for the RTX 5070 family were version 621.47, released the same day. The Studio release notes for that version say Studio Drivers undergo extensive testing against multi-app creator workflows and multiple revisions of top creative applications. You can change tracks later in the NVIDIA App or by picking the other Download Type in the search."
+      ]
+    },
+    {
+      "h": "Using the NVIDIA App With an RTX 5070",
+      "body": [
+        "NVIDIA lists GeForce RTX 20, 30, 40 and 50 Series GPUs as supported by the NVIDIA App, so every RTX 5070 model qualifies. The stated requirements are Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA describes the app as a way to keep your PC up to date with the latest NVIDIA drivers, and its page says it downloads both GeForce Game Ready and NVIDIA Studio Drivers. The 621.47 release notes list NVIDIA App version 11.0.9.585 among the software bundled with the driver.",
+        "The app also has a rollback button. NVIDIA's release highlights say it can roll back to the previously installed driver, and that this option becomes available after your next driver installation. Our [NVIDIA App guide](/nvidia-app/) walks through setup and the Drivers tab."
+      ]
+    },
+    {
+      "h": "RTX 5070 Laptop GPU and 5070 Ti Laptop GPU: NVIDIA Driver or the Laptop Maker's?",
+      "body": [
+        "Both work. The RTX 5070 Laptop GPU, the RTX 5070 (12GB) Laptop GPU and the RTX 5070 Ti Laptop GPU all appear in the supported notebook list of NVIDIA's current release notes. But NVIDIA's notebook driver listing says that although Game Ready and Studio Drivers can be installed on supported notebook GPUs, the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes call NVIDIA's version a reference driver and say laptop makers may not provide technical support for problems that come from using it.",
+        "NVIDIA's notebook listing also names exceptions: notebooks with Hybrid Power technology are not supported, while NVIDIA Optimus notebooks are, and Fujitsu notebooks are not included. Before installing, the release notes say to confirm your GPU is on the supported list and recommend backing up your system configuration. If something laptop-specific misbehaves afterwards, such as the internal panel, sleep or a display mode switch, reinstall the driver from your laptop maker's support page."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install RTX 5070 Drivers?",
+      "body": [
+        "Often, yes. Microsoft says driver updates for most hardware are downloaded and installed automatically through Windows Update, and names video cards among the devices covered. That can leave a new RTX 5070 PC with a working NVIDIA driver before you have downloaded anything. It may not be NVIDIA's newest Game Ready or Studio release, though, and Windows Update does not install the NVIDIA App.",
+        "When you download a driver yourself, Microsoft's advice is to avoid any website other than the manufacturer's official site. For the RTX 5070 family that means nvidia.com, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes add the same kind of warning: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How to Clean Install an RTX 5070 Driver",
+      "body": [
+        "A routine update does not need a clean install; running the new package over the old one is normal. Keep the clean route for when something is wrong, such as a failed install, crashes or a black screen. NVIDIA's release notes say removing its driver through Windows Device Manager is not supported and may leave associated files or applications behind, and recommend Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the RTX 5070 family driver you plan to install first, so you are not left without one.",
+        "Remove the NVIDIA graphics driver in Add and Remove Programs, which NVIDIA recommends, rather than in Device Manager.",
+        "Reboot.",
+        "Run the new installer, then reboot again.",
+        "If problems remain, many people use Display Driver Uninstaller, a third-party tool that NVIDIA does not make or support; see [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How to Roll Back an RTX 5070 Driver",
+      "body": [
+        "Microsoft and NVIDIA disagree here. Microsoft's Device Manager method is to open the device's Properties, go to the Driver tab, select Roll Back Driver, give a reason, confirm and restart if prompted; it requires administrator permissions. NVIDIA's release notes say not to use the Windows rollback feature for NVIDIA graphics drivers because it will not reliably restore all the previous driver files.",
+        "NVIDIA's own advice is to remove the current driver through Add and Remove Programs and then run the older driver's setup. The manual search lists older releases for each RTX 5070 entry; at the time of writing, the two before 621.47 were 621.40 and 621.14. The NVIDIA App's one-step rollback to the previously installed driver is the other option. See [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) for the full walkthrough."
+      ]
+    },
+    {
+      "h": "RTX 5070 Driver Issues NVIDIA Documents",
+      "body": [
+        "A few messages and limits in NVIDIA's documentation are easy to mistake for a broken RTX 5070 install:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware: NVIDIA's release notes blame a damaged or missing Windows WMI service and say it must be repaired before the driver will install.",
+        "No Drivers Found or the wrong file: a desktop RTX 5070 or 5070 Ti belongs under GeForce RTX 50 Series and a Laptop GPU under GeForce RTX 50 Series (Notebooks). Check the file name for desktop or notebook.",
+        "Not enough disk space: the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "Fewer monitors than expected: NVIDIA's spec notes for the desktop RTX 5070 and 5070 Ti list up to 4 independent displays at 4K 165Hz, but only 2 at 4K 360Hz or 8K 100Hz with DSC.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this can appear when installing without an internet connection, can be ignored and does not affect the installation.",
+        "Laptop panel not waking from sleep in NVIDIA GPU only display mode: NVIDIA lists this as fixed for certain notebooks in version 621.47."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 50 Series on a gaming laptop", "The RTX 5070 and 5070 Ti Laptop GPU live under GeForce RTX 50 Series (Notebooks), which leads to the notebook package. The desktop series gives you the desktop package."],
+    ["Looking for a plain GeForce RTX 5070 entry", "RTX 50 Series products are listed with an NVIDIA prefix, such as NVIDIA GeForce RTX 5070. Scroll past the 5090 and 5080 entries to find it."],
+    ["Hunting for an 8GB or 12GB laptop entry", "There is one NVIDIA GeForce RTX 5070 Laptop GPU entry, and it covers both memory versions with the same notebook driver."],
+    ["Uninstalling the driver from Device Manager", "NVIDIA says this is not supported and may leave files and applications behind. Use Add and Remove Programs."],
+    ["Using Windows Roll Back Driver", "NVIDIA's release notes say it will not reliably restore all the previous driver files. Remove the current driver and install the older one, or use the NVIDIA App's rollback."],
+    ["Grabbing drivers from download sites", "Microsoft says to avoid sites other than the manufacturer's official one. For the RTX 5070 family, use NVIDIA, the NVIDIA App or your PC or laptop maker."]
+  ],
+  "bottomLine": "For a desktop RTX 5070 or 5070 Ti, choose GeForce, then GeForce RTX 50 Series, then the NVIDIA GeForce RTX 5070 or 5070 Ti entry. For a laptop, choose GeForce RTX 50 Series (Notebooks) and the matching Laptop GPU entry, whatever its memory size. Pick Windows 11 or Windows 10 64-bit, Game Ready for gaming or Studio for creative work, or let the NVIDIA App do it. Laptop owners should keep the maker's certified driver in reserve, and everyone should remove and roll back drivers the way NVIDIA recommends rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where can I download RTX 5070 drivers?", "a": "From NVIDIA's manual driver search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 50 Series and NVIDIA GeForce RTX 5070 for the desktop card, or GeForce RTX 50 Series (Notebooks) and NVIDIA GeForce RTX 5070 Laptop GPU for a laptop. Laptop owners can also use the maker's support page."},
+    {"q": "Do the RTX 5070 and RTX 5070 Ti use the same driver?", "a": "Yes. They are separate entries in NVIDIA's search, but at the time of writing both returned the same desktop driver package, and NVIDIA's release notes list both as supported by the current driver."},
+    {"q": "What is the difference between GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks)?", "a": "The first leads to NVIDIA's desktop driver package and the second to its notebook package. Desktop RTX 5070 and 5070 Ti cards use the first; the RTX 5070 and 5070 Ti Laptop GPU use the second."},
+    {"q": "Is there a separate driver for the 12GB RTX 5070 Laptop GPU?", "a": "No separate search entry exists. NVIDIA's release notes list the RTX 5070 (12GB) Laptop GPU as supported, and the single NVIDIA GeForce RTX 5070 Laptop GPU entry leads to the notebook package that covers it."},
+    {"q": "Do RTX 5070 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10. NVIDIA's current release notes list Windows 11 and Windows 10 64-bit, with Windows 10 supported from version 1803. There is no 32-bit or Windows 7 option for the RTX 50 Series."},
+    {"q": "Game Ready or Studio driver for an RTX 5070?", "a": "Game Ready if you mostly play games, Studio if you mostly use creative applications. NVIDIA says both types are WHQL-certified, and they are often released with the same version number."},
+    {"q": "Can the NVIDIA App update RTX 5070 drivers?", "a": "Yes. NVIDIA lists GeForce RTX 50 Series GPUs as supported, on Windows 10 or 11 with driver 551.52 or later. The app downloads Game Ready or Studio drivers and can roll back to the previously installed driver."},
+    {"q": "Should I install NVIDIA's driver on an RTX 5070 Laptop GPU or use the laptop maker's?", "a": "Either can work. NVIDIA's driver supports the RTX 5070 and 5070 Ti Laptop GPU, but NVIDIA says the laptop maker provides certified drivers for your specific notebook and recommends checking with it. If something laptop-specific breaks, go back to the maker's driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (manual driver search fields, Game Ready and Studio descriptions, WHQL note, Linux note, NVIDIA App automatic updates)",
+    "NVIDIA: driver lookup menus for GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for the RTX 5070, RTX 5070 Ti, RTX 5070 Laptop GPU and RTX 5070 Ti Laptop GPU (Game Ready and Studio 621.47, 621.40, 621.14; file names, sizes, supported OS, notebook notes and release highlights)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes PDF (supported desktop and notebook products, supported OS, software module versions, installation, notebook driver program, WMI, rollback and uninstall guidance, fixed issues)",
+    "NVIDIA: GeForce RTX 5070 Family product page and specs",
+    "NVIDIA: GeForce RTX 50 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-5070-laptop-gpu-equivalent", "rtx-5070-ti-laptop-gpu-equivalent", "how-to-use-ddu"]
+}
