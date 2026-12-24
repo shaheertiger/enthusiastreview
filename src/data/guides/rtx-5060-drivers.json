@@ -1,0 +1,198 @@
+{
+  "slug": "rtx-5060-drivers",
+  "published": "2026-12-24",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 5060 Drivers: Which of 2 NVIDIA Menus Fits Your GPU",
+  "h1": "RTX 5060 Drivers: How to Get the Right NVIDIA Driver for Your Card or Laptop",
+  "query": "rtx 5060 drivers",
+  "description": "2 NVIDIA driver menus cover every RTX 5060: one for the desktop 5060 and 5060 Ti 8GB or 16GB, one for the Laptop GPU. Game Ready vs Studio, install, rollback.",
+  "dek": "The exact Product Series and Product to choose in NVIDIA's driver search for the desktop GeForce RTX 5060, the RTX 5060 Ti 8GB and 16GB, and the RTX 5060 Laptop GPU, plus Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "In NVIDIA's Manual Driver Search, set Product Type to GeForce. For a desktop card, choose Product Series GeForce RTX 50 Series, then GeForce RTX 5060 or GeForce RTX 5060 Ti; there is a single 5060 Ti entry for both the 8GB and 16GB versions, and all three desktop cards get the same download. For a laptop, choose GeForce RTX 50 Series (Notebooks) and GeForce RTX 5060 Laptop GPU. Pick Windows 11 or Windows 10 64-bit, then Game Ready (games) or Studio (creative apps), download, install and restart. The NVIDIA App, which supports RTX 50 Series GPUs, can find and install the same driver for you. Laptop owners should know NVIDIA says the laptop maker provides the certified driver for their exact model.",
+  "intro": [
+    "The GeForce RTX 5060 family is three products as far as NVIDIA's driver site is concerned: the desktop RTX 5060, the desktop RTX 5060 Ti (sold with 8GB or 16GB of memory), and the RTX 5060 Laptop GPU found in gaming laptops. All are Blackwell GPUs on the same driver branch, but desktop and laptop chips sit in separate Product Series menus and lead to separate packages. Choosing the desktop series on a laptop, or the reverse, is the most common way to end up with the wrong file or a No Drivers Found message.",
+    "This guide gives the menu choices for each version, explains Game Ready vs Studio and what the NVIDIA App handles, lists the Windows versions NVIDIA's current release notes support, covers when a laptop maker's driver is the better pick, and shows how NVIDIA says to remove, reinstall and roll back a driver. If you want the bigger picture on NVIDIA drivers first, start with our [NVIDIA drivers](/nvidia-drivers/) guide."
+  ],
+  "stepsHeading": "How to Download and Install RTX 5060 Drivers",
+  "steps": [
+    {
+      "h": "Check which RTX 5060 is in your PC",
+      "body": [
+        "Right-click Start, choose Device Manager and expand Display adapters. A desktop card appears as NVIDIA GeForce RTX 5060 or NVIDIA GeForce RTX 5060 Ti, and a laptop as NVIDIA GeForce RTX 5060 Laptop GPU. You do not need to know whether a 5060 Ti has 8GB or 16GB to get the driver, because both use the same entry. If Display adapters only shows Microsoft Basic Display Adapter, no NVIDIA driver is loaded yet; our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide has other ways to identify the card."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's Manual Driver Search",
+      "body": [
+        "On the Drivers page at nvidia.com, scroll to Manual Driver Search and set Product Type to GeForce. Desktop owners then pick Product Series GeForce RTX 50 Series and Product GeForce RTX 5060 or GeForce RTX 5060 Ti. Laptop owners pick GeForce RTX 50 Series (Notebooks) and GeForce RTX 5060 Laptop GPU. In NVIDIA's lookup data the products carry an NVIDIA prefix, for example NVIDIA GeForce RTX 5060."
+      ]
+    },
+    {
+      "h": "Choose Windows version, driver type and download type",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit and pick your language. Leave Windows Driver Type on DCH: the current RTX 5060 packages are DCH builds (dch is in the file name), and at the time of writing NVIDIA's lookup returned no driver for the RTX 5060 with Standard selected. Then set Download Type to Game Ready Driver, Studio Driver or All, and click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download the package and run the installer",
+      "body": [
+        "At the time of writing, NVIDIA's search offered version 621.47, dated 1 December 2026, as the newest Game Ready Driver and the newest Studio Driver for the desktop RTX 5060, the RTX 5060 Ti and the RTX 5060 Laptop GPU, each listed at 1.04 GB. Leave about 1.5 times the download size free, which NVIDIA's release notes say the extracted and temporary files need. Run the file, accept the default extraction folder or choose another, and the NVIDIA Installer opens by itself; click Agree and Continue at the license screen and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the result",
+      "body": [
+        "Restart when asked. Back in Device Manager, the card should now show its full NVIDIA GeForce RTX 5060 name instead of a basic display adapter. The NVIDIA App's Drivers tab shows which version is installed and whether a newer one is out; you can also rerun the manual search to compare."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Driver Search Settings for Each RTX 5060",
+      "body": [
+        "NVIDIA's search is a three-step menu: Product Type, then Product Series, then Product. Under GeForce, the RTX 50 Series desktop menu lists the RTX 5090 D v2, 5090 D, 5090, 5080, 5070 Ti, 5070, 5060 Ti, 5060 and 5050. The RTX 50 Series (Notebooks) menu lists the Laptop GPU versions from the 5090 down to the 5050, including the RTX 5060 Laptop GPU. There is no RTX 5060 Ti Laptop GPU entry in that menu.",
+        "Unlike the RTX 4060 Ti, which NVIDIA's release notes list as separate 8GB and 16GB products, the RTX 5060 Ti appears once, both in the search and in the supported products table of the current release notes. At the time of writing, NVIDIA's driver lookup gave the RTX 5060 and the RTX 5060 Ti the same download, the file named desktop-win10-win11. The Laptop GPU returned a different file, named notebook-win10-win11."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for the GeForce RTX 5060 family",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 5060 (desktop, 8GB)", "GeForce", "GeForce RTX 50 Series", "GeForce RTX 5060"],
+          ["RTX 5060 Ti 8GB (desktop)", "GeForce", "GeForce RTX 50 Series", "GeForce RTX 5060 Ti"],
+          ["RTX 5060 Ti 16GB (desktop)", "GeForce", "GeForce RTX 50 Series", "GeForce RTX 5060 Ti"],
+          ["RTX 5060 Laptop GPU", "GeForce", "GeForce RTX 50 Series (Notebooks)", "GeForce RTX 5060 Laptop GPU"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 5060 vs RTX 5060 Ti: Same Driver, Different Hardware",
+      "body": [
+        "The driver is shared, the silicon is not. NVIDIA's RTX 5060 family page lists Game Ready Drivers, Studio Drivers and the NVIDIA App as supported on both cards, and both are Blackwell GPUs with CUDA Capability 12.0. The differences are in the specs below. So if you upgrade from an RTX 5060 to a 5060 Ti, or swap an 8GB Ti for a 16GB one, you do not need a different download; the installed driver already covers the new card. Do a clean reinstall only if something misbehaves.",
+        "For a closer look at each card, see our [RTX 5060](/gear/rtx-5060/), [RTX 5060 Ti 8GB](/gear/rtx-5060-ti-8gb/) and [RTX 5060 Ti 16GB](/gear/rtx-5060-ti-16gb/) pages."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 5060 and RTX 5060 Ti, from NVIDIA's specs",
+        "head": ["", "RTX 5060", "RTX 5060 Ti"],
+        "rows": [
+          ["CUDA cores", "3840", "4608"],
+          ["Memory", "8 GB GDDR7, 128-bit", "16 GB or 8 GB GDDR7, 128-bit"],
+          ["Total graphics power", "145 W", "180 W"],
+          ["Required system power", "550 W", "600 W"],
+          ["Supplementary power", "1x PCIe 8-pin or a 300 W+ PCIe Gen 5 cable", "1x PCIe 8-pin or a 300 W+ PCIe Gen 5 cable"],
+          ["Game Ready and Studio Drivers", "Yes", "Yes"],
+          ["Driver search Product", "GeForce RTX 5060", "GeForce RTX 5060 Ti"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 5060 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. The Release 620 release notes for version 621.47 list Microsoft Windows 11 and Windows 10 64-bit as supported, and NVIDIA's driver details for the RTX 5060 packages show the same two. The notes include a general footnote that the driver supports Windows 10 version 1803 and later; they do not state a separate minimum Windows version or minimum driver for Blackwell GPUs such as the RTX 5060.",
+        "For the RTX 50 Series menus, the Operating System list offers Windows 10 64-bit, Windows 11, Linux 64-bit, Linux aarch64 and FreeBSD x64, with no Windows 7 or 32-bit option. Windows 10 still works with the driver, but Microsoft says Windows 10 reached end of support on 14 October 2025 and no longer gets security updates unless the PC is enrolled in the consumer Extended Security Updates program, which runs until 12 October 2027. For Linux, NVIDIA notes that many distributions package the NVIDIA driver themselves, and that package may fit your distribution better than NVIDIA's own."
+      ]
+    },
+    {
+      "h": "How Far Back Do RTX 5060 Drivers Go?",
+      "body": [
+        "Not far, because the cards are recent. At the time of writing, the oldest Game Ready Driver NVIDIA's search listed for the RTX 5060 Ti was version 576.02 from 16 April 2025, and for the desktop RTX 5060 and the RTX 5060 Laptop GPU it was 576.52 from 19 May 2025. NVIDIA's RTX 5060 family page gives April 16 and May 19 as the availability dates of the two desktop cards.",
+        "That matters if you are rolling back or using an old driver you already have saved: at the time of writing, NVIDIA's search listed nothing older than those versions for these GPUs, so a driver file kept from an older card, or from a disc, may predate the RTX 5060 entirely. Get the package from the search or the NVIDIA App instead."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 5060?",
+      "body": [
+        "Pick by what you do most. NVIDIA's Drivers page describes Game Ready Drivers as delivering the best experience for major games, with games tested from early access through each DLC, and Studio Drivers as delivering the best experience for key creative applications, tested across the top creative apps. It says both are certified by Microsoft's Windows Hardware Quality Labs (WHQL). Either one runs games and creative software; the difference is what each release is tuned and tested for.",
+        "The two often share a version. At the time of writing, both the Game Ready and the Studio download for the RTX 5060 family were 621.47, but the Studio list skips some Game Ready versions, so they will not always line up. You can change type later by choosing the other Download Type in the search or switching in the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Can the NVIDIA App Keep an RTX 5060 Updated?",
+      "body": [
+        "Yes. NVIDIA's system requirements for the NVIDIA App list GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. The RTX 5060 family page also marks the NVIDIA App as supported. NVIDIA's FAQ says the app keeps your PC updated with Game Ready and Studio drivers and that NVIDIA recommends it for downloading drivers. Signing in is optional; the FAQ says logging in is for redeeming GPU bundles and rewards.",
+        "The app's driver view summarises what is new and fixed in each release, and NVIDIA's release highlights say it can roll back to the previously installed driver, an option that appears after the next driver installation. Our [NVIDIA App guide](/nvidia-app/) covers setup, and [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) compares every way to update."
+      ]
+    },
+    {
+      "h": "RTX 5060 Laptop GPU: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "NVIDIA's notebook package supports the RTX 5060 Laptop GPU; it is in the supported notebook products table of the 621.47 release notes. NVIDIA's own notebook driver notes add a caveat, though: Game Ready and Studio Drivers can be installed on supported notebook GPUs, but the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes describe NVIDIA's version as a reference driver from its Notebook Driver Program and warn that laptop makers may not provide technical support for issues caused by using it.",
+        "The notebook notes also list exceptions: notebooks with NVIDIA Optimus technology are supported, notebooks with Hybrid Power technology are not, and Fujitsu notebooks are not included. Before installing, the release notes say to confirm your notebook has a supported GPU and recommend backing up your system configuration. If something laptop-specific, such as sleep, brightness or an external display, goes wrong after NVIDIA's driver, reinstall the driver from your laptop maker's support page. To see where the laptop chip sits against desktop cards, read our [RTX 5060 Laptop GPU equivalent](/rtx-5060-laptop-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install an RTX 5060 Driver?",
+      "body": [
+        "Often, yes. Microsoft says driver updates for most hardware are downloaded and installed automatically through Windows Update, and it names video cards among the devices covered. That can leave an RTX 5060 working before you install anything, but it does not guarantee the newest Game Ready or Studio release.",
+        "When you fetch a driver yourself, Microsoft advises downloading from the device manufacturer's site and avoiding drivers from any other website. For an RTX 5060 that means NVIDIA's search, the NVIDIA App, or your laptop or PC maker. NVIDIA's release notes give similar advice: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How to Clean Install an RTX 5060 Driver",
+      "body": [
+        "An ordinary update does not need a clean install; running the new installer over the old driver is enough. Keep a full reinstall for real problems, such as crashes, a black screen or an installer that fails. NVIDIA's release notes say uninstalling its driver through Device Manager is not supported and may leave files or applications behind, and recommend Add and Remove Programs."
+      ],
+      "list": [
+        "Download the RTX 5060 driver first, using the settings table above, so you are not left without one.",
+        "Remove the NVIDIA graphics driver in Add and Remove Programs (Installed apps in Settings), as NVIDIA recommends, not through Device Manager.",
+        "Restart the PC.",
+        "Run the installer you downloaded and restart once more.",
+        "If problems remain, many users turn to Display Driver Uninstaller, a third-party tool that NVIDIA does not make or support; our [how to use DDU](/how-to-use-ddu/) guide explains it."
+      ]
+    },
+    {
+      "h": "How to Roll Back an RTX 5060 Driver",
+      "body": [
+        "Microsoft and NVIDIA disagree here. Microsoft's method uses Device Manager: signed in with administrator permissions, open the device's Properties, go to the Driver tab, choose Roll Back Driver, give a reason and restart if prompted. NVIDIA's release notes say not to use the Windows rollback feature for its graphics drivers, because it will not reliably restore all the previous driver files.",
+        "NVIDIA's own route is to remove the current driver in Add and Remove Programs and then install the older version with its setup program. Older RTX 5060 drivers are in the same manual search, back to the first releases for these cards noted above, and the NVIDIA App can return to the previously installed driver. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each method step by step."
+      ]
+    },
+    {
+      "h": "RTX 5060 Driver Problems NVIDIA Documents",
+      "body": [
+        "A few issues in NVIDIA's release notes, and in the driver search itself, can look like a failed RTX 5060 install:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC with an RTX 5060: NVIDIA says a corrupt Windows WMI service can cause it, and the WMI service has to be repaired before the driver installs.",
+        "No Drivers Found: NVIDIA's page asks you to select a different combination. Check that a desktop card is under GeForce RTX 50 Series, a laptop under GeForce RTX 50 Series (Notebooks), and that Windows Driver Type is DCH.",
+        "Not enough disk space: NVIDIA says the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation.",
+        "Laptop-only glitches after NVIDIA's reference driver: go back to the laptop maker's driver, which NVIDIA says is certified for your notebook."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 50 Series on a laptop", "The RTX 5060 Laptop GPU is under GeForce RTX 50 Series (Notebooks), which leads to NVIDIA's notebook package. The desktop series leads to the desktop package."],
+    ["Hunting for an 8GB or 16GB RTX 5060 Ti entry", "There is one GeForce RTX 5060 Ti product for both memory sizes, and it returns the same download as the RTX 5060."],
+    ["Switching Windows Driver Type to Standard", "The current RTX 5060 packages are DCH builds, and at the time of writing the lookup returned nothing for the RTX 5060 with Standard selected."],
+    ["Reusing an old driver file from a previous card", "NVIDIA's search lists nothing older than spring 2025 for the RTX 5060 family. Download a current package instead."],
+    ["Uninstalling or rolling back through Device Manager", "NVIDIA says Device Manager uninstalls are not supported and Windows rollback will not reliably restore the old files. Use Add and Remove Programs, then install the older driver."],
+    ["Forgetting the laptop maker's driver", "NVIDIA calls its notebook driver a reference driver and says the laptop maker provides certified drivers for your model. Keep that driver as your fallback."]
+  ],
+  "bottomLine": "Desktop RTX 5060, RTX 5060 Ti 8GB and RTX 5060 Ti 16GB owners choose GeForce, then GeForce RTX 50 Series, then their card, and all get the same package. RTX 5060 Laptop GPU owners choose GeForce RTX 50 Series (Notebooks). Use Windows 11 or 64-bit Windows 10, leave the driver type on DCH, pick Game Ready for games or Studio for creative work, or let the NVIDIA App do it. On a laptop, keep the maker's certified driver handy, and remove or roll back drivers the way NVIDIA recommends rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where can I download RTX 5060 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 50 Series and GeForce RTX 5060 or RTX 5060 Ti for a desktop card, or GeForce RTX 50 Series (Notebooks) and GeForce RTX 5060 Laptop GPU for a laptop. Laptop owners can also use the laptop maker's support page."},
+    {"q": "Do the RTX 5060 and RTX 5060 Ti use the same driver?", "a": "Yes. They are separate products in NVIDIA's search, but at the time of writing both returned the same desktop package, and both are listed as supported in the current release notes."},
+    {"q": "Is there a separate driver for the RTX 5060 Ti 16GB?", "a": "No. NVIDIA's search has one GeForce RTX 5060 Ti entry covering the 8GB and 16GB versions, and the release notes list the RTX 5060 Ti once."},
+    {"q": "What is the difference between GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks)?", "a": "The first leads to NVIDIA's desktop driver package and the second to its notebook package. Desktop RTX 5060 and 5060 Ti cards use the first; the RTX 5060 Laptop GPU uses the second."},
+    {"q": "Do RTX 5060 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10. NVIDIA's current release notes support Windows 11 and Windows 10 64-bit. Microsoft ended Windows 10 support on 14 October 2025, though, so security updates now depend on its Extended Security Updates program."},
+    {"q": "Is there a Windows 7 driver for the RTX 5060?", "a": "No. NVIDIA's RTX 50 Series menus list Windows 10 64-bit and Windows 11 for Windows, plus Linux and FreeBSD, and no Windows 7 option."},
+    {"q": "Should I install Game Ready or Studio drivers on an RTX 5060?", "a": "Game Ready if gaming is your main use, Studio if you mostly work in creative apps. NVIDIA says both are WHQL-certified, and you can switch between them later."},
+    {"q": "Should I use NVIDIA's driver or my laptop maker's for an RTX 5060 Laptop GPU?", "a": "Either can work. NVIDIA's notebook driver supports the RTX 5060 Laptop GPU, but NVIDIA says the laptop maker provides certified drivers for your specific notebook and recommends checking with the maker. If something laptop-specific breaks, go back to the maker's driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Game Ready and Studio descriptions, WHQL note, Linux note, NVIDIA App automatic updates)",
+    "NVIDIA: driver search lookup data for GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 5060, RTX 5060 Ti and RTX 5060 Laptop GPU (Game Ready Driver and NVIDIA Studio Driver 621.47, file names, sizes, supported operating systems, notebook notes and exceptions, oldest listed drivers)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, supported OS, Notebook Driver Program, installation, disk space, WMI, rollback and uninstall guidance)",
+    "NVIDIA: GeForce RTX 5060 Family product page and specs",
+    "NVIDIA: GeForce RTX 50 Series Laptops page",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Windows 10 support has ended on October 14, 2025"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-5060-laptop-gpu-equivalent", "how-to-use-ddu", "best-psu-for-rtx-5060"]
+}

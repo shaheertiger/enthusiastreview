@@ -1,0 +1,204 @@
+{
+  "slug": "intel-arc-b580-drivers",
+  "published": "2026-12-24",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "Intel Arc B580 Drivers: Install the Right One in 5 Steps",
+  "h1": "Intel Arc B580 Drivers: Download, Install and Fix",
+  "query": "intel arc b580 drivers",
+  "description": "5 steps to install Intel Arc B580 drivers from Intel's Arc Graphics page or Intel Graphics Software. Also the B570, Resizable BAR, clean install and rollback.",
+  "dek": "The Intel Arc B580 and B570 share one Windows driver package. Where to download it, the Windows versions Intel lists, the Resizable BAR and UEFI settings Intel asks for, Intel Graphics Software and DSA, clean installs, rollback and the fixes Intel documents.",
+  "quickAnswer": "The Arc B580 uses Intel's Intel Arc Graphics - Windows driver (download ID 785597), the same package as the Arc B570 and the A-series cards. Download the .exe from Intel's Download Center, run it, accept the license, tick Execute a clean installation only if you are fixing a problem, click Start and restart. Intel lists Windows 10 22H2 and Windows 11 64-bit. Before you start, enable Resizable BAR and Above 4G Decoding with CSM off in the BIOS: Intel says Resizable BAR must be on for optimal performance with Arc B-series cards. After the first install, Intel Graphics Software, which comes with the driver, or Intel Driver & Support Assistant can fetch later releases.",
+  "intro": [
+    "This page is for anyone with an Intel Arc B580, Intel's Battlemage desktop card, or its sibling the Arc B570. Both appear by name in the supported-products list of Intel's Arc Graphics driver for Windows, and Intel's B-series Quick Start Guide covers both cards, so everything below applies to either one. It covers the exact download, the Windows versions Intel lists today, the BIOS settings Intel says the B580 needs, how Intel Graphics Software and Intel Driver & Support Assistant handle updates, and Intel's own steps for clean installs, rollbacks and failed installs.",
+    "If you have an older Arc A-series card, Arc laptop graphics or a Core Ultra processor with Arc graphics, our general [Intel Arc drivers](/intel-arc-drivers/) guide covers those too. For the card itself, see the [Arc B580](/gear/arc-b580/) page, and our [Intel Arc GPU equivalents](/intel-arc-gpu-equivalents/) chart shows how it lines up against NVIDIA and AMD cards."
+  ],
+  "stepsHeading": "How to Download and Install Intel Arc B580 Drivers",
+  "steps": [
+    {
+      "h": "Set the BIOS before or right after fitting the card",
+      "body": [
+        "Intel's B-series Quick Start Guide says a few BIOS settings are critical. Enter the BIOS or UEFI setup, disable Compatibility Support Module (CSM) or Legacy Mode so UEFI boot mode is enabled, and set Above 4G Decoding and Re-Size BAR Support to Enabled, or Auto if Enabled is not offered. Intel also asks for Windows on a GPT disk and the latest motherboard firmware that supports Resizable BAR. Our guide shows [how to enter the BIOS](/how-to-enter-bios/); Windows can also get you there through Advanced startup, Troubleshoot, Advanced options, UEFI Firmware Settings."
+      ]
+    },
+    {
+      "h": "Open Intel's Arc Graphics driver page",
+      "body": [
+        "In Intel's Download Center, search for Intel Arc Graphics - Windows, download ID 785597. Check the list under This download is valid for the product(s) listed below: it names Intel Arc B580 Graphics and Intel Arc B570 Graphics. At the time of writing, the newest version on that page was 32.0.101.9261 WHQL Certified, dated December 11, 2026, a single .exe of 859.5 MB."
+      ]
+    },
+    {
+      "h": "Download the installer",
+      "body": [
+        "Click Download. Intel's Quick Start Guide asks for 5GB of free disk space for the driver installation, so clear some room first if your system drive is nearly full. The page lists a SHA512 key for the file if you want to check the download."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Close games and launchers, run the .exe and agree to the Intel Software License Agreement. Leave Execute a clean installation unticked for a routine update; tick it if you are fixing crashes, glitches or a broken earlier install. Click Start. The installer also installs Intel Graphics Software."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Reboot if prompted. Then open Device Manager, expand Display adapters, open the Intel Arc B580 Graphics entry and check the Driver Version on the Driver tab, which is how Intel says to confirm an install. Intel says you can also check that Resizable BAR is enabled with Intel Graphics Software or Intel Driver & Support Assistant."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which driver does the Intel Arc B580 use?",
+      "body": [
+        "Intel Arc Graphics - Windows. Intel describes it as the driver for Intel Arc B-series graphics, Arc A-series graphics and Core Ultra processors with Arc graphics, and its platform support line names the Battlemage and Alchemist families. There is no separate B580-only download, and the B570 uses the same file.",
+        "Two other Intel packages are easy to grab by mistake. Arc Pro workstation cards have a dedicated Intel Arc Pro Graphics - Windows driver, which the Arc page links to, and 11th to 14th gen Intel processor graphics use Intel's separate 11th - 14th Gen Processor Graphics - Windows package. If your PC also has Intel integrated graphics on one of those processors, it needs that package for the integrated chip."
+      ],
+      "table": {
+        "caption": "Which Intel Windows driver each graphics product uses",
+        "head": ["Graphics", "Intel driver to download"],
+        "rows": [
+          ["Arc B580, Arc B570", "Intel Arc Graphics - Windows (ID 785597)"],
+          ["Arc A770, A750, A580, A380, A310", "Intel Arc Graphics - Windows (ID 785597)"],
+          ["Core Ultra processors with Arc graphics", "Intel Arc Graphics - Windows, or the PC maker's driver"],
+          ["Arc Pro workstation cards", "Intel Arc Pro Graphics - Windows (dedicated Arc Pro driver)"],
+          ["11th to 14th gen Intel processor graphics", "Intel 11th - 14th Gen Processor Graphics - Windows"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows versions do Arc B580 drivers support?",
+      "body": [
+        "64-bit Windows 10 version 22H2 and 64-bit Windows 11. The current Arc driver page lists the downloads as Windows 10 (22H2) and Windows 11 Family, and its OS support list runs from Windows 11 21H2 to the September 2026 Update (26H2). Older Windows 10 releases are not on the list, so update Windows 10 to 22H2 before installing.",
+        "Intel's B-series Quick Start Guide gives the same Windows requirement, Windows 10 64-bit 22H2 or newer or Windows 11 64-bit, and adds that the operating system must use the GPT partition type. Intel notes Windows 11 is set up this way by default, while a Windows 10 install on an MBR disk can be converted with Microsoft's MBR2GPT tool. The guide also lists Ubuntu 22.04 or newer for Linux users."
+      ],
+      "table": {
+        "caption": "Windows versions on Intel's Arc Graphics driver page, at the time of writing",
+        "head": ["Windows version", "Listed"],
+        "rows": [
+          ["Windows 10 64-bit, October 2022 Update (22H2)", "Yes"],
+          ["Windows 10 64-bit, versions before 22H2", "No"],
+          ["Windows 11 64-bit 21H2, 22H2, 23H2", "Yes"],
+          ["Windows 11 64-bit 24H2, 25H2, 26H2", "Yes"]
+        ]
+      }
+    },
+    {
+      "h": "Does the Arc B580 need Resizable BAR?",
+      "body": [
+        "Intel says Resizable BAR or Smart Access Memory must be enabled for optimal performance in all applications using Intel Arc B-series graphics, and its Quick Start Guide lists Resizable BAR enabled as a motherboard requirement next to a full-size PCI Express 3.0 or newer x16 slot. Intel's ARK page lists the B580's own link as PCI Express 4.0 x8. The setting may be called Re-Size BAR, Smart Access Memory or Clever Access Memory depending on the board.",
+        "If your board maker added Resizable BAR in a firmware update but you cannot find the option, Intel says some systems need Above 4G Decoding enabled, saved and restarted first before the Resizable BAR option appears. Support on 10th gen Intel platforms varies, so Intel says to check with the board maker. Our guide shows [how to update the BIOS](/how-to-update-bios/). Intel adds that whether the processor has integrated graphics does not affect Resizable BAR."
+      ],
+      "table": {
+        "caption": "Intel's listed desktop requirements for Arc B-series cards (B580, B570)",
+        "head": ["Requirement", "What Intel lists"],
+        "rows": [
+          ["Processor and board", "Core Ultra with Intel 800 series; 12th to 14th gen Core with Intel 600/700 series; 10th and 11th gen Core with Intel 400/500 series (maker must confirm Resizable BAR); Ryzen 7000 to 9000 with AMD 600 series; Ryzen 5000 and most Ryzen 3000 (not 3000G) with AMD 500 series"],
+          ["Slot", "Full-size PCI Express 3.0 or newer x16 slot"],
+          ["BIOS", "Resizable BAR and Above 4G Decoding enabled, CSM or Legacy Mode disabled, UEFI boot mode"],
+          ["Windows", "Windows 10 64-bit 22H2 or newer, or Windows 11 64-bit, on a GPT disk"],
+          ["Driver install space", "5GB of available disk space"],
+          ["Power supply", "600 W minimum with a PCIe 8-pin cable"]
+        ]
+      }
+    },
+    {
+      "h": "How do you update Arc B580 drivers in Intel Graphics Software?",
+      "body": [
+        "Intel Graphics Software is installed with Intel graphics driver 32.0.101.6325 and later, so any current B580 driver brings it along. Intel describes its job as download drivers, detailed settings tuning and monitor performance, and lists Windows 10 or Windows 11 version 22H2 or higher and an internet connection as minimum requirements. After the first manual install, open it from the Start menu and update from inside the app. Our [Intel Graphics Software guide](/intel-graphics-software/) covers its settings.",
+        "Arc Control, the app from earlier Arc drivers, is end of life and gets no further changes, according to Intel. Intel says you can still use Arc Control or Intel Graphics Command Center, but feature and stability updates come only through Intel Graphics Software."
+      ]
+    },
+    {
+      "h": "Can Intel Driver & Support Assistant install the B580 driver?",
+      "body": [
+        "Yes. Intel's Installation method 1, which it marks as recommended, is to let [Intel Driver & Support Assistant](/intel-driver-and-support-assistant/) detect and install the graphics driver automatically. Intel describes DSA as keeping your system up to date with tailored support and updates for most of your Intel hardware, and its B-series Quick Start Guide also points to DSA to check automatically whether your system is ready for Arc discrete graphics.",
+        "DSA can also warn about Resizable BAR. Intel's support article on the message that Resizable BAR is required for optimal performance says it appears when DSA finds Resizable BAR is not present or not working, which may mean the motherboard needs a firmware update or lacks Resizable BAR support. The article's quoted wording names A-series graphics, but Intel lists the B580 and B570 among the products it applies to."
+      ]
+    },
+    {
+      "h": "WHQL or non-WHQL: which B580 driver should you pick?",
+      "body": [
+        "The Arc page's previous versions list mixes releases labelled WHQL Certified with releases that are not. Intel says WHQL Certified drivers have passed Windows Hardware Lab Kit testing and are signed by Microsoft, while non-WHQL drivers are tested by Intel, are of the same functional quality and are also signed by Microsoft, but have not completed the full Windows Hardware Lab Kit testing before release. If you just want a stable B580 setup, pick the newest WHQL Certified build; a newer non-WHQL build makes sense when its release notes fix a game you play."
+      ]
+    },
+    {
+      "h": "How do you clean install Arc B580 drivers?",
+      "body": [
+        "Intel says a clean installation removes all old drivers, restores Intel settings to their default values and clears the shader cache, removing pre-compiled GPU programs, so games build their shaders again the first time you play. Use it when something is wrong, not for every update."
+      ],
+      "list": [
+        "Standard clean install: run the Arc installer, agree to the license, tick Execute a clean installation, click Start and reboot if prompted.",
+        "If the checkbox is missing, Intel's manual method: disconnect from the internet, right-click the Intel graphics entry in Device Manager, choose Uninstall device, tick Delete the driver software for this device, restart, and check the adapter now shows as Microsoft Basic Display Adapter or similar before installing again.",
+        "If that does not fix it, Intel suggests Display Driver Uninstaller (DDU): boot into Safe Mode, run DDU, set the device type to GPU, pick the device and click Clean and restart. See [how to use DDU](/how-to-use-ddu/) and [how to boot into Safe Mode](/how-to-boot-into-safe-mode/)."
+      ]
+    },
+    {
+      "h": "Windows Update replaced your B580 driver with an older one",
+      "body": [
+        "Microsoft says Windows Update downloads and installs drivers for most hardware, including video cards, automatically. If Windows Update rolls your Arc driver back to an older version, Intel's fix is to install the latest driver over the Windows Update version without uninstalling it first. If that does not hold, run the Arc installer again, click Customize at the Install stage, leave Execute a clean installation unticked, and use the Optional reboot button at the end.",
+        "Intel adds two conditions: the fix assumes an official Windows release, not an Insider build, and you may need to repeat it after a major Windows upgrade, such as moving from one yearly Windows 11 version to the next."
+      ]
+    },
+    {
+      "h": "How do you roll back an Arc B580 driver?",
+      "body": [
+        "Microsoft's method works for the B580: signed in with administrator permissions, open Device Manager, expand Display adapters, right-click the Intel Arc B580 Graphics entry, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason, confirm and restart if prompted.",
+        "If Roll Back Driver is greyed out, install an older release instead. Intel's Arc driver page keeps a Previous Versions list (at the time of writing, back to 32.0.101.8864 from July 20, 2026), and its separate Historical Intel Arc Graphics Drivers page, download ID 857252, keeps older builds for Arc B-series and A-series cards. Intel notes that rolling back can lead to performance issues or incompatibility with newer applications, so move forward again once a fixed driver is out."
+      ]
+    },
+    {
+      "h": "Arc B580 driver won't install: what Intel suggests",
+      "body": [
+        "Check the basics first: Windows 10 must be on 22H2, the system drive needs 5GB free, and an Arc Pro card needs the Arc Pro driver instead. If the installer shows an error, Intel's answer is the clean installation steps above, then DDU if they fail. Intel also offers a Troubleshooting Wizard for Intel Graphics Drivers on its support site.",
+        "If an update leaves Intel Graphics Software half-removed, for example an uninstall that asks for a missing file and then loops, Intel's support article on Intel Graphics Software install and uninstall issues (written for Iris Xe graphics, so treat it as a general approach) suggests removing the old driver and app with DDU, confirming Intel Graphics Software is gone, then installing the latest driver with Execute a clean installation left unticked."
+      ]
+    },
+    {
+      "h": "Prebuilt PC with a B580: Intel's driver or the PC maker's?",
+      "body": [
+        "Intel's driver page notes that its generic driver brings feature enhancements and bug fixes that PC makers might not have customized yet, and that installing it will overwrite the maker's handpicked driver. Intel's support article adds that a normal install keeps the maker's customizations, while a clean installation may overwrite them. Intel also says corporate customers should always use the PC maker's drivers.",
+        "For a home gaming PC with an Arc B580, Intel's driver is usually the quickest way to get new game fixes. If something specific to the system breaks afterward, reinstall the version from the PC maker's support page."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Looking for a B580-only download", "There isn't one. The B580 and B570 are both on the supported list of Intel Arc Graphics - Windows, the same package as the A-series cards."],
+    ["Installing the B580 with Resizable BAR or CSM at the wrong setting", "Intel says Resizable BAR must be enabled for optimal performance and requires UEFI mode with CSM disabled. Enable Above 4G Decoding and Re-Size BAR Support in the BIOS."],
+    ["Running an old Windows 10 release", "The current Arc driver lists Windows 10 22H2 only on the Windows 10 side, and Intel Graphics Software also needs 22H2 or later."],
+    ["Ticking clean installation to fix a Windows Update rollback", "Intel's steps for a Windows Update rollback, and for a broken Intel Graphics Software install, both say to leave Execute a clean installation unticked."],
+    ["Using Arc Control for updates", "Intel says Arc Control is end of life. Current drivers install Intel Graphics Software, which is where Intel's updates now go."],
+    ["Grabbing the Arc Pro or Iris Xe package", "Arc Pro workstation cards and 11th to 14th gen processor graphics have their own Intel packages. The B580 needs Intel Arc Graphics - Windows."]
+  ],
+  "bottomLine": "For an Intel Arc B580 or B570, download Intel Arc Graphics - Windows (ID 785597) from Intel's Download Center, run it and restart; after that, Intel Graphics Software or DSA can keep it current. Intel lists 64-bit Windows 10 22H2 and Windows 11, and asks for Resizable BAR and Above 4G Decoding on, CSM off and Windows on a GPT disk. Use Execute a clean installation or DDU when something breaks, install over a Windows Update rollback without a clean install, and roll back through Device Manager or Intel's previous versions list if a new release causes trouble.",
+  "faqs": [
+    {"q": "Where do I download Intel Arc B580 drivers?", "a": "From Intel's Download Center: the Intel Arc Graphics - Windows page, download ID 785597, which lists the Arc B580 among its supported products. Intel Driver & Support Assistant and Intel Graphics Software can also install it."},
+    {"q": "Is the B580 driver the same as the B570 driver?", "a": "Yes. Both cards are named in the supported-products list of the same Intel Arc Graphics - Windows package, and Intel's B-series Quick Start Guide applies to both."},
+    {"q": "What is the latest Intel Arc B580 driver?", "a": "At the time of writing, Intel's Arc Graphics driver page listed version 32.0.101.9261 WHQL Certified, dated December 11, 2026. Intel releases new versions often, so check the page or Intel Graphics Software for the current one."},
+    {"q": "Does the Arc B580 driver work on Windows 10?", "a": "On 64-bit Windows 10 version 22H2, yes. Intel's driver page and B-series Quick Start Guide both list Windows 10 22H2 and Windows 11 64-bit; earlier Windows 10 releases are not listed."},
+    {"q": "Does the Arc B580 work without Resizable BAR?", "a": "Intel says Resizable BAR or Smart Access Memory must be enabled for optimal performance in all applications using Arc B-series graphics. Turn it on in the BIOS along with Above 4G Decoding, and update the BIOS if the option is missing."},
+    {"q": "How do I check if Resizable BAR is on for my B580?", "a": "Intel says you can check with Intel Graphics Software or Intel Driver & Support Assistant. DSA shows a Resizable BAR message if it finds the feature missing or not working."},
+    {"q": "Does the Arc B580 need a PCIe 4.0 slot?", "a": "No. Intel's ARK page lists the B580 as a PCI Express 4.0 x8 card, and Intel's B-series Quick Start Guide asks for a full-size PCI Express 3.0 or newer x16 slot with Resizable BAR enabled."},
+    {"q": "How do I get an older Arc B580 driver?", "a": "Use the Previous Versions list on Intel's Arc Graphics driver page, or Intel's Historical Intel Arc Graphics Drivers page, download ID 857252, for older builds."}
+  ],
+  "sources": [
+    "Intel Download Center: Intel Arc Graphics - Windows (download ID 785597), version, date, file size, OS support, supported products, OEM driver note and previous versions",
+    "Intel Download Center: Historical Intel Arc Graphics Drivers (download ID 857252)",
+    "Intel support: Intel Arc Graphics - Desktop Quick Start Guide, B-series and A-series (article 000091128)",
+    "Intel support: What Is Resizable BAR and How Do I Enable It? (article 000090831)",
+    "Intel support: Intel Driver & Support Assistant message on Resizable BAR (article 000090863)",
+    "Intel support: Intel Graphics Software FAQ (article 000100501)",
+    "Intel support: Clean Installation of Intel Graphics Drivers in Windows (article 000057389)",
+    "Intel support: How to Use the Display Driver Uninstaller (DDU) to Uninstall a Graphics Driver (article 000091878)",
+    "Intel support: Windows Update Rolling Back Graphics Driver to a Previous Version (article 000087834)",
+    "Intel support: How to Fix Intel Graphics Software Installation/Uninstallation Issues (article 000101782)",
+    "Intel support: How to Install an Intel Graphics Driver in Windows 10 and Windows 11 (article 000005629)",
+    "Intel support: What Is the Difference between WHQL and Non-WHQL Certified Graphics Drivers? (article 000093158)",
+    "Intel support: Will I Lose Computer Manufacturer (OEM) Customizations If I Update to an Intel Graphics Driver? (article 000096252)",
+    "Intel Driver & Support Assistant page (intel.com/support/detect)",
+    "Intel ARK: Intel Arc B580 Graphics specifications",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "products": ["arc-b580"],
+  "related": ["intel-arc-drivers", "intel-graphics-software", "intel-driver-and-support-assistant", "intel-arc-gpu-equivalents", "how-to-use-ddu", "how-to-enter-bios", "how-to-update-bios"]
+}

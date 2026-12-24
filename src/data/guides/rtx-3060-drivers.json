@@ -1,0 +1,190 @@
+{
+  "slug": "rtx-3060-drivers",
+  "published": "2026-12-24",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 3060 Drivers: 2 NVIDIA Menus Cover the 3060, Ti and Laptop",
+  "h1": "RTX 3060 Drivers: How to Get the Right NVIDIA Driver for Your Card",
+  "query": "rtx 3060 drivers",
+  "description": "2 NVIDIA driver menus cover every RTX 3060: desktop 12GB, 8GB and Ti, or the Laptop GPU. What to pick, Game Ready or Studio, how to install and roll back.",
+  "dek": "The exact Product Type, Product Series and Product to choose in NVIDIA's driver search for the desktop RTX 3060 12GB and 8GB, the RTX 3060 Ti and the RTX 3060 Laptop GPU, plus Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "In NVIDIA's manual driver search, set Product Type to GeForce. For a desktop card, set Product Series to GeForce RTX 30 Series, then Product to GeForce RTX 3060 (for both the 12GB and 8GB cards) or GeForce RTX 3060 Ti. For a laptop, set Product Series to GeForce RTX 30 Series (Notebooks) and Product to GeForce RTX 3060 Laptop GPU. Pick Windows 11 or Windows 10 64-bit, then Game Ready for gaming or Studio for creative work, download, install and restart. The NVIDIA App supports RTX 30 Series GPUs and can handle updates for you. On a laptop, NVIDIA points you to the laptop maker for drivers certified for your model.",
+  "intro": [
+    "The GeForce RTX 3060 name covers four things: the desktop RTX 3060 with 12 GB of memory, a later desktop version with 8 GB, the faster RTX 3060 Ti, and the RTX 3060 Laptop GPU found in many gaming laptops. NVIDIA's current driver supports all four, but its driver search splits them between a desktop series and a notebook series, and the two lead to different download files. Choose the series that does not match your PC and the search either hands you the wrong package or reports No Drivers Found.",
+    "This guide lists the right menu choices for each RTX 3060 model, explains Game Ready vs Studio, covers what the NVIDIA App can do, which Windows versions NVIDIA's current release supports, when a laptop owner should use the maker's driver, and how NVIDIA says to uninstall, clean install and roll back. For NVIDIA drivers in general, start with our [NVIDIA drivers](/nvidia-drivers/) overview; the RTX 3050 version of this page is [RTX 3050 drivers](/rtx-3050-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Install RTX 3060 Drivers From NVIDIA",
+  "steps": [
+    {
+      "h": "Check which RTX 3060 is in your PC",
+      "body": [
+        "Right-click Start, choose Device Manager and expand Display adapters. A desktop card appears with a GeForce RTX 3060 or RTX 3060 Ti name, and a laptop shows GeForce RTX 3060 Laptop GPU. The 12GB and 8GB desktop cards share one driver, so you do not need to tell them apart to download, but NVIDIA's specs do separate them: the 12GB card uses a 192-bit memory interface and the 8GB card a 128-bit one. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide covers other ways to identify the GPU."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's Manual Driver Search",
+      "body": [
+        "Open the Drivers page on nvidia.com and find the Manual Driver Search box. Set Product Type to GeForce. For a desktop RTX 3060 or RTX 3060 Ti, choose GeForce RTX 30 Series as the Product Series, then GeForce RTX 3060 or GeForce RTX 3060 Ti as the Product. For a laptop, choose GeForce RTX 30 Series (Notebooks), then GeForce RTX 3060 Laptop GPU."
+      ]
+    },
+    {
+      "h": "Choose Windows version, driver type and download type",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit and pick your language. Leave Windows Driver Type on DCH unless you have a reason to change it. For Download Type, the page offers All, Game Ready Driver and Studio Driver: Game Ready suits a PC used mostly for games, Studio suits one used mostly for creative apps. Click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the NVIDIA installer",
+      "body": [
+        "Click Download on the newest result. At the time of writing, NVIDIA's search returned version 621.47, dated 1 December 2026, as the newest Game Ready Driver and the newest Studio Driver for the RTX 3060, RTX 3060 Ti and RTX 3060 Laptop GPU, with a listed size of 1.04 GB. NVIDIA's release notes ask for free disk space of roughly 1.5 times the download. Run the file, keep or change the extraction folder, and the NVIDIA Installer opens on its own; click Agree and Continue on the license page and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the result",
+      "body": [
+        "Restart when the installer asks. Back in Device Manager, the card should be listed under its NVIDIA GeForce RTX 3060 name with no warning icon. To see whether a newer driver has appeared since, check the Drivers tab in the NVIDIA App or run the same manual search again. Our [NVIDIA drivers](/nvidia-drivers/) guide explains where to read your installed version."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Settings Match Your RTX 3060?",
+      "body": [
+        "The search works in three levels: Product Type, Product Series and Product. The desktop series lists GeForce RTX 3060 Ti and GeForce RTX 3060 as separate products, but there is no separate 12GB or 8GB entry. NVIDIA's release notes for the current driver do name the RTX 3060, RTX 3060 Ti and RTX 3060 8GB as separate supported desktop products, yet the search returns the same desktop download for each. The notebook series has a single GeForce RTX 3060 Laptop GPU entry.",
+        "You can tell the two packages apart by file name: at the time of writing, the desktop file was named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop file 621.47-notebook-win10-win11-64bit-international-dch-whql.exe, with nsd added to the Studio versions. If the search says No Drivers Found, NVIDIA's page asks you to try a different combination, which usually means the series and product do not match."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each GeForce RTX 3060 model",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 3060 12GB (desktop)", "GeForce", "GeForce RTX 30 Series", "GeForce RTX 3060"],
+          ["RTX 3060 8GB (desktop)", "GeForce", "GeForce RTX 30 Series", "GeForce RTX 3060"],
+          ["RTX 3060 Ti (desktop, GDDR6 or GDDR6X)", "GeForce", "GeForce RTX 30 Series", "GeForce RTX 3060 Ti"],
+          ["RTX 3060 Laptop GPU", "GeForce", "GeForce RTX 30 Series (Notebooks)", "GeForce RTX 3060 Laptop GPU"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3060 12GB, 8GB and Ti: Same Driver?",
+      "body": [
+        "Yes. All three desktop cards are NVIDIA Ampere GPUs, and at the time of writing the driver search returned the same desktop Game Ready and Studio downloads for GeForce RTX 3060 and GeForce RTX 3060 Ti. NVIDIA's RTX 3060 family page lists Game Ready Drivers and NVIDIA Studio Drivers as supported on both the RTX 3060 and RTX 3060 Ti. The differences are in the hardware, not the driver.",
+        "NVIDIA's specs give the RTX 3060 3584 CUDA cores, a 1.78 GHz boost clock, 12 GB or 8 GB of GDDR6 on a 192-bit or 128-bit interface, 170 W graphics card power and a 550 W required system power. The RTX 3060 Ti has 4864 CUDA cores, a 1.67 GHz boost clock, 8 GB of GDDR6 or GDDR6X on a 256-bit interface, 200 W and 600 W. NVIDIA also notes that RTX 3060 Ti cards with LHR (lite hash rate) began shipping in May 2021, and the driver search lists no separate LHR entry, so pick GeForce RTX 3060 Ti. If you swap one of these cards for another, installing the current driver is normally all you need."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 3060 family, from NVIDIA's specs",
+        "head": ["", "RTX 3060", "RTX 3060 Ti"],
+        "rows": [
+          ["CUDA cores", "3584", "4864"],
+          ["Boost clock", "1.78 GHz", "1.67 GHz"],
+          ["Memory", "12 GB GDDR6 (192-bit) or 8 GB GDDR6 (128-bit)", "8 GB GDDR6 or GDDR6X (256-bit)"],
+          ["Graphics card power", "170 W", "200 W"],
+          ["Required system power", "550 W", "600 W"],
+          ["Game Ready and Studio Drivers", "Yes", "Yes"],
+          ["Driver search Product", "GeForce RTX 3060", "GeForce RTX 3060 Ti"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 3060 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. At the time of writing, NVIDIA's driver lookup listed Windows 10 64-bit and Windows 11 for the 621.47 driver, and the Release 620 release notes name the same two systems. The notes add that products based on the NVIDIA Ampere architecture, which includes every RTX 3060 model, need Windows 10 April 2018 Update (version 1803) or later.",
+        "The Operating System menu for both RTX 30 Series menus still shows Windows 7 64-bit, along with Linux 64-bit, Linux aarch64 and FreeBSD x64. Current Windows downloads are built for Windows 10 and 11, so any Windows 7 result is an older driver. For Linux, NVIDIA's Drivers page notes that many distributions package the NVIDIA driver themselves, and that this version may fit the rest of the distribution better than NVIDIA's official package."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 3060?",
+      "body": [
+        "NVIDIA describes Game Ready Drivers as giving the best possible gaming experience for all major games, with its driver team testing games from early access through each DLC. It describes Studio Drivers as giving the best possible experience in key creative applications, with extensive testing across the top creative apps. NVIDIA's Drivers page says both types are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "For a gaming PC with an RTX 3060, Game Ready is the usual pick; if you mostly edit video, render or stream, choose Studio. The two often share a version number: at the time of writing, the newest Game Ready and Studio downloads for the RTX 3060 were both 621.47, while the driver before that was 621.40 for both. You can switch types later with the NVIDIA App or by choosing the other Download Type in the search."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 3060?",
+      "body": [
+        "Yes. NVIDIA's NVIDIA App system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, so every RTX 3060 model qualifies, on Windows 10 or Windows 11 with 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's FAQ says the app keeps your PC updated with Game Ready and Studio drivers and that NVIDIA recommends using it to download drivers. Logging in to an NVIDIA account is optional and, per the FAQ, is for redeeming bundles and rewards.",
+        "The app's driver view summarizes what's new and what's fixed in each release. NVIDIA's release highlights add that the app can roll back to the previously installed driver, an option that appears after your next driver installation. See our [NVIDIA App guide](/nvidia-app/) for setup and [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) for the other update routes."
+      ]
+    },
+    {
+      "h": "RTX 3060 Laptop GPU: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "The GeForce RTX 3060 Laptop GPU is on the supported notebook list in NVIDIA's current release notes, so NVIDIA's own notebook driver will install on it. NVIDIA's notebook driver listing adds a caveat: Game Ready and Studio Drivers can be installed on supported notebook GPUs, but the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes call NVIDIA's package a reference driver under its Notebook Driver Program and warn that laptop makers may not support problems caused by using it.",
+        "NVIDIA's notebook listing also names exceptions: notebooks with Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included. Before installing, the release notes say to confirm the notebook has a supported GPU and recommend backing up your system configuration. NVIDIA's RTX 30 Series laptops page lists the RTX 3060 Laptop GPU with 3840 CUDA cores, 6 GB of GDDR6 and a 1283 to 1703 MHz boost clock range, and says to check with the laptop maker about support for specific NVIDIA technologies. If brightness, sleep or external displays act up after NVIDIA's generic driver, go back to the driver on the laptop maker's support page. To see how this laptop chip compares with desktop cards, see our [laptop GPU vs desktop equivalents](/laptop-gpu-equivalents/) chart."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install RTX 3060 Drivers?",
+      "body": [
+        "Usually it installs one. Microsoft says driver updates for most hardware, video cards included, are downloaded and installed automatically through Windows Update, which is why an RTX 3060 often works on a fresh Windows install before you add anything. That driver may not be NVIDIA's newest Game Ready or Studio release, and Windows Update does not install the NVIDIA App.",
+        "When you download a driver yourself, Microsoft says to get it from the device manufacturer's site and to avoid downloading drivers from any other website. For an RTX 3060, that means NVIDIA, the NVIDIA App, or your laptop or prebuilt PC maker. NVIDIA's release notes likewise say to only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 3060 Driver?",
+      "body": [
+        "For routine updates, run the new installer over the existing driver. A clean reinstall is for problems such as crashes, a black screen, or a driver that refuses to install. NVIDIA's release notes say that uninstalling its driver with Windows Device Manager is not supported and may not remove associated files or applications, and recommend Add and Remove Programs."
+      ],
+      "list": [
+        "Download the RTX 3060 driver first, using the settings in the table above, so you are not left without one.",
+        "Uninstall the NVIDIA graphics driver from Add and Remove Programs, as NVIDIA recommends, rather than from Device Manager.",
+        "Restart the PC.",
+        "Run the downloaded installer, then restart again.",
+        "If problems remain, many owners turn to Display Driver Uninstaller, a third-party tool that NVIDIA does not make or support; see [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 3060 Driver?",
+      "body": [
+        "Microsoft and NVIDIA disagree here. Microsoft's support page describes rolling back in Device Manager: signed in with administrator permissions, right-click the device, open Properties, go to the Driver tab, select Roll Back Driver, choose a reason, confirm and restart if prompted. NVIDIA's release notes say not to use the Windows rollback feature for NVIDIA graphics drivers because it will not reliably restore all the previous driver files.",
+        "NVIDIA's own route is to remove the current driver with Add and Remove Programs, then install the older driver with its setup program. Older RTX 3060 drivers appear in the same manual search results, and the NVIDIA App can roll back to the driver you had installed before. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each method step by step."
+      ]
+    },
+    {
+      "h": "RTX 3060 Driver Problems NVIDIA Documents",
+      "body": [
+        "A few issues in NVIDIA's release notes can look like a failed RTX 3060 driver install:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, even though an RTX 3060 is installed: NVIDIA says a corrupt Windows WMI service can cause this, and the WMI service must be repaired before the driver will install.",
+        "Wrong package: desktop RTX 3060 and 3060 Ti cards use GeForce RTX 30 Series, and the RTX 3060 Laptop GPU uses GeForce RTX 30 Series (Notebooks). Check the table above.",
+        "Low disk space: NVIDIA says the install needs roughly 1.5 times the download size for extracted and temporary files.",
+        "Only 2 monitors working: NVIDIA lists a limit where an RTX 30 Series GPU may drive just 2 HDMI or DisplayPort displays at once when one is a DSC display wider than 5120 pixels or needs high clock bandwidth, such as 3840x2160 at 160 Hz. Otherwise NVIDIA's specs list 4 displays for the desktop RTX 3060 and RTX 3060 Ti.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this can appear if you install while offline, can be ignored and does not affect the installation.",
+        "Laptop-only problems after NVIDIA's generic driver: reinstall the laptop maker's driver, which NVIDIA says is certified for your notebook."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 30 Series for a laptop", "The RTX 3060 Laptop GPU sits under GeForce RTX 30 Series (Notebooks), which leads to NVIDIA's notebook package. The desktop series gives you the desktop file."],
+    ["Searching for a 12GB or 8GB entry", "NVIDIA's search has one GeForce RTX 3060 product for both desktop memory versions, and the same download covers them."],
+    ["Picking GeForce RTX 3060 for a 3060 Ti", "The Ti has its own GeForce RTX 3060 Ti entry. At the time of writing both returned the same driver, but choosing the exact product keeps future results accurate."],
+    ["Removing the driver in Device Manager", "NVIDIA says this is not supported and may leave files and applications behind. Use Add and Remove Programs instead."],
+    ["Using Roll Back Driver in Device Manager", "NVIDIA's release notes say Windows rollback will not reliably restore all previous driver files. Uninstall and install the older driver, or use the NVIDIA App's rollback."],
+    ["Downloading from driver sites", "Microsoft says to get drivers from the manufacturer's official site and NVIDIA says to use trusted sources. For an RTX 3060 that means NVIDIA, the NVIDIA App or your PC or laptop maker."]
+  ],
+  "bottomLine": "For a desktop RTX 3060, 12GB or 8GB, choose GeForce, then GeForce RTX 30 Series, then GeForce RTX 3060 in NVIDIA's driver search; a 3060 Ti uses the GeForce RTX 3060 Ti entry in the same series. For a laptop, choose GeForce RTX 30 Series (Notebooks) and GeForce RTX 3060 Laptop GPU. Pick Windows 11 or Windows 10 64-bit and Game Ready or Studio, or let the NVIDIA App keep you current. Laptop owners should keep the maker's certified driver as a fallback, and everyone should uninstall and roll back the way NVIDIA describes rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where do I download RTX 3060 drivers?", "a": "From NVIDIA's manual driver search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 30 Series and GeForce RTX 3060 (or RTX 3060 Ti) for a desktop card, or GeForce RTX 30 Series (Notebooks) and GeForce RTX 3060 Laptop GPU for a laptop. Laptop owners can also use the laptop maker's support page."},
+    {"q": "Is there a separate driver for the RTX 3060 8GB?", "a": "No. NVIDIA's driver search has one GeForce RTX 3060 product, and the current release notes list the RTX 3060 and RTX 3060 8GB as supported by the same driver."},
+    {"q": "Do the RTX 3060 and RTX 3060 Ti use the same driver?", "a": "Yes. They have separate entries in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads, and both are listed in the current release notes."},
+    {"q": "What is the difference between GeForce RTX 30 Series and GeForce RTX 30 Series (Notebooks)?", "a": "The first leads to NVIDIA's desktop driver package and the second to its notebook package. Desktop RTX 3060 and 3060 Ti cards use the first; the RTX 3060 Laptop GPU uses the second."},
+    {"q": "Do RTX 3060 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10. NVIDIA's current driver lists Windows 10 64-bit and Windows 11, and its release notes say Ampere GPUs such as the RTX 3060 need Windows 10 version 1803 or later."},
+    {"q": "Should I use Game Ready or Studio drivers on an RTX 3060?", "a": "Game Ready if the PC is mainly for games, Studio if it is mainly for creative apps. NVIDIA says both types are WHQL-certified, and you can switch between them later."},
+    {"q": "Does the NVIDIA App work with the RTX 3060?", "a": "Yes. NVIDIA's system requirements for the app list GeForce RTX 20, 30, 40 and 50 Series GPUs on Windows 10 and 11. It can install Game Ready or Studio drivers and roll back to the previously installed driver."},
+    {"q": "Should I install NVIDIA's driver or my laptop maker's on an RTX 3060 laptop?", "a": "Either can work. NVIDIA's notebook driver supports the RTX 3060 Laptop GPU, but NVIDIA says the laptop maker provides certified drivers for your specific notebook and recommends checking with the maker. If something laptop-specific breaks, return to the maker's driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Download Type options, Game Ready and Studio descriptions, WHQL note, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 30 Series and GeForce RTX 30 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 3060, RTX 3060 Ti and RTX 3060 Laptop GPU (Game Ready and Studio Driver 621.47, file names, file size, supported operating systems, notebook notes and exceptions)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, supported OS, Ampere Windows requirement, Notebook Driver Program, installation, WMI, rollback and uninstall guidance, RTX 30 Series display limit)",
+    "NVIDIA: GeForce RTX 3060 family product page and specs (RTX 3060 and RTX 3060 Ti)",
+    "NVIDIA: GeForce RTX 30 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-3050-drivers", "laptop-gpu-equivalents", "how-to-use-ddu"]
+}
