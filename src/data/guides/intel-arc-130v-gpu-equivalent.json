@@ -1,0 +1,163 @@
+{
+  "slug": "intel-arc-130v-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-25",
+  "title": "Intel Arc 130V Equivalent: 7 Xe2 Cores, a Step Below GTX 1650",
+  "h1": "Intel Arc 130V GPU Equivalent",
+  "query": "intel arc 130v",
+  "description": "The Intel Arc 130V, with 7 Xe2 cores at up to 1.85 GHz, plays roughly between a GTX 1050 Ti and a GTX 1650. See which CPUs have it and how it trails the 140V.",
+  "dek": "What the Intel Arc 130V in Core Ultra 5 200V (Lunar Lake) laptops compares to, which chips have it, Intel's specs, and how it stacks up against the Arc 140V, Meteor Lake Arc and Iris Xe.",
+  "quickAnswer": "The Intel Arc 130V is the 7-core Xe2 integrated GPU in the Core Ultra 5 226V, 228V, 236V and 238V (Lunar Lake). Intel lists it at up to 1.85 GHz with on-package LPDDR5X-8533 memory. In games it lands roughly between a desktop GTX 1050 Ti and a GTX 1650, a step below the 8-core Arc 140V, near the older Meteor Lake Arc graphics, and well ahead of Iris Xe. It is a light-gaming GPU, far behind an RTX 3050 Laptop.",
+  "intro": [
+    "The Intel Arc 130V is the smaller of the two integrated GPUs in Intel's Core Ultra 200V laptop chips, code-named Lunar Lake. Core Ultra 7 and Core Ultra 9 200V chips get the 8-core Arc 140V; every Core Ultra 5 200V chip gets the 7-core Arc 130V. This page lists Intel's specs for it and matches it to the desktop and laptop graphics that perform most like it in games.",
+    "Specs come from Intel's product pages and Intel's Core Ultra 200V datasheet. The match is an estimate based on the spec comparison with the Arc 140V and on Notebookcheck's Arc 130V page and laptop review listed in the sources, rounded to the nearest card. We have not tested these laptops. Results move with the laptop's power settings and memory amount, so read the first section before comparing two machines."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Match, and Why Two Arc 130V Laptops Differ",
+      "body": [
+        "The Arc 130V has no memory of its own. It shares the laptop's RAM, and on Lunar Lake that RAM sits on the processor package itself. Intel's 200V datasheet says the chip supports integrated LPDDR5X memory on package and has no external DDR interface, so memory cannot be added or upgraded later. Intel's spec pages list LPDDR5X-8533 in two channels for every 130V chip, so memory speed is the same across laptops.",
+        "What differs is the amount. Intel lists a maximum of 16 GB for the Core Ultra 5 226V and 236V, and 32 GB for the 228V and 238V. The GPU borrows from that pool, so a 16 GB laptop leaves less room for games and the system at once. For gaming on any Lunar Lake laptop, 32 GB is the safer choice; see the [Arc 140V equivalent](/intel-arc-140v-gpu-equivalent/) page for Notebookcheck's finding on 16 GB models.",
+        "Power is the other factor. Every 130V chip has a 17 W base power and up to 37 W turbo power, with an 8 W minimum assured power, and the laptop maker picks where in that range it runs. Intel's spec pages also note that Arc branding on V-series chips needs a qualifying system thermal design and OEM enablement; other configurations are called Intel Graphics. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ]
+    },
+    {
+      "h": "Intel Arc 130V Equivalent: Desktop, Laptop and AMD",
+      "body": [
+        "The closest desktop card, laptop GPU and AMD integrated GPU to the Arc 130V and its neighbors, in games, estimated. The rows for the other GPUs match the [Arc 140V](/intel-arc-140v-gpu-equivalent/) and [Iris Xe](/intel-iris-xe-gpu-equivalent/) pages."
+      ],
+      "table": {
+        "caption": "Intel Arc 130V and nearby integrated graphics to desktop, laptop and AMD graphics, gaming, estimated",
+        "head": ["Intel iGPU", "Found in", "Closest desktop card", "Closest laptop GPU", "Closest AMD iGPU"],
+        "rows": [
+          ["Arc 130V (7 Xe2 cores)", "Core Ultra 5 226V, 228V, 236V, 238V", "Between GTX 1050 Ti and GTX 1650 (roughly)", "A step below GTX 1650 Laptop", "Not compared here"],
+          ["Arc 140V (8 Xe2 cores)", "Core Ultra 7 256V, 258V, Core Ultra 9 288V", "GTX 1650 class (roughly)", "GTX 1650 Laptop (roughly)", "Radeon 890M, often a little ahead"],
+          ["Arc graphics, Meteor Lake (8 Xe cores)", "Core Ultra 7 155H", "Between GTX 1050 Ti and GTX 1650", "Around GTX 1650 Laptop, lower end", "Radeon 780M, often a little behind"],
+          ["Iris Xe (96 EUs)", "Core i7-1255U and other 11th to 13th gen Core i7", "GT 1030", "MX350", "Well below Radeon 680M"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc 130V Equivalent To?",
+      "body": [
+        "The Arc 130V plays games roughly between a desktop GTX 1050 Ti and a GTX 1650, and a step below a GTX 1650 Laptop. That is an approximate match. It has 7 of the Arc 140V's 8 Xe2 cores and a lower top clock, 1.85 GHz against 1.95 to 2.05 GHz, so it sits a step under the 140V's GTX 1650 class. Notebookcheck's Arc 130V page says its performance is often not much faster than the older Meteor Lake Arc graphics.",
+        "Notebookcheck sums it up as not fast enough to run most demanding 2024 games at 1080p, but more than good enough for an occasional gaming session. Its review of a 16 GB Acer Aspire 14 AI with the Core Ultra 5 226V rated the GPU performance good for the price and suited to light gaming.",
+        "In practice, that means esports, indie and older games at 1080p, and some recent games at 1080p low or with XeSS or FSR upscaling. Treat the most demanding new releases as a stretch. Entry dedicated laptop GPUs such as an RTX 3050 Laptop or RTX 4050 Laptop are a clear step faster."
+      ]
+    },
+    {
+      "h": "Which CPUs Have the Intel Arc 130V?",
+      "body": [
+        "Four Lunar Lake chips, all Core Ultra 5, all launched in Q3 2024. Intel introduced the Core Ultra 200V family on September 3, 2024, as the debut of its Xe2 graphics architecture, with laptops on sale from September 24, 2024. Intel lists the same GPU settings for all four: 7 Xe-cores, a 400 MHz base and 1.85 GHz maximum graphics clock, 53 GPU peak TOPS (Int8), DirectX 12.2 and up to three displays.",
+        "The 236V and 238V differ from the 226V and 228V on the CPU side, with a higher turbo clock; the memory limit is what matters for the GPU. Intel's datasheet counts one Xe2 core as 8 execution units, so the 130V has 56 EUs, though Xe2 EUs are not directly comparable to the 96 EUs of Iris Xe."
+      ],
+      "table": {
+        "caption": "Intel Arc 130V processors, from Intel's product pages",
+        "head": ["Processor", "GPU", "Xe-cores", "Max GPU clock", "GPU peak TOPS (Int8)", "Memory", "Base / max turbo power"],
+        "rows": [
+          ["Core Ultra 5 226V", "Arc 130V", "7", "1.85 GHz", "53", "LPDDR5X-8533 on package, up to 16 GB", "17 W / 37 W"],
+          ["Core Ultra 5 228V", "Arc 130V", "7", "1.85 GHz", "53", "LPDDR5X-8533 on package, up to 32 GB", "17 W / 37 W"],
+          ["Core Ultra 5 236V", "Arc 130V", "7", "1.85 GHz", "53", "LPDDR5X-8533 on package, up to 16 GB", "17 W / 37 W"],
+          ["Core Ultra 5 238V", "Arc 130V", "7", "1.85 GHz", "53", "LPDDR5X-8533 on package, up to 32 GB", "17 W / 37 W"]
+        ]
+      }
+    },
+    {
+      "h": "Intel Arc 130V vs Arc 140V",
+      "body": [
+        "Same Xe2 design, one core fewer and a lower clock. The 140V has 8 Xe-cores at up to 1.95 GHz in the Core Ultra 7 258V and 256V, and 2.05 GHz in the Core Ultra 9 288V. The 130V has 7 at up to 1.85 GHz. Both share the same LPDDR5X-8533 memory and, in the Core Ultra 5 and Core Ultra 7 chips, the same 17 W base and 37 W turbo power.",
+        "From the core count and clock alone, the 130V has roughly four-fifths of the 140V's peak shader throughput; in Intel's figures, GPU peak TOPS drop from 64 on the 258V to 53. In games the gap varies by title and laptop, but the 130V stays a step behind. If gaming matters and the budget allows, a Core Ultra 7 laptop with the 140V and 32 GB of memory is the better Lunar Lake choice. The full 140V comparison is on the [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page."
+      ],
+      "table": {
+        "caption": "Intel Arc 130V against Arc 140V, from Intel's product pages",
+        "head": ["", "Arc 130V", "Arc 140V"],
+        "rows": [
+          ["Example chip", "Core Ultra 5 226V", "Core Ultra 7 258V"],
+          ["Xe2 cores", "7", "8"],
+          ["Max GPU clock", "1.85 GHz", "1.95 GHz (2.05 GHz in Core Ultra 9 288V)"],
+          ["GPU peak TOPS (Int8)", "53", "64 (67 in Core Ultra 9 288V)"],
+          ["Memory", "LPDDR5X-8533, 16 or 32 GB by model", "LPDDR5X-8533, 16 or 32 GB by model"],
+          ["Base / max turbo power", "17 W / 37 W", "17 W / 37 W"],
+          ["Gaming tier, estimated", "Between GTX 1050 Ti and GTX 1650", "GTX 1650 class"]
+        ]
+      }
+    },
+    {
+      "h": "Intel Arc 130V vs Meteor Lake Arc Graphics and Iris Xe",
+      "body": [
+        "The Meteor Lake Arc graphics in Core Ultra Series 1 H-series chips use the older Xe design. Intel lists 8 Xe-cores at up to 2.25 GHz for the Core Ultra 7 155H and 7 at up to 2.2 GHz for the Core Ultra 5 125H, with a 28 W base power. The 130V runs at a lower clock and a 17 W base power, and Notebookcheck finds it often not much faster than the Meteor Lake Arc. Treat the two as roughly level in games, with the 130V working at lower power.",
+        "Iris Xe, in 11th to 13th gen Core laptops, is a full tier lower. Intel's page for the Core i7-1255U lists 96 EUs at up to 1.25 GHz and DirectX 12.1, against the 130V's 1.85 GHz and DirectX 12.2. Iris Xe plays like a GT 1030 or MX350; see the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page for its chart."
+      ],
+      "table": {
+        "caption": "Intel Arc 130V against Meteor Lake Arc and Iris Xe, from Intel's product pages and estimated gaming tier",
+        "head": ["", "Iris Xe 96 EU", "Meteor Lake Arc (7 Xe)", "Meteor Lake Arc (8 Xe)", "Arc 130V"],
+        "rows": [
+          ["Example chip", "Core i7-1255U", "Core Ultra 5 125H", "Core Ultra 7 155H", "Core Ultra 5 226V"],
+          ["GPU size", "96 EUs", "7 Xe-cores", "8 Xe-cores", "7 Xe2-cores"],
+          ["Max GPU clock", "1.25 GHz", "2.2 GHz", "2.25 GHz", "1.85 GHz"],
+          ["DirectX", "12.1", "12.2", "12.2", "12.2"],
+          ["Memory", "DDR5-4800 or DDR4-3200", "LPDDR5/X-7467 or DDR5-5600", "LPDDR5/X-7467 or DDR5-5600", "LPDDR5X-8533 on package"],
+          ["Base power", "15 W", "28 W", "28 W", "17 W"],
+          ["Gaming tier, estimated", "GT 1030 to MX350", "Nearer GTX 1050 Ti", "Between GTX 1050 Ti and GTX 1650", "Between GTX 1050 Ti and GTX 1650"]
+        ]
+      }
+    },
+    {
+      "h": "Graphics Card to Arc 130V: What Beats It?",
+      "body": [
+        "The reverse lookup. Any current desktop card is far faster than the Arc 130V; entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are several times faster. Among laptop graphics, the table shows where the 130V lands."
+      ],
+      "table": {
+        "caption": "Where the Intel Arc 130V lands against other graphics, games, estimated",
+        "head": ["Option", "Versus Arc 130V"],
+        "rows": [
+          ["Iris Xe 96 EU, Intel Graphics (4 Xe cores)", "Much slower"],
+          ["Meteor Lake Arc", "Often not much slower (Notebookcheck)"],
+          ["Arc 140V, Radeon 890M, GTX 1650", "A step faster"],
+          ["Laptop RTX 3050", "Clearly faster"],
+          ["Laptop RTX 4050 or RTX 5050", "Much faster"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "Several times faster"]
+        ]
+      }
+    },
+    {
+      "h": "What Can the Intel Arc 130V Run?",
+      "body": [
+        "Esports, indie and older games run well at 1080p, and some recent games are playable at 1080p low or with upscaling. Intel lists XMX AI engines for the 200V GPU and enhanced XeSS kernels, so use XeSS where a game offers it. Plug the laptop in and pick the best performance power mode, since the chip's 17 W base power leaves less headroom on battery.",
+        "Outside games, the 130V handles video and multiple screens well. Intel lists hardware encode and decode for H.264, H.265 and AV1, H.266 (VVC) decode, and up to three displays, with up to 8K at 60 Hz over HDMI 2.1 or DisplayPort.",
+        "Keep the graphics driver current. The [Intel Graphics Software](/intel-graphics-software/) app handles driver updates and graphics settings, and the [Intel Arc drivers](/intel-arc-drivers/) page covers manual installs."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Expecting Arc 140V performance from a Core Ultra 5", "Every Core Ultra 5 200V chip has the Arc 130V, with 7 Xe-cores at up to 1.85 GHz. The 8-core Arc 140V is only in Core Ultra 7 and Core Ultra 9 200V chips."],
+    ["Planning to add RAM later", "Lunar Lake memory sits on the processor package, and Intel's datasheet lists no external DDR interface. The amount a laptop ships with is what it keeps, so buy 32 GB if you plan to game."],
+    ["Assuming a 226V laptop can take 32 GB", "Intel lists a 16 GB maximum for the Core Ultra 5 226V and 236V. Only the 228V and 238V go up to 32 GB."],
+    ["Confusing the Arc 130V with the Arc 130T", "The Arc 130T is the 7-core GPU in the Core Ultra 5 225H (Arrow Lake H), a different chip family with the older Xe design and separate memory."]
+  ],
+  "bottomLine": "The Intel Arc 130V in Core Ultra 5 200V laptops, with 7 Xe2 cores at up to 1.85 GHz and on-package LPDDR5X-8533, plays games roughly between a GTX 1050 Ti and a GTX 1650. It sits a step below the 8-core Arc 140V, about level with Meteor Lake Arc graphics at lower power, and well ahead of Iris Xe. It suits esports, older games and occasional play, not demanding new releases. Pick a 228V or 238V model with 32 GB if gaming matters, since the memory cannot be upgraded.",
+  "faqs": [
+    {"q": "What GPU is the Intel Arc 130V equivalent to?", "a": "Roughly between a desktop GTX 1050 Ti and a GTX 1650 in games, and a step below a GTX 1650 Laptop. That is an estimate from its specs against the Arc 140V and from Notebookcheck's testing. It is well behind an RTX 3050 Laptop."},
+    {"q": "How many Xe cores does the Arc 130V have?", "a": "Seven Xe2 cores, at a 400 MHz base and up to 1.85 GHz, per Intel's product pages. Intel's datasheet counts one Xe2 core as 8 execution units, so that is 56 EUs."},
+    {"q": "Which processors have Intel Arc 130V graphics?", "a": "The Core Ultra 5 226V, 228V, 236V and 238V, all Lunar Lake chips with a 17 W base power. The Core Ultra 7 and Core Ultra 9 200V chips have the 8-core Arc 140V instead."},
+    {"q": "Is the Arc 130V much worse than the Arc 140V?", "a": "It is a step lower. It has 7 Xe-cores instead of 8 and a 1.85 GHz top clock against 1.95 to 2.05 GHz, and Intel lists 53 GPU TOPS against 64 to 67. It is the same Xe2 design with the same memory."},
+    {"q": "Is the Intel Arc 130V better than Iris Xe?", "a": "Yes, clearly. Iris Xe plays like a GT 1030 or MX350, while the 130V lands between a GTX 1050 Ti and a GTX 1650. It also adds DirectX 12.2, ray tracing hardware and XMX AI engines."},
+    {"q": "How much memory does the Arc 130V use?", "a": "It shares the laptop's on-package LPDDR5X-8533 memory with the CPU. Intel lists a maximum of 16 GB for the 226V and 236V and 32 GB for the 228V and 238V. The memory cannot be upgraded."},
+    {"q": "Is the Intel Arc 130V good for gaming?", "a": "For light gaming, yes. Notebookcheck calls it more than good enough for an occasional gaming session but not fast enough for most demanding 2024 games at 1080p. Esports and older games run well; newer games need low settings or upscaling."},
+    {"q": "Why does my Core Ultra 5 laptop say Intel Graphics instead of Arc 130V?", "a": "Intel's spec pages say Arc branding on V-series chips needs a qualifying system thermal design and OEM enablement. Other configurations are labeled Intel Graphics. Check that the graphics driver is current too."}
+  ],
+  "sources": [
+    "Intel Core Ultra 5 226V, 228V, 236V and 238V specifications (Intel ARK)",
+    "Intel Core Ultra 7 258V and Core Ultra 7 256V specifications (Intel ARK)",
+    "Intel Core Ultra 7 155H and Core Ultra 5 125H specifications (Intel ARK)",
+    "Intel Core i7-1255U specifications (Intel ARK)",
+    "Intel Core Ultra 200V Series Processors Datasheet, Volume 1 of 2, Rev. 004 (May 2025, intel.com)",
+    "Intel Newsroom: New Core Ultra Processors Deliver Breakthrough Performance, Efficiency for the AI PC Age (September 2024)",
+    "Notebookcheck: Intel Arc Graphics 130V benchmarks and specs",
+    "Notebookcheck: Acer Aspire 14 AI review, basic home and office laptop done right (Core Ultra 5 226V)"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": ["intel-arc-140v-gpu-equivalent", "intel-iris-xe-gpu-equivalent", "integrated-graphics-equivalents", "radeon-780m-gpu-equivalent", "intel-arc-drivers", "intel-graphics-software", "laptop-gpu-equivalents"]
+}

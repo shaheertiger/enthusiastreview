@@ -1,0 +1,180 @@
+{
+  "slug": "gtx-1660-drivers",
+  "published": "2026-12-25",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1660 Super Drivers: 2 NVIDIA Menus and Which to Choose",
+  "h1": "GTX 1660, 1660 SUPER and 1660 Ti Drivers: Download and Install",
+  "query": "gtx 1660 super drivers",
+  "description": "GTX 1660, 1660 SUPER and 1660 Ti drivers come from 2 NVIDIA menus: GeForce 16 Series for desktop cards, GTX 16 Series (Notebooks) for the 1660 Ti laptop.",
+  "dek": "The exact menu choices in NVIDIA's driver search for the desktop GTX 1660, GTX 1660 SUPER and GTX 1660 Ti and the GTX 1660 Ti laptop GPU, plus Game Ready vs Studio, the NVIDIA App question, Windows 10, 11 and 7, clean installs and rolling back.",
+  "quickAnswer": "In NVIDIA's driver search choose Product Category GeForce. For a desktop GTX 1660, GTX 1660 SUPER or GTX 1660 Ti, choose Product Series GeForce 16 Series and your exact card as the Product. For a GTX 1660 Ti in a laptop, choose GeForce GTX 16 Series (Notebooks) and GeForce GTX 1660 Ti. Then pick Windows 11 or Windows 10 64-bit, Game Ready for gaming or Studio for creative apps, and click Find Drivers. At the time of writing, NVIDIA's newest driver for every 1660 model was version 621.47, dated 1 December 2026, a 1.04 GB download.",
+  "intro": [
+    "NVIDIA sold the GeForce GTX 1660 family in three desktop versions, the GTX 1660, GTX 1660 SUPER and GTX 1660 Ti, and put the GTX 1660 Ti into laptops as well. NVIDIA's GTX 16 Series page describes these cards as Turing GPUs, and all of them are still on the supported list in NVIDIA's current Release 620 driver. The part people get wrong is the menu: there is a desktop list and a notebook list, and they return different installers. There is also no laptop entry for the plain GTX 1660 or the GTX 1660 SUPER.",
+    "This page sticks to what is specific to the 1660 family. For NVIDIA drivers in general, see our [NVIDIA drivers](/nvidia-drivers/) overview, and for the update routine that applies to any GeForce card, see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). If you have the smaller sibling card, the [GTX 1650 drivers](/gtx-1650-drivers/) page covers the GTX 1650, 1650 SUPER and 1650 Ti. Versions and dates here were read from NVIDIA's driver search on 25 December 2026; NVIDIA releases drivers often, so the search may show something newer."
+  ],
+  "stepsHeading": "How to Install the Right GTX 1660 Driver, Step by Step",
+  "steps": [
+    {
+      "h": "Confirm which 1660 you have",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. The name reads GeForce GTX 1660, GeForce GTX 1660 SUPER or GeForce GTX 1660 Ti. The SUPER and Ti are different products in NVIDIA's search, so pick the one that matches. On a laptop it will be the GTX 1660 Ti, the only 1660 model in NVIDIA's notebook list."
+      ]
+    },
+    {
+      "h": "Set the four menus in NVIDIA's driver search",
+      "body": [
+        "On the GeForce drivers page on nvidia.com, use Manual Driver Search. Product Category: GeForce. Product Series: GeForce 16 Series for a desktop card, or GeForce GTX 16 Series (Notebooks) for a laptop. Product: your exact model. Operating System: Windows 11 or Windows 10 64-bit. Leave the language as English (US) or pick your own."
+      ]
+    },
+    {
+      "h": "Pick Game Ready or Studio, then Find Drivers",
+      "body": [
+        "Set the driver type to Game Ready Driver if the PC is mainly for games, or Studio Driver for editing, streaming and other creative work, and click Find Drivers. The top result at the time of writing was 621.47 for both types."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Desktop cards get a file named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop GTX 1660 Ti gets 621.47-notebook-win10-win11-64bit-international-dch-whql.exe; the Studio versions add nsd to the name. Each was listed at 1.04 GB. NVIDIA's release notes ask for free disk space of roughly 1.5 times the download, so about 1.6 GB. Run the file, accept the default extraction folder or choose another, and the NVIDIA Installer opens by itself. Click Agree and Continue and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the version",
+      "body": [
+        "Restart if the installer asks. To confirm the version, open NVIDIA Control Panel and click System Information in the bottom left corner, which NVIDIA's release notes say lists the graphics card and driver installed. The Driver tab in the card's Device Manager properties shows it too."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which product entry fits each GTX 1660 model?",
+      "body": [
+        "NVIDIA's desktop GeForce 16 Series list contains the GTX 1660 SUPER, GTX 1650 SUPER, GTX 1660 Ti, GTX 1660, GTX 1650 and GTX 1630. The GeForce GTX 16 Series (Notebooks) list contains only the GTX 1660 Ti, GTX 1650 Ti and GTX 1650. So a laptop that reports a GTX 1660 Ti belongs in the notebook list, and a desktop GTX 1660 Ti belongs in the desktop list, even though the product name is the same.",
+        "At the time of writing, all three desktop 1660 entries returned the identical desktop package, and the laptop GTX 1660 Ti returned the notebook package with the same version number."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search entries for the GTX 1660 family, read on nvidia.com on 25 December 2026",
+        "head": ["Your GPU", "Product Series", "Product", "Package returned"],
+        "rows": [
+          ["GTX 1660 desktop card", "GeForce 16 Series", "GeForce GTX 1660", "Desktop"],
+          ["GTX 1660 SUPER desktop card", "GeForce 16 Series", "GeForce GTX 1660 SUPER", "Desktop"],
+          ["GTX 1660 Ti desktop card", "GeForce 16 Series", "GeForce GTX 1660 Ti", "Desktop"],
+          ["GTX 1660 Ti laptop GPU", "GeForce GTX 16 Series (Notebooks)", "GeForce GTX 1660 Ti", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "Is the GTX 1660 SUPER driver different from the GTX 1660 or 1660 Ti driver?",
+      "body": [
+        "No. The current Game Ready driver's supported product list for GeForce 16 Series names the GTX 1660 SUPER, GTX 1660 Ti and GTX 1660 together, and NVIDIA's Release 620 notes list all three among supported desktop Turing GPUs. One desktop installer covers them all. Choosing the exact card in the Product menu still matters, because it keeps the search result tied to your hardware, but you will not get a different file for a SUPER or a Ti."
+      ]
+    },
+    {
+      "h": "Which Windows versions work with GTX 1660 drivers?",
+      "body": [
+        "For current drivers, Windows 11 or 64-bit Windows 10. The 621.47 driver's OS list in NVIDIA's search shows Windows 10 64-bit and Windows 11, and the Release 620 notes support Windows 10 from version 1803 onward. The same notes say Turing drivers will not install on Windows 10 RS2 or earlier, so a very old Windows 10 build needs updating first.",
+        "Windows 10 still gets the same 621.47 package as Windows 11 at the time of writing. Microsoft, however, says Windows 10 reached end of support on 14 October 2025 and no longer receives security updates unless the PC is enrolled in the consumer Extended Security Updates program, which runs until 12 October 2027.",
+        "Windows 7 64-bit is still in the search's Operating System menu. For the GTX 1660 models it returned GeForce Security Update Driver releases, the newest being 475.14 from 9 July 2024, not the current Game Ready or Studio drivers."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio for a GTX 1660?",
+      "body": [
+        "Game Ready for a gaming PC. NVIDIA's drivers page tells gamers who want day-of-launch support for new games, patches and DLCs to choose Game Ready, and content creators who prioritize reliability in video editing, animation, photography, design or livestreaming to choose Studio. It adds that either type can run games and creative apps.",
+        "Both types are offered for all four 1660 models, but Game Ready comes out more often. In the GTX 1660 results, versions 621.01 and 617.14 were Game Ready only, while the others in the table below came in both."
+      ],
+      "table": {
+        "caption": "Recent drivers in NVIDIA's search for the GTX 1660 family, read 25 December 2026",
+        "head": ["Version", "Date", "Game Ready", "Studio", "Listed size"],
+        "rows": [
+          ["621.47", "1 December 2026", "Yes", "Yes", "1.04 GB"],
+          ["621.40", "24 November 2026", "Yes", "Yes", "1.04 GB"],
+          ["621.14", "4 November 2026", "Yes", "Yes", "1.04 GB"],
+          ["621.01", "21 October 2026", "Yes", "No", "1.04 GB"],
+          ["617.42", "6 October 2026", "Yes", "Yes", "990.85 MB"],
+          ["617.14", "22 September 2026", "Yes", "No", "990.85 MB"],
+          ["616.92", "9 September 2026", "Yes", "Yes", "990.85 MB"]
+        ]
+      }
+    },
+    {
+      "h": "Does the NVIDIA App support the GTX 1660?",
+      "body": [
+        "Not officially. NVIDIA's App system requirements page lists GeForce RTX 20, 30, 40 and 50 Series GPUs, along with Windows 10 or 11, 2 GB of system memory, 600 MB of disk space and driver 551.52 or later. The GTX 16 Series is not named, even though NVIDIA's GTX 16 Series page promotes the app for keeping drivers up to date and the 621.47 release notes list an NvApp component in the driver package.",
+        "For a GTX 1660, the manual driver search above is the route NVIDIA's own requirements back. If you try the app anyway, our [NVIDIA App guide](/nvidia-app/) explains what it does; keep the manual download as your fallback."
+      ]
+    },
+    {
+      "h": "GTX 1660 Ti laptop: NVIDIA's notebook driver or the maker's?",
+      "body": [
+        "NVIDIA's notebook package lists the GTX 1660 Ti among supported notebook GPUs. NVIDIA calls it a reference driver under its Notebook Driver Program and says the laptop maker provides certified drivers for your specific notebook on its website, recommends checking with the maker about updates, and warns that makers may not support problems caused by NVIDIA's driver. Before installing, NVIDIA advises confirming the laptop has a supported GPU and backing up the current system configuration.",
+        "In practice, NVIDIA's notebook driver is the one with the newest game fixes, and the maker's driver is the fallback if something laptop-specific misbehaves after an update. The [GTX 1650 drivers](/gtx-1650-drivers/) page covers the same notebook program for GTX 1650 laptops."
+      ]
+    },
+    {
+      "h": "When should you clean install a GTX 1660 driver?",
+      "body": [
+        "Only when something is wrong. For a normal update, install the new package over the old one. A full removal makes sense after a failed install, crashes or display problems that started with a driver update, or when moving a GTX 1660 into a PC that previously had an AMD or Intel graphics card.",
+        "To remove the driver, NVIDIA's release notes say to use Add and Remove Programs, because uninstalling through Device Manager may leave files and applications behind. For a deeper cleanup, Display Driver Uninstaller is a third-party tool, not an NVIDIA one; see [how to use DDU](/how-to-use-ddu/). The installer options are covered in [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "How do you roll back a GTX 1660 driver?",
+      "body": [
+        "NVIDIA's release notes say not to use the Windows rollback feature for its graphics drivers, as it will not reliably restore all the previous driver files. Instead, remove the current driver in Add and Remove Programs, then run the setup program of the older driver. For a 1660, older versions such as 621.40 or 617.42 sit further down the same search results.",
+        "Microsoft's Device Manager route still exists: open the card's Properties, go to the Driver tab, select Roll Back Driver, choose a reason and confirm with Yes. Microsoft says this needs an account with administrator permissions. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide walks through both methods."
+      ]
+    },
+    {
+      "h": "GTX 1660 driver will not install",
+      "body": [
+        "Check these in order:"
+      ],
+      "list": [
+        "Menu: a desktop card needs GeForce 16 Series; a laptop GTX 1660 Ti needs GeForce GTX 16 Series (Notebooks).",
+        "Windows: current drivers need Windows 11 or 64-bit Windows 10, version 1803 or later.",
+        "Disk space: allow about 1.5 times the download size, roughly 1.6 GB for 621.47.",
+        "If the installer reports Install failed or Install Failed, could not find compatible graphics hardware on a PC that has a GTX 1660, NVIDIA's release notes point to a damaged WMI service, which must be repaired before the driver will install.",
+        "On a laptop, try the maker's certified driver.",
+        "If nothing else works, remove the old driver completely with [DDU](/how-to-use-ddu/), restart and run the NVIDIA installer again."
+      ]
+    },
+    {
+      "h": "Is a GTX 1660 still worth keeping on current drivers?",
+      "body": [
+        "Driver support is not the problem: NVIDIA's latest release still lists every 1660 model. Whether the card keeps up with new games is a separate question. To see where the GTX 1660, 1660 SUPER and 1660 Ti sit against newer and older cards, see our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) guide."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Searching for a GTX 1660 SUPER laptop driver", "NVIDIA's notebook list has no GTX 1660 or GTX 1660 SUPER entry. The only 1660 laptop GPU in the search is the GTX 1660 Ti."],
+    ["Using the desktop list for a GTX 1660 Ti laptop", "The same product name appears in both lists. A laptop needs GeForce GTX 16 Series (Notebooks), which returns the notebook installer."],
+    ["Picking Windows 7 and expecting a current driver", "For the 1660 models, Windows 7 64-bit returns older Security Update drivers, the newest from July 2024, not current Game Ready releases."],
+    ["Rolling back through Windows first", "NVIDIA says Windows rollback does not reliably restore the old driver files. Uninstall in Add and Remove Programs and install the older version instead."],
+    ["Expecting the NVIDIA App to list the card", "NVIDIA's App system requirements name RTX 20 to 50 Series GPUs only, so use the manual driver search for a GTX 1660."]
+  ],
+  "bottomLine": "Every GTX 1660 model uses NVIDIA's current drivers. In the driver search choose GeForce, then GeForce 16 Series for a desktop GTX 1660, 1660 SUPER or 1660 Ti, or GeForce GTX 16 Series (Notebooks) for a GTX 1660 Ti laptop, then Windows 11 or Windows 10 64-bit and Game Ready for gaming. At the time of writing that returned 621.47 from 1 December 2026. Skip Windows rollback: uninstall in Add and Remove Programs and install the older version.",
+  "faqs": [
+    {"q": "Where do I download GTX 1660 SUPER drivers?", "a": "From NVIDIA's driver search on nvidia.com: GeForce, GeForce 16 Series, GeForce GTX 1660 SUPER, then Windows 11 or Windows 10 64-bit. It returns the same desktop package as the GTX 1660 and GTX 1660 Ti."},
+    {"q": "What is the latest GTX 1660 driver?", "a": "At the time of writing, version 621.47 from 1 December 2026, offered as both a Game Ready and a Studio driver for the desktop cards and the GTX 1660 Ti laptop GPU. Check NVIDIA's search for anything newer."},
+    {"q": "Is there a GTX 1660 laptop driver?", "a": "Only for the GTX 1660 Ti. NVIDIA's GeForce GTX 16 Series (Notebooks) list includes the GTX 1660 Ti, GTX 1650 Ti and GTX 1650, with no GTX 1660 or GTX 1660 SUPER laptop entry."},
+    {"q": "Does the GTX 1660 driver work on Windows 10?", "a": "Yes, on 64-bit Windows 10 version 1803 or later, according to NVIDIA's Release 620 notes. The Windows 10 search returned the same 621.47 driver as Windows 11 at the time of writing."},
+    {"q": "Can I get GTX 1660 drivers for Windows 7?", "a": "NVIDIA's search still offers Windows 7 64-bit for the 1660 models, but it returns GeForce Security Update drivers, the newest being 475.14 from 9 July 2024, not current Game Ready or Studio releases."},
+    {"q": "Does the NVIDIA App work with a GTX 1660?", "a": "NVIDIA does not list it. The NVIDIA App system requirements name GeForce RTX 20, 30, 40 and 50 Series GPUs, so the manual driver search is the supported route for a GTX 1660."},
+    {"q": "Game Ready or Studio for a GTX 1660 SUPER?", "a": "Game Ready if you mostly play games, Studio if you mostly use creative apps. NVIDIA says either can run games and creative apps, and both are available for every 1660 model."},
+    {"q": "How do I go back to an older GTX 1660 driver?", "a": "NVIDIA says to uninstall the current driver in Add and Remove Programs and then install the older version, which you can find further down the same driver search results, rather than using Windows rollback."}
+  ],
+  "sources": [
+    "NVIDIA: driver search lookups on nvidia.com, read 25 December 2026 (product series list, GeForce 16 Series and GeForce GTX 16 Series (Notebooks) product lists, operating system list)",
+    "NVIDIA: driver search results for GeForce GTX 1660, GTX 1660 SUPER, GTX 1660 Ti (desktop) and GTX 1660 Ti (notebook) on Windows 11, Windows 10 64-bit and Windows 7 64-bit (versions, dates, file names, sizes, OS list and supported products)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes PDF (supported OS and products, Turing installation note, Notebook Driver Program, installation steps, disk space, WMI, rollback and Device Manager uninstall guidance, NvApp component, System Information window)",
+    "NVIDIA: GeForce drivers page (Manual Driver Search, Game Ready vs Studio guidance)",
+    "NVIDIA: GeForce GTX 16 Series page (Turing architecture, NVIDIA App)",
+    "NVIDIA: NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Windows 10 support has ended on October 14, 2025"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "gtx-1650-drivers", "old-nvidia-gpu-equivalents", "nvidia-app", "how-to-use-ddu"]
+}

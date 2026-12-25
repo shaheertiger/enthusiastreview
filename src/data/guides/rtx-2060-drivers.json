@@ -1,0 +1,202 @@
+{
+  "slug": "rtx-2060-drivers",
+  "published": "2026-12-25",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 2060 Drivers: 2 NVIDIA Menus for Desktop, SUPER and Laptop",
+  "h1": "RTX 2060 Drivers: How to Find and Install the Right NVIDIA Driver",
+  "query": "rtx 2060 drivers",
+  "description": "2 NVIDIA menus cover every RTX 2060: one for desktop 6GB, 12GB and SUPER cards, one for laptops. Game Ready vs Studio, installing and rolling back.",
+  "dek": "Which Product Type, Product Series and Product to choose in NVIDIA's driver search for the desktop RTX 2060 6GB and 12GB, the RTX 2060 SUPER and the RTX 2060 in laptops (Max-Q included), plus Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "In NVIDIA's Manual Driver Search, set Product Type to GeForce. For a desktop card, set Product Series to GeForce RTX 20 Series and Product to GeForce RTX 2060 (this one entry covers the 6GB and 12GB cards) or GeForce RTX 2060 SUPER. For a laptop, set Product Series to GeForce RTX 20 Series (Notebooks) and Product to GeForce RTX 2060. Choose Windows 11 or Windows 10 64-bit, then Game Ready for gaming or Studio for creative apps, download, run the installer and restart. At the time of writing, both menus returned driver 621.47 from 1 December 2026, in separate desktop and notebook files. The NVIDIA App supports RTX 20 Series GPUs if you prefer automatic updates, and laptop owners can also use the laptop maker's certified driver.",
+  "intro": [
+    "The GeForce RTX 2060 was NVIDIA's entry point to its first RTX generation, and it came in more versions than most cards: the original desktop RTX 2060 with 6 GB of memory, a later desktop RTX 2060 with 12 GB, the faster RTX 2060 SUPER, and an RTX 2060 for gaming laptops, including thin Max-Q designs. All of them are Turing GPUs, and NVIDIA's current Game Ready and Studio drivers still support every one. What trips people up is that NVIDIA's driver search keeps desktop and laptop RTX 20 cards in two different series, each leading to its own installer, and the laptop entry is simply called GeForce RTX 2060 with no Laptop GPU label.",
+    "Below are the exact menu choices for each RTX 2060 version, the Windows versions NVIDIA's current release notes support, Game Ready vs Studio, the NVIDIA App, when a laptop owner should stick with the maker's driver, and how NVIDIA says to clean install and roll back. For NVIDIA drivers in general, see our [NVIDIA drivers](/nvidia-drivers/) overview; if you own the newer card, the matching page is [RTX 3060 drivers](/rtx-3060-drivers/). Version numbers and dates were read from NVIDIA's driver lookup on 25 December 2026, and NVIDIA ships new drivers often."
+  ],
+  "stepsHeading": "How to Download and Install an RTX 2060 Driver From NVIDIA",
+  "steps": [
+    {
+      "h": "Confirm which RTX 2060 you have",
+      "body": [
+        "Right-click Start, open Device Manager and expand Display adapters to see the GPU name. If it reads GeForce RTX 2060 SUPER, you have the SUPER card. If the PC is a laptop, you have the notebook RTX 2060 whatever the exact name says, so you will use the notebook menu. You do not need to know whether a desktop RTX 2060 has 6 GB or 12 GB to get the driver, because both use one product entry. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide shows other ways to read the model."
+      ]
+    },
+    {
+      "h": "Set Product Type, Series and Product",
+      "body": [
+        "Go to the Drivers page on nvidia.com and scroll to Manual Driver Search. Choose GeForce as the Product Type. Desktop owners pick GeForce RTX 20 Series as the Product Series, then GeForce RTX 2060 or GeForce RTX 2060 SUPER as the Product. Laptop owners pick GeForce RTX 20 Series (Notebooks), then GeForce RTX 2060."
+      ]
+    },
+    {
+      "h": "Pick Windows, driver type and download type",
+      "body": [
+        "Under Operating System choose Windows 11 or Windows 10 64-bit, then your language. Keep Windows Driver Type on DCH; the current RTX 2060 downloads are DCH packages. Download Type offers All, Game Ready Driver and Studio Driver; choose Game Ready if the PC is mainly for games or Studio if it is mainly for creative software, then click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Download the top result. At the time of writing, that was version 621.47, released 1 December 2026, for both Game Ready and Studio, with a listed size of 1.04 GB. NVIDIA's release notes say to allow about 1.5 times the download size in free disk space for extracted and temporary files. Run the file, accept or change the extraction path, and the NVIDIA Installer launches on its own. Click Agree and Continue at the license agreement and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm the install",
+      "body": [
+        "Restart if the installer asks. Open Device Manager again and check that the RTX 2060 is listed under Display adapters without a yellow warning icon. Later updates can come from the Drivers tab in the NVIDIA App or from repeating the manual search; see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) for every update route."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Settings Match Your RTX 2060?",
+      "body": [
+        "At the time of writing, NVIDIA's desktop GeForce RTX 20 Series menu listed seven products, from the RTX 2080 Ti down to the RTX 2060 SUPER and RTX 2060. The GeForce RTX 20 Series (Notebooks) menu listed the RTX 2080 SUPER, RTX 2080, RTX 2070 SUPER, RTX 2070, RTX 2060 and RTX 2050. There is no RTX 2060 12GB entry and no RTX 2060 Max-Q entry in either menu, and no laptop RTX 2060 SUPER.",
+        "The two menus lead to different installers. At the time of writing, the desktop Game Ready file was named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop file 621.47-notebook-win10-win11-64bit-international-dch-whql.exe; the Studio versions add nsd to the name. If you see desktop in the file name on a laptop, or notebook on a desktop, go back and change the Product Series. If the search answers No Drivers Found, NVIDIA's page asks you to select a different combination."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each GeForce RTX 2060 version",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 2060 6GB (desktop)", "GeForce", "GeForce RTX 20 Series", "GeForce RTX 2060"],
+          ["RTX 2060 12GB (desktop)", "GeForce", "GeForce RTX 20 Series", "GeForce RTX 2060"],
+          ["RTX 2060 SUPER (desktop)", "GeForce", "GeForce RTX 20 Series", "GeForce RTX 2060 SUPER"],
+          ["RTX 2060 laptop, including Max-Q", "GeForce", "GeForce RTX 20 Series (Notebooks)", "GeForce RTX 2060"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 2060 6GB, 12GB and SUPER: Same Driver?",
+      "body": [
+        "Yes. NVIDIA's current release notes list the GeForce RTX 2060, RTX 2060 12GB and RTX 2060 SUPER as separate supported desktop products, but at the time of writing the driver search returned the same desktop Game Ready and Studio packages for GeForce RTX 2060 and GeForce RTX 2060 SUPER. NVIDIA's RTX 20 Series spec comparison marks Game Ready Drivers, NVIDIA Studio Drivers and the NVIDIA App as supported on both cards.",
+        "The differences are in the hardware. NVIDIA's specs list the RTX 2060 12GB with 2176 CUDA cores, a 1.65 GHz boost clock, 185 W graphics card power and a 550 W minimum system power, and the RTX 2060 6GB with 1920 CUDA cores, a 1.68 GHz boost clock, 160 W and 500 W; both use a 192-bit memory interface. The RTX 2060 SUPER has 2176 CUDA cores, a 1.65 GHz boost clock, 8 GB of GDDR6 on a 256-bit interface, 175 W and 550 W. If you are upgrading from one of these to something newer, our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) chart shows where the RTX 2060 sits against current cards."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 2060 versions, from NVIDIA's RTX 20 Series specs",
+        "head": ["", "RTX 2060 6GB", "RTX 2060 12GB", "RTX 2060 SUPER"],
+        "rows": [
+          ["CUDA cores", "1920", "2176", "2176"],
+          ["Boost clock", "1.68 GHz", "1.65 GHz", "1.65 GHz"],
+          ["Memory", "6 GB GDDR6, 192-bit", "12 GB GDDR6, 192-bit", "8 GB GDDR6, 256-bit"],
+          ["Graphics card power", "160 W", "185 W", "175 W"],
+          ["Minimum system power", "500 W", "550 W", "550 W"],
+          ["Driver search Product", "GeForce RTX 2060", "GeForce RTX 2060", "GeForce RTX 2060 SUPER"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 2060 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. At the time of writing, the 621.47 driver's details in NVIDIA's lookup listed Windows 10 64-bit and Windows 11, and the Release 620 release notes name Microsoft Windows 11 and Microsoft Windows 10 64-bit, with Windows 10 supported from version 1803. The notes add a Turing-specific rule: drivers for Turing GPUs, the family the RTX 2060 belongs to, will not install on Windows 10 RS2 or earlier, which covers Threshold 1, Threshold 2, Redstone 1 and Redstone 2.",
+        "The two menus differ on older systems. The desktop GeForce RTX 20 Series menu still offers Windows 7 64-bit, but at the time of writing the newest RTX 2060 result for it was GeForce Security Update Driver 475.14 from July 2024, and NVIDIA's note on that driver says Game Ready updates have been for Windows 10 and 11 only since October 2021, with Windows 7 security updates through September 2024. The notebook menu did not offer Windows 7 at all. Both menus also list Linux 64-bit, Linux aarch64, Solaris and FreeBSD; for Linux, NVIDIA's Drivers page notes that many distributions package the driver themselves and that this may fit the rest of the system better."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 2060?",
+      "body": [
+        "NVIDIA's Drivers page says Game Ready Drivers provide the best possible gaming experience for all major games, with its team testing games from early access through each DLC, and that Studio Drivers provide the best possible experience for key creative applications after extensive testing across top creative apps. It says both are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "For most RTX 2060 owners, Game Ready is the obvious pick; choose Studio if the PC is mostly for video editing, 3D or streaming work. Game Ready releases come a little more often. In NVIDIA's lookup for the RTX 2060 at the time of writing, several recent versions came in both types, while 621.01, 617.14 and 616.64 were Game Ready only. You can change type later in the NVIDIA App or by picking the other Download Type."
+      ],
+      "table": {
+        "caption": "Recent RTX 2060 drivers in NVIDIA's lookup, at the time of writing",
+        "head": ["Version", "Release date", "Game Ready", "Studio"],
+        "rows": [
+          ["621.47", "1 December 2026", "Yes", "Yes"],
+          ["621.40", "24 November 2026", "Yes", "Yes"],
+          ["621.14", "4 November 2026", "Yes", "Yes"],
+          ["621.01", "21 October 2026", "Yes", "No"],
+          ["617.42", "6 October 2026", "Yes", "Yes"],
+          ["617.14", "22 September 2026", "Yes", "No"],
+          ["616.92", "9 September 2026", "Yes", "Yes"]
+        ]
+      }
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 2060?",
+      "body": [
+        "Yes. The NVIDIA App system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, so the RTX 2060 is the oldest GeForce generation NVIDIA names there. The app also needs Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's RTX 20 Series spec table also marks the RTX 2060 and RTX 2060 SUPER as NVIDIA App supported.",
+        "NVIDIA's FAQ says the app keeps your PC updated with Game Ready and Studio drivers and that NVIDIA recommends using it to download drivers; signing in to an NVIDIA account is optional and is for redeeming bundles and rewards. NVIDIA's release highlights add that the app can roll back to the previously installed driver, an option that appears after your next driver install. Our [NVIDIA App guide](/nvidia-app/) walks through setup."
+      ]
+    },
+    {
+      "h": "RTX 2060 Laptop: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "NVIDIA's current release notes list the GeForce RTX 2060 among supported notebook GPUs, so its notebook package installs on RTX 2060 laptops. The notebook driver listing adds that although Game Ready and Studio Drivers can be installed on supported notebook GPUs, the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes describe NVIDIA's package as a reference driver under its Notebook Driver Program and warn that makers may not provide technical support for issues caused by using it.",
+        "The listing names exceptions too: notebooks with Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included. Before installing, NVIDIA's release notes say to confirm the notebook has a supported GPU and recommend backing up your system configuration. If sleep, brightness or external displays misbehave after NVIDIA's generic driver, reinstall the driver from the maker's support page. To compare the laptop chip with desktop cards, see our [laptop GPU vs desktop equivalents](/laptop-gpu-equivalents/) chart."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install RTX 2060 Drivers?",
+      "body": [
+        "Usually. Microsoft says driver updates for most hardware, video cards included, are downloaded and installed automatically through Windows Update, so an RTX 2060 normally gets a working driver after a fresh Windows install. That driver is not necessarily NVIDIA's latest Game Ready or Studio release, and Windows Update does not add the NVIDIA App.",
+        "If you fetch a driver yourself, Microsoft says to download it from the device manufacturer's site and to avoid any website other than the manufacturer's official one. For an RTX 2060 that means NVIDIA, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes also advise only downloading or running programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 2060 Driver?",
+      "body": [
+        "A normal update installs over the old driver, so save a clean reinstall for crashes, a black screen or an install that keeps failing. NVIDIA's release notes say that uninstalling its driver through Windows Device Manager may not remove associated files or applications, that Microsoft confirms this is by design, and that Add and Remove Programs is the recommended way to uninstall."
+      ],
+      "list": [
+        "Download the correct RTX 2060 installer first, using the table above, so you have it ready offline.",
+        "Uninstall the NVIDIA graphics driver from Add and Remove Programs, not from Device Manager.",
+        "Restart the PC.",
+        "Run the installer you downloaded and restart again when it finishes.",
+        "If the problem remains, many owners use Display Driver Uninstaller, a third-party tool that NVIDIA neither makes nor supports; our [how to use DDU](/how-to-use-ddu/) guide explains it."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 2060 Driver?",
+      "body": [
+        "Microsoft's support page describes Roll Back Driver in Device Manager: signed in with administrator permissions, right-click the device, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason, select Yes and restart if prompted. NVIDIA's release notes advise against it for graphics drivers, saying the Windows rollback feature will not reliably restore all the previous driver files.",
+        "NVIDIA's method is to remove the current driver with Add and Remove Programs and then install the older version with its setup program. Older RTX 2060 drivers, such as 621.40 or 617.42 at the time of writing, appear further down the same search results, and the NVIDIA App can return to the driver you had before. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each route."
+      ]
+    },
+    {
+      "h": "RTX 2060 Driver Problems NVIDIA Documents",
+      "body": [
+        "These items from NVIDIA's release notes can look like a broken RTX 2060 driver:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 2060: NVIDIA says a corrupt Windows WMI service can cause this, and the WMI service must be repaired before NVIDIA drivers will install.",
+        "Installer refuses to run on an old Windows 10 build: NVIDIA says Turing drivers will not install on Windows 10 RS2 or earlier, and support starts at version 1803.",
+        "Wrong package: desktop RTX 2060 and 2060 SUPER cards use GeForce RTX 20 Series, and laptops use GeForce RTX 20 Series (Notebooks).",
+        "Not enough disk space: NVIDIA says to allow about 1.5 times the download size, so roughly 1.6 GB for the 1.04 GB installer.",
+        "Only 2 monitors work: NVIDIA lists a limit where an RTX 20 Series GPU may drive only 2 HDMI or DisplayPort displays at once when one is a DSC-capable DisplayPort display wider than 5120 pixels or needing high clock bandwidth, such as 3840x2160 at 160 Hz. Otherwise NVIDIA's specs list 4 displays for the desktop RTX 2060 and RTX 2060 SUPER.",
+        "Laptop-only glitches after NVIDIA's generic driver: go back to the laptop maker's driver, which NVIDIA says is certified for your notebook."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 20 Series on a laptop", "Laptop RTX 2060 GPUs are under GeForce RTX 20 Series (Notebooks), which returns the notebook installer. The desktop series gives you the desktop file."],
+    ["Looking for an RTX 2060 12GB or Max-Q entry", "Neither exists. Desktop 6GB and 12GB cards both use GeForce RTX 2060, and laptops use the single GeForce RTX 2060 entry in the notebook series."],
+    ["Picking GeForce RTX 2060 for an RTX 2060 SUPER", "The SUPER has its own entry in the desktop series. At the time of writing both returned the same driver, but the exact product keeps the search accurate."],
+    ["Choosing Windows 7 to get a current driver", "The Windows 7 option returns an older Security Update Driver, not a current Game Ready release. NVIDIA's current RTX 2060 drivers are for Windows 10 64-bit and Windows 11."],
+    ["Uninstalling or rolling back in Device Manager", "NVIDIA says a Device Manager uninstall can leave files and applications behind and that Windows rollback will not reliably restore previous driver files. Use Add and Remove Programs, then install the older driver."],
+    ["Downloading from driver sites", "Microsoft says to get drivers only from the manufacturer's official site. For an RTX 2060 that means NVIDIA, the NVIDIA App or your PC or laptop maker."]
+  ],
+  "bottomLine": "For a desktop RTX 2060, 6GB or 12GB, choose GeForce, then GeForce RTX 20 Series, then GeForce RTX 2060; an RTX 2060 SUPER uses the GeForce RTX 2060 SUPER entry in the same series. For any RTX 2060 laptop, Max-Q included, choose GeForce RTX 20 Series (Notebooks) and GeForce RTX 2060. Pick Windows 11 or Windows 10 64-bit and Game Ready or Studio, or let the NVIDIA App, which supports RTX 20 Series GPUs, handle updates. Laptop owners should keep the maker's certified driver as a fallback, and anyone going back a version should uninstall through Add and Remove Programs and install the older driver.",
+  "faqs": [
+    {"q": "Where do I download RTX 2060 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 20 Series and GeForce RTX 2060 (or RTX 2060 SUPER) for a desktop card, or GeForce RTX 20 Series (Notebooks) and GeForce RTX 2060 for a laptop. Laptop owners can also use the laptop maker's support page."},
+    {"q": "Is there a separate driver for the RTX 2060 12GB?", "a": "No. NVIDIA's search has one GeForce RTX 2060 desktop product for both the 6GB and 12GB cards, and the current release notes list the RTX 2060 and RTX 2060 12GB as supported by the same driver."},
+    {"q": "Do the RTX 2060 and RTX 2060 SUPER use the same driver?", "a": "Yes. They are separate entries in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads, and both are on the current release notes' supported list."},
+    {"q": "Which driver does an RTX 2060 Max-Q laptop need?", "a": "The notebook package. NVIDIA's search has no separate Max-Q entry for the RTX 2060, so choose GeForce RTX 20 Series (Notebooks) and GeForce RTX 2060. NVIDIA also says the laptop maker provides certified drivers for your specific notebook."},
+    {"q": "Do RTX 2060 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10 version 1803 or later. NVIDIA's current driver lists Windows 10 64-bit and Windows 11, and its release notes say Turing drivers will not install on Windows 10 RS2 or earlier."},
+    {"q": "Can I get RTX 2060 drivers for Windows 7?", "a": "Only an older one. The desktop menu still offers Windows 7 64-bit, but at the time of writing it returned GeForce Security Update Driver 475.14 from July 2024. The notebook menu does not offer Windows 7."},
+    {"q": "Is the RTX 2060 still getting new Game Ready drivers?", "a": "Yes. NVIDIA's 621.47 release notes list the RTX 2060, RTX 2060 12GB and RTX 2060 SUPER among supported desktop GPUs and the RTX 2060 among supported notebook GPUs."},
+    {"q": "Does the NVIDIA App work with the RTX 2060?", "a": "Yes. NVIDIA's system requirements for the app list GeForce RTX 20, 30, 40 and 50 Series GPUs on Windows 10 and 11. It can install Game Ready or Studio drivers and roll back to the previously installed driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Download Type options, Game Ready and Studio descriptions, WHQL note, No Drivers Found message, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 20 Series and GeForce RTX 20 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 2060, RTX 2060 SUPER and RTX 2060 (notebook) on Windows 11, Windows 10 64-bit and Windows 7 64-bit (Game Ready and Studio Driver 621.47 and earlier versions, file names, file size, supported operating systems, notebook notes and exceptions, Security Update Driver 475.14)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, supported OS, Turing installation requirement, Notebook Driver Program, driver security, installation, disk space, WMI, rollback and uninstall guidance, RTX 20 Series display limit)",
+    "NVIDIA: GeForce RTX 20 Series page",
+    "NVIDIA: GeForce graphics cards compare page, RTX 20 Series specs",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-3060-drivers", "old-nvidia-gpu-equivalents", "how-to-use-ddu"]
+}
