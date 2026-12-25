@@ -1,0 +1,184 @@
+{
+  "slug": "gtx-1050-ti-drivers",
+  "published": "2026-12-25",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1050 Ti Drivers: 2 Menus to Pick and Why Updates Slowed",
+  "h1": "GTX 1050 Ti Drivers: Download, Install and Fix",
+  "query": "gtx 1050 ti drivers",
+  "description": "GTX 1050 Ti drivers are now security updates only, under 2 NVIDIA menus: GeForce 10 Series for desktops, 10 Series (Notebooks) for laptops. Install and fix.",
+  "dek": "Which entries to choose in NVIDIA's driver search for a desktop or laptop GTX 1050 Ti or GTX 1050, what NVIDIA's move of Pascal GPUs to security-only updates means, supported Windows versions, the NVIDIA App question, clean installs and rolling back.",
+  "quickAnswer": "In NVIDIA's driver search pick Product Category GeForce, then Product Series GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1050 Ti (or GTX 1050) and Windows 11 or Windows 10 64-bit. At the time of writing the newest result for both desktop and notebook was a GeForce Security Update Driver, version 582.78 from 30 September 2026, a 912.74 MB download. The GTX 1050 Ti no longer gets Game Ready drivers: NVIDIA's release notes describe Pascal GeForce GPUs as no longer supported by Game Ready Drivers, and the last Game Ready driver the search listed for it was 581.80 from 4 November 2025.",
+  "intro": [
+    "The GeForce GTX 1050 Ti and its sibling the GTX 1050 are Pascal GPUs from the GeForce 10 generation, sold both as desktop graphics cards and as laptop GPUs. They still have a current NVIDIA driver, but not the same one as newer cards. NVIDIA has moved Maxwell, Pascal and Volta GeForce GPUs off the Game Ready schedule and onto a separate line of security update drivers, so the newest Game Ready driver you see advertised for RTX cards will not list your GTX 1050 Ti. This page shows which menu entries to choose, what driver you actually get today, which Windows versions it covers, and how to install, clean up and roll back.",
+    "For NVIDIA drivers in general, including Windows Update and the overall support picture, see our [NVIDIA drivers](/nvidia-drivers/) overview, and for the general click-by-click routine see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). All version numbers and dates below were read from NVIDIA's driver lookup and release notes at the time of writing, on 25 December 2026; check the driver search for anything newer."
+  ],
+  "stepsHeading": "How to Download and Install a GTX 1050 Ti Driver, Step by Step",
+  "steps": [
+    {
+      "h": "Confirm the exact GPU and whether it is a laptop",
+      "body": [
+        "Right-click Start, choose Device Manager and expand Display adapters. The entry should read NVIDIA GeForce GTX 1050 Ti or NVIDIA GeForce GTX 1050. If the PC is a laptop, you need the notebook entries in the next step even though the GPU name looks the same. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide shows other ways to read the model."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's manual driver search",
+      "body": [
+        "On nvidia.com, open the Drivers page and use the manual search fields (Select Product Category, Select Product Series, Select Product). Choose GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop. Under Product pick GeForce GTX 1050 Ti or GeForce GTX 1050. For the operating system choose Windows 11 or Windows 10 64-bit, then your language, and click Find Drivers."
+      ]
+    },
+    {
+      "h": "Pick the newest Security Update Driver",
+      "body": [
+        "The top result is now labeled GeForce Security Update Driver rather than Game Ready. At the time of writing it was version 582.78, dated 30 September 2026 and marked WHQL. Older entries below it include security updates 582.66 and 582.53 and, further down, Game Ready drivers such as 581.80. The newest security update is the one to install unless you have a specific reason to stay on an older build."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "The desktop file is 582.78-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop file 582.78-notebook-win10-win11-64bit-international-dch-whql.exe, each listed at 912.74 MB. NVIDIA's release notes ask for free disk space of roughly 1.5 times the download, so allow about 1.4 GB. Run the file, keep or change the extraction folder, and the NVIDIA Installer launches automatically. Click Agree and Continue at the license page and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the installed version",
+      "body": [
+        "Restart when the installer asks. To confirm the version, right-click the GTX 1050 Ti in Device Manager, choose Properties and open the Driver tab, or open NVIDIA Control Panel and use System Information at the bottom left."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Does the GTX 1050 Ti still get Game Ready drivers?",
+      "body": [
+        "No. In an NVIDIA GeForce News article NVIDIA said that after a final Game Ready Driver release in October 2025, GeForce GPUs based on Maxwell, Pascal and Volta would move to quarterly security updates for the next three years, through October 2028. The GTX 1050 Ti and GTX 1050 are Pascal GPUs, and NVIDIA's 582.78 release notes say the release is only for Maxwell, Volta and Pascal GeForce GPUs, describing them as no longer supported by Game Ready Drivers.",
+        "The current Game Ready line confirms it. NVIDIA's release notes for Game Ready driver 621.47 list desktop support down to the Turing GTX 16 cards (GTX 1660 SUPER through GTX 1630) and no GTX 10 models. If you also own a GTX 1650, that card is still on Game Ready drivers; see [GTX 1650 drivers](/gtx-1650-drivers/).",
+        "What the security drivers bring: the 582.78 notes list no fixed gaming or general bugs and describe the update as addressing issues that may lead to multiple security impacts. New game-specific optimizations are not part of them, so install them for safety rather than for performance."
+      ],
+      "table": {
+        "caption": "Newest GTX 1050 Ti drivers in NVIDIA's search at the time of writing (Windows 11, desktop and notebook)",
+        "head": ["Version", "Date", "Type"],
+        "rows": [
+          ["582.78", "30 September 2026", "GeForce Security Update Driver"],
+          ["582.66", "16 June 2026", "GeForce Security Update Driver"],
+          ["582.53", "19 May 2026", "GeForce Security Update Driver"],
+          ["582.28", "28 January 2026", "GeForce Security Update Driver"],
+          ["581.80", "4 November 2025", "GeForce Game Ready Driver"],
+          ["581.57", "14 October 2025", "GeForce Game Ready Driver"]
+        ]
+      }
+    },
+    {
+      "h": "GeForce 10 Series or GeForce 10 Series (Notebooks)?",
+      "body": [
+        "Match the menu to the type of PC, not to the GPU name. NVIDIA's lookup puts desktop cards under GeForce 10 Series, which lists the GTX 1080 Ti, GTX 1080, GTX 1070 Ti, GTX 1070, GTX 1060, GTX 1050 Ti, GTX 1050, GT 1030 and GT 1010. Laptop GPUs sit under GeForce 10 Series (Notebooks), which lists the GTX 1080, GTX 1070, GTX 1060, GTX 1050 Ti and GTX 1050.",
+        "Both menus returned the same 582.78 version, but the desktop entry returns the desktop installer and the notebook entry returns the notebook installer. NVIDIA's release notes list the GTX 1050 Ti, GTX 1050 3GB and GTX 1050 as supported desktop GPUs, and GTX 1050 for notebooks and GTX 1050 Ti for notebooks as supported laptop GPUs. A GTX 1050 3GB desktop card has no separate menu entry, so choose GeForce GTX 1050."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search entries for GTX 1050 Ti and GTX 1050 models",
+        "head": ["Your GPU", "Product Series", "Product", "Installer"],
+        "rows": [
+          ["GTX 1050 Ti desktop card", "GeForce 10 Series", "GeForce GTX 1050 Ti", "Desktop package"],
+          ["GTX 1050 or GTX 1050 3GB desktop card", "GeForce 10 Series", "GeForce GTX 1050", "Desktop package"],
+          ["GTX 1050 Ti laptop GPU", "GeForce 10 Series (Notebooks)", "GeForce GTX 1050 Ti", "Notebook package"],
+          ["GTX 1050 laptop GPU", "GeForce 10 Series (Notebooks)", "GeForce GTX 1050", "Notebook package"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows versions are supported?",
+      "body": [
+        "The current security driver covers Windows 11 and 64-bit Windows 10. Its download details list Windows 10 64-bit and Windows 11, and NVIDIA's release notes name Microsoft Windows 11 and Windows 10 64-bit, with Windows 10 supported from version 1803.",
+        "Older Windows versions still appear in the search but stop at older drivers. At the time of writing, choosing Windows 10 32-bit for a desktop GTX 1050 Ti returned version 391.35 from 27 March 2018 as the newest driver, and Windows 7 64-bit returned a security update driver, 475.14, from 9 July 2024. Neither receives the current 582-series updates, so moving to 64-bit Windows 10 or Windows 11 is the way to keep getting security fixes."
+      ]
+    },
+    {
+      "h": "Game Ready, Studio or Security Update: which type to choose?",
+      "body": [
+        "NVIDIA's GeForce drivers page recommends Game Ready drivers for gamers who want same-day support for new games and Studio drivers for creators who put stability first, adding that either can run games and creative apps. For a GTX 1050 Ti that choice no longer really applies: at the time of writing NVIDIA's search returned no Studio driver for it on Windows 11 or Windows 10, and the newest result under the gaming type was the Security Update Driver.",
+        "So leave the download type on All or Game Ready Driver and install the newest Security Update Driver. It is built from the same Release 580 branch as the last Game Ready drivers for the card."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App work with a GTX 1050 Ti?",
+      "body": [
+        "NVIDIA does not list it. The NVIDIA App system requirements page names GeForce RTX 20, 30, 40 and 50 Series GPUs only, along with Windows 10 or 11, 2 GB of system memory, 600 MB of disk space and a GeForce 551.52 driver or later. GTX cards are not mentioned.",
+        "That makes the manual driver search the route NVIDIA clearly supports for a GTX 1050 Ti. Check it every few months for a new security update. If you want to read more about the app anyway, our [NVIDIA App guide](/nvidia-app/) covers it."
+      ]
+    },
+    {
+      "h": "GTX 1050 Ti laptops: NVIDIA's driver or the laptop maker's?",
+      "body": [
+        "NVIDIA's notebook package installs on supported laptop GPUs, and its notes list the GTX 1050 Ti and GTX 1050 for notebooks. NVIDIA calls it a reference driver under its Notebook Driver Program and says the laptop maker provides certified drivers for your specific notebook on its website, recommending you check with the maker for updates. It also warns that makers may not support problems caused by NVIDIA's reference driver.",
+        "Before installing on a laptop, NVIDIA advises checking the GPU is on the supported list and backing up your current configuration. Compare the maker's newest graphics driver with NVIDIA's security update and install the newer one; keep the maker's driver as a fallback if something laptop-specific, such as display switching or sleep, misbehaves. Keep the integrated graphics driver current too; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "Do you need a clean install?",
+      "body": [
+        "Not for a normal update from one driver to the next; run the new installer over the old one. A full removal is worth it when an install fails, or when crashes or a black screen started right after updating.",
+        "To remove the driver, NVIDIA's release notes say a Device Manager uninstall may leave associated files or applications behind and recommend Add and Remove Programs instead. For a deeper cleanup many owners use Display Driver Uninstaller, a third-party tool that NVIDIA does not make; our [how to use DDU](/how-to-use-ddu/) guide covers it."
+      ]
+    },
+    {
+      "h": "How do you roll back a GTX 1050 Ti driver?",
+      "body": [
+        "NVIDIA says not to use the Windows rollback feature for its graphics drivers, because it will not reliably restore all the previous driver files. Its method is to remove the current driver with Add and Remove Programs and then run the setup program of the older driver. On a GTX 1050 Ti the older builds are in the same search results, for example 582.66, or 581.80 if you want the last Game Ready release.",
+        "Microsoft's Device Manager route still exists: right-click the GPU, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason and confirm with Yes. Microsoft notes you must be signed in with administrator permissions. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide walks through each option."
+      ]
+    },
+    {
+      "h": "GTX 1050 Ti driver will not install or shows an error",
+      "body": [
+        "Go through these checks in order:"
+      ],
+      "list": [
+        "Check the menu: a desktop card needs GeForce 10 Series, a laptop needs GeForce 10 Series (Notebooks). The notebook package on a desktop, or the reverse, is the wrong installer.",
+        "Check you are not trying a newer Game Ready driver made for RTX and GTX 16 cards. Those no longer list GTX 10 GPUs; use the newest Security Update Driver from the search.",
+        "Check Windows: the current driver supports Windows 11 and 64-bit Windows 10 from version 1803.",
+        "Check free space: about 1.5 times the download, so roughly 1.4 GB for the 912.74 MB file.",
+        "If the installer reports Install failed or Install Failed, could not find compatible graphics hardware on a PC that does have a GTX 1050 Ti, NVIDIA's release notes point to a corrupt WMI service, which must be repaired before the driver will install.",
+        "If Device Manager shows Windows has stopped this device because it has reported problems. (Code 43), Microsoft says one of the device's drivers reported that the device failed. Microsoft suggests reinstalling the driver and, if that does not help, contacting the hardware maker. For an NVIDIA card, remove the driver with Add and Remove Programs, restart and reinstall.",
+        "On a laptop, try the maker's certified driver.",
+        "For persistent problems, remove everything with [DDU](/how-to-use-ddu/) and install the newest security driver again."
+      ]
+    },
+    {
+      "h": "Should you replace a GTX 1050 Ti because of driver support?",
+      "body": [
+        "Not urgently. NVIDIA has said security updates for Pascal GeForce GPUs continue through October 2028, so the card stays patched for now. What you lose is new game-day optimizations and fixes for new titles. If that matters, our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) guide matches older GeForce cards to current ones."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Downloading the latest Game Ready driver from a news post", "Current Game Ready drivers list GPUs from the GTX 16 series up, not the GTX 1050 Ti. Use the driver search, which returns the Security Update Driver for GTX 10 cards."],
+    ["Picking GeForce 10 Series on a laptop", "Laptop GTX 1050 Ti and GTX 1050 GPUs are under GeForce 10 Series (Notebooks), which returns the notebook installer."],
+    ["Staying on 32-bit Windows 10", "The newest GTX 1050 Ti driver for Windows 10 32-bit in NVIDIA's search dates from March 2018. Current security updates are 64-bit Windows 10 and Windows 11 only."],
+    ["Expecting the NVIDIA App to manage the driver", "NVIDIA's App requirements list GeForce RTX 20 to 50 Series GPUs only. Check the manual search for new security drivers instead."],
+    ["Rolling back with Windows Roll Back Driver first", "NVIDIA says Windows rollback will not reliably restore all previous driver files. Remove the driver with Add and Remove Programs and install the older version."]
+  ],
+  "bottomLine": "For a GTX 1050 Ti or GTX 1050, use NVIDIA's driver search: GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then Windows 11 or Windows 10 64-bit. At the time of writing that returned GeForce Security Update Driver 582.78 from 30 September 2026. The card no longer gets Game Ready drivers, but NVIDIA has said Pascal security updates continue through October 2028, so keep installing them and use Add and Remove Programs plus an older installer if you ever need to roll back.",
+  "faqs": [
+    {"q": "Where do I download GTX 1050 Ti drivers?", "a": "From NVIDIA's driver search on nvidia.com. Choose GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1050 Ti and Windows 11 or Windows 10 64-bit."},
+    {"q": "What is the latest GTX 1050 Ti driver?", "a": "At the time of writing, NVIDIA's search listed GeForce Security Update Driver 582.78, released 30 September 2026, for both the desktop and notebook GTX 1050 Ti. Check the search for anything newer."},
+    {"q": "Is the GTX 1050 Ti still supported by NVIDIA?", "a": "With security updates, yes. NVIDIA said Pascal GPUs would get quarterly security updates through October 2028 after a final Game Ready driver in October 2025. They no longer receive Game Ready drivers."},
+    {"q": "What was the last Game Ready driver for the GTX 1050 Ti?", "a": "The newest Game Ready driver NVIDIA's search listed for the GTX 1050 Ti at the time of writing was 581.80, dated 4 November 2025. Everything newer for the card is a Security Update Driver."},
+    {"q": "Is the GTX 1050 driver the same as the GTX 1050 Ti driver?", "a": "Yes. Both are under the same series in NVIDIA's search and return the same desktop or notebook package. Choose the product that matches your card; a GTX 1050 3GB uses the GeForce GTX 1050 entry."},
+    {"q": "Does the GTX 1050 Ti work on Windows 11?", "a": "Yes. The current 582.78 security driver lists Windows 11 and Windows 10 64-bit, and NVIDIA's search returns the same driver for both."},
+    {"q": "Can I get a GTX 1050 Ti driver for Windows 7 or 32-bit Windows 10?", "a": "Only older ones. At the time of writing the search's newest result for Windows 7 64-bit was security driver 475.14 from July 2024, and for Windows 10 32-bit version 391.35 from March 2018."},
+    {"q": "Does the NVIDIA App support the GTX 1050 Ti?", "a": "NVIDIA does not list it. The NVIDIA App system requirements name GeForce RTX 20, 30, 40 and 50 Series GPUs only, so use the manual driver search."}
+  ],
+  "sources": [
+    "NVIDIA: driver search lookup data on nvidia.com, product lists for GeForce 10 Series and GeForce 10 Series (Notebooks), and results for GeForce GTX 1050 Ti and GTX 1050 (desktop and notebook) on Windows 11, Windows 10 64-bit, Windows 10 32-bit and Windows 7 64-bit",
+    "NVIDIA: GeForce Security Update Driver 582.78 download details, desktop and notebook (supported products, OS list, file size, release notes text)",
+    "NVIDIA: Release 580 Driver for Windows, Version 582.78 release notes (supported GPUs and OS, Notebook Driver Program, installation, disk space, rollback, uninstall and WMI guidance)",
+    "NVIDIA: Release 580 Driver for Windows, Version 581.80 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA GeForce News: Mafia: The Old Country Game Ready driver article (Maxwell, Pascal and Volta move to security updates through October 2028)",
+    "NVIDIA: GeForce drivers page (manual driver search, Game Ready vs Studio guidance)",
+    "NVIDIA: NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Error codes in Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "gtx-1650-drivers", "old-nvidia-gpu-equivalents", "how-to-use-ddu", "how-to-check-what-graphics-card-i-have"]
+}
