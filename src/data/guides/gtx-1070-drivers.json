@@ -1,0 +1,184 @@
+{
+  "slug": "gtx-1070-drivers",
+  "published": "2026-12-26",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1070 Drivers: 2 NVIDIA Menus and the Security-Only Catch",
+  "h1": "GTX 1070 Drivers: Download, Install and Roll Back",
+  "query": "gtx 1070 drivers",
+  "description": "GTX 1070 and 1070 Ti drivers now come only as security updates, in 2 NVIDIA menus: 10 Series for desktop cards, 10 Series (Notebooks) for laptops.",
+  "dek": "What to select in NVIDIA's driver search for a GTX 1070 or GTX 1070 Ti desktop card or a GTX 1070 laptop, what the switch of Pascal GPUs to security update drivers changes, which Windows versions are covered, why the NVIDIA App is not the route, and how to install and roll back.",
+  "quickAnswer": "Use NVIDIA's manual driver search: Product Category GeForce, Product Series GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1070 or GeForce GTX 1070 Ti and Windows 11 or Windows 10 64-bit. At the time of writing the top result for all three was GeForce Security Update Driver 582.78, dated 30 September 2026 and listed at 912.74 MB. NVIDIA describes it as a security update driver for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers, so the GTX 1070 family no longer gets Game Ready releases; the newest Game Ready driver the search showed for it was 581.80 from 4 November 2025.",
+  "intro": [
+    "The GeForce GTX 1070 launched as a Pascal desktop card and was also built into gaming laptops, and NVIDIA later added the GTX 1070 Ti for desktops. All of them are still covered by a current NVIDIA driver, just not by the Game Ready drivers that get advertised with each new game. Since late 2025 NVIDIA has supplied Pascal GeForce GPUs through a separate stream of GeForce Security Update drivers from its Release 580 branch, while Game Ready drivers have moved to newer branches that no longer list any GTX 10 card. That is why a driver you download from a launch-day news post may refuse to install on a GTX 1070.",
+    "Below are the exact menu choices, the driver you get today, the Windows versions it supports, and how to install, clean up and roll back. For the wider picture, including Windows Update, see our [NVIDIA drivers](/nvidia-drivers/) overview; for the general update routine see [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). Version numbers and dates here were read from NVIDIA's driver lookup and release notes on 26 December 2026, so check the search for anything newer."
+  ],
+  "stepsHeading": "How to Download and Install a GTX 1070 Driver, Step by Step",
+  "steps": [
+    {
+      "h": "Check the GPU name and whether the PC is a laptop",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. A desktop card shows as NVIDIA GeForce GTX 1070 or NVIDIA GeForce GTX 1070 Ti. On a laptop the name reads NVIDIA GeForce GTX 1070 too, but it needs the notebook entries in NVIDIA's search. Not sure which card you have? See [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Enter the right values in NVIDIA's driver search",
+      "body": [
+        "Go to the Drivers page on nvidia.com and use the manual search: Select Product Category, Select Product Series and Select Product. Pick GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop. For Product choose GeForce GTX 1070 or GeForce GTX 1070 Ti (the Ti exists only in the desktop list). Set the operating system to Windows 11 or Windows 10 64-bit, pick a language and search."
+      ]
+    },
+    {
+      "h": "Choose the top GeForce Security Update Driver",
+      "body": [
+        "The newest entry is labeled GeForce Security Update Driver. At the time of writing that was 582.78 from 30 September 2026, WHQL-certified, followed by security updates 582.66 (16 June 2026), 582.53 (19 May 2026) and 582.28 (28 January 2026). Game Ready drivers appear only further down, starting at 581.80. Install the top security driver unless you need a specific older build."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Desktop GTX 1070 and GTX 1070 Ti cards get 582.78-desktop-win10-win11-64bit-international-dch-whql.exe; GTX 1070 laptops get 582.78-notebook-win10-win11-64bit-international-dch-whql.exe. Both were listed at 912.74 MB. NVIDIA's release notes say to allow roughly 1.5 times the download size in disk space for extracted and temporary files, which here means about 1.4 GB. Launch the file, confirm the extraction folder, accept the license and follow the installer's prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm the version",
+      "body": [
+        "Reboot when prompted. Then check the installed version on the Driver tab of the GPU's Properties in Device Manager, or in NVIDIA Control Panel under System Information."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Is the GTX 1070 still getting Game Ready drivers?",
+      "body": [
+        "No. NVIDIA announced in its GeForce News article for the Mafia: The Old Country Game Ready driver (July 2025) that after a final Game Ready Driver release in October 2025, GeForce GPUs based on Maxwell, Pascal and Volta would switch to quarterly security updates for the next three years, through October 2028. The GTX 1070 and GTX 1070 Ti are Pascal cards.",
+        "The release notes for 582.78 put it in NVIDIA's own words: the driver is a software security update display driver for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers, it addresses issues that may lead to multiple security impacts, and the release is only for Maxwell, Volta and Pascal-based GeForce GPUs. The supported desktop list names the GTX 1070 Ti and GTX 1070, and the notebook list names GeForce GTX 1070 for notebooks.",
+        "On the other side, the current Game Ready driver at the time of writing, 621.47 from 1 December 2026 (Release 620), lists GTX 16 Series cards as its oldest supported desktop GeForce GPUs and no GTX 10 models, and its download page shows no GeForce 10 Series among its supported series. So treat the security drivers as protection, not a performance upgrade: they bring no new game optimizations."
+      ],
+      "table": {
+        "caption": "Newest GTX 1070 and GTX 1070 Ti drivers in NVIDIA's search at the time of writing (Windows 11 and Windows 10 64-bit)",
+        "head": ["Version", "Release date", "Type"],
+        "rows": [
+          ["582.78", "30 September 2026", "GeForce Security Update Driver"],
+          ["582.66", "16 June 2026", "GeForce Security Update Driver"],
+          ["582.53", "19 May 2026", "GeForce Security Update Driver"],
+          ["582.28", "28 January 2026", "GeForce Security Update Driver"],
+          ["581.80", "4 November 2025", "GeForce Game Ready Driver"],
+          ["581.57", "14 October 2025", "GeForce Game Ready Driver and NVIDIA Studio Driver"]
+        ]
+      }
+    },
+    {
+      "h": "Desktop or laptop: which GeForce 10 menu?",
+      "body": [
+        "Pick the menu by the kind of computer, not by the GPU name. In NVIDIA's lookup, GeForce 10 Series holds the desktop cards: GTX 1080 Ti, GTX 1080, GTX 1070 Ti, GTX 1070, GTX 1060, GTX 1050 Ti, GTX 1050, GT 1030 and GT 1010. GeForce 10 Series (Notebooks) holds the laptop GPUs: GTX 1080, GTX 1070, GTX 1060, GTX 1050 Ti and GTX 1050.",
+        "There is no GTX 1070 Ti in the notebook list, and no separate entry for slimmer laptop versions of the GTX 1070, so every GTX 1070 laptop uses the single GeForce GTX 1070 notebook entry. Desktop and notebook searches returned the same version number, 582.78, but different installers, so the menu still matters. The GTX 1070 and GTX 1070 Ti desktop entries return the identical desktop package."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search entries for GTX 1070 models",
+        "head": ["Your GPU", "Product Series", "Product", "Package returned"],
+        "rows": [
+          ["GTX 1070 desktop card", "GeForce 10 Series", "GeForce GTX 1070", "Desktop"],
+          ["GTX 1070 Ti desktop card", "GeForce 10 Series", "GeForce GTX 1070 Ti", "Desktop"],
+          ["GTX 1070 in a laptop", "GeForce 10 Series (Notebooks)", "GeForce GTX 1070", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "Windows 11, Windows 10 and older versions",
+      "body": [
+        "The 582.78 download lists Windows 10 64-bit and Windows 11, and its release notes name Microsoft Windows 11 and Windows 10 64-bit, with a footnote that Windows 10 is supported from version 1803. The search returned the same driver whether you choose Windows 11 or Windows 10 64-bit.",
+        "Older choices still return results, but they stopped long ago. At the time of writing, Windows 7 64-bit returned GeForce Security Update Driver 475.14 from 9 July 2024 as its newest GTX 1070 driver, and Windows 10 32-bit returned Game Ready Driver 391.35 from 27 March 2018. That was the same for the GTX 1070 Ti and for GTX 1070 laptops. To keep receiving security fixes, the PC needs 64-bit Windows 10 or Windows 11."
+      ]
+    },
+    {
+      "h": "Game Ready, Studio or Security Update?",
+      "body": [
+        "NVIDIA's drivers page advises Game Ready drivers for gamers who want launch-day support for new games, patches and DLC, and Studio drivers for creators who put reliability for creative work first, while noting either type can run both. For a GTX 1070 that choice has effectively ended. At the time of writing, filtering the search to Studio drivers returned 581.57 from 14 October 2025 as the newest, for desktop and laptop alike; nothing newer is offered as Studio.",
+        "Leave the driver type on All or Game Ready Driver and take the newest Security Update Driver. It comes from the same Release 580 family (versions 580.xx to 584.xx, per NVIDIA's notes) as the last Game Ready and Studio drivers for the card."
+      ]
+    },
+    {
+      "h": "Can the NVIDIA App update a GTX 1070?",
+      "body": [
+        "NVIDIA does not list it as supported. The NVIDIA App system requirements page names GeForce RTX 20, 30, 40 and 50 Series GPUs, along with Windows 10 or Windows 11, 2 GB of system memory, 600 MB of disk space and a GeForce 551.52 driver or later. No GTX card is listed.",
+        "For a GTX 1070 the manual driver search is therefore the route to rely on. NVIDIA has described the Pascal updates as quarterly, so there is no need to check the search often. More on the app itself is in our [NVIDIA App guide](/nvidia-app/)."
+      ]
+    },
+    {
+      "h": "GTX 1070 laptops: NVIDIA's package or the laptop maker's?",
+      "body": [
+        "The notebook package is what NVIDIA calls a reference driver under its Notebook Driver Program. The 582.78 notes say it can be installed on supported NVIDIA notebook GPUs, but that the laptop maker provides certified drivers for your specific notebook on its website, that NVIDIA recommends checking with the maker for updates, and that makers may not support problems caused by using NVIDIA's driver.",
+        "Before installing, NVIDIA suggests confirming the GPU is on the supported list (GeForce GTX 1070 for notebooks is) and backing up your current system configuration. In practice, compare the maker's latest graphics driver with NVIDIA's 582.78, and fall back to the maker's driver if anything laptop-specific misbehaves afterward. The laptop's integrated graphics needs its own updates; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "When a clean install makes sense",
+      "body": [
+        "A routine update does not need one: run the new package over the old driver. Remove the old driver first only if an installation fails or the PC started crashing or showing a black screen right after an update.",
+        "NVIDIA's notes warn that uninstalling through Device Manager may not remove associated files or applications, and recommend Add and Remove Programs for uninstalling the driver. For a more thorough cleanup, many people use Display Driver Uninstaller, a third-party tool not made by NVIDIA; our [how to use DDU](/how-to-use-ddu/) guide explains it."
+      ]
+    },
+    {
+      "h": "Rolling back a GTX 1070 driver",
+      "body": [
+        "NVIDIA's guidance is not to use the Windows rollback feature, because it will not reliably restore all the previous driver files. Instead, remove the current driver in Add and Remove Programs and then run the setup of the older driver. Older GTX 1070 builds are listed in the same search results, for example security update 582.66, or 581.80 if you specifically want the last Game Ready driver.",
+        "Microsoft's Device Manager option is still there if you need it: open the GPU's Properties, go to the Driver tab, click Roll Back Driver, give a reason and confirm. Microsoft notes you must be signed in with administrator permissions to roll back drivers. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each method in detail."
+      ]
+    },
+    {
+      "h": "GTX 1070 driver fails to install or shows an error",
+      "body": [
+        "Work through these in order:"
+      ],
+      "list": [
+        "Wrong menu: desktop cards belong under GeForce 10 Series and laptops under GeForce 10 Series (Notebooks). A desktop package on a laptop, or the other way round, is the wrong installer.",
+        "Wrong driver line: current Game Ready drivers from Release 620 do not list GTX 10 GPUs. Use the newest Security Update Driver from the search instead.",
+        "Unsupported Windows: 582.78 supports Windows 11 and 64-bit Windows 10 version 1803 or later.",
+        "Low disk space: allow about 1.5 times the download, roughly 1.4 GB for 582.78.",
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has a GTX 1070: NVIDIA's release notes attribute this to a possibly corrupt WMI service, which has to be repaired before the driver installs.",
+        "Code 43 in Device Manager (Windows has stopped this device because it has reported problems.): Microsoft explains that a driver controlling the device reported that it failed, and suggests reinstalling the driver, then checking with the hardware maker if that does not help. For a GTX 1070, uninstall through Add and Remove Programs, restart and install 582.78 again.",
+        "On a laptop, try the laptop maker's certified driver.",
+        "If problems persist, wipe the driver with [DDU](/how-to-use-ddu/) and install the newest security update again."
+      ]
+    },
+    {
+      "h": "Does security-only support mean replacing a GTX 1070?",
+      "body": [
+        "Not for security reasons yet. NVIDIA has committed to Pascal security updates through October 2028, so a GTX 1070 keeps getting patched until then. What has stopped is Game Ready tuning and fixes for new games, and the card is not on the NVIDIA App's supported list. If you are weighing an upgrade, our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) guide maps older GeForce cards to current models, and owners of the smaller sibling can follow our [GTX 1050 Ti drivers](/gtx-1050-ti-drivers/) page."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Grabbing the newest Game Ready driver from a game launch post", "Release 620 Game Ready drivers stop at the GTX 16 Series. A GTX 1070 needs the GeForce Security Update Driver returned by NVIDIA's search."],
+    ["Using GeForce 10 Series for a GTX 1070 laptop", "Laptop GPUs are under GeForce 10 Series (Notebooks), which returns the notebook installer rather than the desktop one."],
+    ["Searching for a GTX 1070 Ti laptop driver", "NVIDIA's notebook list has no GTX 1070 Ti. A laptop with a GTX 1070 uses the GeForce GTX 1070 notebook entry."],
+    ["Waiting for a newer Studio driver", "The newest Studio driver the search offered for the GTX 1070 was 581.57 from October 2025. Security updates are the only new drivers now."],
+    ["Relying on the NVIDIA App to notify you", "Its system requirements list GeForce RTX 20 to 50 Series GPUs only. Check the manual search every few months instead."],
+    ["Using Windows Roll Back Driver as the first choice", "NVIDIA says Windows rollback does not reliably restore the earlier driver files. Uninstall through Add and Remove Programs, then run the older installer."]
+  ],
+  "bottomLine": "For any GTX 1070 or GTX 1070 Ti, go through NVIDIA's manual driver search: GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then Windows 11 or Windows 10 64-bit. At the time of writing that returned GeForce Security Update Driver 582.78 from 30 September 2026. Game Ready and Studio releases have ended for the card, but NVIDIA has promised Pascal security updates through October 2028, so keep installing them, and roll back by uninstalling and running an older installer rather than with Windows rollback.",
+  "faqs": [
+    {"q": "Where can I download GTX 1070 drivers?", "a": "From NVIDIA's manual driver search on nvidia.com. Choose GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1070 and Windows 11 or Windows 10 64-bit."},
+    {"q": "What is the latest driver for the GTX 1070?", "a": "At the time of writing, GeForce Security Update Driver 582.78, released 30 September 2026, for both desktop and laptop GTX 1070 GPUs and the GTX 1070 Ti. Check the search for a newer release."},
+    {"q": "Does the GTX 1070 still get driver updates?", "a": "Yes, security updates. NVIDIA said Pascal GPUs would receive quarterly security updates through October 2028 after a final Game Ready driver in October 2025. Game Ready drivers no longer support it."},
+    {"q": "What was the last Game Ready driver for the GTX 1070?", "a": "The newest Game Ready driver NVIDIA's search listed for the GTX 1070 at the time of writing was 581.80, from 4 November 2025. The newest Studio driver listed was 581.57, from 14 October 2025."},
+    {"q": "Is the GTX 1070 Ti driver the same as the GTX 1070 driver?", "a": "Yes. Both desktop entries return the same desktop package, 582.78 at the time of writing. The GTX 1070 Ti only exists in the desktop list."},
+    {"q": "Which driver do I use for a GTX 1070 laptop?", "a": "Pick GeForce 10 Series (Notebooks) and GeForce GTX 1070 to get the notebook package. NVIDIA also says the laptop maker provides certified drivers for your specific notebook, so compare the two."},
+    {"q": "Does the GTX 1070 support Windows 11?", "a": "Yes. Driver 582.78 lists Windows 11 and Windows 10 64-bit, and NVIDIA's search returns the same version for both."},
+    {"q": "Does the NVIDIA App work with a GTX 1070?", "a": "NVIDIA does not list it. The NVIDIA App system requirements name GeForce RTX 20, 30, 40 and 50 Series GPUs only, so use the manual driver search."}
+  ],
+  "sources": [
+    "NVIDIA: driver search lookup data on nvidia.com (product series list, GeForce 10 Series and GeForce 10 Series (Notebooks) product lists, operating system lists, and results for GeForce GTX 1070 and GTX 1070 Ti desktop and GTX 1070 notebook on Windows 11, Windows 10 64-bit, Windows 10 32-bit and Windows 7 64-bit, including the Studio driver filter)",
+    "NVIDIA: GeForce Security Update Driver 582.78 download details, desktop and notebook (supported series and products, OS list, file size, release notes text)",
+    "NVIDIA: Release 580 Driver for Windows, Version 582.78 release notes (release highlights, supported desktop and notebook GPUs, supported OS, Notebook Driver Program, disk space, notebook pre-install advice, WMI, rollback and uninstall guidance)",
+    "NVIDIA: GeForce Game Ready Driver 621.47 download details (supported series)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA GeForce News: Mafia: The Old Country GeForce Game Ready Driver Released (Maxwell, Pascal and Volta move to quarterly security updates through October 2028)",
+    "NVIDIA: GeForce drivers page (manual driver search fields, Game Ready vs Studio guidance)",
+    "NVIDIA: NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Error codes in Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "gtx-1050-ti-drivers", "old-nvidia-gpu-equivalents", "how-to-use-ddu", "nvidia-app"]
+}
