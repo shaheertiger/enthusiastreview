@@ -1,0 +1,423 @@
+{
+  "slug": "rtx-5090-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-26",
+  "title": "RTX 5090 Laptop GPU Equivalent: 24 GB Chip vs Desktop Cards",
+  "h1": "RTX 5090 Laptop GPU Equivalent",
+  "query": "rtx 5090 laptop",
+  "description": "The RTX 5090 Laptop has 10,496 CUDA cores at 95 to 150 W and roughly matches a desktop RTX 5070 to RTX 4070 Ti Super, far below a desktop RTX 5090.",
+  "dek": "NVIDIA's official RTX 5090 Laptop GPU specs against the desktop RTX 5090, RTX 5080 and RTX 5070 Ti, the desktop card it performs most like at high and low power, and how it compares with the RTX 5080 Laptop and RTX 4090 Laptop.",
+  "quickAnswer": "At high wattage (150 W plus Dynamic Boost), the RTX 5090 Laptop's desktop equivalent is roughly an RTX 5070 to RTX 4070 Ti Super, or about an RX 9070 to RX 7900 XT on the AMD side. In thinner laptops near the bottom of its 95 to 150 W range it drops toward a desktop RTX 4070 Super. It is nowhere near a desktop RTX 5090: NVIDIA lists 10,496 CUDA cores and 24 GB of GDDR7 on a 256-bit bus for the laptop chip, against 21,760 cores, 32 GB on a 512-bit bus and 575 W for the desktop card. It is a modest step above the RTX 5080 Laptop and a little ahead of the RTX 4090 Laptop.",
+  "intro": [
+    "The GeForce RTX 5090 Laptop GPU is NVIDIA's fastest laptop graphics chip, and the name invites a comparison with the desktop RTX 5090. The two are very different parts. This page sets NVIDIA's official laptop specs against the desktop RTX 5090, RTX 5080 and RTX 5070 Ti, gives the closest desktop NVIDIA and AMD card at high and low power, and compares the RTX 5090 Laptop with the RTX 5080 Laptop below it and the RTX 4090 Laptop it replaced.",
+    "Every desktop match here is approximate. It comes from NVIDIA's published specs and the matches in our [laptop GPU equivalents chart](/laptop-gpu-equivalents/), rounded to the nearest desktop card, with notes from an independent Notebookcheck review page listed in the sources. We have not bench-tested these laptops, and two laptops with the same GPU can differ a lot, mostly because of the power limit and cooling the maker chose."
+  ],
+  "sections": [
+    {
+      "h": "RTX 5090 Laptop Specs vs Desktop RTX 5090, 5080 and 5070 Ti",
+      "body": [
+        "Start with the numbers NVIDIA publishes. Its laptop compare page lists the RTX 5090 Laptop GPU with 10,496 CUDA cores, 1,824 AI TOPS, a boost clock of 1,597 to 2,160 MHz, 24 GB of GDDR7 on a 256-bit bus, and a GPU subsystem power of 95 to 150 W. The desktop figures below come from NVIDIA's own spec pages for each card.",
+        "Two things stand out. The laptop chip has about half the CUDA cores of the desktop RTX 5090 and runs at about a quarter of its power. And its core count sits just below the desktop RTX 5080's 10,752, but at well under half the power and a lower boost clock. That is why the laptop chip lands below the desktop RTX 5080 in practice, not alongside it."
+      ],
+      "table": {
+        "caption": "RTX 5090 Laptop GPU vs desktop RTX 50 cards, NVIDIA published specs",
+        "head": [
+          "Spec",
+          "RTX 5090 Laptop",
+          "Desktop RTX 5090",
+          "Desktop RTX 5080",
+          "Desktop RTX 5070 Ti"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "10,496",
+            "21,760",
+            "10,752",
+            "8,960"
+          ],
+          [
+            "AI TOPS",
+            "1,824",
+            "3,352",
+            "1,801",
+            "1,406"
+          ],
+          [
+            "Boost clock",
+            "1,597 to 2,160 MHz (set by laptop maker)",
+            "2.41 GHz",
+            "2.62 GHz",
+            "2.45 GHz"
+          ],
+          [
+            "Memory",
+            "24 GB GDDR7",
+            "32 GB GDDR7",
+            "16 GB GDDR7",
+            "16 GB GDDR7"
+          ],
+          [
+            "Memory bus",
+            "256-bit",
+            "512-bit",
+            "256-bit",
+            "256-bit"
+          ],
+          [
+            "Power",
+            "95 to 150 W GPU subsystem power",
+            "575 W total graphics power",
+            "360 W total graphics power",
+            "300 W total graphics power"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Power (TGP) Changes the RTX 5090 Laptop",
+      "body": [
+        "TGP is the GPU power limit the laptop maker sets. NVIDIA's compare page gives the RTX 5090 Laptop a range of 95 to 150 W, and Notebookcheck's spec page notes that Dynamic Boost can add 25 W on top of the 150 W, for up to 175 W. Each laptop maker sets where in that range its model runs, so check the TGP on the spec sheet.",
+        "The boost clock range on NVIDIA's page, 1,597 to 2,160 MHz, is wide for the same reason. A low-power configuration cannot hold the clocks a high-power one can, so the same chip name covers noticeably different performance. Always find the maximum graphics power for the exact model in its spec sheet or a review before comparing it with anything.",
+        "All matches on this page assume raster games, the laptop plugged in and its performance mode on. The general rule from our [laptop GPU equivalents chart](/laptop-gpu-equivalents/) is that a high-wattage laptop GPU usually performs like the desktop card one tier below its name, and a low-wattage one two tiers below. For the RTX 5090 Laptop the gap to its namesake is much wider than that, because the desktop RTX 5090 is a far bigger chip at 575 W."
+      ]
+    },
+    {
+      "h": "RTX 5090 Laptop Desktop Equivalents by TGP",
+      "body": [
+        "Find the laptop's GPU power, then read across. The RTX 5080 Laptop and RTX 4090 Laptop rows use the matches from their own pages, so you can see where the three high-end chips overlap. To convert any desktop NVIDIA card here to a Radeon match, use the [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "RTX 5090 Laptop, RTX 5080 Laptop and RTX 4090 Laptop to desktop graphics cards by power level, raster, approximate",
+        "head": [
+          "Laptop GPU and power",
+          "Typical laptop",
+          "Closest desktop NVIDIA",
+          "Closest desktop AMD"
+        ],
+        "rows": [
+          [
+            "RTX 5090 Laptop, 150 W plus Dynamic Boost",
+            "High-power gaming laptop",
+            "RTX 5070 to RTX 4070 Ti Super (roughly)",
+            "RX 9070 to RX 7900 XT (roughly)"
+          ],
+          [
+            "RTX 5090 Laptop, near the 95 W floor to about 110 W",
+            "Thinner 16-inch laptop",
+            "RTX 4070 Super (roughly)",
+            "RX 7900 GRE (roughly)"
+          ],
+          [
+            "RTX 4090 Laptop, 150 W plus Dynamic Boost",
+            "Thick gaming laptop, 2023 to 2024",
+            "RTX 4070 Ti (roughly)",
+            "RX 7900 GRE to RX 7900 XT"
+          ],
+          [
+            "RTX 5080 Laptop, 150 W plus Dynamic Boost",
+            "High-power gaming laptop",
+            "RTX 4070 Super (roughly), close to RTX 5070",
+            "RX 7900 GRE, a little ahead"
+          ],
+          [
+            "RTX 5080 Laptop, under about 100 W",
+            "Thin 14 to 16-inch laptop",
+            "RTX 4070 or a little below",
+            "RX 7800 XT or a little below"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Desktop GPU Is the RTX 5090 Laptop Equivalent To?",
+      "body": [
+        "At high wattage, the RTX 5090 Laptop's desktop equivalent is roughly a desktop [RTX 5070](/gear/rtx-5070/) to RTX 4070 Ti Super. On the AMD side that is about an [RX 9070](/gear/rx-9070/) to RX 7900 XT. Treat this as an approximate match based on the spec comparison and the site's existing laptop chart, not a measured result.",
+        "The spec sheets explain the range. The desktop RTX 5070 has 6,144 CUDA cores and 12 GB of GDDR7 on a 192-bit bus at 250 W; the desktop [RTX 5070 Ti](/gear/rtx-5070-ti/) has 8,960 cores and 16 GB on a 256-bit bus at 300 W. The RTX 5090 Laptop has more cores than either, but runs them at a maximum boost clock of 2,160 MHz and a fraction of the power, so it ends up between the two rather than above them.",
+        "Independent results vary by laptop. Notebookcheck's RTX 5090 Laptop page says the fastest laptop it measured came within about 5 percent of a desktop RTX 5080. That is a best case from one well-cooled machine, not the typical result, which is why the chart above keeps the more conservative RTX 5070 to RTX 4070 Ti Super estimate for a typical high-power laptop. Notebookcheck also says the chip can usually run demanding games at 4K with full details, with Multi Frame Generation adding frame rate at the cost of latency."
+      ]
+    },
+    {
+      "h": "Is the RTX 5090 Laptop the Same as a Desktop RTX 5090?",
+      "body": [
+        "No, and the gap is larger than for any other RTX 50 laptop chip. NVIDIA lists the desktop [RTX 5090](/gear/rtx-5090/) with 21,760 CUDA cores, 32 GB of GDDR7 on a 512-bit bus, 3,352 AI TOPS and a 575 W total graphics power. The RTX 5090 Laptop has 10,496 cores, 24 GB on a 256-bit bus, 1,824 AI TOPS and 95 to 150 W. That is roughly half the cores, half the memory bus width and about a quarter of the power.",
+        "Notebookcheck notes that the laptop chip uses GB203, the same chip as the desktop RTX 5080, which makes it far more like a desktop RTX 5080 than a desktop RTX 5090. NVIDIA names laptop GPUs by their place in the laptop lineup, not by the desktop card they match, so the top laptop chip borrows the top desktop name."
+      ]
+    },
+    {
+      "h": "Is the RTX 5090 Laptop a Desktop RTX 5080 in a Laptop?",
+      "body": [
+        "It is closer to that than to a desktop RTX 5090, but it still lands below a desktop [RTX 5080](/gear/rtx-5080/) in most laptops. According to Notebookcheck, both use the GB203 chip. NVIDIA lists 10,496 CUDA cores for the laptop version against 10,752 for the desktop RTX 5080, so the core counts are close.",
+        "The differences are power and clocks. The desktop RTX 5080 has a 360 W total graphics power and a 2.62 GHz boost clock; the laptop chip tops out at 150 W plus Dynamic Boost and a 2,160 MHz maximum boost. The laptop version has more memory, 24 GB against 16 GB, on the same 256-bit bus width. With less than half the power, it gives up a tier or more of speed against the desktop card, except in the best-cooled, highest-power machines."
+      ]
+    },
+    {
+      "h": "What Is the RTX 5090 Laptop Equivalent at Low TGP?",
+      "body": [
+        "Near the bottom of its range, between NVIDIA's 95 W floor and about 110 W, the RTX 5090 Laptop drops to roughly a desktop RTX 4070 Super, about an RX 7900 GRE on the AMD side. That is about where a thick RTX 5080 laptop at full power lands, as our [RTX 5080 Laptop GPU equivalent](/rtx-5080-laptop-gpu-equivalent/) page shows.",
+        "A thin RTX 5090 laptop still keeps all 24 GB of VRAM, which matters for some workloads even when the extra speed does not show up. But if the goal is gaming performance, a thick RTX 5080 laptop running at full power can match it. Reviews that log sustained GPU power or clocks over a long gaming session show which row of the chart a given laptop really reaches."
+      ]
+    },
+    {
+      "h": "RTX 5090 Laptop vs RTX 5080 Laptop",
+      "body": [
+        "The RTX 5080 Laptop is the step down and the chip most RTX 5090 shoppers also consider. NVIDIA lists it with 7,680 CUDA cores, 1,334 AI TOPS, 16 GB of GDDR7 on a 256-bit bus and an 80 to 150 W range. The RTX 5090 Laptop has about 37 percent more CUDA cores, 8 GB more memory and the same top power figure of 150 W.",
+        "Because both chips share that power ceiling, the real gaming gap is smaller than the core count suggests. The site's chart puts the RTX 5080 Laptop at roughly a desktop RTX 4070 Super and the RTX 5090 Laptop a modest step higher, at roughly an RTX 5070 to RTX 4070 Ti Super. The clearer difference is memory: 24 GB against 16 GB matters for 4K textures, heavy mods and local AI or 3D work. For gaming alone on a 1440p or 1600p screen, the RTX 5080 Laptop gets most of the way there."
+      ],
+      "table": {
+        "caption": "RTX 5090 Laptop vs RTX 5080 Laptop, NVIDIA published specs and approximate desktop match",
+        "head": [
+          "Spec",
+          "RTX 5090 Laptop",
+          "RTX 5080 Laptop"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "10,496",
+            "7,680"
+          ],
+          [
+            "AI TOPS",
+            "1,824",
+            "1,334"
+          ],
+          [
+            "Boost clock",
+            "1,597 to 2,160 MHz",
+            "1,500 to 2,287 MHz"
+          ],
+          [
+            "GPU subsystem power",
+            "95 to 150 W",
+            "80 to 150 W"
+          ],
+          [
+            "Memory",
+            "24 GB GDDR7, 256-bit",
+            "16 GB GDDR7, 256-bit"
+          ],
+          [
+            "NVIDIA Encoder",
+            "3x ninth generation",
+            "2x ninth generation"
+          ],
+          [
+            "Closest desktop card at high TGP",
+            "RTX 5070 to RTX 4070 Ti Super (roughly)",
+            "RTX 4070 Super (roughly)"
+          ],
+          [
+            "Closest desktop card at low TGP",
+            "RTX 4070 Super (roughly)",
+            "RTX 4070 or a little below"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 5090 Laptop vs RTX 4090 Laptop",
+      "body": [
+        "The RTX 4090 Laptop was the previous flagship. NVIDIA lists it with 9,728 CUDA cores, 686 AI TOPS, 16 GB of GDDR6 on a 256-bit bus and an 80 to 150 W range. The RTX 5090 Laptop has 768 more CUDA cores, 8 GB more memory, faster GDDR7, and more than twice the listed AI TOPS, at the same 150 W top figure.",
+        "In games the gain is modest. Notebookcheck's page says the advantage over a 175 W RTX 4090 Laptop is barely noticeable in 3DMark, while in its overall gaming results the RTX 5090 Laptop is 2 to 19 percent faster. That fits the site's chart, which puts the RTX 4090 Laptop at roughly a desktop RTX 4070 Ti and the RTX 5090 Laptop a little higher. Our [RTX 4090 Laptop GPU equivalent](/rtx-4090-laptop-gpu-equivalent/) page covers the older chip in detail.",
+        "Beyond raster speed, NVIDIA's compare page lists DLSS Multi Frame Generation features for the RTX 50 laptop line that the RTX 40 laptop line, listed with DLSS 3 Super Resolution and Frame Generation, does not have. Generated frames raise frame rates in supported games but add latency, so they help single-player games more than competitive ones."
+      ],
+      "table": {
+        "caption": "RTX 5090 Laptop vs RTX 4090 Laptop, NVIDIA published specs and approximate desktop match",
+        "head": [
+          "Spec",
+          "RTX 5090 Laptop",
+          "RTX 4090 Laptop"
+        ],
+        "rows": [
+          [
+            "Architecture",
+            "Blackwell",
+            "Ada Lovelace"
+          ],
+          [
+            "CUDA cores",
+            "10,496",
+            "9,728"
+          ],
+          [
+            "AI TOPS",
+            "1,824",
+            "686"
+          ],
+          [
+            "Boost clock",
+            "1,597 to 2,160 MHz",
+            "1,455 to 2,040 MHz"
+          ],
+          [
+            "GPU subsystem power",
+            "95 to 150 W",
+            "80 to 150 W"
+          ],
+          [
+            "Memory",
+            "24 GB GDDR7, 256-bit",
+            "16 GB GDDR6, 256-bit"
+          ],
+          [
+            "Closest desktop card at high TGP",
+            "RTX 5070 to RTX 4070 Ti Super (roughly)",
+            "RTX 4070 Ti (roughly)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "24 GB, AI TOPS and Video Encoders: Where the RTX 5090 Laptop Pulls Ahead",
+      "body": [
+        "For creative and AI work, the RTX 5090 Laptop's spec sheet looks stronger than its gaming match suggests. Its 24 GB of GDDR7 is the most of any GeForce laptop GPU on NVIDIA's compare page and more than the 16 GB on a desktop RTX 5080 or RTX 5070 Ti. Larger local AI models, big 3D scenes and high-resolution textures that do not fit in 16 GB can fit in 24 GB.",
+        "NVIDIA lists 1,824 AI TOPS for the laptop chip, about the same as the 1,801 it lists for the desktop RTX 5080 and above the desktop RTX 5070 Ti's 1,406. These are NVIDIA's peak figures, not application results, and sustained laptop power still limits how long the chip can hold them.",
+        "The compare page also lists three ninth-generation NVIDIA Encoders (NVENC) on the RTX 5090 Laptop, against two on the RTX 5080 Laptop and one on the RTX 5070 Ti Laptop and below. For video editors who export often, that is a concrete reason to choose it over the RTX 5080 Laptop."
+      ]
+    },
+    {
+      "h": "Drivers for an RTX 5090 Laptop",
+      "body": [
+        "The RTX 5090 Laptop uses NVIDIA's notebook driver, not the desktop one. In NVIDIA's manual driver search, the notebook chips sit under GeForce RTX 50 Series (Notebooks), separate from the desktop GeForce RTX 50 Series entry. Our [RTX 5070 drivers](/rtx-5070-drivers/) page walks through that search, Game Ready versus Studio drivers, the NVIDIA App and the laptop maker's own driver; the same steps apply, picking the RTX 5090 Laptop GPU entry instead.",
+        "If the NVIDIA App or Task Manager shows a different GPU name than the listing promised, check the listing before installing anything: a chassis name can carry across generations with different GPUs inside."
+      ]
+    },
+    {
+      "h": "What to Check on an RTX 5090 Laptop Listing",
+      "body": [
+        "Two RTX 5090 laptops can be a desktop tier apart, so the details matter more than the badge. If you are open to a desktop instead, our [laptop GPU equivalents chart](/laptop-gpu-equivalents/) shows which desktop cards each laptop chip lands near."
+      ],
+      "list": [
+        "GPU power (TGP): look for 150 W plus Dynamic Boost for the high-TGP match. NVIDIA's range starts at 95 W, and a model near that floor lands about where a thick RTX 5080 laptop does.",
+        "Cooling: look for a review that reports sustained GPU power or clocks over a long gaming session, not just a short benchmark.",
+        "VRAM: the RTX 5090 Laptop should list 24 GB of GDDR7. A different number means a different GPU or a listing error.",
+        "MUX switch or Advanced Optimus: these let the NVIDIA GPU drive the built-in screen directly rather than through the processor's integrated graphics. Most large gaming laptops have one; confirm it on the listing.",
+        "Screen: a 1600p high-refresh or 4K panel suits this GPU better than a 1080p one.",
+        "Charger: high-power gaming laptops ship with large power bricks. Use the original; a smaller charger can limit GPU power.",
+        "Model name: confirm the GPU line says RTX 5090 Laptop, not RTX 5080 Laptop or RTX 4090 Laptop, and check the name in Task Manager on delivery."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Which High-End Laptop GPU Matches Your Card?",
+      "body": [
+        "The reverse lookup: find a desktop card you know and see which high-end laptop GPU lands near it at high wattage. These follow the same approximate matches as our [RTX 4090 Laptop](/rtx-4090-laptop-gpu-equivalent/) and [RTX 5080 Laptop](/rtx-5080-laptop-gpu-equivalent/) pages. Every other chart, from consoles to handhelds, is on the [equivalents hub](/equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to the nearest high-end laptop GPU, high TGP, raster, approximate",
+        "head": [
+          "Desktop card",
+          "Laptop GPU near it"
+        ],
+        "rows": [
+          [
+            "RTX 5090, RTX 4090",
+            "No laptop GPU comes close"
+          ],
+          [
+            "RTX 5080",
+            "No laptop GPU in a typical laptop; the best-cooled RTX 5090 Laptop machines come closest"
+          ],
+          [
+            "RTX 5070 Ti, RX 9070 XT",
+            "No laptop GPU at full speed; RTX 5090 Laptop comes closest"
+          ],
+          [
+            "RTX 4070 Ti Super, RX 7900 XT",
+            "RTX 5090 Laptop (at full power)"
+          ],
+          [
+            "RTX 5070, RX 9070",
+            "RTX 5090 Laptop; RTX 5080 Laptop a little below"
+          ],
+          [
+            "RTX 4070 Ti",
+            "RTX 4090 Laptop (at full power)"
+          ],
+          [
+            "RTX 4070 Super, RX 7900 GRE",
+            "RTX 5080 Laptop; low-TGP RTX 5090 Laptop"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming it matches a desktop RTX 5090",
+      "NVIDIA lists the desktop RTX 5090 with 21,760 CUDA cores, 32 GB on a 512-bit bus and 575 W. The laptop chip has 10,496 cores, 24 GB on a 256-bit bus and 95 to 150 W, and lands around a desktop RTX 5070 to RTX 4070 Ti Super."
+    ],
+    [
+      "Ignoring the TGP",
+      "NVIDIA allows 95 to 150 W. A model near the bottom of that range lands about where a thick RTX 5080 laptop does, so check the maximum graphics power for that exact model."
+    ],
+    [
+      "Paying a large premium for gaming alone",
+      "Against the RTX 5080 Laptop it has about 37 percent more CUDA cores at the same 150 W top power, so the gaming gap is modest. The 24 GB of VRAM and third video encoder are the clearer gains."
+    ],
+    [
+      "Treating a best-case review as typical",
+      "Notebookcheck saw its fastest RTX 5090 laptop come within about 5 percent of a desktop RTX 5080. That was one high-power machine; most laptops land lower."
+    ]
+  ],
+  "bottomLine": "The RTX 5090 Laptop's desktop equivalent is roughly an RTX 5070 to RTX 4070 Ti Super at 150 W plus Dynamic Boost, or about an RX 9070 to RX 7900 XT, dropping toward an RTX 4070 Super near its 95 W floor. These matches are approximate. It uses the desktop RTX 5080's chip at far lower power and is nowhere near a desktop RTX 5090. It is a modest step over the RTX 5080 Laptop and a little ahead of the RTX 4090 Laptop; its 24 GB of GDDR7 and three video encoders are the clearest reasons to choose it. Check TGP and cooling first.",
+  "faqs": [
+    {
+      "q": "What desktop GPU is the RTX 5090 Laptop equivalent to?",
+      "a": "Roughly a desktop RTX 5070 to RTX 4070 Ti Super at 150 W plus Dynamic Boost, or an RX 9070 to RX 7900 XT on the AMD side. Near its 95 W floor it drops toward an RTX 4070 Super. These are approximate matches from the spec comparison."
+    },
+    {
+      "q": "Is the RTX 5090 Laptop as fast as a desktop RTX 5090?",
+      "a": "No. NVIDIA lists the desktop RTX 5090 with 21,760 CUDA cores, 32 GB on a 512-bit bus and 575 W. The laptop chip has 10,496 cores, 24 GB on a 256-bit bus and 95 to 150 W, about half the cores at a quarter of the power."
+    },
+    {
+      "q": "Is the RTX 5090 Laptop the same as a desktop RTX 5080?",
+      "a": "It uses the same GB203 chip, according to Notebookcheck, with 10,496 CUDA cores against 10,752. But it runs at 150 W plus Dynamic Boost against the desktop card's 360 W, so most laptops land below a desktop RTX 5080."
+    },
+    {
+      "q": "What are the RTX 5090 Laptop GPU specs?",
+      "a": "NVIDIA lists 10,496 CUDA cores, 1,824 AI TOPS, a 1,597 to 2,160 MHz boost clock, 24 GB of GDDR7 on a 256-bit bus, 95 to 150 W GPU subsystem power, and three ninth-generation NVIDIA Encoders."
+    },
+    {
+      "q": "How much faster is the RTX 5090 Laptop than the RTX 4090 Laptop?",
+      "a": "Modestly. Notebookcheck reports 2 to 19 percent faster in its overall gaming results and a barely noticeable gain in 3DMark against a 175 W RTX 4090 Laptop. It also has 24 GB of GDDR7 against 16 GB of GDDR6."
+    },
+    {
+      "q": "Is the RTX 5090 Laptop worth it over the RTX 5080 Laptop?",
+      "a": "For gaming alone, often not at a large price gap. It has about 37 percent more CUDA cores but the same 150 W top power, so the real gap is modest. Its 24 GB of VRAM and third video encoder are the main reasons to pay more."
+    },
+    {
+      "q": "What TGP should an RTX 5090 laptop have?",
+      "a": "150 W plus Dynamic Boost, up to 175 W in total, for the full high-TGP match. NVIDIA's range starts at 95 W, and a model near that floor performs closer to a desktop RTX 4070 Super. Check the maximum graphics power in the spec sheet or a review."
+    },
+    {
+      "q": "Which driver does an RTX 5090 laptop use?",
+      "a": "NVIDIA's notebook driver, found under GeForce RTX 50 Series (Notebooks) in the manual driver search, or through the NVIDIA App. The laptop maker's own driver is the fallback. Our RTX 5070 drivers page walks through the same steps."
+    }
+  ],
+  "sources": [
+    "NVIDIA GeForce laptop GPU compare specs, RTX 50 and RTX 40 Series (nvidia.com/en-us/geforce/laptops/compare/)",
+    "NVIDIA GeForce RTX 50 Series Laptops page (nvidia.com/en-us/geforce/laptops/50-series/)",
+    "NVIDIA GeForce RTX 5090 desktop specs (nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)",
+    "NVIDIA GeForce RTX 5080 desktop specs (nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/)",
+    "NVIDIA GeForce RTX 5070 Family desktop specs (nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)",
+    "Notebookcheck, NVIDIA GeForce RTX 5090 Laptop GPU benchmarks and specs page (notebookcheck.net)"
+  ],
+  "products": [
+    "rtx-5090",
+    "rtx-5080",
+    "rtx-5070-ti",
+    "rtx-5070",
+    "rx-9070"
+  ],
+  "related": [
+    "laptop-gpu-equivalents",
+    "rtx-5080-laptop-gpu-equivalent",
+    "rtx-4090-laptop-gpu-equivalent",
+    "rtx-5070-ti-laptop-gpu-equivalent",
+    "rtx-5070-drivers",
+    "amd-vs-nvidia-gpu-equivalents"
+  ]
+}

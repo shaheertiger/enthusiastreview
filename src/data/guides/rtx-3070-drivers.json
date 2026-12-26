@@ -1,0 +1,192 @@
+{
+  "slug": "rtx-3070-drivers",
+  "published": "2026-12-26",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 3070 Drivers: 2 NVIDIA Downloads, Which One Is Yours",
+  "h1": "RTX 3070 Drivers: How to Download the Right NVIDIA Driver",
+  "query": "rtx 3070 drivers",
+  "description": "2 NVIDIA downloads cover every RTX 3070: one for the desktop 3070 and 3070 Ti, one for the Laptop GPUs. The menus to pick, Game Ready or Studio, and rollback.",
+  "dek": "The Product Type, Product Series and Product to select in NVIDIA's driver search for the desktop RTX 3070 and RTX 3070 Ti and for the RTX 3070 and RTX 3070 Ti Laptop GPUs, plus Game Ready vs Studio, the NVIDIA App, which Windows versions are supported, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "Open NVIDIA's Manual Driver Search and set Product Type to GeForce. For a desktop graphics card, choose GeForce RTX 30 Series, then GeForce RTX 3070 or GeForce RTX 3070 Ti. For a laptop, choose GeForce RTX 30 Series (Notebooks), then GeForce RTX 3070 Laptop GPU or GeForce RTX 3070 Ti Laptop GPU. Select Windows 11 or Windows 10 64-bit, choose Game Ready (games) or Studio (creative apps), download, run the installer and restart. The NVIDIA App supports RTX 30 Series GPUs and can install updates for you, and laptop owners can also use the driver from their laptop maker, which NVIDIA says is certified for that notebook.",
+  "intro": [
+    "Four GPUs carry the RTX 3070 name: the desktop GeForce RTX 3070, the desktop RTX 3070 Ti, and two laptop chips, the RTX 3070 Laptop GPU and RTX 3070 Ti Laptop GPU. NVIDIA's current Release 620 driver lists all four as supported, but they do not share one file. The desktop cards take NVIDIA's desktop package and the laptop chips take the notebook package, and the driver search only gives you the right one if you choose the matching Product Series.",
+    "Below are the exact menu choices for each RTX 3070 model, the difference between Game Ready and Studio, what the NVIDIA App does, which versions of Windows NVIDIA's current release supports, when to stick with the laptop maker's driver, and how NVIDIA says to uninstall, clean install and roll back. For NVIDIA drivers on any card, see our [NVIDIA drivers](/nvidia-drivers/) overview; the sibling page for the next card down is [RTX 3060 drivers](/rtx-3060-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Install RTX 3070 Drivers From NVIDIA",
+  "steps": [
+    {
+      "h": "Confirm which RTX 3070 you have",
+      "body": [
+        "Right-click Start, open Device Manager and expand Display adapters. A desktop card shows as NVIDIA GeForce RTX 3070 or RTX 3070 Ti, and a laptop adds Laptop GPU to the name. The word Laptop is what decides which package you need, so check it before you search. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists other ways to find the exact model."
+      ]
+    },
+    {
+      "h": "Set the three product menus",
+      "body": [
+        "On NVIDIA's Drivers page, go to Manual Driver Search and set Product Type to GeForce. Desktop owners choose GeForce RTX 30 Series as the Product Series and then GeForce RTX 3070 or GeForce RTX 3070 Ti as the Product. Laptop owners choose GeForce RTX 30 Series (Notebooks), then GeForce RTX 3070 Laptop GPU or GeForce RTX 3070 Ti Laptop GPU."
+      ]
+    },
+    {
+      "h": "Pick Windows, driver type and Game Ready or Studio",
+      "body": [
+        "Choose Windows 11 or Windows 10 64-bit as the Operating System and your language. Windows Driver Type can stay on DCH. The Download Type menu offers All, Game Ready Driver and Studio Driver; pick Game Ready if the PC is mainly for games and Studio if it is mainly for creative software, then click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and install",
+      "body": [
+        "Download the top result. At the time of writing, NVIDIA's search listed version 621.47, released 1 December 2026, as the newest Game Ready Driver and the newest Studio Driver for all four RTX 3070 models, with a file size of 1.04 GB. NVIDIA's release notes say to allow roughly 1.5 times the download size in free disk space for extracted and temporary files. Run the file, accept or change the extraction folder, and when the NVIDIA Installer opens, click Agree and Continue and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm",
+      "body": [
+        "Restart when asked. Afterward, Device Manager should list the GPU under its NVIDIA GeForce RTX 3070 name with no yellow warning icon. To check for a newer release later, check for updates in the NVIDIA App or repeat the manual search. Our [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) guide covers every update route."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Settings Match Your RTX 3070?",
+      "body": [
+        "NVIDIA's desktop GeForce RTX 30 Series menu lists GeForce RTX 3070 and GeForce RTX 3070 Ti as separate products. The notebook menu, GeForce RTX 30 Series (Notebooks), lists GeForce RTX 3070 Laptop GPU and GeForce RTX 3070 Ti Laptop GPU. There are no separate entries for LHR (lite hash rate) cards or for particular card makers, so a partner-brand RTX 3070 uses the same GeForce RTX 3070 entry as NVIDIA's Founders Edition.",
+        "The file name tells you which package you got. At the time of writing, the desktop Game Ready file was 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop file 621.47-notebook-win10-win11-64bit-international-dch-whql.exe; the Studio files add nsd to the name. If you see desktop in the name on a laptop, or notebook on a desktop, go back and change the Product Series. When a combination has no match, NVIDIA's page shows No Drivers Found and asks you to select a different combination."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each GeForce RTX 3070 model",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 3070 (desktop)", "GeForce", "GeForce RTX 30 Series", "GeForce RTX 3070"],
+          ["RTX 3070 Ti (desktop)", "GeForce", "GeForce RTX 30 Series", "GeForce RTX 3070 Ti"],
+          ["RTX 3070 Laptop GPU", "GeForce", "GeForce RTX 30 Series (Notebooks)", "GeForce RTX 3070 Laptop GPU"],
+          ["RTX 3070 Ti Laptop GPU", "GeForce", "GeForce RTX 30 Series (Notebooks)", "GeForce RTX 3070 Ti Laptop GPU"]
+        ]
+      }
+    },
+    {
+      "h": "Do the RTX 3070 and RTX 3070 Ti Use the Same Driver?",
+      "body": [
+        "Yes, on the desktop. Both are Ampere cards, both appear in the supported desktop list of NVIDIA's current release notes, and at the time of writing the driver search returned the same desktop Game Ready and Studio files for GeForce RTX 3070 and GeForce RTX 3070 Ti. NVIDIA's RTX 3070 family spec table marks Game Ready Drivers and NVIDIA Studio Drivers as supported on both cards.",
+        "The differences are in the hardware. NVIDIA lists the RTX 3070 Ti with 6144 CUDA cores, a 1.77 GHz boost clock and 8 GB of GDDR6X, and the RTX 3070 with 5888 CUDA cores, a 1.73 GHz boost clock and 8 GB of GDDR6, both on a 256-bit memory interface. NVIDIA also notes that RTX 3070 cards with LHR began shipping in May 2021; they still use the GeForce RTX 3070 entry. Moving from one of these cards to the other normally needs nothing more than the current driver."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 3070 family, from NVIDIA's specs",
+        "head": ["", "RTX 3070", "RTX 3070 Ti"],
+        "rows": [
+          ["CUDA cores", "5888", "6144"],
+          ["Boost / base clock", "1.73 / 1.50 GHz", "1.77 / 1.58 GHz"],
+          ["Memory", "8 GB GDDR6, 256-bit", "8 GB GDDR6X, 256-bit"],
+          ["Graphics card power (Founders Edition)", "220 W", "290 W"],
+          ["Required system power", "650 W", "750 W"],
+          ["Multi monitor", "4", "4"],
+          ["Game Ready and Studio Drivers", "Yes", "Yes"],
+          ["Driver search Product", "GeForce RTX 3070", "GeForce RTX 3070 Ti"]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3070 Laptop GPU and 3070 Ti Laptop GPU: Which Driver?",
+      "body": [
+        "Both laptop chips appear in the supported notebook list of NVIDIA's current release notes, so NVIDIA's notebook driver installs on them. Be careful with the names: NVIDIA's RTX 30 Series laptops page gives the RTX 3070 Ti Laptop GPU 5888 CUDA cores, the same count as the desktop RTX 3070, but it is still a laptop chip and needs the notebook package. The same page lists the RTX 3070 Laptop GPU with 5120 CUDA cores and a 1290 to 1620 MHz boost clock range, and the RTX 3070 Ti Laptop GPU with a 1035 to 1485 MHz range, each with 8 GB of GDDR6.",
+        "NVIDIA's notebook driver notes say Game Ready and Studio Drivers can be installed on supported notebook GPUs, but the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes describe NVIDIA's package as a reference driver under its Notebook Driver Program and warn that laptop makers may not offer technical support for problems caused by using it. They also suggest confirming the notebook has a supported GPU and backing up your system configuration before installing.",
+        "NVIDIA lists two exceptions that matter here: notebooks with Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included. Its laptops page also says to check with the laptop manufacturer about support for specific NVIDIA technologies. If anything misbehaves after NVIDIA's driver, reinstall the one from the laptop maker's support page. To see how these laptop chips line up against desktop cards, see our [laptop GPU vs desktop equivalents](/laptop-gpu-equivalents/) chart."
+      ]
+    },
+    {
+      "h": "Which Windows Versions Do RTX 3070 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. At the time of writing, NVIDIA's lookup listed Windows 10 64-bit and Windows 11 for driver 621.47, and the Release 620 release notes name the same two. The notes add that products based on the NVIDIA Ampere architecture, which covers every RTX 3070 model, need Windows 10 April 2018 Update (version 1803) or later.",
+        "Both RTX 30 Series menus still offer Windows 7 64-bit, plus Linux 64-bit, Linux aarch64 and FreeBSD x64, in the Operating System list. Current Windows packages are built for Windows 10 and 11 only, so a Windows 7 result will be an older driver. For Linux, NVIDIA's Drivers page notes that many distributions package the NVIDIA driver themselves and that this version may work better with the rest of the distribution than NVIDIA's own package."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 3070?",
+      "body": [
+        "NVIDIA says Game Ready Drivers provide the best possible gaming experience for all major games, with its driver team testing games from early access through each DLC. It says Studio Drivers provide the best possible experience for key creative applications, after extensive testing across the top creative apps. Its Drivers page states that both types are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "An RTX 3070 used mainly for gaming fits Game Ready; one used mainly for video editing, 3D rendering or streaming fits Studio. The two often carry the same version number: at the time of writing, the three newest releases in the search, 621.47, 621.40 and 621.14, were each available as both a Game Ready and a Studio Driver. You can change types later by choosing the other Download Type or switching in the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App Work With the RTX 3070?",
+      "body": [
+        "Yes. NVIDIA's NVIDIA App system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, which takes in all four RTX 3070 models, on Windows 10 or Windows 11 with 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's FAQ says the app keeps your PC updated with Game Ready and Studio drivers, and that NVIDIA recommends it for downloading drivers. Signing in to an NVIDIA account is optional and, according to the FAQ, is for redeeming bundles and rewards.",
+        "The app shows what's new and what's fixed for each driver. NVIDIA's release highlights say it can also roll back to the previously installed driver, an option that appears after your next driver installation. Our [NVIDIA App guide](/nvidia-app/) walks through setup."
+      ]
+    },
+    {
+      "h": "Will Windows Update Install an RTX 3070 Driver?",
+      "body": [
+        "Usually, yes. Microsoft says driver updates for most hardware, including video cards, are downloaded and installed automatically through Windows Update, so an RTX 3070 typically gets a working driver on a fresh Windows install. That driver is not necessarily NVIDIA's newest Game Ready or Studio release, and Windows Update does not add the NVIDIA App.",
+        "If you download a driver yourself, Microsoft says to get it from the device manufacturer's site and to avoid downloading drivers from other websites. For an RTX 3070, that means NVIDIA, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes give similar advice: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 3070 Driver?",
+      "body": [
+        "A normal update can be installed straight over the old driver. A clean reinstall is worth doing when the current driver crashes, shows a black screen or will not install. NVIDIA's release notes say that uninstalling its driver through Windows Device Manager is not supported and may leave associated files or applications behind, and recommend Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the correct RTX 3070 driver first, using the table above, so you have it ready.",
+        "Remove the NVIDIA graphics driver from Add and Remove Programs, not Device Manager.",
+        "Restart the PC.",
+        "Run the installer you downloaded, then restart again.",
+        "If problems continue, many users try Display Driver Uninstaller, a third-party tool NVIDIA does not make or support; our [how to use DDU](/how-to-use-ddu/) guide explains it."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 3070 Driver?",
+      "body": [
+        "Microsoft's support page describes Device Manager's rollback: sign in with administrator permissions, right-click the device, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason and restart if prompted. NVIDIA's release notes advise against that for its graphics drivers, saying the Windows rollback feature will not reliably restore all the previous driver files.",
+        "NVIDIA's recommended route is to remove the current driver in Add and Remove Programs and then install the older version with its setup program. Earlier RTX 3070 drivers appear further down the same search results, and the NVIDIA App can return to the driver installed before the current one. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each method."
+      ]
+    },
+    {
+      "h": "RTX 3070 Driver Problems in NVIDIA's Release Notes",
+      "body": [
+        "These issues documented by NVIDIA can look like a broken RTX 3070 driver:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 3070: NVIDIA says a corrupt Windows WMI service can cause this and must be repaired before the driver installs.",
+        "Desktop package on a laptop or the other way round: desktop RTX 3070 and 3070 Ti cards belong under GeForce RTX 30 Series, the Laptop GPUs under GeForce RTX 30 Series (Notebooks).",
+        "Not enough disk space: NVIDIA says installation needs roughly 1.5 times the download size.",
+        "Only two monitors working: NVIDIA says an RTX 30 Series GPU may be limited to two HDMI or DisplayPort displays at once when driving a DSC display wider than 5120 pixels or one that needs high clock bandwidth, such as 3840x2160 at 160 Hz. Otherwise NVIDIA's specs list 4 monitors for the desktop RTX 3070 and RTX 3070 Ti.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing offline, can be ignored and does not affect the installation.",
+        "Laptop-specific glitches after NVIDIA's reference driver: reinstall the laptop maker's certified driver."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using the desktop series for a laptop", "RTX 3070 and 3070 Ti Laptop GPUs are under GeForce RTX 30 Series (Notebooks). The desktop series returns the desktop file."],
+    ["Treating the 3070 Ti Laptop GPU as a desktop 3070", "NVIDIA lists the same 5888 CUDA cores for both, but the Laptop GPU still needs the notebook package and its own product entry."],
+    ["Looking for an LHR or brand-specific entry", "There is none. LHR cards and partner cards use the standard GeForce RTX 3070 or GeForce RTX 3070 Ti entry."],
+    ["Uninstalling through Device Manager", "NVIDIA says this is not supported and may leave files and applications behind. Use Add and Remove Programs."],
+    ["Rolling back in Device Manager", "NVIDIA says Windows rollback will not reliably restore all previous driver files. Uninstall and install the older driver, or use the NVIDIA App's rollback."],
+    ["Downloading from driver sites", "Microsoft says to use the manufacturer's official site, and NVIDIA says to use trusted sources: NVIDIA, the NVIDIA App or your PC or laptop maker."]
+  ],
+  "bottomLine": "For a desktop RTX 3070 or RTX 3070 Ti, choose GeForce, then GeForce RTX 30 Series, then the exact card in NVIDIA's driver search. For a laptop, choose GeForce RTX 30 Series (Notebooks) and GeForce RTX 3070 Laptop GPU or GeForce RTX 3070 Ti Laptop GPU. Select Windows 11 or Windows 10 64-bit and Game Ready or Studio, or let the NVIDIA App handle updates. Keep the laptop maker's certified driver as a fallback on a notebook, and uninstall or roll back the way NVIDIA describes rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where do I download RTX 3070 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 30 Series and GeForce RTX 3070 or RTX 3070 Ti for a desktop card, or GeForce RTX 30 Series (Notebooks) and the matching Laptop GPU for a laptop. Laptop owners can also use their laptop maker's support page."},
+    {"q": "Do the RTX 3070 and RTX 3070 Ti use the same driver?", "a": "Yes. They have separate entries in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads, and both are on the current release notes' supported list."},
+    {"q": "Is the RTX 3070 Laptop GPU driver different from the desktop one?", "a": "Yes. Laptop GPUs use NVIDIA's notebook package, found under GeForce RTX 30 Series (Notebooks), while desktop cards use the desktop package under GeForce RTX 30 Series. The version number is the same."},
+    {"q": "Is there a separate driver for an LHR RTX 3070?", "a": "No. NVIDIA's driver search has no LHR entry; LHR cards use the GeForce RTX 3070 or GeForce RTX 3070 Ti product like any other card of that model."},
+    {"q": "Do RTX 3070 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10. NVIDIA's current driver lists Windows 10 64-bit and Windows 11, and its release notes say Ampere GPUs such as the RTX 3070 need Windows 10 version 1803 or later."},
+    {"q": "Should I use Game Ready or Studio drivers on an RTX 3070?", "a": "Game Ready if you mostly play games, Studio if you mostly use creative applications. NVIDIA says both are WHQL-certified, and you can switch later."},
+    {"q": "Does the NVIDIA App support the RTX 3070?", "a": "Yes. NVIDIA's system requirements for the app list GeForce RTX 20, 30, 40 and 50 Series GPUs on Windows 10 and 11. It can install Game Ready or Studio drivers and roll back to the previously installed driver."},
+    {"q": "Should I install NVIDIA's driver or the laptop maker's on an RTX 3070 laptop?", "a": "Either can work. NVIDIA's notebook driver supports both RTX 3070 Laptop GPUs, but NVIDIA says the laptop maker provides certified drivers for your specific notebook and recommends checking with the maker. If something laptop-specific stops working, go back to the maker's driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Download Type options, Game Ready and Studio descriptions, WHQL note, No Drivers Found message, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 30 Series and GeForce RTX 30 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 3070, RTX 3070 Ti, RTX 3070 Laptop GPU and RTX 3070 Ti Laptop GPU (Game Ready and Studio Drivers 621.47, 621.40 and 621.14, file names, file size, supported operating systems, notebook notes and exceptions)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, supported OS, Ampere Windows requirement, Notebook Driver Program, driver security, installation steps, disk space, WMI, rollback and uninstall guidance, RTX 30 Series display limit)",
+    "NVIDIA: GeForce RTX 3070 family product page and full specs (RTX 3070 and RTX 3070 Ti, LHR note)",
+    "NVIDIA: GeForce RTX 30 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-3060-drivers", "laptop-gpu-equivalents", "how-to-use-ddu"]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "gtx-1060-drivers",
+  "published": "2026-12-26",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1060 Drivers: 1 Entry for 3GB and 6GB, Security-Only Now",
+  "h1": "GTX 1060 Drivers: Download, Install and Fix",
+  "query": "gtx 1060 drivers",
+  "description": "GTX 1060 drivers now arrive as security updates only: one entry covers 3GB and 6GB cards, another covers laptops. Which to pick, install and rollback.",
+  "dek": "What to select in NVIDIA's driver search for a GTX 1060 3GB, 6GB or laptop GPU, what NVIDIA's switch of Pascal cards to security update drivers means in practice, supported Windows versions, the NVIDIA App, clean installs and going back to an older driver.",
+  "quickAnswer": "In NVIDIA's driver search choose GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1060 and Windows 11 or Windows 10 64-bit. There is only one GTX 1060 entry in each menu, so the 3GB and 6GB cards share it. At the time of writing the newest result was GeForce Security Update Driver 582.78, dated 30 September 2026 (912.74 MB), for both desktop and laptop. NVIDIA describes it as a security update for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers; the last Game Ready driver the search listed for the GTX 1060 was 581.80 from 4 November 2025.",
+  "intro": [
+    "The GeForce GTX 1060 was one of the most common Pascal GPUs, sold as 3GB and 6GB desktop cards and built into many gaming laptops. NVIDIA still publishes drivers for it, but they are no longer the Game Ready drivers advertised for RTX cards. Since late 2025 the GTX 1060 has been on a separate track of GeForce Security Update drivers from the Release 580 branch, so a newer Game Ready download will not list it. This guide covers what to choose in the search, which driver you get today, which Windows versions it supports, and how to install, clean up and roll back.",
+    "Our [NVIDIA drivers](/nvidia-drivers/) overview covers the wider picture, including Windows Update, and [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) has the general routine for any GeForce card. Every version number and date on this page was read from NVIDIA's driver lookup and release notes at the time of writing, on 26 December 2026, so check the search for anything newer."
+  ],
+  "stepsHeading": "How to Download and Install a GTX 1060 Driver, Step by Step",
+  "steps": [
+    {
+      "h": "Check the GPU name and the type of PC",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. A GTX 1060 shows as NVIDIA GeForce GTX 1060, sometimes with 3GB or 6GB after it. Whether the card is 3GB or 6GB does not change the download, but whether the PC is a desktop or a laptop does. Not sure which GPU you have? See [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Choose the series and product in NVIDIA's search",
+      "body": [
+        "On NVIDIA's GeForce Drivers page, use the manual search boxes labeled Select Product Category, Select Product Series and Select Product. Pick GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop. In the product list choose GeForce GTX 1060; there is no separate 3GB, 6GB or Max-Q option. Set the operating system to Windows 11 or Windows 10 64-bit and your language, then start the search."
+      ]
+    },
+    {
+      "h": "Take the top Security Update Driver",
+      "body": [
+        "The first result is labeled GeForce Security Update Driver. At the time of writing that was 582.78, dated 30 September 2026 and WHQL-certified, followed by 582.66 (16 June 2026), 582.53 (19 May 2026) and 582.28 (28 January 2026). Game Ready drivers appear only further down the list, ending at 581.80. Install the newest security update unless you need an older build for a specific reason."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "The desktop download is named 582.78-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop one 582.78-notebook-win10-win11-64bit-international-dch-whql.exe; both are listed at 912.74 MB. NVIDIA says to allow about 1.5 times the download size in free disk space for extracted and temporary files, roughly 1.4 GB here. Run the file, accept or change the extraction folder, and when the NVIDIA Installer opens click Agree and Continue and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm the version",
+      "body": [
+        "Restart if the installer asks you to. Then check the installed version on the Driver tab of the GTX 1060's Properties in Device Manager, or under System Information in NVIDIA Control Panel."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Is the GTX 1060 still getting Game Ready drivers?",
+      "body": [
+        "No. NVIDIA announced in a July 2025 GeForce News post that after a final Game Ready Driver release in October 2025, GeForce GPUs based on Maxwell, Pascal and Volta would move to quarterly security updates for the next three years, through October 2028. The GTX 1060 is a Pascal GPU. The 582.78 release notes put it this way: NVIDIA has released a software security update display driver for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers, and this release is only for Maxwell, Volta and Pascal-based GeForce GPUs.",
+        "You can see the cut-off in NVIDIA's own support tables. The 582.78 notes list GeForce GTX 1060 6GB, GTX 1060 3GB and GTX 1060 desktop cards plus GeForce GTX 1060 for notebooks. The notes for Game Ready driver 621.47, the newest Game Ready release at the time of writing, list nothing older than the Turing GTX 16 cards on desktop and laptop.",
+        "As for what the security drivers change, the 582.78 notes list no fixed gaming bugs or general bugs and say the update addresses issues that may lead to multiple security impacts. Install them to stay patched, not for new game optimizations."
+      ],
+      "table": {
+        "caption": "Newest GTX 1060 drivers in NVIDIA's search at the time of writing (Windows 11 and Windows 10 64-bit, desktop and laptop)",
+        "head": ["Version", "Date", "Type"],
+        "rows": [
+          ["582.78", "30 September 2026", "GeForce Security Update Driver"],
+          ["582.66", "16 June 2026", "GeForce Security Update Driver"],
+          ["582.53", "19 May 2026", "GeForce Security Update Driver"],
+          ["582.28", "28 January 2026", "GeForce Security Update Driver"],
+          ["581.80", "4 November 2025", "GeForce Game Ready Driver"],
+          ["581.57", "14 October 2025", "GeForce Game Ready Driver and NVIDIA Studio Driver"]
+        ]
+      }
+    },
+    {
+      "h": "GTX 1060 3GB, 6GB or laptop: which entry do you pick?",
+      "body": [
+        "NVIDIA's search has one GeForce GTX 1060 entry under GeForce 10 Series and one under GeForce 10 Series (Notebooks). Both 3GB and 6GB desktop cards use the desktop entry; the release notes list the 6GB, 3GB and plain GTX 1060 as supported desktop products, so any desktop variant is covered by the same package.",
+        "For a laptop, use the notebook entry. NVIDIA's notes and search list a single laptop model, GeForce GTX 1060 for notebooks, with no separate Max-Q line, so a GTX 1060 Max-Q laptop also uses that entry. Both entries returned version 582.78 at the time of writing, but they deliver different files: the desktop package for desktops and the notebook package for laptops."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search entries for GTX 1060 models",
+        "head": ["Your GPU", "Product Series", "Product", "Installer"],
+        "rows": [
+          ["GTX 1060 6GB desktop card", "GeForce 10 Series", "GeForce GTX 1060", "Desktop package"],
+          ["GTX 1060 3GB desktop card", "GeForce 10 Series", "GeForce GTX 1060", "Desktop package"],
+          ["GTX 1060 laptop GPU (including Max-Q designs)", "GeForce 10 Series (Notebooks)", "GeForce GTX 1060", "Notebook package"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows versions does the GTX 1060 driver support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. The 582.78 download details list Windows 10 64-bit and Windows 11, and the release notes name Microsoft Windows 11 and Windows 10 64-bit, with Windows 10 support starting at version 1803.",
+        "Older systems are stuck on older drivers. At the time of writing NVIDIA's search returned GeForce Security Update Driver 475.14 from 9 July 2024 as the newest GTX 1060 driver for Windows 7 64-bit, for both desktop and laptop, and Game Ready driver 391.35 from 27 March 2018 for Windows 10 32-bit. To keep receiving security fixes the PC needs 64-bit Windows 10 or Windows 11."
+      ]
+    },
+    {
+      "h": "Is there a GTX 1060 Studio driver?",
+      "body": [
+        "Not a current one. NVIDIA's drivers page describes Game Ready drivers as the choice for day-of-launch support for new games and Studio drivers as the choice for creators who put reliability first, adding that either can run games and creative apps. For the GTX 1060, the newest NVIDIA Studio Driver in the search at the time of writing was 581.57 from 14 October 2025, released alongside the Game Ready version of the same number.",
+        "Since then every new GTX 1060 driver has been a Security Update Driver from the same Release 580 branch, and it has newer security fixes than that last Studio build. The newest Security Update Driver carries newer security fixes than the last Studio build."
+      ]
+    },
+    {
+      "h": "Can the NVIDIA App update a GTX 1060?",
+      "body": [
+        "NVIDIA does not list GTX cards for it. The NVIDIA App system requirements page names GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2 GB of system memory, 600 MB of disk space and a GeForce 551.52 driver or later.",
+        "So the manual driver search is the supported way to keep a GTX 1060 current. NVIDIA has said Pascal updates arrive quarterly, so checking the search every few months is enough. More on the app itself is in our [NVIDIA App guide](/nvidia-app/)."
+      ]
+    },
+    {
+      "h": "GTX 1060 laptops: NVIDIA's driver or the laptop maker's?",
+      "body": [
+        "NVIDIA's notebook package is a reference driver under its Notebook Driver Program and can be installed on supported laptop GPUs, which include the GeForce GTX 1060 for notebooks. NVIDIA also says the laptop maker provides certified drivers for your specific notebook on its website, recommends checking with the maker for updates, and notes that makers may not support problems caused by using NVIDIA's driver.",
+        "Before you install, NVIDIA advises confirming the GPU is on the supported list and backing up your current system configuration. Compare the laptop maker's newest graphics driver with NVIDIA's newest security update and keep the maker's driver on hand in case something laptop-specific, such as switching between the integrated and GTX 1060 graphics, stops working. The integrated GPU's driver matters too; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "When is a clean install worth it?",
+      "body": [
+        "For routine updates, just run the new installer over the current driver. Remove the old driver first only when an installation fails or problems such as crashes or a black screen began right after an update.",
+        "NVIDIA's release notes say uninstalling the driver through Device Manager may not remove associated files or applications, and recommend Add and Remove Programs instead. For a more thorough cleanup, Display Driver Uninstaller is a popular third-party tool not made by NVIDIA; our [how to use DDU](/how-to-use-ddu/) guide explains it."
+      ]
+    },
+    {
+      "h": "How do you roll back a GTX 1060 driver?",
+      "body": [
+        "NVIDIA advises against the Windows rollback feature for its graphics drivers because it will not reliably restore all the previous driver files. Instead, remove the current driver with Add and Remove Programs, then run the installer of the older version. For a GTX 1060 those older installers sit in the same search results, such as 582.66, or 581.80 if you want the final Game Ready driver.",
+        "Microsoft's Device Manager method is still there if you need it: open the GPU's Properties, go to the Driver tab, choose Roll Back Driver, pick a reason and confirm with Yes. Microsoft says you must be signed in with administrator permissions. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers every option in detail."
+      ]
+    },
+    {
+      "h": "GTX 1060 driver will not install or the card shows an error",
+      "body": [
+        "Work through these checks:"
+      ],
+      "list": [
+        "Desktop or laptop: GeForce 10 Series is for desktop cards and GeForce 10 Series (Notebooks) for laptops. The wrong menu gives you the wrong package.",
+        "Driver type: a Game Ready driver newer than 581.80, such as 621.47, does not list the GTX 1060. Use the newest Security Update Driver from the search.",
+        "Windows version: current GTX 1060 drivers need Windows 11 or 64-bit Windows 10, version 1803 or later.",
+        "Disk space: allow about 1.5 times the download, roughly 1.4 GB for 582.78.",
+        "If the installer says Install failed or Install Failed, could not find compatible graphics hardware even though the GTX 1060 is present, NVIDIA's notes say a corrupt WMI service can cause it, and the WMI service must be repaired before the driver will install.",
+        "If Device Manager shows Code 43, Microsoft explains that one of the drivers controlling the device reported that it failed. Microsoft suggests reinstalling the driver and otherwise contacting the hardware maker; for a GTX 1060, uninstall the NVIDIA driver through Add and Remove Programs, restart and install it again.",
+        "On a laptop, try the laptop maker's certified graphics driver.",
+        "If problems persist, clean everything out with [DDU](/how-to-use-ddu/) and reinstall the newest security driver."
+      ]
+    },
+    {
+      "h": "Should you upgrade from a GTX 1060 because of driver support?",
+      "body": [
+        "Not because of security. NVIDIA has said Pascal GeForce GPUs receive security updates through October 2028, so a GTX 1060 stays patched until then. What ended in 2025 is game-specific optimization and fixes for new titles. If you are weighing a replacement, our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) guide lines up older GeForce cards with current ones, and the [GTX 1050 Ti drivers](/gtx-1050-ti-drivers/) page covers the smaller Pascal card on the same driver track."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Looking for separate GTX 1060 3GB and 6GB downloads", "NVIDIA's search has a single GeForce GTX 1060 entry per menu, and the same desktop package supports the 3GB, 6GB and other desktop variants."],
+    ["Installing the newest Game Ready driver for RTX cards", "Game Ready drivers after 581.80 no longer list the GTX 1060. The driver search gives you the GeForce Security Update Driver instead."],
+    ["Choosing GeForce 10 Series for a GTX 1060 laptop", "Laptop GTX 1060 GPUs, Max-Q designs included, belong under GeForce 10 Series (Notebooks), which returns the notebook package."],
+    ["Waiting for the NVIDIA App to offer an update", "NVIDIA's App requirements list only GeForce RTX 20 to 50 Series GPUs. Check the manual search for new security drivers."],
+    ["Using Roll Back Driver as the first fix", "NVIDIA says Windows rollback does not reliably restore all the previous driver files. Remove the driver with Add and Remove Programs, then install the older version."]
+  ],
+  "bottomLine": "For any GTX 1060, 3GB, 6GB or laptop, use NVIDIA's driver search: GeForce, then GeForce 10 Series for a desktop or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1060 and Windows 11 or Windows 10 64-bit. At the time of writing the newest result was GeForce Security Update Driver 582.78 from 30 September 2026. Game Ready support ended with 581.80, but NVIDIA has committed to Pascal security updates through October 2028, so keep installing them and roll back by uninstalling and running an older installer if one causes trouble.",
+  "faqs": [
+    {"q": "Where can I download GTX 1060 drivers?", "a": "From NVIDIA's driver search on its GeForce Drivers page. Select GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1060 and Windows 11 or Windows 10 64-bit."},
+    {"q": "What is the latest driver for the GTX 1060?", "a": "At the time of writing NVIDIA's search listed GeForce Security Update Driver 582.78, released 30 September 2026, for both desktop and laptop GTX 1060 GPUs. Check the search for a newer release."},
+    {"q": "Is there a different driver for the GTX 1060 3GB and 6GB?", "a": "No. NVIDIA's search has one GeForce GTX 1060 product entry, and its release notes list the GTX 1060 6GB, GTX 1060 3GB and GTX 1060 as supported by the same desktop driver."},
+    {"q": "Does NVIDIA still support the GTX 1060?", "a": "Yes, with security updates. NVIDIA said Pascal GPUs would get quarterly security updates through October 2028 after a final Game Ready driver in October 2025, so the GTX 1060 no longer gets Game Ready drivers."},
+    {"q": "What was the last Game Ready driver for the GTX 1060?", "a": "The newest Game Ready driver NVIDIA's search listed for the GTX 1060 at the time of writing was 581.80 from 4 November 2025. Every later GTX 1060 driver is a Security Update Driver."},
+    {"q": "Which driver does a GTX 1060 Max-Q laptop need?", "a": "NVIDIA lists no separate Max-Q entry. Choose GeForce 10 Series (Notebooks) and GeForce GTX 1060, which returns the notebook package, or use your laptop maker's certified driver."},
+    {"q": "Does the GTX 1060 work with Windows 11?", "a": "Yes. The current 582.78 security driver lists Windows 11 and Windows 10 64-bit, and NVIDIA's search returns the same version for both."},
+    {"q": "Can I still get a GTX 1060 driver for Windows 7?", "a": "Only an older one. At the time of writing the newest GTX 1060 result for Windows 7 64-bit was security driver 475.14 from July 2024; current 582-series drivers need Windows 10 64-bit or Windows 11."}
+  ],
+  "sources": [
+    "NVIDIA: driver search lookup data on nvidia.com, product lists for GeForce 10 Series and GeForce 10 Series (Notebooks), and results for GeForce GTX 1060 (desktop and notebook) on Windows 11, Windows 10 64-bit, Windows 10 32-bit and Windows 7 64-bit",
+    "NVIDIA: GeForce Security Update Driver 582.78 download details, desktop and notebook (supported products, OS list, file size, release notes text)",
+    "NVIDIA: Release 580 Driver for Windows, Version 582.78 release notes (supported desktop and notebook GPUs, supported OS, Notebook Driver Program, fixed issues, disk space, installation, rollback, uninstall and WMI guidance)",
+    "NVIDIA: Release 580 Driver for Windows, Version 581.80 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA GeForce News: Mafia: The Old Country Game Ready driver article (Maxwell, Pascal and Volta move to quarterly security updates through October 2028)",
+    "NVIDIA: GeForce drivers page (manual driver search, Game Ready vs Studio guidance)",
+    "NVIDIA: NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Error codes in Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "gtx-1050-ti-drivers", "old-nvidia-gpu-equivalents", "how-to-use-ddu", "gtx-1650-drivers"]
+}
