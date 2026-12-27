@@ -1,0 +1,196 @@
+{
+  "slug": "rtx-5080-drivers",
+  "published": "2026-12-27",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 5080 Drivers: 2 NVIDIA Menus for Desktop and Laptop GPU",
+  "h1": "RTX 5080 Drivers: The Right NVIDIA Download for the Desktop Card or Laptop GPU",
+  "query": "rtx 5080 drivers",
+  "description": "2 NVIDIA driver menus cover the RTX 5080: one for the desktop card, one for the Laptop GPU. Which to pick, the first supported driver, Studio and rollback.",
+  "dek": "What to select in NVIDIA's driver search for a desktop GeForce RTX 5080 and an RTX 5080 Laptop GPU, which driver release first supported each, Game Ready vs Studio, the NVIDIA App, Windows support, laptop maker drivers, clean installs and rolling back.",
+  "quickAnswer": "Open NVIDIA's Manual Driver Search and set Product Type to GeForce. A desktop graphics card goes under Product Series GeForce RTX 50 Series, Product NVIDIA GeForce RTX 5080. A gaming laptop goes under GeForce RTX 50 Series (Notebooks), Product NVIDIA GeForce RTX 5080 Laptop GPU. Choose Windows 11 or Windows 10 64-bit, then Game Ready for gaming or Studio for creative apps. NVIDIA's release notes say RTX 5080 support arrived with the Release 570 drivers: version 572.16 for the desktop card and 572.83 for RTX 5080 notebooks, so NVIDIA lists nothing older for it. The NVIDIA App can handle downloads and updates for you, and on a laptop the maker's certified driver remains the fallback.",
+  "intro": [
+    "The GeForce RTX 5080 comes in two forms that need different NVIDIA packages: the desktop graphics card and the RTX 5080 Laptop GPU fitted to gaming notebooks. Both are NVIDIA Blackwell GPUs, but NVIDIA's driver search puts them in separate Product Series lists, and the product names carry an NVIDIA prefix, so you are looking for NVIDIA GeForce RTX 5080 rather than GeForce RTX 5080. Pick the wrong series and you either get No Drivers Found or a package built for the other kind of PC.",
+    "Below are the exact menu choices for each version, the first driver release that supported each, how Game Ready and Studio differ, where the NVIDIA App comes in, which Windows versions the current driver supports, when laptop owners should stick with the maker's driver, and how NVIDIA says to clean install and roll back. Our [NVIDIA drivers](/nvidia-drivers/) guide covers GeForce drivers in general, and the [RTX 5070 drivers](/rtx-5070-drivers/) page does the same job for the next model down."
+  ],
+  "stepsHeading": "How to Download and Install RTX 5080 Drivers",
+  "steps": [
+    {
+      "h": "Confirm whether it is the desktop RTX 5080 or the Laptop GPU",
+      "body": [
+        "Right-click the Start button, open Device Manager and expand Display adapters. The desktop card shows as NVIDIA GeForce RTX 5080, while a notebook adds Laptop GPU to the end. On a fresh Windows install with no NVIDIA driver yet, Windows may show a basic display adapter instead; in that case check the card's box or the laptop's spec sheet, or try the other methods in [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/)."
+      ]
+    },
+    {
+      "h": "Set the product menus in NVIDIA's Manual Driver Search",
+      "body": [
+        "Go to the Drivers page on nvidia.com and scroll to Manual Driver Search. Choose GeForce as the Product Type. For a desktop card, choose GeForce RTX 50 Series and then NVIDIA GeForce RTX 5080. For a laptop, choose GeForce RTX 50 Series (Notebooks) and then NVIDIA GeForce RTX 5080 Laptop GPU. Both lists also contain RTX 5090 entries, so check the number before moving on."
+      ]
+    },
+    {
+      "h": "Pick Windows and the driver type",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit; the RTX 50 Series lists have no 32-bit Windows option. Keep the Windows Driver Type on DCH, then choose Game Ready Driver or Studio Driver under Download Type, or All to list both, and click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download the package and run the installer",
+      "body": [
+        "At the time of writing, NVIDIA's search returned version 621.47, released 1 December 2026, as the newest Game Ready and Studio driver for both the RTX 5080 and the RTX 5080 Laptop GPU, at 1.04 GB. Check the file name before running it: the desktop package contains desktop-win10-win11, the laptop one notebook-win10-win11, and the Studio version of either adds nsd. NVIDIA's release notes say to allow about 1.5 times the download size in free disk space. Run the file, accept or change the extraction folder, click Agree and Continue in the NVIDIA Installer and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and confirm the driver",
+      "body": [
+        "Reboot when asked. Device Manager should now list NVIDIA GeForce RTX 5080 (or RTX 5080 Laptop GPU) by name. For later releases, use the NVIDIA App's Drivers tab or repeat the search; [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) explains each method."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Entry Is Your RTX 5080?",
+      "body": [
+        "There are exactly two RTX 5080 entries in NVIDIA's lookup, one in each RTX 50 Series list. The series is what decides the package: at the time of writing, the desktop entry returned files named desktop and the laptop entry returned files named notebook, with the same version number and release date on both. If the search answers No Drivers Found, NVIDIA's page asks you to select a different combination, which usually means the desktop product was paired with the Notebooks series or the other way round."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for the RTX 5080",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product", "Package"],
+        "rows": [
+          ["RTX 5080 (desktop card)", "GeForce", "GeForce RTX 50 Series", "NVIDIA GeForce RTX 5080", "Desktop"],
+          ["RTX 5080 Laptop GPU", "GeForce", "GeForce RTX 50 Series (Notebooks)", "NVIDIA GeForce RTX 5080 Laptop GPU", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Minimum Driver for an RTX 5080?",
+      "body": [
+        "NVIDIA's current Release 620 notes do not name a minimum driver for Blackwell GPUs, but its older release notes show where support began. The notes for version 572.16, a Release 570 driver, say it adds support for the GeForce RTX 5090 and GeForce RTX 5080, and list the RTX 5080 among the new GPUs supported in Release 570. NVIDIA's search agrees: the oldest driver it lists for the desktop RTX 5080 is 572.16, dated 30 January 2025.",
+        "Laptops came later. The 572.83 release notes say that driver adds support for GeForce RTX 5090, 5080 and 5070 Ti notebooks, and the oldest driver NVIDIA's search lists for the RTX 5080 Laptop GPU is 572.83, dated 18 March 2025. Install a current package rather than relying on a driver left over from an older graphics card."
+      ]
+    },
+    {
+      "h": "RTX 5080 Desktop vs RTX 5080 Laptop GPU",
+      "body": [
+        "The shared name hides two quite different chips. NVIDIA's product pages list the figures below; the laptop version has fewer CUDA cores and a clock range that depends on the notebook's design. Our [RTX 5080 Laptop GPU equivalent](/rtx-5080-laptop-gpu-equivalent/) page puts the laptop chip in desktop terms, and the desktop [RTX 5080](/gear/rtx-5080/) card's 850 W required system power is covered in [best PSU for RTX 5080](/best-psu-for-rtx-5080/). NVIDIA's spec table marks Game Ready Drivers, Studio Drivers and the NVIDIA App as supported on the desktop card."
+      ],
+      "table": {
+        "caption": "RTX 5080 specs from NVIDIA's product pages",
+        "head": ["", "RTX 5080 (desktop)", "RTX 5080 Laptop GPU"],
+        "rows": [
+          ["CUDA cores", "10752", "7680"],
+          ["Memory", "16 GB GDDR7, 256-bit", "16 GB GDDR7, 896 GB/s"],
+          ["Boost clock", "2.62 GHz", "1500 - 2287 MHz"],
+          ["AI TOPS", "1801", "1334"],
+          ["Total graphics power", "360 W", "Not listed"],
+          ["Required system power", "850 W", "Not applicable"],
+          ["NVENC encoders", "2x ninth gen", "Not listed"],
+          ["Driver package", "Desktop", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 5080 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. The 621.47 release notes list those two systems only, and a footnote sets the Windows 10 floor at version 1803. The driver lookup returns the same pair for both RTX 50 Series lists, with no Windows 7 or 32-bit choice, and the download details for each RTX 5080 package list Windows 10 64-bit and Windows 11.",
+        "Linux 64-bit, Linux aarch64 and FreeBSD x64 also appear in the Operating System menu. For Linux, NVIDIA's Drivers page notes that many distributions ship their own packages of the NVIDIA driver, which may fit the rest of the distribution better than NVIDIA's official package."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 5080?",
+      "body": [
+        "NVIDIA's Drivers page says Game Ready Drivers provide the best possible gaming experience for all major games, while Studio Drivers provide the best possible experience for key creative applications, and that both are certified by Microsoft's Windows Hardware Quality Labs. An RTX 5080 used mainly for games suits Game Ready; one used mainly for editing, 3D or other creative software suits Studio.",
+        "Right now the choice is less about version than focus. At the time of writing, the newest Game Ready and Studio drivers for both RTX 5080 entries were version 621.47, released the same day. The Studio notes for that version list creative apps it supports, such as Autodesk Maya, Adobe Premiere Pro and FFmpeg updates, and fixes for performance regressions in Arnold and V-Ray, while the Game Ready notes focus on new games such as Path of Exile 2. You can switch tracks at any time by installing the other type."
+      ]
+    },
+    {
+      "h": "Can the NVIDIA App Update RTX 5080 Drivers?",
+      "body": [
+        "Yes. NVIDIA's system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's app page says it downloads the latest GeForce Game Ready and NVIDIA Studio Drivers, and the RTX 5080 product page describes it as a way to keep your PC up to date with the latest NVIDIA drivers. The 621.47 release notes list NVIDIA App version 11.0.9.585 among the bundled software.",
+        "The app also offers a driver rollback. NVIDIA's release highlights say it can roll back to the previously installed driver, an option that becomes available after your next driver install. See our [NVIDIA App guide](/nvidia-app/) for setup and the Drivers tab."
+      ]
+    },
+    {
+      "h": "RTX 5080 Laptop GPU: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "Either can be used. The RTX 5080 Laptop GPU is on the supported notebook list in the current release notes, and NVIDIA's lookup offers it the same Game Ready and Studio releases as the desktop card. But NVIDIA's notebook download notes say the laptop maker provides certified drivers for your specific notebook on its website and recommend checking with the maker for updates. The release notes describe NVIDIA's package as a reference driver under its Notebook Driver Program and warn that laptop makers may not provide technical support for problems caused by it.",
+        "The notebook download notes also list exceptions: notebooks with Hybrid Power technology are not supported, NVIDIA Optimus notebooks are, and Fujitsu notebooks are not included. Before installing, the release notes say to check that your notebook has a supported GPU and recommend backing up your system configuration. If laptop-specific features misbehave after NVIDIA's driver, go back to the package on the maker's support page."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install RTX 5080 Drivers?",
+      "body": [
+        "It can. Microsoft says driver updates for most hardware are downloaded and installed automatically through Windows Update, with video cards among the devices it names, so a new RTX 5080 system may already have a working NVIDIA driver. It may not be the newest Game Ready or Studio release, though, and the NVIDIA App is a separate download.",
+        "For manual downloads, Microsoft's instructions are to get drivers from the device manufacturer's site. For an RTX 5080 that means nvidia.com, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes give similar advice: only download or execute programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How to Clean Install an RTX 5080 Driver",
+      "body": [
+        "Installing a new RTX 5080 driver over the old one is the normal way to update, so save a clean install for real problems such as a failed install, crashes or a black screen. NVIDIA's release notes say that uninstalling its driver from Device Manager may not remove associated files or applications, and recommend Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the RTX 5080 driver you want to install before removing anything.",
+        "Uninstall the NVIDIA graphics driver from Add and Remove Programs, as NVIDIA recommends, not from Device Manager.",
+        "Restart the PC.",
+        "Run the new package and restart again when it finishes.",
+        "If the problem persists, some users turn to Display Driver Uninstaller, a third-party tool NVIDIA neither makes nor supports; see [how to use DDU](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How to Roll Back an RTX 5080 Driver",
+      "body": [
+        "Microsoft documents a Device Manager rollback: open the device's Properties, select the Driver tab, choose Roll Back Driver, pick a reason, confirm with Yes and restart if prompted, signed in with administrator permissions. NVIDIA's release notes advise against using the Windows rollback feature for its graphics drivers, saying it will not reliably restore all the previous driver files.",
+        "NVIDIA's method is to remove the current driver with Add and Remove Programs and then run the older driver's setup. NVIDIA's search keeps older releases for both RTX 5080 entries; at the time of writing, the two Game Ready releases before 621.47 were 621.40 and 621.14. The NVIDIA App's rollback to the previously installed driver is the quicker route. Our guide to [rolling back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) has the full steps."
+      ]
+    },
+    {
+      "h": "RTX 5080 Driver Problems in NVIDIA's Documentation",
+      "body": [
+        "These messages and limits come from NVIDIA's own documents and can look like a faulty RTX 5080 install when they are not:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware: NVIDIA's release notes link this to a corrupt Windows WMI service, which must be repaired before the driver will install.",
+        "No Drivers Found or a package that will not install: a desktop RTX 5080 belongs under GeForce RTX 50 Series and the Laptop GPU under GeForce RTX 50 Series (Notebooks). The file name says desktop or notebook.",
+        "An old driver that does not recognise the card: support began with 572.16 for the desktop RTX 5080 and 572.83 for RTX 5080 notebooks, according to NVIDIA's release notes.",
+        "Running out of disk space: the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "Fewer high-refresh monitors than ports: NVIDIA's spec notes for the desktop RTX 5080 list up to 4 independent displays at 4K 165Hz, but 2 at 4K 360Hz or 8K 100Hz with DSC.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing offline, can be ignored and does not affect the installation.",
+        "Laptop screen not waking from sleep in NVIDIA GPU only display mode: listed as fixed for certain notebooks in 621.47."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Picking GeForce RTX 50 Series for a gaming laptop", "The RTX 5080 Laptop GPU is listed under GeForce RTX 50 Series (Notebooks). The desktop series leads to the desktop package."],
+    ["Searching for plain GeForce RTX 5080", "RTX 50 Series entries start with NVIDIA, so look for NVIDIA GeForce RTX 5080, just below the RTX 5090 entries."],
+    ["Keeping a driver from a previous graphics card", "NVIDIA's release notes show RTX 5080 support began with 572.16 on desktop and 572.83 on notebooks. Install a current package instead."],
+    ["Removing the driver in Device Manager", "NVIDIA says this may leave files and applications behind and recommends Add and Remove Programs."],
+    ["Relying on Windows Roll Back Driver", "NVIDIA's release notes say it will not reliably restore all the previous driver files. Uninstall and install the older version, or use the NVIDIA App's rollback."],
+    ["Downloading drivers from third-party sites", "Microsoft points you to the manufacturer's site. For the RTX 5080 that is NVIDIA, the NVIDIA App or your PC or laptop maker."]
+  ],
+  "bottomLine": "A desktop RTX 5080 needs GeForce, GeForce RTX 50 Series and NVIDIA GeForce RTX 5080; an RTX 5080 Laptop GPU needs GeForce RTX 50 Series (Notebooks) and NVIDIA GeForce RTX 5080 Laptop GPU. Choose Windows 11 or Windows 10 64-bit, Game Ready for games or Studio for creative work, or let the NVIDIA App take care of it. Anything older than 572.16 on desktop or 572.83 on a laptop predates RTX 5080 support. Laptop owners should keep the maker's certified driver as a fallback, and everyone should uninstall and roll back the way NVIDIA recommends rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where do I download RTX 5080 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, GeForce RTX 50 Series and NVIDIA GeForce RTX 5080 for the desktop card, or GeForce RTX 50 Series (Notebooks) and NVIDIA GeForce RTX 5080 Laptop GPU for a laptop. Laptop owners can also use the maker's support page."},
+    {"q": "What is the oldest driver that supports the RTX 5080?", "a": "NVIDIA's release notes say version 572.16, a Release 570 driver, added support for the desktop RTX 5080, and 572.83 added support for RTX 5080 notebooks. Those are also the oldest drivers NVIDIA's search lists for each."},
+    {"q": "Do the desktop RTX 5080 and RTX 5080 Laptop GPU use the same driver?", "a": "They share version numbers, but not the package. The desktop card uses NVIDIA's desktop download and the Laptop GPU uses the notebook download, which is why they sit in different Product Series lists."},
+    {"q": "Do RTX 5080 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10 version 1803 or later, according to NVIDIA's current release notes. Windows 11 is also supported. There is no 32-bit or Windows 7 option."},
+    {"q": "Should I use Game Ready or Studio drivers on an RTX 5080?", "a": "Game Ready if you mostly play games, Studio if you mostly use creative applications. NVIDIA says both are WHQL-certified, and at the time of writing both were on version 621.47."},
+    {"q": "Can the NVIDIA App install RTX 5080 drivers?", "a": "Yes. NVIDIA lists GeForce RTX 50 Series GPUs as supported, on Windows 10 or 11 with driver 551.52 or later. It downloads Game Ready or Studio drivers and can roll back to the previously installed driver."},
+    {"q": "Should I install NVIDIA's driver on an RTX 5080 laptop?", "a": "You can, since NVIDIA's driver supports the RTX 5080 Laptop GPU. NVIDIA still says the laptop maker provides certified drivers for your specific notebook and recommends checking with it, so use the maker's driver if something laptop-specific breaks."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, No Drivers Found message, Game Ready and Studio descriptions, WHQL note, Linux note, NVIDIA App automatic updates)",
+    "NVIDIA: driver lookup menus for GeForce RTX 50 Series and GeForce RTX 50 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for the RTX 5080 and RTX 5080 Laptop GPU (Game Ready and Studio 621.47, 621.40, 621.14 and full history back to 572.16 and 572.83; file names, sizes, supported OS, notebook notes, release highlights)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes PDF (supported desktop and notebook products, supported OS, software module versions, notebook driver program, installation, WMI, rollback and uninstall guidance, fixed issues)",
+    "NVIDIA: Release 570 Driver for Windows, Version 572.16 release notes PDF (RTX 5080 support added, new GPUs in Release 570)",
+    "NVIDIA: Release 570 Driver for Windows, Version 572.83 release notes PDF (RTX 5080 notebook support added)",
+    "NVIDIA: GeForce RTX 5080 product page and specs",
+    "NVIDIA: GeForce RTX 50 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-5070-drivers", "rtx-5080-laptop-gpu-equivalent", "best-psu-for-rtx-5080"]
+}
