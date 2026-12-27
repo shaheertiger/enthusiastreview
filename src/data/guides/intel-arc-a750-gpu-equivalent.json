@@ -1,0 +1,392 @@
+{
+  "slug": "intel-arc-a750-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-27",
+  "title": "Intel Arc A750 Equivalent: RTX 3060 Class With 28 Xe-Cores",
+  "h1": "Intel Arc A750 GPU Equivalent",
+  "query": "intel arc a750",
+  "description": "The Intel Arc A750, with 28 Xe-cores and 8 GB of GDDR6, plays roughly like an RTX 3060 and a little ahead of an RX 6600. See specs vs the A770, A580 and B580.",
+  "dek": "The NVIDIA and AMD desktop cards closest to the Intel Arc A750, with Intel's official specs and how the A750 stacks up against the Arc A770, A580 and B580.",
+  "quickAnswer": "The Intel Arc A750 is a desktop Alchemist card with 28 Xe-cores at a 2050 MHz graphics clock, 8 GB of GDDR6 on a 256-bit bus and a 225 W total board power. In games it lands roughly in RTX 3060 territory, with the RTX 3060 a little faster on average in our chart, and a little ahead of AMD's RX 6600. With ray tracing on, it sits between an RTX 3050 and an RTX 3060. It needs Resizable BAR enabled to perform as it should.",
+  "intro": [
+    "The Arc A750 launched in the third quarter of 2022 as the cut-down sibling of the Arc A770, using the same Alchemist (Xe HPG) chip with fewer Xe-cores. This page lists Intel's official specs for it, matches it to the NVIDIA and AMD desktop cards that perform most like it in games, and compares it with the other Arc cards people shop against it: the A770, the A580 and the newer Battlemage B580.",
+    "Specs come from Intel's product specification pages and NVIDIA's RTX 3060 page. The matches are approximate. They follow the tiers in our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/) and the independent reviews listed in the sources, rounded to the nearest card. We have not bench-tested the A750 ourselves, and Arc results vary more from game to game than GeForce or Radeon results do, so treat each match as a class rather than an exact figure."
+  ],
+  "sections": [
+    {
+      "h": "Intel Arc A750 Equivalents at a Glance",
+      "body": [
+        "The closest NVIDIA and AMD desktop cards to the Arc A750, in raster games and with ray tracing on. These are the same matches the site's [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/) gives the A750, and every one is approximate. For the wider NVIDIA-to-AMD picture, see [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel Arc A750 to NVIDIA and AMD desktop graphics, gaming, approximate",
+        "head": [
+          "Comparison",
+          "Closest match",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "NVIDIA, raster",
+            "RTX 3060 (a little faster on average)",
+            "Approximate; the A750 is clearly ahead of an RTX 3050"
+          ],
+          [
+            "AMD, raster",
+            "RX 6600 (A750 a bit faster)",
+            "Approximate; Gamers Nexus found the A750 ahead of the RX 6600 in Resident Evil 4 at 1080p"
+          ],
+          [
+            "With ray tracing on",
+            "Between RTX 3050 and RTX 3060",
+            "Approximate; ahead of the RX 6600 in our chart, and Gamers Nexus found it well ahead of AMD's RX 7600 with ray tracing on"
+          ],
+          [
+            "Arc A770 8GB / 16GB",
+            "A step faster",
+            "Same chip with 32 Xe-cores instead of 28"
+          ],
+          [
+            "Arc A580",
+            "A step slower",
+            "Same chip with 24 Xe-cores and a lower clock"
+          ],
+          [
+            "Arc B580",
+            "Faster",
+            "Newer Xe2 design, 12 GB; our chart matches it to an RTX 4060"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc A750 Equivalent to in NVIDIA?",
+      "body": [
+        "The Arc A750's nearest NVIDIA card is the RTX 3060. Our Arc chart puts the RTX 3060 a little ahead on average in raster games, and the A750 well ahead of an RTX 3050. That is an approximate, rounded match: some reviews have the two closer, and the gap swings by game.",
+        "On paper the two cards take different routes. NVIDIA lists the RTX 3060 with 3584 CUDA cores at a 1.78 GHz boost clock, 12 GB of GDDR6 on a 192-bit bus (an 8 GB version uses less memory), and 170 W graphics card power. Intel lists the A750 with 28 Xe-cores at 2050 MHz, 8 GB of GDDR6 on a wider 256-bit bus with 512 GB/s of bandwidth, and 225 W total board power. So the A750 has the wider memory bus, the 12 GB RTX 3060 has more memory, and the RTX 3060 is rated for less power.",
+        "Shader counts across brands do not compare directly, which is why the match rests on game results rather than the spec sheet. With ray tracing turned on, the A750 lands between an RTX 3050 and RTX 3060. NVIDIA's current cards, such as the [RTX 4060](/gear/rtx-4060/) and [RTX 5060](/gear/rtx-5060/), are a tier or more above it on average."
+      ]
+    },
+    {
+      "h": "What Is the Intel Arc A750 Equivalent to in AMD?",
+      "body": [
+        "On the AMD side, the A750 lines up with the [RX 6600](/gear/rx-6600/), and it is a little faster in most modern games. Independent testing backs that up. PC Gamer's 2022 review called it competitive with the RX 6600 at 1080p. Gamers Nexus's February 2024 driver revisit found the A750 outperforming the RX 6600 in Resident Evil 4 at 1080p, in both average frame rate and lows.",
+        "Club386's March 2023 revisit compared the A750 with the faster RX 6650 XT and found the Arc card at about 90 percent of its performance across eight games, behind it in a few titles and on par in others. The RX 6650 XT is therefore a step above the A750, which fits a match at the RX 6600.",
+        "Ray tracing is where the A750 pulls away from AMD cards of its class. In Gamers Nexus's revisit, the A750 held a clear lead over AMD's newer RX 7600 in ray-traced Cyberpunk 2077 and Dying Light 2, even though the RX 7600 was level with or ahead of it in some raster tests."
+      ]
+    },
+    {
+      "h": "Intel Arc A750 Specs (Intel ARK)",
+      "body": [
+        "Intel's specification page lists the following for the Arc A750. It uses the Xe HPG microarchitecture, code-named Alchemist, built on TSMC N6, and launched in Q3 2022 as a desktop card.",
+        "The 2050 MHz figure is Intel's listed graphics clock. Partner cards from different brands can run at their own factory clocks, and their power connectors vary. For Intel's own A750 Limited Edition, Intel's quick start guide asks for at least a 600 W power supply with one 8-pin and one 6-pin PCIe connector."
+      ],
+      "table": {
+        "caption": "Intel Arc A750 specifications, from Intel's product specification page",
+        "head": [
+          "Spec",
+          "Intel Arc A750"
+        ],
+        "rows": [
+          [
+            "Architecture",
+            "Xe HPG (Alchemist), TSMC N6"
+          ],
+          [
+            "Xe-cores",
+            "28"
+          ],
+          [
+            "Render slices",
+            "7"
+          ],
+          [
+            "Ray tracing units",
+            "28"
+          ],
+          [
+            "XMX engines",
+            "448"
+          ],
+          [
+            "Graphics clock",
+            "2050 MHz"
+          ],
+          [
+            "GPU peak TOPS (Int8)",
+            "229"
+          ],
+          [
+            "Memory",
+            "8 GB GDDR6"
+          ],
+          [
+            "Memory interface",
+            "256-bit"
+          ],
+          [
+            "Memory speed and bandwidth",
+            "16 Gbps, 512 GB/s"
+          ],
+          [
+            "Total board power (TBP)",
+            "225 W"
+          ],
+          [
+            "PCIe",
+            "Up to PCI Express 4.0 x16"
+          ],
+          [
+            "Displays and outputs",
+            "Up to 4 displays; DP 2.0 up to UHBR 10, HDMI 2.1, HDMI 2.0b, eDP 1.4"
+          ],
+          [
+            "Media",
+            "H.264, H.265 (HEVC) and AV1 hardware encode and decode"
+          ],
+          [
+            "APIs",
+            "DirectX 12 Ultimate, Vulkan 1.3, OpenGL up to 4.6, OpenCL 3.0"
+          ],
+          [
+            "Upscaling",
+            "XeSS supported"
+          ],
+          [
+            "Launch",
+            "Q3 2022"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Arc A750 vs A770, A580 and B580: Specs Side by Side",
+      "body": [
+        "The A770, A750 and A580 all use the same Alchemist chip with a 256-bit memory bus, cut down to different sizes. The A770 has all 32 Xe-cores, the A750 has 28 and the A580 has 24. The B580 is a newer Battlemage (Xe2) card with fewer but faster Xe-cores, a narrower 192-bit bus and more memory.",
+        "Gaming tiers in the last row are the approximate matches from our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/); the rest is from Intel's spec pages."
+      ],
+      "table": {
+        "caption": "Intel Arc A750 against A770, A580 and B580, Intel specifications and approximate gaming tier",
+        "head": [
+          "",
+          "Arc A580",
+          "Arc A750",
+          "Arc A770 8GB",
+          "Arc A770 16GB",
+          "Arc B580"
+        ],
+        "rows": [
+          [
+            "Architecture",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe2, TSMC N5"
+          ],
+          [
+            "Xe-cores",
+            "24",
+            "28",
+            "32",
+            "32",
+            "20"
+          ],
+          [
+            "Ray tracing units",
+            "24",
+            "28",
+            "32",
+            "32",
+            "20"
+          ],
+          [
+            "Graphics clock",
+            "1700 MHz",
+            "2050 MHz",
+            "2100 MHz",
+            "2100 MHz",
+            "2670 MHz"
+          ],
+          [
+            "Memory",
+            "8 GB GDDR6",
+            "8 GB GDDR6",
+            "8 GB GDDR6",
+            "16 GB GDDR6",
+            "12 GB GDDR6"
+          ],
+          [
+            "Bus and bandwidth",
+            "256-bit, 512 GB/s",
+            "256-bit, 512 GB/s",
+            "256-bit, 512 GB/s",
+            "256-bit, 560 GB/s",
+            "192-bit, 456 GB/s"
+          ],
+          [
+            "TBP",
+            "185 W",
+            "225 W",
+            "225 W",
+            "225 W",
+            "190 W"
+          ],
+          [
+            "PCIe",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x8"
+          ],
+          [
+            "Launch",
+            "Q4 2023",
+            "Q3 2022",
+            "Q3 2022",
+            "Q3 2022",
+            "Q4 2024"
+          ],
+          [
+            "Gaming tier, approximate",
+            "Just below RX 6600",
+            "RTX 3060 (a little slower), RX 6600 (a bit faster)",
+            "RTX 3060, RX 6600 XT",
+            "RTX 3060 to RTX 3060 Ti, RX 6600 XT to RX 6650 XT",
+            "RTX 4060, RX 7600 XT"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Arc A750 vs Arc A770",
+      "body": [
+        "The A770 is the same chip with all 32 Xe-cores enabled and a 2100 MHz graphics clock, at the same 225 W TBP. It is a step faster than the A750 rather than a tier: PC Gamer described the A750 as not massively off the A770's pace, and Club386 called the A750 a binned A770 that benchmarks at around 85 percent of its bigger brother's level.",
+        "The real difference is memory. The A770 16GB has twice the VRAM and faster 17.5 Gbps memory, which helps at high texture settings that strain 8 GB cards. The A770 8GB has the same memory as the A750, so it is the closest of all: a few more Xe-cores and a slightly higher clock."
+      ]
+    },
+    {
+      "h": "Arc A750 vs Arc A580",
+      "body": [
+        "The A580 arrived in Q4 2023 with 24 Xe-cores at 1700 MHz and a 185 W TBP, but keeps the A750's 8 GB of GDDR6 on a 256-bit bus. With fewer cores and a lower clock, it is a step below the A750. Our chart places it just below an RX 6600, between an RTX 3050 8GB and an RTX 3060.",
+        "Gamers Nexus's 2024 revisit found the A580 punching above its weight in some games, leading the RX 6600 in Resident Evil 4 at 1440p, so the gap between the A580 and A750 is not large in every title."
+      ]
+    },
+    {
+      "h": "Arc A750 vs Arc B580",
+      "body": [
+        "The [Arc B580](/gear/arc-b580/) is Intel's newer Battlemage card, launched in Q4 2024. Intel lists it with 20 Xe2-cores at 2670 MHz, 12 GB of GDDR6 on a 192-bit bus with 456 GB/s, and a 190 W TBP. It uses a PCIe 4.0 x8 link where the A750 uses x16.",
+        "Our chart matches the B580 to an RTX 4060 and RX 7600 XT, a tier above the A750's RTX 3060 and RX 6600 class. It also has 4 GB more VRAM and draws less power on paper. Both cards share the same Intel driver package and the same need for Resizable BAR; the [Arc B580 drivers](/intel-arc-b580-drivers/) page covers its install."
+      ]
+    },
+    {
+      "h": "Resizable BAR: Required for Arc A750 Performance",
+      "body": [
+        "Intel's Arc A-series desktop quick start guide says Resizable BAR or Smart Access Memory must be enabled for optimal performance in all applications using Arc A-series graphics. Its motherboard requirements are a full-size PCI Express 3.0 or newer x16 slot and Resizable BAR. The matches on this page assume it is on; see the [Resizable BAR glossary entry](/glossary/resizable-bar/) for what it does.",
+        "Intel lists these supported platforms: 10th to 14th Gen Intel Core processors on Intel 400, 500, 600 or 700 series boards with Resizable BAR enabled, AMD Ryzen 5000 and most Ryzen 3000 processors (not the 3000G models) on AMD 500 series boards, and Ryzen 7000 and 8000 processors on AMD 600 series boards, with Smart Access Memory enabled. On 10th Gen systems, Intel says support varies and a motherboard firmware update is required.",
+        "To turn it on, Intel's steps are: enter the BIOS or UEFI setup, disable CSM or Legacy mode so the system boots in UEFI mode, and set Above 4G Decoding and Re-Size BAR Support to Enabled (or Auto). Windows must be on a GPT partition; Intel lists Windows 10 64-bit 20H2 or newer and Windows 11. The setting may be called Re-Size BAR, Smart Access Memory or Clever Access Memory, and Intel Graphics Software or the Intel Driver and Support Assistant can confirm it is active."
+      ]
+    },
+    {
+      "h": "Arc A750 Drivers and Software",
+      "body": [
+        "The A750 uses the same Intel Arc Graphics driver for Windows as the A770 and the B-series cards. Our [Intel Arc drivers](/intel-arc-drivers/) page walks through the download and a clean install, and the [Intel Graphics Software](/intel-graphics-software/) app handles updates and settings.",
+        "Drivers matter more on Arc than on most cards. Gamers Nexus's 2024 revisit attributed Intel's improved positioning purely to driver and software updates, including a driver release with a long list of DirectX 11 improvements. Club386 found the biggest gains in older DirectX 9 titles. If you read a launch-era A750 review, keep in mind that later drivers changed the picture, and keep your own driver current."
+      ]
+    },
+    {
+      "h": "Is the Intel Arc A750 Good for Gaming?",
+      "body": [
+        "Yes, as a 1080p card on a platform with Resizable BAR. It sits in the RTX 3060 and RX 6600 class, handles ray tracing better than AMD cards of that class, and supports XeSS upscaling and AV1 encoding. PC Gamer's verdict was blunt on one point: do not buy it if your PC does not support Resizable BAR.",
+        "Its limits are the 8 GB of VRAM, which caps texture settings in some newer games, and a wider spread between games than GeForce or Radeon cards. If you are choosing a new card today, the [best budget graphics card](/best-budget-graphics-card/) guide covers current options such as the B580."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Running an A750 without Resizable BAR",
+      "Intel says Resizable BAR or Smart Access Memory must be enabled for optimal performance with Arc A-series cards. On an older board without it, the matches on this page do not apply."
+    ],
+    [
+      "Judging the A750 by launch reviews alone",
+      "Driver updates since 2022, including large DirectX 11 and DirectX 9 improvements noted by Gamers Nexus and Club386, changed where the A750 lands. Use recent testing."
+    ],
+    [
+      "Comparing core counts across brands",
+      "28 Xe-cores and 3584 CUDA cores do not compare directly. The RTX 3060 match comes from game results, not the spec sheet."
+    ],
+    [
+      "Assuming the A750 and B580 are the same generation",
+      "The B580 is a newer Xe2 (Battlemage) card with 12 GB, a tier above the Alchemist A750 in our chart."
+    ],
+    [
+      "Leaving CSM or Legacy boot enabled",
+      "Intel requires UEFI boot with CSM disabled before Resizable BAR can work, and Windows on a GPT partition."
+    ]
+  ],
+  "bottomLine": "The Intel Arc A750, with 28 Xe-cores at 2050 MHz, 8 GB of GDDR6 on a 256-bit bus and a 225 W TBP, plays roughly like an RTX 3060, which is a little faster on average, and a little ahead of an RX 6600. With ray tracing on it lands between an RTX 3050 and RTX 3060, ahead of AMD's cards of its class. The A770 is a step faster, the A580 a step slower, and the B580 a tier above. Turn on Resizable BAR and keep the driver current, or none of these matches hold.",
+  "faqs": [
+    {
+      "q": "What NVIDIA GPU is the Intel Arc A750 equivalent to?",
+      "a": "Roughly an RTX 3060, which is a little faster on average in raster games in our chart. The A750 is well ahead of an RTX 3050. With ray tracing on, it sits between the RTX 3050 and RTX 3060."
+    },
+    {
+      "q": "What AMD GPU is the Arc A750 equivalent to?",
+      "a": "The RX 6600, with the A750 a little faster in most modern games. Gamers Nexus found it ahead of the RX 6600 in Resident Evil 4 at 1080p, and Club386 put it at about 90 percent of the faster RX 6650 XT across eight games."
+    },
+    {
+      "q": "How much VRAM does the Arc A750 have?",
+      "a": "8 GB of GDDR6 on a 256-bit bus, at 16 Gbps for 512 GB/s of bandwidth, per Intel's spec page."
+    },
+    {
+      "q": "How many Xe-cores does the Arc A750 have?",
+      "a": "28 Xe-cores, with 28 ray tracing units and 448 XMX engines, at a 2050 MHz graphics clock. The A770 has 32 and the A580 has 24."
+    },
+    {
+      "q": "Is the Arc A750 better than the A580?",
+      "a": "Yes, a step faster. The A750 has 28 Xe-cores at 2050 MHz against 24 at 1700 MHz on the A580. Both have 8 GB of GDDR6 on a 256-bit bus."
+    },
+    {
+      "q": "Is the Arc B580 better than the A750?",
+      "a": "Yes. The B580 is a newer Xe2 card with 12 GB of GDDR6 and a 190 W TBP, and our chart puts it at RTX 4060 level, a tier above the A750."
+    },
+    {
+      "q": "Does the Arc A750 need Resizable BAR?",
+      "a": "Intel says Resizable BAR or Smart Access Memory must be enabled for optimal performance in all applications on Arc A-series cards. Intel lists 10th Gen Intel Core or Ryzen 3000 (non-G) and newer platforms with the setting enabled."
+    },
+    {
+      "q": "What power supply does the Arc A750 need?",
+      "a": "Intel lists a 225 W TBP and, for its A750 Limited Edition, a minimum 600 W power supply with one 8-pin and one 6-pin PCIe connector. Partner cards may differ; check the card maker."
+    }
+  ],
+  "sources": [
+    "Intel Arc A750 Graphics specifications (Intel ARK, intel.com)",
+    "Intel Arc A770 Graphics 16GB and Arc A770 Graphics 8GB specifications (Intel ARK)",
+    "Intel Arc A580 Graphics specifications (Intel ARK)",
+    "Intel Arc B580 Graphics specifications (Intel ARK)",
+    "Intel support: Intel Arc Graphics, Desktop Quick Start Guide (article 000091128)",
+    "Intel support: What Is Resizable BAR and How Do I Enable It? (article 000090831)",
+    "NVIDIA GeForce RTX 3060 and RTX 3060 Ti specifications (nvidia.com)",
+    "PC Gamer: Intel Arc A750 Limited Edition review, Jacob Ridley (October 2022)",
+    "Club386: Intel Arc revisited, there's value to be had in PC gaming, after all, Tarinder Sandhu (March 2023)",
+    "Gamers Nexus: Intel Arc 2024 Revisit and Benchmarks (A750, A770, A580, A380), Steve Burke (February 2024)"
+  ],
+  "products": [
+    "rx-6600",
+    "arc-b580",
+    "rtx-4060",
+    "rtx-5060"
+  ],
+  "related": [
+    "intel-arc-gpu-equivalents",
+    "intel-arc-drivers",
+    "intel-arc-b580-drivers",
+    "amd-vs-nvidia-gpu-equivalents",
+    "intel-graphics-software",
+    "best-budget-graphics-card",
+    "intel-arc-140v-gpu-equivalent"
+  ]
+}

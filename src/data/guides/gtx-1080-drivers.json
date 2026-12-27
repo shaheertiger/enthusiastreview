@@ -1,0 +1,192 @@
+{
+  "slug": "gtx-1080-drivers",
+  "published": "2026-12-27",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "GTX 1080 Drivers: 2 Desktop Entries, 1 Laptop, Security-Only",
+  "h1": "GTX 1080 and GTX 1080 Ti Drivers: Download, Install and Roll Back",
+  "query": "gtx 1080 drivers",
+  "description": "GTX 1080 and 1080 Ti drivers now ship as security updates only. Pick GeForce 10 Series for desktop cards or 10 Series (Notebooks) for a GTX 1080 laptop.",
+  "dek": "Which Product Series and Product to choose in NVIDIA's driver search for a GTX 1080, a GTX 1080 Ti or a GTX 1080 laptop, what the move of Pascal GPUs to GeForce Security Update drivers means, what happened to Studio drivers, which Windows versions still get updates, why the NVIDIA App does not cover the card, and how to install and roll back.",
+  "quickAnswer": "Open NVIDIA's manual driver search and choose GeForce, then GeForce 10 Series for a desktop card (Product: GeForce GTX 1080 Ti or GeForce GTX 1080) or GeForce 10 Series (Notebooks) for a laptop (Product: GeForce GTX 1080), then Windows 11 or Windows 10 64-bit. At the time of writing every one of those searches put GeForce Security Update Driver 582.78 on top, released 30 September 2026 and listed at 912.74 MB. NVIDIA's release notes call it a software security update display driver for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers, so the GTX 1080 family no longer gets Game Ready releases. The last Game Ready driver the search showed for these GPUs was 581.80 from 4 November 2025.",
+  "intro": [
+    "The GeForce GTX 1080 and the later GTX 1080 Ti were the top Pascal desktop cards, and a GTX 1080 also went into high-end gaming laptops. NVIDIA still publishes drivers for all three, but they are no longer the Game Ready drivers released alongside new games. Since the end of 2025 Pascal GeForce GPUs get GeForce Security Update drivers from the Release 580 branch, while Game Ready drivers have moved to the Release 620 branch, which does not list any GTX 10 model. A driver taken from a game launch announcement will therefore not be meant for a GTX 1080.",
+    "This page gives the exact selections for each GTX 1080 variant, the driver the search returns today, the Windows versions it covers, and how to install, clean up and roll back. For Windows Update and the broader picture, see our [NVIDIA drivers](/nvidia-drivers/) overview, and for the update routine that applies to any GeForce card, [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/). The version numbers and dates below were read from NVIDIA's driver lookup and release notes on 27 December 2026; check the search for a newer release before you install."
+  ],
+  "stepsHeading": "How to Download and Install a GTX 1080 or GTX 1080 Ti Driver",
+  "steps": [
+    {
+      "h": "Confirm the exact GPU and whether it is in a laptop",
+      "body": [
+        "Right-click the Start button, open Device Manager and expand Display adapters. A desktop card appears as NVIDIA GeForce GTX 1080 or NVIDIA GeForce GTX 1080 Ti. A laptop GPU is also named NVIDIA GeForce GTX 1080, so the name alone does not tell you which menu to use: decide by whether the PC is a desktop or a notebook. If the adapter name is unclear, our guide on [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) shows other ways to find it."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's manual driver search",
+      "body": [
+        "On the Drivers page at nvidia.com, use the three fields Select Product Category, Select Product Series and Select Product. Choose GeForce. For a desktop card choose GeForce 10 Series and then GeForce GTX 1080 Ti or GeForce GTX 1080; for a laptop choose GeForce 10 Series (Notebooks) and then GeForce GTX 1080, the only GTX 1080 entry in that list. Set Windows 11 or Windows 10 64-bit, leave the download type on All and start the search."
+      ]
+    },
+    {
+      "h": "Take the newest GeForce Security Update Driver",
+      "body": [
+        "The results start with entries named GeForce Security Update Driver. At the time of writing these were 582.78 (30 September 2026), 582.66 (16 June 2026), 582.53 (19 May 2026) and 582.28 (28 January 2026), all WHQL-flagged in NVIDIA's data. The Game Ready list resumes below them at 581.80. Pick 582.78 unless you have a reason to stay on an older build."
+      ]
+    },
+    {
+      "h": "Run the downloaded package",
+      "body": [
+        "Both desktop entries download 582.78-desktop-win10-win11-64bit-international-dch-whql.exe, and the laptop entry downloads 582.78-notebook-win10-win11-64bit-international-dch-whql.exe; NVIDIA lists each at 912.74 MB. NVIDIA's notes ask for about 1.5 times the download size in free disk space for extracted and temporary files, so leave roughly 1.4 GB free. Start the file, accept or change the extraction path, agree to the license and follow the prompts."
+      ]
+    },
+    {
+      "h": "Reboot and check the installed version",
+      "body": [
+        "Restart if the installer asks you to. Afterward, the driver version is shown in Device Manager on the Driver tab of the GPU's Properties, and in [NVIDIA Control Panel](/nvidia-control-panel/) under System Information."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Why the GTX 1080 no longer gets Game Ready drivers",
+      "body": [
+        "NVIDIA set this out in its GeForce News post for the Mafia: The Old Country Game Ready driver on 31 July 2025: after a final Game Ready Driver release in October 2025, GeForce GPUs based on Maxwell, Pascal and Volta would move to quarterly security updates for the next three years, through October 2028. The GTX 1080 and GTX 1080 Ti are Pascal GPUs, and so is the GTX 1080 for notebooks.",
+        "The 582.78 release notes confirm it. Under Release Highlights NVIDIA writes that it has released a software security update display driver for Maxwell, Volta and Pascal-series GeForce GPUs which are no longer supported by Game Ready Drivers, and that the update addresses issues that may lead to multiple security impacts. The Supported GPUs section adds that the release is only for Maxwell, Volta, and Pascal-based GeForce GPUs. Its desktop table lists GeForce GTX 1080 Ti and GeForce GTX 1080, and its notebook table lists GeForce GTX 1080 for notebooks. Both the fixed gaming bugs and fixed general bugs sections say no issues to highlight.",
+        "Compare the current Game Ready driver at the time of writing, 621.47 from 1 December 2026 (Release 620). Its release notes list the GTX 16 Series as the oldest supported desktop GeForce cards and no GTX 10 GPUs on desktop or laptop, and its lookup entry does not include GeForce 10 Series among the supported series. Installing the security drivers keeps a GTX 1080 patched; it does not bring new game profiles or performance work."
+      ],
+      "table": {
+        "caption": "Newest GTX 1080 and GTX 1080 Ti drivers in NVIDIA's search at the time of writing (Windows 11 and Windows 10 64-bit; the laptop GTX 1080 entry showed the same versions)",
+        "head": ["Version", "Release date", "Driver type"],
+        "rows": [
+          ["582.78", "30 September 2026", "GeForce Security Update Driver"],
+          ["582.66", "16 June 2026", "GeForce Security Update Driver"],
+          ["582.53", "19 May 2026", "GeForce Security Update Driver"],
+          ["582.28", "28 January 2026", "GeForce Security Update Driver"],
+          ["581.80", "4 November 2025", "GeForce Game Ready Driver"],
+          ["581.57", "14 October 2025", "GeForce Game Ready Driver and NVIDIA Studio Driver"]
+        ]
+      }
+    },
+    {
+      "h": "GTX 1080, GTX 1080 Ti or GTX 1080 laptop: which entry?",
+      "body": [
+        "NVIDIA's lookup splits Pascal GeForce GPUs into two series. GeForce 10 Series contains the desktop cards, from the GTX 1080 Ti and GTX 1080 down to the GT 1030 and GT 1010. GeForce 10 Series (Notebooks) contains five laptop GPUs: GTX 1080, GTX 1070, GTX 1060, GTX 1050 Ti and GTX 1050.",
+        "The GTX 1080 Ti appears only in the desktop list, so there is no Ti entry to look for on a laptop. The notebook list has one GTX 1080 entry and no separate Max-Q item, and NVIDIA's 582.78 notes likewise name a single GeForce GTX 1080 for notebooks. At the time of writing the two desktop entries returned the same desktop installer, while the notebook entry returned a notebook installer with the same version number, so choosing the right series still matters even though the version is identical."
+      ],
+      "table": {
+        "caption": "What to select in NVIDIA's driver search for each GTX 1080 variant",
+        "head": ["Your GPU", "Product Series", "Product", "Installer returned"],
+        "rows": [
+          ["GTX 1080 Ti desktop card", "GeForce 10 Series", "GeForce GTX 1080 Ti", "Desktop package"],
+          ["GTX 1080 desktop card", "GeForce 10 Series", "GeForce GTX 1080", "Desktop package"],
+          ["GTX 1080 in a laptop", "GeForce 10 Series (Notebooks)", "GeForce GTX 1080", "Notebook package"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows versions still get GTX 1080 drivers?",
+      "body": [
+        "Only Windows 11 and 64-bit Windows 10. NVIDIA's lookup data for 582.78 lists Windows 10 64-bit and Windows 11, and the release notes name Microsoft Windows 11 and Windows 10 64-bit, with a footnote that Windows 10 is supported from version 1803. Choosing Windows 11 or Windows 10 64-bit in the search gave the same result.",
+        "The other Windows choices in the menu end much earlier. At the time of writing, the newest GTX 1080 and GTX 1080 Ti driver for Windows 7 64-bit was GeForce Security Update Driver 475.14 from 9 July 2024, and for Windows 10 32-bit it was Game Ready Driver 391.35 from 27 March 2018. The laptop GTX 1080 entry showed the same two cut-offs. If you want the current security fixes, the PC has to run 64-bit Windows 10 or Windows 11."
+      ],
+      "table": {
+        "caption": "Newest GTX 1080 family driver per Windows choice in NVIDIA's search at the time of writing",
+        "head": ["Operating system", "Newest driver", "Date"],
+        "rows": [
+          ["Windows 11", "582.78 (Security Update)", "30 September 2026"],
+          ["Windows 10 64-bit", "582.78 (Security Update)", "30 September 2026"],
+          ["Windows 7 64-bit", "475.14 (Security Update)", "9 July 2024"],
+          ["Windows 10 32-bit", "391.35 (Game Ready)", "27 March 2018"]
+        ]
+      }
+    },
+    {
+      "h": "Is there a Studio driver for the GTX 1080?",
+      "body": [
+        "Yes, but no new one. NVIDIA's drivers page offers a download type filter with All, Game Ready Driver and Studio Driver, positioning Game Ready drivers for games and Studio drivers for creative applications. Filtering the GTX 1080, GTX 1080 Ti and GTX 1080 laptop searches to Studio drivers at the time of writing returned NVIDIA Studio Driver 581.57 from 14 October 2025 as the newest, followed by 581.29 (10 September 2025) and 580.97 (12 August 2025). No Studio driver newer than 581.57 was listed.",
+        "Every driver NVIDIA has published for the card since then has been a GeForce Security Update Driver. These come from the same Release 580 family as that last Studio build; NVIDIA's notes describe the family as versions 580.xx to 584.xx. If you use the card for creative work, the newest security driver is still the build with the latest security fixes."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App support the GTX 1080?",
+      "body": [
+        "Not according to NVIDIA. Its NVIDIA App system requirements page lists GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2 GB of system memory, 600 MB of disk space and a GeForce 551.52 driver or later. No GTX model, desktop or laptop, is on the list.",
+        "For a GTX 1080 or GTX 1080 Ti, rely on the manual driver search instead. Because NVIDIA described the Pascal updates as quarterly, a check every few months is enough. Our [NVIDIA App guide](/nvidia-app/) explains what the app does on supported cards."
+      ]
+    },
+    {
+      "h": "GTX 1080 laptops: NVIDIA driver or the laptop maker's?",
+      "body": [
+        "The notebook package is a reference driver under NVIDIA's Notebook Driver Program. In the 582.78 notes, NVIDIA says it can be installed on supported NVIDIA notebook GPUs but that the notebook maker provides certified drivers for your specific notebook on its website, recommends checking with the maker about software updates, and warns that makers may not provide technical support for issues caused by NVIDIA's driver.",
+        "NVIDIA also suggests two checks before installing on a notebook: confirm the GPU is on its supported list, where GeForce GTX 1080 for notebooks appears, and back up the current system configuration. Keep the laptop maker's graphics driver available as a fallback if anything model-specific stops working after the update. The integrated graphics in the same laptop is updated separately; see [how to update your graphics driver](/how-to-update-graphics-driver/)."
+      ]
+    },
+    {
+      "h": "Do you need a clean install?",
+      "body": [
+        "Usually not. Installing the new package over the existing driver is the normal route. Remove the old driver first when the installer fails, or when crashes or a black screen started right after a driver change.",
+        "For removal, NVIDIA's notes say uninstalling through Device Manager may not remove associated files or applications and recommend Add and Remove Programs. For a deeper cleanup, Display Driver Uninstaller is a third-party tool that NVIDIA does not make; our [how to use DDU](/how-to-use-ddu/) guide walks through it."
+      ]
+    },
+    {
+      "h": "How to roll back a GTX 1080 driver",
+      "body": [
+        "NVIDIA's release notes advise against the Windows rollback feature for graphics drivers because it will not reliably restore all the previous driver files. The method NVIDIA gives is to remove the current driver in Add and Remove Programs and then install the older driver with its setup program. Older GTX 1080 builds are in the same search results: 582.66 is the previous security update, and 581.80 is the last Game Ready driver if that is what you want back.",
+        "Windows' own option still works when you need it. Microsoft's steps are to open Device Manager, right-click the GPU, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason and confirm with Yes, and Microsoft notes that you must be signed in with administrator permissions. Every method is covered in [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "GTX 1080 driver will not install or the card reports an error",
+      "body": [
+        "Check these points in order:"
+      ],
+      "list": [
+        "Series: desktop GTX 1080 and GTX 1080 Ti cards need GeForce 10 Series; a GTX 1080 laptop needs GeForce 10 Series (Notebooks). The other series gives you the wrong installer.",
+        "Driver line: Release 620 Game Ready drivers such as 621.47 do not list GTX 10 GPUs. Use the top GeForce Security Update Driver from the search.",
+        "Windows: 582.78 requires Windows 11 or 64-bit Windows 10, version 1803 or later.",
+        "Disk space: keep about 1.5 times the download free, around 1.4 GB for 582.78.",
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC with a GTX 1080: NVIDIA's notes say this can come from a corrupt WMI service, which must be repaired before the driver will install.",
+        "Code 43 in Device Manager (Windows has stopped this device because it has reported problems.): Microsoft says one of the drivers controlling the device notified the operating system that the device failed in some manner, and suggests reinstalling the driver and otherwise checking the hardware documentation or contacting the manufacturer. Uninstall the NVIDIA driver through Add and Remove Programs, restart, and install 582.78 again.",
+        "Laptop only: try the notebook maker's certified graphics driver.",
+        "Still failing: remove all traces with [DDU](/how-to-use-ddu/) and install the newest security driver once more."
+      ]
+    },
+    {
+      "h": "Should driver support push you to replace a GTX 1080?",
+      "body": [
+        "Security is not the reason yet: NVIDIA has committed to Pascal security updates through October 2028. What ended in 2025 was Game Ready optimization and fixes for new games, and the card is also outside the NVIDIA App's supported list. If you are considering an upgrade, our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) guide compares older GeForce cards with newer ones. The rest of the Pascal family follows the same driver track; see our [GTX 1070 drivers](/gtx-1070-drivers/) and [GTX 1060 drivers](/gtx-1060-drivers/) pages."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Installing the newest Game Ready driver from a game announcement", "Release 620 Game Ready drivers support nothing older than the GTX 16 Series. A GTX 1080 or GTX 1080 Ti needs the GeForce Security Update Driver from NVIDIA's search."],
+    ["Looking for a GTX 1080 Ti laptop entry", "The GTX 1080 Ti is only in the desktop GeForce 10 Series list. Laptops use the single GeForce GTX 1080 entry under GeForce 10 Series (Notebooks)."],
+    ["Using the desktop series for a GTX 1080 laptop", "The notebook series returns the notebook installer. The version number is the same, but the package is not."],
+    ["Expecting a newer Studio driver", "With the Studio filter applied, the newest Studio driver listed for the GTX 1080 family was 581.57 from October 2025. Only security updates have followed."],
+    ["Waiting for the NVIDIA App to offer updates", "NVIDIA's system requirements list GeForce RTX 20 to 50 Series GPUs only. Check the manual search every few months."],
+    ["Rolling back with Windows first", "NVIDIA says Windows rollback will not reliably restore the earlier driver files. Uninstall in Add and Remove Programs, then run the older installer."]
+  ],
+  "bottomLine": "For a GTX 1080, GTX 1080 Ti or GTX 1080 laptop, use NVIDIA's manual driver search: GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then Windows 11 or Windows 10 64-bit. At the time of writing the top result was GeForce Security Update Driver 582.78 from 30 September 2026. Game Ready and Studio releases stopped in late 2025, but NVIDIA has promised Pascal security updates through October 2028, so keep installing them, and to go back to an older build, uninstall the current driver and run the older installer.",
+  "faqs": [
+    {"q": "Where do I download GTX 1080 drivers?", "a": "From NVIDIA's manual driver search on nvidia.com. Choose GeForce, then GeForce 10 Series for a desktop card or GeForce 10 Series (Notebooks) for a laptop, then GeForce GTX 1080 (or GeForce GTX 1080 Ti) and Windows 11 or Windows 10 64-bit."},
+    {"q": "What is the latest GTX 1080 driver?", "a": "At the time of writing, GeForce Security Update Driver 582.78, released 30 September 2026. The same version was listed for the GTX 1080 Ti and the GTX 1080 laptop GPU. Check the search for anything newer."},
+    {"q": "Is the GTX 1080 still supported by NVIDIA?", "a": "With security updates, yes. Following a last Game Ready driver in October 2025, NVIDIA moved Pascal GPUs to quarterly security updates, promised through October 2028. Current Game Ready drivers no longer list it."},
+    {"q": "What was the last Game Ready driver for the GTX 1080?", "a": "NVIDIA's search listed 581.80, dated 4 November 2025, as the newest Game Ready driver for the GTX 1080 and GTX 1080 Ti at the time of writing."},
+    {"q": "Is there a GTX 1080 Studio driver?", "a": "The newest one listed with the Studio filter at the time of writing was NVIDIA Studio Driver 581.57 from 14 October 2025. No newer Studio driver was offered for the card."},
+    {"q": "Do the GTX 1080 and GTX 1080 Ti use the same driver?", "a": "Yes. Both desktop entries returned the same desktop package, 582.78 at the time of writing. Only the laptop GTX 1080 uses a separate notebook package."},
+    {"q": "Does the GTX 1080 work with Windows 11?", "a": "Yes. Driver 582.78 supports Windows 11 and 64-bit Windows 10 version 1803 or later, and the search returns the same driver for both."},
+    {"q": "Can I update a GTX 1080 with the NVIDIA App?", "a": "NVIDIA does not list it as supported. The NVIDIA App system requirements name GeForce RTX 20, 30, 40 and 50 Series GPUs only, so use the manual driver search."}
+  ],
+  "sources": [
+    "NVIDIA: driver search lookup data on nvidia.com (product series list, GeForce 10 Series and GeForce 10 Series (Notebooks) product lists, operating system lists, and driver results for GeForce GTX 1080 Ti, GTX 1080 desktop and GTX 1080 notebook on Windows 11, Windows 10 64-bit, Windows 10 32-bit and Windows 7 64-bit, including the Studio driver filter and the 582.78 and 621.47 download details: supported series, OS list, file size, release highlights)",
+    "NVIDIA: Release 580 Driver for Windows, Version 582.78 release notes (release highlights, supported GPUs, supported desktop and notebook products, supported operating systems, Notebook Driver Program, fixed issues, disk space, notebook pre-install advice, WMI, rollback and uninstall guidance)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook GPUs)",
+    "NVIDIA GeForce News: Mafia: The Old Country GeForce Game Ready Driver Released (31 July 2025; Maxwell, Pascal and Volta move to quarterly security updates through October 2028)",
+    "NVIDIA: GeForce drivers page (manual driver search fields, download types, Game Ready and Studio descriptions)",
+    "NVIDIA: NVIDIA App System Requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows",
+    "Microsoft Support: Error codes in Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "gtx-1070-drivers", "gtx-1060-drivers", "old-nvidia-gpu-equivalents", "how-to-use-ddu"]
+}
