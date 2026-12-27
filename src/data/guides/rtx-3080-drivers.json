@@ -1,0 +1,324 @@
+{
+  "slug": "rtx-3080-drivers",
+  "published": "2026-12-27",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 3080 Drivers: 2 NVIDIA Downloads, Which One You Need",
+  "h1": "RTX 3080 Drivers: How to Get the Right NVIDIA Driver",
+  "query": "rtx 3080 drivers",
+  "description": "2 NVIDIA downloads cover every RTX 3080: desktop 10GB, 12GB and Ti, plus the Laptop GPUs. Which menus to pick, Game Ready or Studio, Windows and rollback.",
+  "dek": "Which Product Type, Product Series and Product to choose in NVIDIA's driver search for the desktop RTX 3080 (10GB and 12GB) and RTX 3080 Ti and for the RTX 3080 and RTX 3080 Ti Laptop GPUs, plus Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "In NVIDIA's Manual Driver Search, set Product Type to GeForce. For a desktop card, pick GeForce RTX 30 Series and then GeForce RTX 3080 or GeForce RTX 3080 Ti; the 10GB and 12GB versions of the RTX 3080 share the one GeForce RTX 3080 entry. For a laptop, pick GeForce RTX 30 Series (Notebooks) and then GeForce RTX 3080 Laptop GPU or GeForce RTX 3080 Ti Laptop GPU. Choose Windows 11 or Windows 10 64-bit, then Game Ready for gaming or Studio for creative apps, download, install and restart. The NVIDIA App supports RTX 30 Series GPUs and can handle updates, and on a laptop the maker's own driver is the one NVIDIA calls certified for that notebook.",
+  "intro": [
+    "NVIDIA's current Release 620 driver lists five GPUs from the RTX 3080 family as supported: the desktop GeForce RTX 3080, the GeForce RTX 3080 12GB, the RTX 3080 Ti, and the RTX 3080 and RTX 3080 Ti Laptop GPUs. Those five map to only four entries in the driver search and to two different files. Desktop cards get NVIDIA's desktop package, laptop chips get the notebook package, and which one you download depends entirely on the Product Series you select.",
+    "This page gives the exact menu choices for each RTX 3080 model, explains what happens with the 12GB card, compares Game Ready and Studio, and covers the NVIDIA App, Windows support, laptop maker drivers, and NVIDIA's own advice on uninstalling, clean installs and rollback. For NVIDIA drivers in general, start with our [NVIDIA drivers](/nvidia-drivers/) overview; the guides for the cards below this one are [RTX 3070 drivers](/rtx-3070-drivers/) and [RTX 3060 drivers](/rtx-3060-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Install RTX 3080 Drivers From NVIDIA",
+  "steps": [
+    {
+      "h": "Check which RTX 3080 is in the PC",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. A laptop chip has Laptop GPU in its name; a desktop card shows as an RTX 3080 or RTX 3080 Ti without it. That one word decides which package you need. If you are not sure what is installed, our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists other ways to look."
+      ]
+    },
+    {
+      "h": "Choose GeForce and the right series",
+      "body": [
+        "Go to NVIDIA's Drivers page and use Manual Driver Search. Product Type is GeForce for every RTX 3080. For a desktop card, set Product Series to GeForce RTX 30 Series and Product to GeForce RTX 3080 (both 10GB and 12GB cards) or GeForce RTX 3080 Ti. For a laptop, set Product Series to GeForce RTX 30 Series (Notebooks) and Product to GeForce RTX 3080 Laptop GPU or GeForce RTX 3080 Ti Laptop GPU."
+      ]
+    },
+    {
+      "h": "Set Windows, DCH and the download type",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit and pick a language. Leave Windows Driver Type on DCH, since current drivers are only returned for DCH. Under Download Type, choose Game Ready Driver for a gaming PC or Studio Driver for a machine used mainly for creative software (All shows both), then click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "The newest driver is at the top of the results. At the time of writing, NVIDIA listed version 621.47, dated 1 December 2026, as the latest Game Ready Driver and the latest Studio Driver for all four RTX 3080 entries, at 1.04 GB. NVIDIA's release notes ask for free disk space of about 1.5 times the download to hold extracted and temporary files. Run the file, keep or change the extraction path, then click Agree and Continue in the NVIDIA Installer and follow its prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the result",
+      "body": [
+        "Restart the PC when the installer asks. Device Manager should then show the card under its NVIDIA GeForce RTX 3080 name without a warning icon. For later releases, use the NVIDIA App's update check or run the manual search again; our [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) guide compares the options."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Settings Match Your RTX 3080?",
+      "body": [
+        "The desktop GeForce RTX 30 Series menu contains two RTX 3080 products: GeForce RTX 3080 and GeForce RTX 3080 Ti. The notebook menu, GeForce RTX 30 Series (Notebooks), contains GeForce RTX 3080 Laptop GPU and GeForce RTX 3080 Ti Laptop GPU. There is no separate entry for the 12GB RTX 3080, for LHR cards or for any card maker, so an ASUS, MSI or other partner card uses the same entry as NVIDIA's Founders Edition.",
+        "Check the file name before you install. At the time of writing, the desktop Game Ready file was named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop one 621.47-notebook-win10-win11-64bit-international-dch-whql.exe, with nsd added to the Studio versions. A file with desktop in its name on a laptop, or notebook on a desktop, means the wrong Product Series was selected. If you pick a combination NVIDIA has nothing for, the page shows No Drivers Found and asks for a different combination."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each GeForce RTX 3080 model",
+        "head": [
+          "Your GPU",
+          "Product Type",
+          "Product Series",
+          "Product"
+        ],
+        "rows": [
+          [
+            "RTX 3080 10GB (desktop)",
+            "GeForce",
+            "GeForce RTX 30 Series",
+            "GeForce RTX 3080"
+          ],
+          [
+            "RTX 3080 12GB (desktop)",
+            "GeForce",
+            "GeForce RTX 30 Series",
+            "GeForce RTX 3080"
+          ],
+          [
+            "RTX 3080 Ti (desktop)",
+            "GeForce",
+            "GeForce RTX 30 Series",
+            "GeForce RTX 3080 Ti"
+          ],
+          [
+            "RTX 3080 Laptop GPU",
+            "GeForce",
+            "GeForce RTX 30 Series (Notebooks)",
+            "GeForce RTX 3080 Laptop GPU"
+          ],
+          [
+            "RTX 3080 Ti Laptop GPU",
+            "GeForce",
+            "GeForce RTX 30 Series (Notebooks)",
+            "GeForce RTX 3080 Ti Laptop GPU"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is There a Separate Driver for the RTX 3080 12GB?",
+      "body": [
+        "No. NVIDIA's Release 620 release notes do list the NVIDIA GeForce RTX 3080 12GB as its own line in the supported desktop table, next to the RTX 3080 and RTX 3080 Ti, but the driver search has no 12GB product. Owners of either RTX 3080 version select GeForce RTX 3080, and that entry returns the same desktop package as every other desktop RTX 30 Series card.",
+        "The two versions differ in hardware. NVIDIA's RTX 3080 family specs give the 12GB card 8960 CUDA cores, a 384-bit memory interface and a 1.26 GHz base clock, against 8704 CUDA cores, a 320-bit interface and a 1.44 GHz base clock for the 10GB card; both have a 1.71 GHz boost clock and GDDR6X memory."
+      ]
+    },
+    {
+      "h": "Do the RTX 3080 and RTX 3080 Ti Use the Same Driver?",
+      "body": [
+        "Yes. Both are Ampere desktop cards on the current release notes' supported list, and at the time of writing the driver search returned identical desktop Game Ready and Studio downloads for GeForce RTX 3080 and GeForce RTX 3080 Ti. NVIDIA's spec table for the family marks Game Ready Drivers and NVIDIA Studio Drivers as supported on both.",
+        "Swapping one of these cards for the other therefore normally needs no driver change, provided the current driver is already installed. NVIDIA also notes that RTX 3080 cards with LHR (lite hash rate) started shipping in May 2021; they use the regular GeForce RTX 3080 entry. The specs below are for NVIDIA's Founders Edition, and NVIDIA says partner cards may differ."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 3080 family, from NVIDIA's specs",
+        "head": [
+          "",
+          "RTX 3080 10GB",
+          "RTX 3080 12GB",
+          "RTX 3080 Ti"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "8704",
+            "8960",
+            "10240"
+          ],
+          [
+            "Boost / base clock",
+            "1.71 / 1.44 GHz",
+            "1.71 / 1.26 GHz",
+            "1.67 / 1.37 GHz"
+          ],
+          [
+            "Memory",
+            "10 GB GDDR6X, 320-bit",
+            "12 GB GDDR6X, 384-bit",
+            "12 GB GDDR6X, 384-bit"
+          ],
+          [
+            "Graphics card power",
+            "320 W",
+            "350 W",
+            "350 W"
+          ],
+          [
+            "Required system power",
+            "750 W",
+            "750 W",
+            "750 W"
+          ],
+          [
+            "Multi monitor",
+            "4",
+            "4",
+            "4"
+          ],
+          [
+            "Game Ready and Studio Drivers",
+            "Yes",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Driver search Product",
+            "GeForce RTX 3080",
+            "GeForce RTX 3080",
+            "GeForce RTX 3080 Ti"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3080 Laptop GPU and 3080 Ti Laptop GPU: Which Driver?",
+      "body": [
+        "NVIDIA's notebook driver supports both: the RTX 3080 Laptop GPU and RTX 3080 Ti Laptop GPU are in the supported notebook table of the current release notes. They are very different chips from the desktop cards that share their names. NVIDIA's RTX 30 Series laptops page lists the RTX 3080 Laptop GPU with 6144 CUDA cores, a 1245 to 1710 MHz boost clock range and 8 GB or 16 GB of GDDR6, and the RTX 3080 Ti Laptop GPU with 7424 CUDA cores, 1125 to 1590 MHz and 16 GB of GDDR6, compared with 8704 and 10240 CUDA cores on the desktop RTX 3080 and RTX 3080 Ti. Our [laptop GPU vs desktop equivalents](/laptop-gpu-equivalents/) chart shows where laptop chips land against desktop cards.",
+        "On laptop makers' drivers, NVIDIA's driver listing says that although Game Ready and Studio Drivers can be installed on supported notebook GPUs, the laptop maker provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended updates. The release notes call NVIDIA's package a reference driver under its Notebook Driver Program, warn that laptop makers may not give technical support for issues that come from using it, and suggest backing up your system configuration first.",
+        "NVIDIA also names exceptions: notebooks that support Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included. The laptops page adds that you should check with the laptop manufacturer about support for specific NVIDIA technologies. If something stops working after installing NVIDIA's driver, go back to the driver on the laptop maker's support page."
+      ]
+    },
+    {
+      "h": "Which Windows Versions Do RTX 3080 Drivers Support?",
+      "body": [
+        "Windows 11 and Windows 10 64-bit. At the time of writing, driver 621.47 was offered for both, and the Release 620 release notes list the same two systems. The notes also say products based on the NVIDIA Ampere architecture, which includes every RTX 3080 model, require Windows 10 April 2018 Update (version 1803) or later.",
+        "The Operating System menu for both RTX 30 Series lists also includes Windows 7 64-bit, Linux 64-bit, Linux aarch64 and FreeBSD x64. Windows 7 returns nothing with the DCH driver type; with Standard selected, at the time of writing the newest desktop RTX 3080 result was GeForce Security Update Driver 475.14 from July 2024, and Standard on Windows 10 stopped at 472.12 from September 2021. On Linux, NVIDIA's Drivers page points out that many distributions ship their own packaged NVIDIA driver, which may fit the distribution better than NVIDIA's package."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 3080?",
+      "body": [
+        "NVIDIA describes Game Ready Drivers as providing the best possible gaming experience for all major games, with its driver team testing games from early access through each DLC release. Studio Drivers, in its words, provide the best possible experience for key creative applications after extensive testing across the top creative apps. The Drivers page says both are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "Pick Game Ready for an RTX 3080 that mainly runs games and Studio for one that mainly edits video, renders 3D or streams. The version numbers often match: at the time of writing, 621.47, 621.40 and 621.14 were each offered as both a Game Ready and a Studio Driver for the RTX 3080 family. Switching later only means choosing the other Download Type, or the other driver type in the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 3080?",
+      "body": [
+        "Yes. NVIDIA's system requirements for the NVIDIA App list GeForce RTX 20, 30, 40 and 50 Series GPUs, so every RTX 3080 model qualifies, on Windows 10 or Windows 11 with 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's FAQ says the app keeps the PC updated with Game Ready and Studio drivers and that NVIDIA recommends it for downloading drivers. Logging in to an NVIDIA account is optional; the FAQ says it lets you redeem GPU bundles and rewards.",
+        "The FAQ also mentions easier-to-read driver notes, with what's new and what's fixed in each release, and the ability to roll back to previously installed drivers. Our [NVIDIA App guide](/nvidia-app/) covers installing and setting it up."
+      ]
+    },
+    {
+      "h": "Can Windows Update Install the RTX 3080 Driver?",
+      "body": [
+        "Usually. Microsoft says Windows Update automatically downloads and installs driver updates for most hardware, video cards included, so a fresh Windows install will normally give an RTX 3080 a working driver. That driver is not guaranteed to be NVIDIA's latest Game Ready or Studio release, and it does not include the NVIDIA App.",
+        "For manual downloads, Microsoft says to get drivers from the device manufacturer's site and to avoid other websites. For an RTX 3080 that means NVIDIA, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes make the same point: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 3080 Driver?",
+      "body": [
+        "Installing a new driver over the old one is normal. A clean reinstall is the next step when the driver crashes, leaves a black screen or refuses to install. NVIDIA's release notes say uninstalling its driver through Windows Device Manager is not supported and may leave associated files or applications behind, and recommend Add and Remove Programs."
+      ],
+      "list": [
+        "Download the correct RTX 3080 driver first, using the table above.",
+        "Uninstall the NVIDIA graphics driver in Add and Remove Programs rather than Device Manager.",
+        "Restart Windows.",
+        "Run the downloaded installer and restart again when it finishes.",
+        "If the problem remains, some users turn to Display Driver Uninstaller, a third-party tool that NVIDIA does not make or support; see our [how to use DDU](/how-to-use-ddu/) guide."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 3080 Driver?",
+      "body": [
+        "Microsoft documents a rollback in Device Manager: while signed in with administrator permissions, right-click the device, choose Properties, open the Driver tab, select Roll Back Driver, pick a reason, confirm and restart if asked. NVIDIA's release notes tell you not to use that method for its graphics drivers, because the Windows rollback feature will not reliably restore all the previous driver files.",
+        "NVIDIA's own advice is to remove the current driver in Add and Remove Programs and then install the older version with its setup program. Older RTX 3080 drivers are further down the same search results, and the NVIDIA App can roll back to a previously installed driver. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide walks through each route."
+      ]
+    },
+    {
+      "h": "RTX 3080 Driver Problems in NVIDIA's Release Notes",
+      "body": [
+        "These are documented by NVIDIA and can look like a faulty RTX 3080 driver:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC with an RTX 3080: NVIDIA says a corrupt Windows WMI service can cause it, and the WMI service has to be repaired before the driver will install.",
+        "Wrong package: desktop RTX 3080 and 3080 Ti cards go under GeForce RTX 30 Series, the Laptop GPUs under GeForce RTX 30 Series (Notebooks).",
+        "Not enough free space: NVIDIA says installation needs about 1.5 times the download size.",
+        "Only two displays work: NVIDIA says an RTX 30 Series GPU may be limited to two HDMI or DisplayPort displays at once when driving a DSC-capable display, or a YCbCr 4:2:0 HDMI display, wider than 5120 pixels or needing high clock bandwidth, such as 3840x2160 at 160 Hz. NVIDIA's specs otherwise list 4 monitors for the desktop RTX 3080 and RTX 3080 Ti.",
+        "Navigation to the webpage was cancelled during installation: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation.",
+        "Laptop-specific problems after NVIDIA's reference driver: reinstall the certified driver from the laptop maker."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Searching for a 12GB entry",
+      "There is none. Both the 10GB and 12GB RTX 3080 use the GeForce RTX 3080 product in NVIDIA's search."
+    ],
+    [
+      "Picking the desktop series on a laptop",
+      "RTX 3080 and 3080 Ti Laptop GPUs are under GeForce RTX 30 Series (Notebooks); the desktop series gives you the desktop file."
+    ],
+    [
+      "Assuming a 3080 Laptop GPU is a desktop 3080",
+      "NVIDIA lists 6144 CUDA cores for the RTX 3080 Laptop GPU against 8704 for the desktop 10GB card, and the laptop chip needs the notebook package."
+    ],
+    [
+      "Uninstalling in Device Manager",
+      "NVIDIA says it is not supported and may leave files and applications behind. Use Add and Remove Programs."
+    ],
+    [
+      "Using Device Manager's Roll Back Driver",
+      "NVIDIA says Windows rollback will not reliably restore all the previous driver files. Uninstall and install the older version, or roll back in the NVIDIA App."
+    ],
+    [
+      "Getting drivers from download sites",
+      "Microsoft says to use the manufacturer's official site and NVIDIA says to stick to trusted sources: NVIDIA, the NVIDIA App or your PC or laptop maker."
+    ]
+  ],
+  "bottomLine": "Every desktop RTX 3080, 10GB or 12GB, uses GeForce, then GeForce RTX 30 Series, then GeForce RTX 3080 in NVIDIA's driver search, and the RTX 3080 Ti has its own entry that returns the same file. Laptops use GeForce RTX 30 Series (Notebooks) and the matching RTX 3080 or RTX 3080 Ti Laptop GPU. Choose Windows 11 or Windows 10 64-bit and Game Ready or Studio, or let the NVIDIA App keep you current. On a laptop, keep the maker's certified driver as the fallback, and uninstall or roll back the way NVIDIA recommends rather than in Device Manager.",
+  "faqs": [
+    {
+      "q": "Where do I download RTX 3080 drivers?",
+      "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 30 Series and GeForce RTX 3080 or RTX 3080 Ti for a desktop card, or GeForce RTX 30 Series (Notebooks) and the matching Laptop GPU for a laptop. Laptop owners can also use the laptop maker's support site."
+    },
+    {
+      "q": "Does the RTX 3080 12GB need a different driver?",
+      "a": "No. NVIDIA's release notes list the RTX 3080 12GB as supported, but the driver search has no 12GB entry; select GeForce RTX 3080, which returns the same desktop driver as the 10GB card."
+    },
+    {
+      "q": "Do the RTX 3080 and RTX 3080 Ti use the same driver?",
+      "a": "Yes. They are separate products in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads."
+    },
+    {
+      "q": "Is the RTX 3080 Laptop GPU driver different from the desktop driver?",
+      "a": "Yes. Laptop GPUs take NVIDIA's notebook package under GeForce RTX 30 Series (Notebooks), while desktop cards take the desktop package under GeForce RTX 30 Series. The version number is the same."
+    },
+    {
+      "q": "Do RTX 3080 drivers support Windows 10?",
+      "a": "Yes, 64-bit Windows 10. NVIDIA's current driver covers Windows 10 64-bit and Windows 11, and its release notes say Ampere GPUs like the RTX 3080 need Windows 10 version 1803 or later."
+    },
+    {
+      "q": "Can I get a current RTX 3080 driver for Windows 7?",
+      "a": "No. At the time of writing, the newest Windows 7 result for the desktop RTX 3080 was a GeForce Security Update Driver, 475.14, from July 2024, and current releases are built for Windows 10 and 11."
+    },
+    {
+      "q": "Game Ready or Studio for an RTX 3080?",
+      "a": "Game Ready if the PC is mainly for games, Studio if it is mainly for creative applications. NVIDIA says both are WHQL-certified, and you can switch at any time."
+    },
+    {
+      "q": "Should I use NVIDIA's driver or the laptop maker's on an RTX 3080 laptop?",
+      "a": "Either can work. NVIDIA's notebook driver supports both RTX 3080 Laptop GPUs, but NVIDIA says the laptop maker provides certified drivers for your specific notebook and recommends checking with the maker. If something laptop-specific breaks, reinstall the maker's driver."
+    }
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Windows Driver Type and Download Type options, Game Ready and Studio descriptions, WHQL note, No Drivers Found message, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 30 Series and GeForce RTX 30 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 3080, RTX 3080 Ti, RTX 3080 Laptop GPU and RTX 3080 Ti Laptop GPU (Game Ready and Studio Drivers 621.47, 621.40 and 621.14, file names and size, Windows 7 and Standard results, notebook notes and exceptions)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products including RTX 3080 12GB, supported OS, Ampere Windows requirement, Notebook Driver Program, driver security, installation, disk space, WMI, rollback and uninstall guidance, RTX 30 Series display limit)",
+    "NVIDIA: GeForce RTX 3080 family product page and full specs (RTX 3080 10GB and 12GB, RTX 3080 Ti, LHR note)",
+    "NVIDIA: GeForce RTX 30 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": [
+    "nvidia-drivers",
+    "how-to-update-nvidia-drivers",
+    "how-to-roll-back-nvidia-drivers",
+    "nvidia-app",
+    "rtx-3070-drivers",
+    "rtx-3060-drivers",
+    "laptop-gpu-equivalents"
+  ]
+}
