@@ -1,0 +1,430 @@
+{
+  "slug": "intel-arc-a770-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-28",
+  "title": "Intel Arc A770 Equivalent: RTX 3060 to 3060 Ti, 16GB and 8GB",
+  "h1": "Intel Arc A770 GPU Equivalent",
+  "query": "intel arc a770",
+  "description": "The Intel Arc A770 16GB plays roughly like an RTX 3060 to 3060 Ti and RX 6600 XT to 6650 XT; the 8GB card sits a bit lower. Specs vs A750, A580 and B580.",
+  "dek": "Which NVIDIA and AMD desktop cards the Intel Arc A770 16GB and 8GB line up with, Intel's official specs for both, and where the A770 sits next to the Arc A750, A580 and B580.",
+  "quickAnswer": "The Intel Arc A770 is Intel's top Alchemist desktop card: 32 Xe-cores at a 2100 MHz graphics clock, a 256-bit memory bus and a 225 W total board power, sold with 16 GB or 8 GB of GDDR6. In raster games the 16 GB version lands roughly between an RTX 3060 and an RTX 3060 Ti, and between an RX 6600 XT and RX 6650 XT on the AMD side. The 8 GB version is close to an RTX 3060 and RX 6600 XT. With ray tracing on, both sit around RTX 3060 level, ahead of AMD's cards of the same class. Intel says Resizable BAR must be on for optimal performance.",
+  "intro": [
+    "Intel launched the Arc A770 in the third quarter of 2022 as the full version of its first-generation Alchemist (Xe HPG) desktop chip. It came in two memory configurations that share the same GPU, clock and power rating, which is why people searching for an A770 equivalent often get two slightly different answers. This page gives Intel's specs for both versions, the NVIDIA and AMD desktop cards they perform most like in games, and how the A770 compares with the Arc A750, A580 and the newer Battlemage B580.",
+    "The specs are from Intel's product specification pages and NVIDIA's RTX 3060 family page. The matches are approximate and rounded to the nearest card: they follow the tiers in our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/), checked against the independent reviews listed in the sources. We have not bench-tested the A770. Arc cards vary more from one game to the next than GeForce or Radeon cards, and the reviews we cite tested the 16 GB card, so treat every match below as a class rather than a precise result."
+  ],
+  "sections": [
+    {
+      "h": "Intel Arc A770 Equivalents at a Glance",
+      "body": [
+        "These are the closest NVIDIA and AMD desktop cards to each A770 version, taken from the site's [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/). All of them are approximate. For how NVIDIA and AMD cards line up with each other, see [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel Arc A770 16GB and 8GB to NVIDIA and AMD desktop graphics, gaming, approximate",
+        "head": [
+          "Comparison",
+          "Arc A770 16GB",
+          "Arc A770 8GB",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "NVIDIA, raster",
+            "RTX 3060 to RTX 3060 Ti",
+            "RTX 3060 (roughly)",
+            "Approximate; Tom's Hardware found the 16 GB card faster than an RTX 3060 but clearly slower than an RTX 3060 Ti"
+          ],
+          [
+            "AMD, raster",
+            "RX 6600 XT to RX 6650 XT",
+            "RX 6600 XT (roughly)",
+            "Approximate; Tom's Hardware said the 16 GB card can match or beat an RX 6650 XT in standard games"
+          ],
+          [
+            "With ray tracing on",
+            "RTX 3060",
+            "RTX 3060 or a little below",
+            "Approximate; both reviews found the A770 well ahead of AMD's RX 6000 cards of its class with ray tracing on"
+          ],
+          [
+            "Arc A750",
+            "A step faster",
+            "A small step faster",
+            "Same chip; the A750 has 28 Xe-cores instead of 32"
+          ],
+          [
+            "Arc A580",
+            "Faster",
+            "Faster",
+            "Same chip with 24 Xe-cores and a 1700 MHz clock"
+          ],
+          [
+            "Arc B580",
+            "Slower",
+            "Slower",
+            "Newer Xe2 card with 12 GB; our chart matches it to an RTX 4060"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc A770 Equivalent to in NVIDIA?",
+      "body": [
+        "The A770's nearest NVIDIA card is the RTX 3060. Our chart places the 16 GB A770 between the RTX 3060 and the RTX 3060 Ti, and the 8 GB A770 roughly level with the RTX 3060. Tom's Hardware's October 2022 review of the 16 GB Limited Edition reached a similar result at launch: faster than the RTX 3060, including in ray-traced games, and clearly slower than the RTX 3060 Ti.",
+        "PC Gamer's review of the same card shows why the match is a range. It found the A770 reliably quicker than the RTX 3060 in well-optimised DirectX 12 games, but slower in a few others, and summed it up by saying the A770 will either knock the socks off an RTX 3060 or be buried alive by it. With ray tracing on, PC Gamer found the A770 generally on a level with the RTX 3060, if not slightly better.",
+        "On paper, NVIDIA lists the RTX 3060 with 3584 CUDA cores at a 1.78 GHz boost clock, 12 GB of GDDR6 on a 192-bit bus (or 8 GB on 128-bit), and 170 W graphics card power. The RTX 3060 Ti has 4864 CUDA cores at 1.67 GHz, 8 GB on a 256-bit bus and 200 W. Intel lists the A770 at 32 Xe-cores, 2100 MHz, a 256-bit bus and 225 W. Xe-cores and CUDA cores are not comparable units, so the match rests on game results, not core counts.",
+        "Newer NVIDIA cards are a different story. Gamers Nexus's February 2024 driver revisit tested the 16 GB A770 against the [RTX 4060](/gear/rtx-4060/) and found the two trading places from game to game, sometimes with the A770 ahead and sometimes behind. Our chart still rounds the A770 below the RTX 4060 across a wider spread of games, and the [RTX 5060](/gear/rtx-5060/) is above both."
+      ]
+    },
+    {
+      "h": "What Is the Intel Arc A770 Equivalent to in AMD?",
+      "body": [
+        "On the AMD side, the 16 GB A770 sits between the RX 6600 XT and RX 6650 XT in our chart, and the 8 GB card is close to an RX 6600 XT. Tom's Hardware said the 16 GB A770 can match or beat the RX 6650 XT in standard games. PC Gamer was less generous, and in 2022 recommended the RX 6600 XT over the A770 for most buyers. The two reviews agree that these AMD cards are its true rivals in raster.",
+        "Ray tracing is where the A770 separates from AMD's RX 6000 cards. Tom's Hardware said it easily surpasses AMD's GPUs in ray tracing, and PC Gamer found the RX 6600 XT struggling to keep up in its ray-traced games. Gamers Nexus's 2024 revisit also found the A770 well ahead of AMD's newer RX 7600 XT in ray-traced Cyberpunk 2077 at 1080p Ultra, though it was level with the RX 7600 in ray-traced Resident Evil 4."
+      ]
+    },
+    {
+      "h": "Intel Arc A770 16GB and 8GB Specs (Intel ARK)",
+      "body": [
+        "Intel's specification pages list both A770 versions as desktop Alchemist cards on the Xe HPG microarchitecture, built on TSMC N6 and launched in Q3 2022. The GPU side is identical. Only the memory differs: the 16 GB card runs its GDDR6 at 17.5 Gbps for 560 GB/s, and the 8 GB card at 16 Gbps for 512 GB/s.",
+        "The 2100 MHz figure is Intel's listed graphics clock, and partner cards can ship with their own clocks and power connectors. Intel's own A770 Limited Edition was a 16 GB card; for it, Intel's desktop quick start guide calls for at least a 600 W power supply with one 8-pin and one 6-pin PCIe connector, and notes that requirements may vary by card maker."
+      ],
+      "table": {
+        "caption": "Intel Arc A770 16GB and 8GB specifications, from Intel's product specification pages",
+        "head": [
+          "Spec",
+          "Arc A770 16GB",
+          "Arc A770 8GB"
+        ],
+        "rows": [
+          [
+            "Architecture",
+            "Xe HPG (Alchemist), TSMC N6",
+            "Xe HPG (Alchemist), TSMC N6"
+          ],
+          [
+            "Xe-cores",
+            "32",
+            "32"
+          ],
+          [
+            "Render slices",
+            "8",
+            "8"
+          ],
+          [
+            "Ray tracing units",
+            "32",
+            "32"
+          ],
+          [
+            "XMX engines",
+            "512",
+            "512"
+          ],
+          [
+            "Xe vector engines",
+            "512",
+            "512"
+          ],
+          [
+            "Graphics clock",
+            "2100 MHz",
+            "2100 MHz"
+          ],
+          [
+            "GPU peak TOPS (Int8)",
+            "262",
+            "262"
+          ],
+          [
+            "Memory",
+            "16 GB GDDR6",
+            "8 GB GDDR6"
+          ],
+          [
+            "Memory interface",
+            "256-bit",
+            "256-bit"
+          ],
+          [
+            "Memory speed and bandwidth",
+            "17.5 Gbps, 560 GB/s",
+            "16 Gbps, 512 GB/s"
+          ],
+          [
+            "Total board power (TBP)",
+            "225 W",
+            "225 W"
+          ],
+          [
+            "PCIe",
+            "Up to PCI Express 4.0 x16",
+            "Up to PCI Express 4.0 x16"
+          ],
+          [
+            "Displays and outputs",
+            "Up to 4; DP 2.0 up to UHBR 10, HDMI 2.1, HDMI 2.0b, eDP 1.4",
+            "Up to 4; DP 2.0 up to UHBR 10, HDMI 2.1, HDMI 2.0b, eDP 1.4"
+          ],
+          [
+            "Media",
+            "H.264, H.265 (HEVC) and AV1 encode and decode",
+            "H.264, H.265 (HEVC) and AV1 encode and decode"
+          ],
+          [
+            "APIs",
+            "DirectX 12 Ultimate, Vulkan 1.3, OpenGL up to 4.6, OpenCL 3.0",
+            "DirectX 12 Ultimate, Vulkan 1.3, OpenGL up to 4.6, OpenCL 3.0"
+          ],
+          [
+            "Upscaling",
+            "XeSS supported",
+            "XeSS supported"
+          ],
+          [
+            "Launch",
+            "Q3 2022",
+            "Q3 2022"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Arc A770 16GB vs 8GB: Which Equivalent Applies?",
+      "body": [
+        "Because the GPU is the same, the gap between the two versions comes down to memory. The 16 GB card has twice the VRAM and more bandwidth on paper: 560 GB/s against 512 GB/s, per Intel. Our chart reflects that by placing the 8 GB card a little lower: RTX 3060 and RX 6600 XT, rather than a range reaching up to the RTX 3060 Ti and RX 6650 XT.",
+        "Our chart singles out the 16 GB of VRAM as the A770's strongest point, since it handles high texture settings that 8 GB cards cannot. If you are looking at a used A770, check which version it is before applying a match; our guide to [checking what graphics card you have](/how-to-check-what-graphics-card-i-have/) covers finding the details in Windows.",
+        "Note that the independent reviews cited on this page all tested the 16 GB card. The 8 GB match comes from our chart and the spec difference, not from a review of the 8 GB model."
+      ]
+    },
+    {
+      "h": "Arc A770 vs A750, A580 and B580: Specs Side by Side",
+      "body": [
+        "The A770, A750 and A580 are all cut from the same Alchemist chip with a 256-bit bus: the A770 has all 32 Xe-cores, the A750 has 28 and the A580 has 24. The B580 is a newer Battlemage (Xe2) card with fewer but faster Xe-cores, a 192-bit bus and 12 GB of memory.",
+        "The specs are from Intel's spec pages. The last row gives the approximate gaming tier from our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Intel Arc A770 against A750, A580 and B580, Intel specifications and approximate gaming tier",
+        "head": [
+          "",
+          "Arc A770 16GB",
+          "Arc A770 8GB",
+          "Arc A750",
+          "Arc A580",
+          "Arc B580"
+        ],
+        "rows": [
+          [
+            "Architecture",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe HPG, TSMC N6",
+            "Xe2, TSMC N5"
+          ],
+          [
+            "Xe-cores",
+            "32",
+            "32",
+            "28",
+            "24",
+            "20"
+          ],
+          [
+            "Ray tracing units",
+            "32",
+            "32",
+            "28",
+            "24",
+            "20"
+          ],
+          [
+            "Graphics clock",
+            "2100 MHz",
+            "2100 MHz",
+            "2050 MHz",
+            "1700 MHz",
+            "2670 MHz"
+          ],
+          [
+            "Memory",
+            "16 GB GDDR6",
+            "8 GB GDDR6",
+            "8 GB GDDR6",
+            "8 GB GDDR6",
+            "12 GB GDDR6"
+          ],
+          [
+            "Bus and bandwidth",
+            "256-bit, 560 GB/s",
+            "256-bit, 512 GB/s",
+            "256-bit, 512 GB/s",
+            "256-bit, 512 GB/s",
+            "192-bit, 456 GB/s"
+          ],
+          [
+            "TBP",
+            "225 W",
+            "225 W",
+            "225 W",
+            "185 W",
+            "190 W"
+          ],
+          [
+            "PCIe",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x16",
+            "4.0 x8"
+          ],
+          [
+            "Launch",
+            "Q3 2022",
+            "Q3 2022",
+            "Q3 2022",
+            "Q4 2023",
+            "Q4 2024"
+          ],
+          [
+            "Gaming tier, approximate",
+            "RTX 3060 to RTX 3060 Ti, RX 6600 XT to RX 6650 XT",
+            "RTX 3060, RX 6600 XT",
+            "RTX 3060 (a little slower), RX 6600 (a bit faster)",
+            "Between RTX 3050 8GB and RTX 3060, just below RX 6600",
+            "RTX 4060, RX 7600 XT"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Arc A770 vs Arc A750",
+      "body": [
+        "The A750 is the same chip with 28 of the 32 Xe-cores enabled and a 2050 MHz clock, at the same 225 W TBP and with 8 GB of 16 Gbps GDDR6. Club386 described it as a binned A770, built from silicon that did not make the grade for the faster card. The result is a step between them rather than a full tier: our chart matches the A750 to an RTX 3060 (a little slower) and an RX 6600 (a bit faster).",
+        "The A770 8GB is the closest of all to the A750, with the same memory and only more Xe-cores and a slightly higher clock. The A770 16GB adds the extra VRAM and bandwidth. Our [Arc A750 equivalent](/intel-arc-a750-gpu-equivalent/) page covers that card in detail."
+      ]
+    },
+    {
+      "h": "Arc A770 vs Arc A580",
+      "body": [
+        "The A580 arrived in Q4 2023 with 24 Xe-cores at 1700 MHz and a 185 W TBP, keeping 8 GB of GDDR6 on a 256-bit bus. With 8 fewer Xe-cores and a 400 MHz lower clock than the A770, it sits a tier below: our chart places it between an RTX 3050 8GB and an RTX 3060, and a little slower than an [RX 6600](/gear/rx-6600/)."
+      ]
+    },
+    {
+      "h": "Arc A770 vs Arc B580",
+      "body": [
+        "The [Arc B580](/gear/arc-b580/) is Intel's second-generation Battlemage card, launched in Q4 2024. Intel lists it with 20 Xe-cores at 2670 MHz, 12 GB of GDDR6 at 19 Gbps on a 192-bit bus for 456 GB/s, a 190 W TBP and a PCIe 4.0 x8 link. On paper it has fewer cores, a narrower bus and less bandwidth than the A770, but the Xe2 cores are newer and clocked much higher.",
+        "Our chart matches the B580 to an RTX 4060 and RX 7600 XT, a tier above the A770's RTX 3060 class. Against the A770 16GB, the B580 gives up 4 GB of VRAM; against the 8 GB card it has 4 GB more. Both use the same Intel graphics driver and both need Resizable BAR; the [Arc B580 drivers](/intel-arc-b580-drivers/) page covers its install."
+      ]
+    },
+    {
+      "h": "Resizable BAR: Required for Arc A770 Performance",
+      "body": [
+        "Intel's Arc desktop quick start guide states that Resizable BAR must be enabled for optimal performance in all applications using Arc A-series graphics. AMD's Smart Access Memory counts, and the option may also appear as Re-Size BAR or Clever Access Memory. The guide also asks for a full-size PCI Express 3.0 or newer x16 slot. Every match on this page assumes Resizable BAR is on; the [Resizable BAR glossary entry](/glossary/resizable-bar/) explains what it does.",
+        "For the A-series, Intel lists 10th to 14th Gen Intel Core processors on 700 or 600 series boards with Resizable BAR enabled, and on 500 or 400 series boards where the system maker confirms support. On AMD, it lists Ryzen 8000, 7000 and 5000 processors and most Ryzen 3000 models (not the 3000G parts) on 600 or 500 series boards with Smart Access Memory enabled. Intel adds that support on 10th Gen platforms will vary.",
+        "To enable it, Intel's guide says to update to the latest motherboard firmware with Resizable BAR support, disable CSM or Legacy mode so the PC boots in UEFI mode, and set Above 4G Decoding and Re-Size BAR Support to Enabled, or Auto if there is no Enabled option. If the Re-Size BAR option is missing, enable Above 4G Decoding first, save and restart. Windows 10 64-bit 20H2 or newer and Windows 11 are supported, on a GPT partition, and the Intel Driver and Support Assistant can confirm the setting is active."
+      ]
+    },
+    {
+      "h": "Arc A770 Drivers and Software",
+      "body": [
+        "Both A770 versions use the same Intel Arc graphics driver for Windows as the rest of the Arc A-series and B-series. Our [Intel Arc drivers](/intel-arc-drivers/) page covers download and a clean install, and [Intel Graphics Software](/intel-graphics-software/) handles updates and settings.",
+        "Drivers have moved the A770 more than most cards. At launch, Tom's Hardware warned that it might not be the better option for people who play many older DirectX 11 or earlier games. Gamers Nexus's 2024 revisit, done with no hardware changes, credited Intel's progress to driver updates, including one with a long list of DirectX 11 improvements. If you are reading a 2022 A770 review, remember that later drivers changed the picture, and keep your own driver current."
+      ]
+    },
+    {
+      "h": "Is the Intel Arc A770 Good for Gaming?",
+      "body": [
+        "Yes, on a platform with Resizable BAR. The 16 GB version is in the RTX 3060 to RTX 3060 Ti class, does better with ray tracing than AMD's RX 6000 cards of that class, and in 16 GB form has twice the VRAM of an RTX 3060 Ti, and of the RX 6650 XT, as Tom's Hardware pointed out. PC Gamer's verdict was that it delivers very playable frame rates at 1440p and with ray tracing enabled. It also supports XeSS upscaling and AV1 hardware encoding.",
+        "Its weak points are a wider spread of results between games than GeForce or Radeon cards, and a 225 W rating that is higher than the RTX 3060's 170 W. The 8 GB version adds the texture limits of 8 GB. If you are buying new rather than used, the B580 is a tier faster in our chart; the [best budget graphics card](/best-budget-graphics-card/) guide covers current options."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating the 16GB and 8GB A770 as identical",
+      "They share the GPU, but the 16 GB card has twice the VRAM and faster memory. Our chart places the 8 GB card a little lower, at RTX 3060 and RX 6600 XT."
+    ],
+    [
+      "Running an A770 without Resizable BAR",
+      "Intel says Resizable BAR must be enabled for optimal performance in all applications on Arc A-series cards. Without it, the matches on this page do not apply."
+    ],
+    [
+      "Relying on 2022 launch reviews",
+      "Gamers Nexus's 2024 revisit credited driver updates, including major DirectX 11 work, with improving Arc. Use recent testing and a current driver."
+    ],
+    [
+      "Comparing Xe-cores with CUDA cores",
+      "32 Xe-cores and 3584 CUDA cores are not comparable units. The RTX 3060 match comes from game results, not the spec sheet."
+    ],
+    [
+      "Assuming the A770 beats the newer B580",
+      "The B580 has fewer Xe-cores and a narrower bus, but it is a newer Xe2 design that our chart places a tier above the A770, at RTX 4060 level."
+    ]
+  ],
+  "bottomLine": "The Intel Arc A770 has 32 Xe-cores at 2100 MHz, a 256-bit bus and a 225 W TBP in both versions. The 16 GB card plays roughly like an RTX 3060 to RTX 3060 Ti and RX 6600 XT to RX 6650 XT; the 8 GB card sits a little lower, near an RTX 3060 and RX 6600 XT. With ray tracing on, both are around RTX 3060 level and ahead of AMD's cards of the same class. The A750 is a step slower, the A580 a tier slower and the B580 a tier faster. Enable Resizable BAR and keep the driver current, or none of these matches hold.",
+  "faqs": [
+    {
+      "q": "What NVIDIA GPU is the Intel Arc A770 equivalent to?",
+      "a": "Roughly an RTX 3060. The 16 GB A770 sits between an RTX 3060 and RTX 3060 Ti in our chart, and Tom's Hardware found it faster than an RTX 3060 but clearly slower than a 3060 Ti. The 8 GB card is close to an RTX 3060."
+    },
+    {
+      "q": "What AMD GPU is the Arc A770 equivalent to?",
+      "a": "The 16 GB A770 lines up between an RX 6600 XT and RX 6650 XT, and the 8 GB card with an RX 6600 XT. With ray tracing on, the A770 is clearly ahead of those AMD cards."
+    },
+    {
+      "q": "Is the Arc A770 16GB faster than the 8GB?",
+      "a": "A little. Both have 32 Xe-cores at 2100 MHz, but the 16 GB card has 17.5 Gbps memory for 560 GB/s against 16 Gbps and 512 GB/s on the 8 GB card, plus twice the VRAM for high texture settings."
+    },
+    {
+      "q": "How many Xe-cores does the Arc A770 have?",
+      "a": "32 Xe-cores, with 32 ray tracing units and 512 XMX engines, in both the 16 GB and 8 GB versions. The A750 has 28, the A580 has 24 and the B580 has 20 newer Xe2-cores."
+    },
+    {
+      "q": "Is the Arc A770 better than the A750?",
+      "a": "Yes, by a step. It has 32 Xe-cores at 2100 MHz against 28 at 2050 MHz, at the same 225 W TBP. The A770 16GB also has twice the VRAM; the 8 GB A770 has the same memory as the A750."
+    },
+    {
+      "q": "Is the Arc B580 better than the A770?",
+      "a": "Yes. Our chart places the B580 at RTX 4060 level, a tier above the A770, with 12 GB of GDDR6 and a 190 W TBP. The A770 16GB has more VRAM but is slower overall."
+    },
+    {
+      "q": "Does the Arc A770 need Resizable BAR?",
+      "a": "Intel says Resizable BAR must be enabled for optimal performance in all applications on Arc A-series cards. It lists 10th to 14th Gen Intel Core and Ryzen 3000 (non-G) to 8000 platforms with the setting enabled."
+    },
+    {
+      "q": "What power supply does the Arc A770 need?",
+      "a": "Intel rates the A770 at 225 W TBP. For its A770 Limited Edition, Intel's quick start guide lists a minimum 600 W power supply with one 8-pin and one 6-pin PCIe connector. Partner cards can differ, so check the card maker."
+    }
+  ],
+  "sources": [
+    "Intel Arc A770 Graphics (16GB) specifications (Intel ARK, intel.com)",
+    "Intel Arc A770 Graphics (8GB) specifications (Intel ARK, intel.com)",
+    "Intel Arc A750 Graphics specifications (Intel ARK)",
+    "Intel Arc A580 Graphics specifications (Intel ARK)",
+    "Intel Arc B580 Graphics specifications (Intel ARK)",
+    "Intel support: Intel Arc Graphics, Desktop Quick Start Guide (article 000091128)",
+    "NVIDIA GeForce RTX 3060 and RTX 3060 Ti specifications (nvidia.com)",
+    "Tom's Hardware: Intel Arc A770 Limited Edition Review, Bringing Back Midrange GPUs, Jarred Walton (October 2022)",
+    "PC Gamer: Intel Arc A770 Limited Edition review, Jacob Ridley (October 2022)",
+    "Gamers Nexus: Intel Arc 2024 Revisit and Benchmarks (A750, A770, A580, A380), Steve Burke (February 2024)",
+    "Club386: Intel Arc revisited, there's value to be had in PC gaming, after all, Tarinder Sandhu (March 2023)"
+  ],
+  "products": [
+    "arc-b580",
+    "rtx-4060",
+    "rtx-5060",
+    "rx-6600"
+  ],
+  "related": [
+    "intel-arc-a750-gpu-equivalent",
+    "intel-arc-gpu-equivalents",
+    "intel-arc-drivers",
+    "intel-arc-b580-drivers",
+    "amd-vs-nvidia-gpu-equivalents",
+    "best-budget-graphics-card",
+    "intel-graphics-software"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "rtx-4090-drivers",
+  "published": "2026-12-28",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 4090 Drivers: 3 NVIDIA Entries for Desktop, 4090 D, Laptop",
+  "h1": "RTX 4090 Drivers: The Right NVIDIA Download for the RTX 4090, RTX 4090 D and RTX 4090 Laptop GPU",
+  "query": "rtx 4090 drivers",
+  "description": "3 NVIDIA driver entries cover the RTX 4090: the desktop card, the RTX 4090 D and the Laptop GPU. Which to pick, Game Ready vs Studio, Windows and rollback.",
+  "dek": "What to choose in NVIDIA's Manual Driver Search for a desktop GeForce RTX 4090, an RTX 4090 D or an RTX 4090 Laptop GPU, the first driver NVIDIA lists for each, Game Ready vs Studio, the NVIDIA App, supported Windows versions, laptop maker drivers, clean installs and rolling back.",
+  "quickAnswer": "In NVIDIA's Manual Driver Search, set Product Type to GeForce. For a desktop graphics card choose Product Series GeForce RTX 40 Series, then NVIDIA GeForce RTX 4090 (or NVIDIA GeForce RTX 4090 D if that is what your card is). For a gaming laptop choose GeForce RTX 40 Series (Notebooks), then GeForce RTX 4090 Laptop GPU. Pick Windows 11 or Windows 10 64-bit, then Game Ready Driver for games or Studio Driver for creative apps. At the time of writing, all three entries returned version 621.47 as the newest Game Ready and Studio driver; the desktop entries download a desktop package and the laptop entry a notebook package. The NVIDIA App can keep the driver updated for you, and laptop owners still have the maker's certified driver to fall back on.",
+  "intro": [
+    "NVIDIA's driver search has three separate entries for the RTX 4090: the desktop GeForce RTX 4090, the GeForce RTX 4090 D listed just above it, and the GeForce RTX 4090 Laptop GPU used in gaming notebooks. The two desktop entries live in the GeForce RTX 40 Series list and carry an NVIDIA prefix in their names. The laptop chip sits in the separate GeForce RTX 40 Series (Notebooks) list and has no prefix, so you are looking for GeForce RTX 4090 Laptop GPU. All three are Ada Lovelace GPUs, but the series you pick decides whether you get the desktop or notebook package.",
+    "This page gives the exact menu choices for each, the oldest driver NVIDIA's search offers for each, the difference between Game Ready and Studio, how the NVIDIA App fits in, which Windows versions the current release notes cover, when to use a laptop maker's driver, and NVIDIA's own advice on clean installs and rollbacks. For GeForce drivers in general see our [NVIDIA drivers](/nvidia-drivers/) guide; the [RTX 4060 drivers](/rtx-4060-drivers/) page covers the entry-level end of the same RTX 40 family, and [RTX 5080 drivers](/rtx-5080-drivers/) covers the newer Blackwell card."
+  ],
+  "stepsHeading": "How to Download and Install RTX 4090 Drivers",
+  "steps": [
+    {
+      "h": "Work out which RTX 4090 you have",
+      "body": [
+        "Open Device Manager from the Start button's right-click menu and expand Display adapters. If it is a laptop, use the notebook entry, GeForce RTX 4090 Laptop GPU. If Windows shows only a basic display adapter, check the card's box, the laptop's spec sheet or the other methods in [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/). Look closely for a D after 4090, since NVIDIA lists the RTX 4090 D as its own product."
+      ]
+    },
+    {
+      "h": "Choose the series and product in Manual Driver Search",
+      "body": [
+        "On the Drivers page at nvidia.com, scroll to Manual Driver Search and set Product Type to GeForce. Desktop: Product Series GeForce RTX 40 Series, then NVIDIA GeForce RTX 4090 or NVIDIA GeForce RTX 4090 D, which are the first two items in that list. Laptop: GeForce RTX 40 Series (Notebooks), then GeForce RTX 4090 Laptop GPU, the first item in the notebook list."
+      ]
+    },
+    {
+      "h": "Set Windows, driver type and download type",
+      "body": [
+        "For Operating System, choose Windows 11 or Windows 10 64-bit; neither RTX 40 Series list offers 32-bit Windows. Leave Windows Driver Type on DCH, pick Game Ready Driver or Studio Driver under Download Type (or All to see both) and select Find Drivers."
+      ]
+    },
+    {
+      "h": "Check the file name, then install",
+      "body": [
+        "At the time of writing, the newest result for all three RTX 4090 entries was version 621.47, dated 1 December 2026, a 1.04 GB download. A desktop RTX 4090 or RTX 4090 D file name contains desktop-win10-win11, the Laptop GPU file contains notebook-win10-win11, and Studio files add nsd. The release notes ask for free disk space of roughly 1.5 times the download. Run the file, accept or change the extraction folder, choose Agree and Continue in the NVIDIA Installer, then follow its prompts."
+      ]
+    },
+    {
+      "h": "Restart and keep it current",
+      "body": [
+        "Restart when the installer asks. Device Manager should then list the RTX 4090 by name. For future releases, use the Drivers tab in the NVIDIA App or run the search again; [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) walks through each route."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which NVIDIA Driver Search Entry Matches Your RTX 4090?",
+      "body": [
+        "Each RTX 4090 version has one entry. What changes between them is the package: in today's lookup the two desktop entries returned files named desktop, and the laptop entry returned files named notebook, all with the same version number and date. When a combination has no match, NVIDIA's page shows No Drivers Found and asks you to select a different combination, so pairing the Laptop GPU with the desktop series, or the reverse, is the first thing to check."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each RTX 4090",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product", "Package"],
+        "rows": [
+          ["RTX 4090 (desktop card)", "GeForce", "GeForce RTX 40 Series", "NVIDIA GeForce RTX 4090", "Desktop"],
+          ["RTX 4090 D (desktop card)", "GeForce", "GeForce RTX 40 Series", "NVIDIA GeForce RTX 4090 D", "Desktop"],
+          ["RTX 4090 Laptop GPU", "GeForce", "GeForce RTX 40 Series (Notebooks)", "GeForce RTX 4090 Laptop GPU", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Oldest Driver for an RTX 4090?",
+      "body": [
+        "For the desktop RTX 4090 it is version 522.25, dated 12 October 2022, the oldest Game Ready driver NVIDIA's search lists for it. Its release notes say it includes support for the GeForce RTX 4090, and list support for the card under what is new in Release 520.",
+        "The RTX 4090 Laptop GPU starts later. The oldest driver the search lists for it is 528.49, dated 8 February 2023, whose release notes say it introduces support for GeForce RTX 40 Series notebooks and include the GeForce RTX 4090 Laptop GPU in the supported notebook table. For the RTX 4090 D, the oldest listed driver is 546.34, dated 29 December 2023, and its release notes include the NVIDIA GeForce RTX 4090 D in the supported desktop GPU table. Either way, a current driver is the better choice than one of these early releases."
+      ]
+    },
+    {
+      "h": "RTX 4090 Desktop vs RTX 4090 Laptop GPU",
+      "body": [
+        "They share a name but not a chip configuration. NVIDIA's own spec listings give the figures below; the Laptop GPU has fewer CUDA cores, less memory and a clock range that depends on how the notebook is built. Our [RTX 4090 Laptop GPU equivalent](/rtx-4090-laptop-gpu-equivalent/) page translates the laptop chip into desktop terms. NVIDIA's spec table for the desktop card marks both Game Ready Drivers and NVIDIA Studio Drivers as supported."
+      ],
+      "table": {
+        "caption": "RTX 4090 specs from NVIDIA's product pages",
+        "head": ["", "RTX 4090 (desktop)", "RTX 4090 Laptop GPU"],
+        "rows": [
+          ["CUDA cores", "16384", "9728"],
+          ["Memory", "24 GB GDDR6X, 384-bit", "16 GB GDDR6"],
+          ["Boost clock", "2.52 GHz", "1455 - 2040 MHz"],
+          ["AI TOPS", "1321", "686"],
+          ["Total graphics power", "450 W", "Not listed"],
+          ["Required system power", "850 W", "Not applicable"],
+          ["NVENC encoders", "2x eighth gen", "Not listed"],
+          ["Driver package", "Desktop", "Notebook"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 4090 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. The 621.47 release notes name only those two, with a footnote saying Windows 10 support starts at version 1803. The driver lookup for both RTX 40 Series lists offers the same two Windows choices, and each RTX 4090 package's details list Windows 10 64-bit and Windows 11. There is no 32-bit or Windows 7 download.",
+        "The Operating System menu also includes Linux 64-bit, Linux aarch64 and FreeBSD x64. On Linux, NVIDIA's Drivers page points out that many distributions package the NVIDIA driver in their own format, and that this may work better with the rest of the distribution than NVIDIA's official package."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 4090?",
+      "body": [
+        "NVIDIA describes Game Ready Drivers as giving the best possible gaming experience for all major games and Studio Drivers as giving the best possible experience for key creative applications, with both certified by Microsoft's Windows Hardware Quality Labs. An RTX 4090 that mostly runs games belongs on Game Ready; one that spends its time in rendering, editing or 3D apps suits Studio.",
+        "At the time of writing, both tracks were on 621.47 for every RTX 4090 entry, so the difference was in focus rather than version. NVIDIA's Game Ready notes for that release highlight Path of Exile 2, Rayman Legends Retold and Assetto Corsa EVO. The Studio notes list support for apps including Autodesk Maya 2027.3, Autodesk 3ds Max 2027.3, Adobe Premiere Pro and FFmpeg 9.1, plus fixes for an OctaneRender OptiX error seen with 621.14 and performance regressions in Arnold and V-Ray 7. The Studio track also has fewer releases: the Studio version before 621.14 was 617.42, while Game Ready had 621.01 in between. Switching tracks just means installing the other type."
+      ]
+    },
+    {
+      "h": "Can the NVIDIA App Update RTX 4090 Drivers?",
+      "body": [
+        "Yes. NVIDIA's system requirements for the app list GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later, so an RTX 4090 running one of the early drivers above needs a newer driver first. NVIDIA's app page says it downloads the latest GeForce Game Ready and NVIDIA Studio Drivers, and its laptops page describes it as keeping your PC up to date with the latest NVIDIA drivers. The 621.47 release notes list NVIDIA App 11.0.9.585 among the included software.",
+        "NVIDIA's release highlights add that the app can roll back to the previously installed driver, an option that appears after your next driver installation. Our [NVIDIA App guide](/nvidia-app/) covers setup and the Drivers tab."
+      ]
+    },
+    {
+      "h": "RTX 4090 Laptop GPU: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "Both are options. The GeForce RTX 4090 Laptop GPU appears in the supported notebook table of the current release notes, and the lookup offers it the same Game Ready and Studio versions as the desktop cards. NVIDIA's download notes for the laptop entry still say the notebook maker provides certified drivers for your specific notebook on its website and recommend checking with the maker for updates. The release notes call NVIDIA's package a reference driver under the NVIDIA Notebook Driver Program and warn that laptop makers may not provide technical support for problems caused by using it.",
+        "The same download notes list exceptions: notebooks with Hybrid Power technology are not supported, NVIDIA Optimus notebooks are supported, and Fujitsu notebooks are not included. Before installing on a notebook, the release notes say to confirm the GPU is supported and recommend backing up your system configuration, and NVIDIA's RTX 40 Series laptops page says to check with the laptop maker about support for specific NVIDIA technologies. If something specific to your laptop stops working after NVIDIA's driver, reinstall the maker's package from its support page."
+      ]
+    },
+    {
+      "h": "Does Windows Update Install RTX 4090 Drivers?",
+      "body": [
+        "It can. Microsoft says driver updates for most hardware are downloaded and installed automatically through Windows Update, and names video cards among the devices covered, so a fresh Windows install may already have a working NVIDIA driver for the RTX 4090. That driver will not necessarily be the newest Game Ready or Studio release, and the NVIDIA App is a separate download.",
+        "When you download manually, Microsoft says to get drivers from the device manufacturer's site and to avoid other websites. For an RTX 4090 that means nvidia.com, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes make the same point in their security advice: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How to Clean Install an RTX 4090 Driver",
+      "body": [
+        "Installing a new driver over the old one is the normal way to update an RTX 4090. Keep a full removal for real trouble, such as a failed install or a driver that misbehaves after an update. NVIDIA's release notes say that uninstalling its driver through Device Manager may not remove associated files or applications, and recommend Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the RTX 4090 driver you plan to install first, so you are not left without one.",
+        "Remove the NVIDIA graphics driver through Add and Remove Programs, as NVIDIA recommends, rather than Device Manager.",
+        "Restart the PC.",
+        "Run the new package and restart again once it finishes.",
+        "If problems remain, Display Driver Uninstaller is a third-party removal tool, not an NVIDIA one; [how to use DDU](/how-to-use-ddu/) explains it."
+      ]
+    },
+    {
+      "h": "How to Roll Back an RTX 4090 Driver",
+      "body": [
+        "Microsoft's Device Manager method is: right-click the device, open Properties, go to the Driver tab, select Roll Back Driver, choose a reason, confirm with Yes and restart if prompted, while signed in with administrator permissions. NVIDIA's release notes, however, say not to use the Windows rollback feature for its graphics drivers because it will not reliably restore all the previous driver files.",
+        "NVIDIA's own route is to remove the current driver with Add and Remove Programs and then run the older driver's setup. Older RTX 4090 releases stay available in the search; at the time of writing, the two Game Ready versions before 621.47 were 621.40 (24 November 2026) and 621.14 (4 November 2026). The NVIDIA App's rollback to the previously installed driver is quicker if it is available. Full steps are in our guide to [rolling back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/)."
+      ]
+    },
+    {
+      "h": "RTX 4090 Driver Issues NVIDIA Documents",
+      "body": [
+        "These come from NVIDIA's own release notes, download notes and spec pages, and can look like a broken RTX 4090 install when they are something else:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware: the release notes trace this to a corrupt Windows WMI service, which has to be repaired before the driver will install.",
+        "No Drivers Found or the wrong package: the desktop RTX 4090 and RTX 4090 D belong under GeForce RTX 40 Series, the Laptop GPU under GeForce RTX 40 Series (Notebooks). The file name says desktop or notebook.",
+        "Not enough disk space: the installer needs about 1.5 times the download size for extracted and temporary files.",
+        "Fewer high-refresh displays than ports: NVIDIA's spec notes for the desktop RTX 4090 list up to 4 independent displays at 4K 120Hz, but 2 at 4K 240Hz or 8K 60Hz with DSC.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation.",
+        "Notebook screen not waking from sleep in NVIDIA GPU only display mode: listed as fixed on certain notebooks in 621.47.",
+        "Wrong colours in Nioh 3 after moving to Release 620 drivers: listed as fixed in 621.47."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 40 Series for a gaming laptop", "The RTX 4090 Laptop GPU is in GeForce RTX 40 Series (Notebooks). The desktop series gives you the desktop package."],
+    ["Picking NVIDIA GeForce RTX 4090 D for a standard RTX 4090, or the reverse", "They are separate entries at the top of the GeForce RTX 40 Series list. Match the exact model name on your card."],
+    ["Looking for NVIDIA GeForce RTX 4090 Laptop GPU", "The notebook entry has no NVIDIA prefix: it is listed as GeForce RTX 4090 Laptop GPU."],
+    ["Uninstalling through Device Manager", "NVIDIA says this may leave files and applications behind and recommends Add and Remove Programs."],
+    ["Using Windows Roll Back Driver", "NVIDIA's release notes say it will not reliably restore all previous driver files. Uninstall and install the older version, or use the NVIDIA App's rollback."],
+    ["Getting drivers from download sites", "Microsoft points to the manufacturer's site. For an RTX 4090 that is NVIDIA, the NVIDIA App or your laptop or PC maker."]
+  ],
+  "bottomLine": "A desktop RTX 4090 needs GeForce, GeForce RTX 40 Series and NVIDIA GeForce RTX 4090; an RTX 4090 D uses the same series with NVIDIA GeForce RTX 4090 D; an RTX 4090 Laptop GPU needs GeForce RTX 40 Series (Notebooks) and GeForce RTX 4090 Laptop GPU. Choose Windows 11 or Windows 10 64-bit, Game Ready for games or Studio for creative work, or let the NVIDIA App handle updates. Laptop owners should keep the maker's certified driver as a fallback, and everyone should uninstall and roll back the way NVIDIA recommends rather than through Device Manager.",
+  "faqs": [
+    {"q": "Where do I download RTX 4090 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, GeForce RTX 40 Series and NVIDIA GeForce RTX 4090 for the desktop card, or GeForce RTX 40 Series (Notebooks) and GeForce RTX 4090 Laptop GPU for a laptop. Laptop owners can also use the maker's support page."},
+    {"q": "Is there a separate driver for the RTX 4090 D?", "a": "It has its own entry, NVIDIA GeForce RTX 4090 D, in the GeForce RTX 40 Series list. At the time of writing it returned the same desktop package and version, 621.47, as the standard RTX 4090."},
+    {"q": "What is the oldest driver that supports the RTX 4090?", "a": "For the desktop card, NVIDIA's search goes back to 522.25, whose release notes say it includes support for the GeForce RTX 4090. For the Laptop GPU the oldest listed is 528.49, which introduced support for RTX 40 Series notebooks, and for the RTX 4090 D it is 546.34."},
+    {"q": "Do the desktop RTX 4090 and RTX 4090 Laptop GPU use the same driver?", "a": "Same version numbers, different packages. The desktop card downloads NVIDIA's desktop file and the Laptop GPU the notebook file, which is why they sit in different Product Series lists."},
+    {"q": "Do RTX 4090 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10 version 1803 or later according to NVIDIA's current release notes, as well as Windows 11. There is no 32-bit or Windows 7 option."},
+    {"q": "Should I use Game Ready or Studio drivers on an RTX 4090?", "a": "Game Ready for mostly gaming, Studio for mostly creative applications. NVIDIA says both are WHQL-certified, and at the time of writing both were on version 621.47 for the RTX 4090."},
+    {"q": "Can the NVIDIA App install RTX 4090 drivers?", "a": "Yes. NVIDIA lists GeForce RTX 40 Series GPUs as supported, on Windows 10 or 11 with GeForce driver 551.52 or later. It downloads Game Ready or Studio drivers and can roll back to the previously installed driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Download Type descriptions, WHQL note, No Drivers Found message, Linux note, NVIDIA App automatic updates)",
+    "NVIDIA: driver lookup menus for GeForce RTX 40 Series and GeForce RTX 40 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for NVIDIA GeForce RTX 4090, NVIDIA GeForce RTX 4090 D and GeForce RTX 4090 Laptop GPU, checked 28 December 2026 (Game Ready and Studio 621.47 and earlier releases back to 522.25, 546.34 and 528.49; file names, sizes, supported OS, notebook notes, release highlights)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes PDF (supported OS, supported desktop and notebook products, software module versions, Notebook Driver Program, driver security, installation, disk space, WMI, rollback and Device Manager uninstall guidance, fixed issues)",
+    "NVIDIA: Release 520 Driver for Windows, Version 522.25 release notes PDF (GeForce RTX 4090 support)",
+    "NVIDIA: Release 525 Driver for Windows, Version 528.49 release notes PDF (GeForce RTX 40 Series notebook support, RTX 4090 Laptop GPU in supported notebook table)",
+    "NVIDIA: Release 545 Driver for Windows, Version 546.34 release notes PDF (RTX 4090 D in supported desktop table)",
+    "NVIDIA: GeForce RTX 4090 product page and specs",
+    "NVIDIA: GeForce RTX 40 Series Laptops page and specs",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "how-to-update-nvidia-drivers", "how-to-roll-back-nvidia-drivers", "nvidia-app", "rtx-4060-drivers", "rtx-4090-laptop-gpu-equivalent", "rtx-5080-drivers"]
+}
