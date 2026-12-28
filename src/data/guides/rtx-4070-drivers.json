@@ -1,0 +1,347 @@
+{
+  "slug": "rtx-4070-drivers",
+  "published": "2026-12-28",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 4070 Drivers: 2 NVIDIA Downloads Cover Every Model",
+  "h1": "RTX 4070 Drivers: Find, Install and Roll Back the Right One",
+  "query": "rtx 4070 drivers",
+  "description": "2 NVIDIA downloads cover all 5 RTX 4070 models: one for the desktop 4070, SUPER, Ti and Ti SUPER, one for the Laptop GPU. Menus, Studio, NVIDIA App, rollback.",
+  "dek": "The exact NVIDIA driver search choices for the desktop RTX 4070, RTX 4070 SUPER, RTX 4070 Ti, RTX 4070 Ti SUPER and the RTX 4070 Laptop GPU, plus Game Ready vs Studio, the NVIDIA App, Windows support, laptop maker drivers, clean reinstalls and rollback.",
+  "quickAnswer": "Every RTX 4070 model uses one of 2 NVIDIA downloads. On a desktop, open NVIDIA's Manual Driver Search, choose Product Type GeForce, Product Series GeForce RTX 40 Series, then NVIDIA GeForce RTX 4070, RTX 4070 SUPER, RTX 4070 Ti or RTX 4070 Ti SUPER; all four return the same desktop file. On a laptop, choose GeForce RTX 40 Series (Notebooks) and GeForce RTX 4070 Laptop GPU instead. Pick Windows 11 or Windows 10 64-bit, then Game Ready for games or Studio for creative apps, and run the installer. The NVIDIA App can keep either type updated for you, and laptop makers also publish certified drivers for their own models.",
+  "intro": [
+    "The GeForce RTX 4070 name covers four desktop graphics cards and one laptop chip. NVIDIA's driver search lists the desktop cards as NVIDIA GeForce RTX 4070, RTX 4070 SUPER, RTX 4070 Ti and RTX 4070 Ti SUPER, all under GeForce RTX 40 Series, and the laptop chip as GeForce RTX 4070 Laptop GPU under a separate notebook series. All five are Ada Lovelace GPUs in NVIDIA's current release notes, and NVIDIA's RTX 4070 family page lists Game Ready and Studio Drivers among the cards' features. For the desktop card itself, see our [RTX 4070 page](/gear/rtx-4070/).",
+    "This guide sticks to the driver side: which menu entries to pick for each model, whether the four desktop cards share a driver, Game Ready vs Studio, the NVIDIA App, Windows versions, what NVIDIA says about laptop maker drivers, and how to reinstall or go back to an older version. For NVIDIA drivers on any GeForce card, start with our [NVIDIA drivers](/nvidia-drivers/) overview or the general [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) guide."
+  ],
+  "stepsHeading": "How to Install the Right RTX 4070 Driver From NVIDIA",
+  "steps": [
+    {
+      "h": "Check the exact model name",
+      "body": [
+        "Open Device Manager (right-click Start, then Device Manager) and expand Display adapters. The name shown there tells you two things: whether it is a SUPER or Ti card on the desktop side, and whether it ends in Laptop GPU. Only the Laptop GPU suffix changes which download you need. If Device Manager is unclear, our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists other ways."
+      ]
+    },
+    {
+      "h": "Fill in NVIDIA's Manual Driver Search",
+      "body": [
+        "On NVIDIA's Drivers page, go to Manual Driver Search and set Product Type to GeForce. Desktop owners then choose GeForce RTX 40 Series as the Product Series and their card as the Product. Laptop owners choose GeForce RTX 40 Series (Notebooks) and GeForce RTX 4070 Laptop GPU, the only RTX 4070 entry in the notebook list."
+      ]
+    },
+    {
+      "h": "Choose Windows, DCH and Game Ready or Studio",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit and pick your language. Keep Windows Driver Type on DCH: at the time of writing, a lookup for the RTX 4070 with the Standard type returned no driver at all. Set Download Type to Game Ready Driver or Studio Driver (or All to see both) and click Find Drivers. A No Drivers Found message means NVIDIA wants a different combination, usually a different series."
+      ]
+    },
+    {
+      "h": "Run the installer",
+      "body": [
+        "Download the file after accepting NVIDIA's software license. NVIDIA's release notes then describe a short sequence: run the file, accept the default extraction folder with OK or choose another, wait for the NVIDIA Installer to open, click Agree and Continue on its license page, and follow the remaining prompts. Leave free disk space of roughly 1.5 times the download; NVIDIA listed the current RTX 4070 package at 1.04 GB at the time of writing."
+      ]
+    },
+    {
+      "h": "Restart and confirm the version",
+      "body": [
+        "Restart when asked. To confirm what is installed, click System Information at the bottom left of NVIDIA Control Panel, which NVIDIA says shows details of the graphics card and driver in the system, or check the driver section of the NVIDIA App."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "NVIDIA Driver Search Settings for Each RTX 4070 Model",
+      "body": [
+        "Five products, two series. NVIDIA's GeForce RTX 40 Series menu holds the four desktop RTX 4070 cards next to the RTX 4060 and RTX 4080 families, and GeForce RTX 40 Series (Notebooks) holds the Laptop GPU. The file name confirms you landed in the right place: at the time of writing, the desktop Game Ready download was 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the laptop one 621.47-notebook-win10-win11-64bit-international-dch-whql.exe, with nsd added to the Studio file names."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search choices for every RTX 4070 model",
+        "head": [
+          "Your GPU",
+          "Product Type",
+          "Product Series",
+          "Product",
+          "File NVIDIA returns"
+        ],
+        "rows": [
+          [
+            "Desktop RTX 4070",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4070",
+            "desktop package"
+          ],
+          [
+            "Desktop RTX 4070 SUPER",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4070 SUPER",
+            "Same desktop package"
+          ],
+          [
+            "Desktop RTX 4070 Ti",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4070 Ti",
+            "Same desktop package"
+          ],
+          [
+            "Desktop RTX 4070 Ti SUPER",
+            "GeForce",
+            "GeForce RTX 40 Series",
+            "NVIDIA GeForce RTX 4070 Ti SUPER",
+            "Same desktop package"
+          ],
+          [
+            "RTX 4070 Laptop GPU",
+            "GeForce",
+            "GeForce RTX 40 Series (Notebooks)",
+            "GeForce RTX 4070 Laptop GPU",
+            "notebook package"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Do the RTX 4070, 4070 SUPER, 4070 Ti and 4070 Ti SUPER Share a Driver?",
+      "body": [
+        "Yes. At the time of writing, NVIDIA's lookup gave the same desktop Game Ready file for all four cards for each of the newest releases, from 621.47 back through 617.42, and the same Studio file for each. The Release 620 notes list all four in one supported desktop table under the Ada Lovelace architecture. So upgrading from an RTX 4070 to a 4070 SUPER or Ti SUPER does not need a different download; the installed driver already covers the new card if it is a supported version.",
+        "What differs is the hardware. NVIDIA's RTX 4070 family spec table gives these figures:"
+      ],
+      "table": {
+        "caption": "RTX 4070 desktop family specs from NVIDIA's product page",
+        "head": [
+          "",
+          "RTX 4070",
+          "RTX 4070 SUPER",
+          "RTX 4070 Ti",
+          "RTX 4070 Ti SUPER"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "5888",
+            "7168",
+            "7680",
+            "8448"
+          ],
+          [
+            "Boost clock",
+            "2.48 GHz",
+            "2.48 GHz",
+            "2.61 GHz",
+            "2.61 GHz"
+          ],
+          [
+            "Memory",
+            "12 GB GDDR6 / GDDR6X",
+            "12 GB GDDR6X",
+            "12 GB GDDR6X",
+            "16 GB GDDR6X"
+          ],
+          [
+            "Driver search Product",
+            "NVIDIA GeForce RTX 4070",
+            "NVIDIA GeForce RTX 4070 SUPER",
+            "NVIDIA GeForce RTX 4070 Ti",
+            "NVIDIA GeForce RTX 4070 Ti SUPER"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 4070 Laptop GPU: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "Either can be used. The notebook package shares its version number with the desktop one but is its own file, and NVIDIA's lookup puts a note on it: Game Ready and Studio Drivers can be installed on supported notebook GPUs, but the laptop maker (OEM) provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with that maker for recommended updates. The release notes call NVIDIA's package a reference driver under the NVIDIA Notebook Driver Program and say OEMs may not provide technical support for issues that arise from using it.",
+        "NVIDIA lists a few notebook exceptions with the driver: notebooks with Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included. Its notes also say laptop issues can be system-specific and may not show up on your particular notebook, and they suggest backing up your system configuration before installing. As an example of a laptop fix, 621.47 lists one for certain notebooks whose display panel may fail to wake from sleep in NVIDIA GPU only display mode. If NVIDIA's driver causes a problem on your laptop, the maker's support page has the certified version. For how the RTX 4070 Laptop GPU compares with desktop cards, see our [RTX 4070 Laptop GPU equivalent](/rtx-4070-laptop-gpu-equivalent/) guide."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 4070?",
+      "body": [
+        "NVIDIA's own rule of thumb: choose Game Ready Drivers if you want day of launch support for new games, patches and DLCs, and Studio Drivers if you put reliability first in video editing, animation, photography, graphic design or livestreaming. NVIDIA adds that either can run the best games and creative apps, and says both types are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "On the RTX 4070 family the two tracks mostly carry the same version numbers. At the time of writing, 621.47 (December 1, 2026), 621.40 and 621.14 were each listed as both Game Ready and Studio for the desktop cards and the Laptop GPU, while 621.01 and 617.14 appeared only as Game Ready Drivers, so Game Ready updates arrived more often over that stretch. NVIDIA describes the December Studio Driver as adding support for creative app updates including Autodesk Maya 2027.3, Autodesk 3ds Max 2027.3 and Adobe Premiere Pro. Switching later only takes choosing the other Download Type, or the other driver type in the NVIDIA App."
+      ],
+      "table": {
+        "caption": "Recent RTX 4070 driver releases by type, at the time of writing",
+        "head": [
+          "Version",
+          "Date",
+          "Game Ready",
+          "Studio"
+        ],
+        "rows": [
+          [
+            "621.47",
+            "December 1, 2026",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "621.40",
+            "November 24, 2026",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "621.14",
+            "November 4, 2026",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "621.01",
+            "October 21, 2026",
+            "Yes",
+            "Not listed"
+          ],
+          [
+            "617.42",
+            "October 6, 2026",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "617.14",
+            "September 22, 2026",
+            "Yes",
+            "Not listed"
+          ],
+          [
+            "616.92",
+            "September 9, 2026",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 4070?",
+      "body": [
+        "Yes. NVIDIA's system requirements page lists GeForce RTX 20, 30, 40 and 50 Series GPUs, so every RTX 4070 model qualifies, with Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. The NVIDIA App FAQ says the app keeps your PC updated with Game Ready and Studio drivers, and NVIDIA recommends it for downloading drivers.",
+        "The FAQ also mentions what's new and what's fixed summaries for each driver and the ability to roll back to previously installed drivers. Logging in to an NVIDIA account is optional and, per the FAQ, lets you redeem GPU bundles and rewards. Our [NVIDIA App guide](/nvidia-app/) covers installing and setting it up."
+      ]
+    },
+    {
+      "h": "Which Windows Versions Can Run RTX 4070 Drivers?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. At the time of writing, NVIDIA's lookup listed exactly those two for the current RTX 4070 drivers, and the Release 620 notes say the driver supports Windows 10 version 1803 and later. The Operating System menu for both RTX 40 series offers no Windows 7, Windows 8.1 or 32-bit Windows option; the other entries are Linux 64-bit, Linux aarch64 and FreeBSD x64. For Linux, NVIDIA notes that many distributions package its driver themselves and that their version may fit the rest of the distribution better.",
+        "Windows Update can supply an RTX 4070 driver too. Microsoft says driver updates for most hardware, video cards included, are downloaded and installed automatically through Windows Update. That driver is not necessarily NVIDIA's newest release, so use NVIDIA's search or the NVIDIA App when you want a specific Game Ready or Studio version. If you download a driver yourself, Microsoft advises against getting it from any site other than the manufacturer's."
+      ]
+    },
+    {
+      "h": "When Should You Clean Install an RTX 4070 Driver?",
+      "body": [
+        "Normally you don't need to. NVIDIA's installation steps simply run the new installer over the existing driver. A clean reinstall is the step to try when a driver will not install or when problems started right after an update.",
+        "Remove the old driver the way NVIDIA recommends. Its release notes say uninstalling through Device Manager may leave associated files or applications behind, which Microsoft has confirmed is by design, and point to Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the correct RTX 4070 driver first, using the table above.",
+        "Remove the NVIDIA graphics driver in Add and Remove Programs.",
+        "Restart, then run the installer you downloaded and restart again when asked.",
+        "For a deeper cleanup, Display Driver Uninstaller is a third-party tool that NVIDIA does not make or support; see our [DDU guide](/how-to-use-ddu/)."
+      ]
+    },
+    {
+      "h": "How to Roll Back an RTX 4070 Driver",
+      "body": [
+        "NVIDIA advises against Windows' own rollback for graphics drivers, saying it will not reliably restore all the previous driver files. Its alternative: remove the current driver in Add and Remove Programs, then install the older version with its setup program. Older RTX 4070 drivers sit below the newest one in the manual search results, and the NVIDIA App can roll back to a driver you installed earlier.",
+        "Microsoft's Device Manager route still exists for completeness: sign in with administrator permissions, right-click the display adapter, choose Properties, open the Driver tab and select Roll Back Driver. Given NVIDIA's warning, treat it as a last resort. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide goes through each option."
+      ]
+    },
+    {
+      "h": "RTX 4070 Driver Install Errors NVIDIA Documents",
+      "body": [
+        "These come from NVIDIA's release notes and lookup, not from general advice:"
+      ],
+      "list": [
+        "No Drivers Found: change the combination. A Laptop GPU belongs under GeForce RTX 40 Series (Notebooks), the desktop cards under GeForce RTX 40 Series, and the Standard driver type returns nothing for the RTX 4070.",
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 4070: NVIDIA says a corrupt WMI service can cause it, and the WMI service must be repaired before the driver installs.",
+        "Not enough space: NVIDIA says installation needs about 1.5 times the download size for extracted and temporary files.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this shows when you install offline, can be ignored and does not affect the installation.",
+        "Unsupported Windows: current RTX 4070 drivers are for Windows 11 and 64-bit Windows 10, version 1803 or later.",
+        "Problems on a laptop after NVIDIA's reference driver: install the laptop maker's certified driver instead."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Choosing GeForce RTX 40 Series for the RTX 4070 Laptop GPU",
+      "The laptop chip is listed only under GeForce RTX 40 Series (Notebooks), and that search returns a notebook file. If Device Manager shows Laptop GPU, use the notebook series."
+    ],
+    [
+      "Hunting for a separate SUPER or Ti SUPER driver",
+      "NVIDIA's lookup returns one desktop file for the RTX 4070, 4070 SUPER, 4070 Ti and 4070 Ti SUPER. Picking a different card in the menu does not change the download."
+    ],
+    [
+      "Switching Windows Driver Type to Standard",
+      "At the time of writing, the Standard type returned no RTX 4070 driver. Leave it on DCH."
+    ],
+    [
+      "Using Device Manager to uninstall or roll back",
+      "NVIDIA says Device Manager may leave files behind and that Windows rollback does not reliably restore earlier driver files. Use Add and Remove Programs or the NVIDIA App."
+    ],
+    [
+      "Forgetting the laptop maker's driver exists",
+      "NVIDIA says your laptop maker provides certified drivers for your specific notebook. Keep that download in mind if NVIDIA's reference driver misbehaves on your laptop."
+    ]
+  ],
+  "bottomLine": "One desktop driver covers the RTX 4070, 4070 SUPER, 4070 Ti and 4070 Ti SUPER (GeForce RTX 40 Series), and one notebook driver covers the RTX 4070 Laptop GPU (GeForce RTX 40 Series (Notebooks)). Pick Windows 11 or 64-bit Windows 10, leave the type on DCH, choose Game Ready or Studio, and install, or let the NVIDIA App do it. Laptop owners can fall back to the maker's certified driver, and anyone going back a version should use Add and Remove Programs or the NVIDIA App rather than Windows' rollback.",
+  "faqs": [
+    {
+      "q": "Where can I download RTX 4070 drivers?",
+      "a": "From NVIDIA's Manual Driver Search or the NVIDIA App. For a desktop card choose GeForce, GeForce RTX 40 Series and your model; for a laptop choose GeForce RTX 40 Series (Notebooks) and GeForce RTX 4070 Laptop GPU. Laptop makers also offer certified drivers for their own models."
+    },
+    {
+      "q": "Is the RTX 4070 SUPER driver the same as the RTX 4070 driver?",
+      "a": "Yes. At the time of writing, NVIDIA's lookup returned the same desktop file for the RTX 4070, 4070 SUPER, 4070 Ti and 4070 Ti SUPER, and the release notes list all four in the same supported products table."
+    },
+    {
+      "q": "Does the RTX 4070 Laptop GPU use a different driver?",
+      "a": "Yes, a separate notebook file with the same version number as the desktop driver. Select GeForce RTX 40 Series (Notebooks) in NVIDIA's search. NVIDIA calls it a reference driver and notes that your laptop maker provides certified drivers for your notebook."
+    },
+    {
+      "q": "Should I use Game Ready or Studio drivers on an RTX 4070?",
+      "a": "Game Ready if games come first, Studio if you mainly edit video, render, design or stream. NVIDIA says both are WHQL-certified and that either can run games and creative apps. Most recent RTX 4070 releases are offered in both types."
+    },
+    {
+      "q": "Can I install RTX 4070 drivers on Windows 10?",
+      "a": "Yes, on 64-bit Windows 10, version 1803 or later according to NVIDIA's release notes. Windows 11 is also supported. NVIDIA's RTX 40 Series menus do not offer Windows 7, Windows 8.1 or 32-bit Windows."
+    },
+    {
+      "q": "Does the NVIDIA App work with the RTX 4070?",
+      "a": "Yes. NVIDIA lists GeForce RTX 40 Series among the supported GPUs. The app can install Game Ready or Studio drivers, show what changed in each, and roll back to a previously installed driver. Signing in is optional."
+    },
+    {
+      "q": "How do I go back to an older RTX 4070 driver?",
+      "a": "Remove the current driver in Add and Remove Programs and install the older one from NVIDIA's search results, or use the NVIDIA App's rollback. NVIDIA warns that Windows' own rollback does not reliably restore all the earlier driver files."
+    },
+    {
+      "q": "Why does the RTX 4070 driver say Install Failed?",
+      "a": "Check the series, Windows version and free disk space first. If it says Install Failed, could not find compatible graphics hardware, NVIDIA's release notes name a corrupt WMI service as a possible cause that must be repaired before the driver will install."
+    }
+  ],
+  "sources": [
+    "NVIDIA: GeForce drivers page on nvidia.com (Manual Driver Search fields, Windows Driver Type and Download Type options, No Drivers Found message, Game Ready vs Studio guidance, WHQL certification, NVIDIA App automatic updates)",
+    "NVIDIA: Drivers page on nvidia.com (Linux distribution package note)",
+    "NVIDIA: driver search lookup for GeForce RTX 40 Series and GeForce RTX 40 Series (Notebooks), products and operating systems listed, read 28 December 2026",
+    "NVIDIA: driver lookup results for NVIDIA GeForce RTX 4070, RTX 4070 SUPER, RTX 4070 Ti, RTX 4070 Ti SUPER and GeForce RTX 4070 Laptop GPU, read 28 December 2026 (Game Ready and Studio versions and dates, file names, file size, supported operating systems, notebook OEM note and exceptions, DCH vs Standard results)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, Windows support, Notebook Driver Program, fixed and open issues, installation steps, disk space, WMI issue, rollback and Device Manager uninstall guidance, System Information window)",
+    "NVIDIA: Release 620 Studio Driver for Windows, Version 621.47 release notes",
+    "NVIDIA: GeForce RTX 4070 family product page (Ada Lovelace architecture, Game Ready and Studio Drivers, specs for RTX 4070, 4070 SUPER, 4070 Ti and 4070 Ti SUPER)",
+    "NVIDIA: GeForce RTX 40 Series laptops page",
+    "NVIDIA: NVIDIA App product page",
+    "NVIDIA: NVIDIA App FAQ (driver updates, rollback, optional login)",
+    "NVIDIA: NVIDIA App system requirements",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": [
+    "rtx-4070-laptop-gpu-equivalent",
+    "nvidia-drivers",
+    "how-to-update-nvidia-drivers",
+    "how-to-roll-back-nvidia-drivers",
+    "nvidia-app",
+    "rtx-4060-drivers",
+    "rtx-3070-drivers"
+  ]
+}
