@@ -1,0 +1,319 @@
+{
+  "slug": "radeon-890m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-29",
+  "title": "Radeon 890M GPU Equivalent: GTX 1650 Class, 16 RDNA 3.5 CUs",
+  "h1": "Radeon 890M GPU Equivalent",
+  "query": "radeon 890m",
+  "description": "The Radeon 890M's 16 RDNA 3.5 CUs play games roughly like a GTX 1650, close to Intel's Arc 140V. See every Ryzen AI chip with it and how it compares.",
+  "dek": "The closest NVIDIA, AMD and Intel graphics to the Radeon 890M in Ryzen AI 9 HX 370 and HX 470 laptops, with AMD's chip list and how it stacks up against the 880M, 780M, Arc 140V and 8060S.",
+  "quickAnswer": "The Radeon 890M, AMD's integrated GPU with 16 RDNA 3.5 compute units in the Ryzen AI 9 HX 370, HX PRO 375, HX 470 and HX 475 families, plays games roughly like a GTX 1650. Notebookcheck puts it very close to a GTX 1650 Laptop on average. It is a modest step over the Radeon 780M, about level with Intel's Arc 140V, and far behind the 40-unit Radeon 8060S. In thin laptops held under 30 W it lands somewhat below a GTX 1650.",
+  "intro": [
+    "The Radeon 890M is the integrated graphics in AMD's top Ryzen AI laptop chips: the Ryzen AI 9 HX 370 and its PRO versions in the Ryzen AI 300 series (Strix Point), and the Ryzen AI 9 HX 470 and HX 475 in the Ryzen AI 400 series. This page matches it to the desktop and laptop graphics that perform most like it in games, lists the chips AMD pairs it with, and compares it with the Radeon 880M, Radeon 780M, Intel Arc 140V and Radeon 8060S.",
+    "Chip lists and compute unit counts come from AMD's launch announcements; clock and shader figures are from Notebookcheck. The matches are approximate, taken from the site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/) and the independent Notebookcheck reviews listed in the sources, rounded to the nearest card. We have not bench-tested these laptops. Two 890M laptops can differ noticeably, so read the power section first."
+  ],
+  "sections": [
+    {
+      "h": "How to Read This Match, and Why Two 890M Laptops Differ",
+      "body": [
+        "The Radeon 890M shares the laptop's power budget with the CPU cores. AMD lists a configurable TDP of 15 to 54 W for every 890M chip, and laptop makers pick where in that range their machine runs. Notebookcheck's Strix Point analysis found the 890M needs around 46 W for its full performance, and that below 30 W its lead over the older Radeon 780M is usually only around 10 percent.",
+        "Memory is the other factor. The 890M has no memory of its own and uses system RAM, and Notebookcheck notes that its performance depends heavily on the RAM configuration. The laptops in that analysis used LPDDR5X-7500.",
+        "The matches below assume a laptop on mains power in its performance mode. For every other integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ]
+    },
+    {
+      "h": "Radeon 890M GPU Equivalents: Desktop and Laptop",
+      "body": [
+        "The closest desktop card, laptop GPU and integrated GPU to the Radeon 890M at each power level, in games, estimated. Read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/) for laptops with a dedicated GPU."
+      ],
+      "table": {
+        "caption": "Radeon 890M to desktop, laptop and integrated graphics, gaming, estimated",
+        "head": [
+          "Radeon 890M setup",
+          "Closest desktop card",
+          "Closest laptop GPU",
+          "Closest other iGPU"
+        ],
+        "rows": [
+          [
+            "Laptop running the chip at higher power",
+            "GTX 1650 (roughly)",
+            "GTX 1650 Laptop (roughly)",
+            "Intel Arc 140V, about level"
+          ],
+          [
+            "Thin laptop held under 30 W",
+            "Somewhat below a GTX 1650",
+            "A step below GTX 1650 Laptop",
+            "A little ahead of Radeon 780M at the same power"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 890M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the Radeon 890M plays games roughly like a GTX 1650. Notebookcheck's 890M spec page says it ranges from about the level of Intel's 8-core Arc graphics up to about an RTX 2050 Laptop depending on the game or benchmark, and that on average it is very close to a GTX 1650 Laptop. That matches the site's chart, which places it at roughly GTX 1650 level with fast memory and a high power limit and somewhat below in thinner laptops.",
+        "It is not an RTX 3050 or RTX 4050. The site's chart puts every integrated GPU, the 890M included, far behind a desktop RTX 3050, and laptop RTX 4050 and RTX 5050 GPUs are a different class. See the [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page for where entry dedicated laptop GPUs land."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 890M Graphics?",
+      "body": [
+        "AMD's announcements pair the Radeon 890M with its 12-core Ryzen AI 9 HX chips. The 10-core Ryzen AI 9 365 and 465 use the Radeon 880M instead. AMD's launch announcements list the following."
+      ],
+      "table": {
+        "caption": "Radeon 890M chips, from AMD's launch announcements",
+        "head": [
+          "Processor",
+          "Series",
+          "Cores / threads",
+          "Max boost",
+          "cTDP",
+          "NPU TOPS"
+        ],
+        "rows": [
+          [
+            "Ryzen AI 9 HX 370",
+            "Ryzen AI 300 (June 2024)",
+            "12 / 24",
+            "5.1 GHz",
+            "15 to 54 W",
+            "50"
+          ],
+          [
+            "Ryzen AI 9 HX PRO 370",
+            "Ryzen AI PRO 300 (Oct 2024)",
+            "12 / 24",
+            "5.1 GHz",
+            "15 to 54 W",
+            "Up to 50"
+          ],
+          [
+            "Ryzen AI 9 HX PRO 375",
+            "Ryzen AI PRO 300 (Oct 2024)",
+            "12 / 24",
+            "5.1 GHz",
+            "15 to 54 W",
+            "Up to 55"
+          ],
+          [
+            "Ryzen AI 9 HX 470 and HX PRO 470",
+            "Ryzen AI 400 (Jan 2026)",
+            "12 / 24",
+            "5.2 GHz",
+            "15 to 54 W",
+            "55"
+          ],
+          [
+            "Ryzen AI 9 HX 475 and HX PRO 475",
+            "Ryzen AI 400 (Jan 2026)",
+            "12 / 24",
+            "5.2 GHz",
+            "15 to 54 W",
+            "60"
+          ]
+        ]
+      },
+      "list": [
+        "AMD's Ryzen AI 400 table lists 16 graphics compute units for the 890M in the HX 470 and HX 475, the same GPU name and count as in the Ryzen AI 300 chips.",
+        "Notebookcheck's 890M page also lists a consumer Ryzen AI 9 HX 375, and the Ryzen AI Z2 Extreme and Ryzen Z2 Extreme handheld chips. The Z2 Extreme powers the ROG Xbox Ally X; see the [ROG Ally GPU equivalent](/rog-ally-gpu-equivalent/) page.",
+        "AMD said Ryzen AI 400 systems would be available beginning in Q1 2026 from OEMs including Acer, ASUS, Dell, HP, GIGABYTE and Lenovo."
+      ]
+    },
+    {
+      "h": "Radeon 890M Specs: RDNA 3.5, 16 Compute Units",
+      "body": [
+        "AMD introduced the Ryzen AI 300 series on June 2, 2024, describing its Radeon 800M graphics as using the new RDNA 3.5 architecture, and claimed the HX 370 with Radeon 890M has the fastest integrated graphics in its class. The 890M has 16 compute units, per AMD's Ryzen AI 400 table.",
+        "Notebookcheck's spec listing gives 1,024 shaders at up to 2,900 MHz, DirectX 12_2, hardware ray tracing, AV1 among its supported video codecs, and support for up to four displays. Strix Point is a single-die design built on TSMC's 4 nm class N4P process, per Notebookcheck."
+      ],
+      "table": {
+        "caption": "Radeon 890M and its AMD neighbors, from AMD's announcements",
+        "head": [
+          "iGPU",
+          "Example chip",
+          "Architecture",
+          "Compute units",
+          "cTDP"
+        ],
+        "rows": [
+          [
+            "Radeon 890M",
+            "Ryzen AI 9 HX 370, HX 470",
+            "RDNA 3.5",
+            "16",
+            "15 to 54 W"
+          ],
+          [
+            "Radeon 880M",
+            "Ryzen AI 9 365, AI 9 465",
+            "RDNA 3.5",
+            "12",
+            "15 to 54 W"
+          ],
+          [
+            "Radeon 8040S",
+            "Ryzen AI Max PRO 380",
+            "RDNA 3.5",
+            "16",
+            "45 to 120 W"
+          ],
+          [
+            "Radeon 8060S",
+            "Ryzen AI Max+ 395",
+            "RDNA 3.5",
+            "40",
+            "45 to 120 W"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 890M vs Radeon 880M and 780M",
+      "body": [
+        "The Radeon 880M uses the same RDNA 3.5 design with 12 compute units instead of 16, in chips such as the Ryzen AI 9 365 and 465. The site's chart places the 880M between a GTX 1050 Ti and a GTX 1650, close to the older 780M, so the 890M is the faster of the two by a step.",
+        "Against the Radeon 780M, the gain is modest rather than a full tier. In Notebookcheck's Strix Point analysis, the 890M was 7 to 18 percent ahead of the fastest 780M it had tested in games at low settings, and 9 to 12 percent ahead at high settings, with the lead shrinking to around 10 percent below 30 W. Notebookcheck's verdict was that it beats the 780M but is not a big revolution. See the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page for that chip's full chart."
+      ]
+    },
+    {
+      "h": "Radeon 890M vs Intel Arc 140V",
+      "body": [
+        "Treat the two as roughly level, with the edge depending on power. Notebookcheck's Lunar Lake analysis found the Arc 140V generally outperforms the Radeon 890M under similar power limits and is more efficient. In a later Notebookcheck comparison of an HP EliteBook X G1a (Ryzen AI 9 HX PRO 375) with a ThinkPad X1 Carbon Gen 13 (Core Ultra 7 258V), the 890M machine had a slight edge in games on average, but drew about twice the system power in the same game.",
+        "So the 890M suits laptops that let it run at higher power, and the 140V does more in thin, quiet machines. The [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page covers Intel's side in detail."
+      ]
+    },
+    {
+      "h": "Radeon 890M vs Radeon 8060S",
+      "body": [
+        "The Radeon 8060S in the Ryzen AI Max+ 395 is a different class. AMD lists 40 graphics compute units for it against 16 for the 890M, and a configurable TDP of 45 to 120 W against 15 to 54 W. The site's chart puts the 8060S at roughly desktop RTX 4060 level at high power, about two tiers above the 890M.",
+        "The smaller Radeon 8040S in the Ryzen AI Max PRO 380 has 16 compute units, the same count as the 890M. The [Radeon 8060S GPU equivalent](/radeon-8060s-gpu-equivalent/) page covers the whole Ryzen AI Max family."
+      ]
+    },
+    {
+      "h": "Graphics Card to Radeon 890M: What Beats It?",
+      "body": [
+        "The reverse lookup. Any current desktop card is far faster than the Radeon 890M; entry cards such as the [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) and [Arc B580](/gear/arc-b580/) are several times faster by the site's chart. Among laptop and integrated graphics, the table shows where the 890M lands."
+      ],
+      "table": {
+        "caption": "Where the Radeon 890M lands against other graphics, games, estimated",
+        "head": [
+          "Option",
+          "Versus Radeon 890M"
+        ],
+        "rows": [
+          [
+            "Iris Xe 96 EU",
+            "Much slower"
+          ],
+          [
+            "Radeon 780M, Radeon 880M",
+            "A little slower"
+          ],
+          [
+            "Intel Arc 140V, GTX 1650, GTX 1650 Laptop",
+            "About level"
+          ],
+          [
+            "Desktop RTX 3050, laptop RTX 4050 or RTX 5050",
+            "Much faster"
+          ],
+          [
+            "Radeon 8060S at high power",
+            "About two tiers faster"
+          ],
+          [
+            "Desktop RX 6600, RTX 5060, Arc B580",
+            "Several times faster"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is the Radeon 890M Good for Gaming?",
+      "body": [
+        "For an integrated GPU, yes. Notebookcheck says it can run 2024 AAA games at 1080p on low settings and that Baldur's Gate 3 is playable on medium settings. Esports and older games are comfortable. Plug the laptop in, pick its best performance mode and use FSR upscaling where a game offers it.",
+        "Keep the graphics driver current through [AMD Adrenalin](/amd-adrenalin/).",
+        "If you are buying a laptop mainly for new games, a laptop with a dedicated RTX 4050 or RTX 5050 is still several tiers faster than any of these integrated GPUs."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every Ryzen AI 9 has the 890M",
+      "Only the 12-core Ryzen AI 9 HX chips have it. AMD lists the Radeon 880M, with 12 compute units, in the Ryzen AI 9 365 and 465."
+    ],
+    [
+      "Judging an 890M laptop by its chip name alone",
+      "AMD allows 15 to 54 W, and Notebookcheck found the 890M needs around 46 W for full performance. A thin laptop held under 30 W gives up much of its lead over the 780M."
+    ],
+    [
+      "Expecting RTX 4060 performance from the 890M",
+      "That is the Radeon 8060S in Ryzen AI Max chips, with 40 compute units. The 890M is roughly GTX 1650 class."
+    ],
+    [
+      "Upgrading from a 780M laptop just for games",
+      "Notebookcheck measured the 890M only about 7 to 18 percent ahead of the fastest 780M in games at low settings. A dedicated GPU is the real step up."
+    ]
+  ],
+  "bottomLine": "The Radeon 890M, with 16 RDNA 3.5 compute units in the Ryzen AI 9 HX 370, HX PRO 375, HX 470 and HX 475 families, plays games roughly like a GTX 1650, very close to a GTX 1650 Laptop on average by Notebookcheck's figures. It is a modest step over the Radeon 780M and 880M, about level with Intel's Arc 140V, and two tiers behind the Radeon 8060S. Power limit matters: it needs a laptop that lets it run well above 30 W to reach that level.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 890M equivalent to?",
+      "a": "Roughly a GTX 1650 in games, approximately. Notebookcheck puts it very close to a GTX 1650 Laptop on average, ranging up to about an RTX 2050 Laptop in some games. In thin laptops under 30 W it lands somewhat below that."
+    },
+    {
+      "q": "Which processors have Radeon 890M graphics?",
+      "a": "AMD lists it in the Ryzen AI 9 HX 370, HX PRO 370 and HX PRO 375 (Ryzen AI 300 series) and the Ryzen AI 9 HX 470, HX PRO 470, HX 475 and HX PRO 475 (Ryzen AI 400 series). All are 12-core chips with a 15 to 54 W configurable TDP."
+    },
+    {
+      "q": "How many compute units does the Radeon 890M have?",
+      "a": "Sixteen RDNA 3.5 compute units, per AMD. Notebookcheck lists 1,024 shaders at up to 2,900 MHz. The Radeon 880M has 12 compute units."
+    },
+    {
+      "q": "Is the Radeon 890M better than the Radeon 780M?",
+      "a": "Yes, modestly. Notebookcheck found it 7 to 18 percent ahead of the fastest 780M in games at low settings, and around 10 percent ahead below 30 W. It is a step up, not a full tier."
+    },
+    {
+      "q": "Is the Radeon 890M better than the Intel Arc 140V?",
+      "a": "They are roughly level. Notebookcheck found the 140V generally ahead at similar power limits and more efficient, while an 890M laptop running at higher power had a slight edge on average in a later comparison."
+    },
+    {
+      "q": "Is the Radeon 890M as good as an RTX 3050?",
+      "a": "No. The site's chart puts every integrated GPU, the 890M included, far behind a desktop RTX 3050, and laptop RTX 4050 and RTX 5050 GPUs are much faster again."
+    },
+    {
+      "q": "Is the Radeon 8060S faster than the Radeon 890M?",
+      "a": "Yes, by roughly two tiers. AMD lists 40 compute units for the 8060S against 16 for the 890M, and the site's chart puts the 8060S near a desktop RTX 4060 at high power."
+    },
+    {
+      "q": "Can the Radeon 890M run modern games?",
+      "a": "Many of them. Notebookcheck says it can run 2024 AAA games at 1080p on low settings, and Baldur's Gate 3 at medium. Esports and older games run comfortably; use FSR upscaling for demanding titles."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Unveils Next-Gen Zen 5 Ryzen Processors to Power Advanced AI Experiences (June 2, 2024), Ryzen AI 300 spec table (ir.amd.com)",
+    "AMD press release: AMD Launches New Ryzen AI PRO 300 Series Processors to Power Next Generation of Commercial PCs (October 10, 2024) (ir.amd.com)",
+    "AMD press release: AMD Announces Expanded Consumer and Commercial AI PC Portfolio at CES (January 6, 2025), Ryzen AI Max spec table (ir.amd.com)",
+    "AMD press release: AMD Expands AI Leadership Across Client, Graphics and Software at CES 2026 (January 5, 2026), Ryzen AI 400 spec table (ir.amd.com)",
+    "Notebookcheck: AMD Radeon 890M benchmarks and specs",
+    "Notebookcheck: AMD Zen 5 Strix Point iGPU analysis, Radeon 890M versus Intel Arc Graphics, Apple M3 and Qualcomm Adreno X1-85 (July 2024)",
+    "Notebookcheck: Intel Lunar Lake iGPU analysis, Arc Graphics 140V is faster and more efficient than Radeon 890M",
+    "Notebookcheck: Intel Arc 140V laptops can consume 50 percent less power than the Radeon 890M while providing nearly the same gaming performance (March 2025)"
+  ],
+  "products": [
+    "rx-6600",
+    "rtx-5060",
+    "arc-b580"
+  ],
+  "related": [
+    "integrated-graphics-equivalents",
+    "radeon-780m-gpu-equivalent",
+    "intel-arc-140v-gpu-equivalent",
+    "radeon-8060s-gpu-equivalent",
+    "laptop-gpu-equivalents",
+    "rog-ally-gpu-equivalent",
+    "rtx-3050-laptop-gpu-equivalent"
+  ]
+}

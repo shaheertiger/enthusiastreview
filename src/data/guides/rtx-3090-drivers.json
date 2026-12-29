@@ -1,0 +1,306 @@
+{
+  "slug": "rtx-3090-drivers",
+  "published": "2026-12-29",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 3090 Drivers: 1 NVIDIA Download for the 3090 and 3090 Ti",
+  "h1": "RTX 3090 Drivers: Getting the Right NVIDIA Driver for the 3090 and 3090 Ti",
+  "query": "rtx 3090 drivers",
+  "description": "1 desktop NVIDIA driver serves both the RTX 3090 and 3090 Ti, and there is no laptop version. Menus to pick, Game Ready or Studio, Windows and rollback.",
+  "dek": "What to select in NVIDIA's Manual Driver Search for a GeForce RTX 3090 or RTX 3090 Ti, why there is no notebook entry, when the Studio Driver makes sense on a 24 GB card, the NVIDIA App, supported Windows versions, clean installs and NVIDIA's own rollback advice.",
+  "quickAnswer": "Open NVIDIA's Manual Driver Search and choose Product Type GeForce, Product Series GeForce RTX 30 Series, then Product GeForce RTX 3090 or GeForce RTX 3090 Ti. Pick Windows 11 or Windows 10 64-bit, leave Windows Driver Type on DCH, and choose Game Ready Driver for gaming or Studio Driver for creative work. Both cards get the same desktop file, and NVIDIA's notebook list for the RTX 30 Series has no RTX 3090 entry, so there is no laptop driver to look for. The NVIDIA App supports RTX 30 Series GPUs and can install and roll back drivers for you.",
+  "intro": [
+    "The RTX 3090 and RTX 3090 Ti sit at the top of NVIDIA's RTX 30 Series, and both are listed as supported desktop GPUs in NVIDIA's current Release 620 driver. Getting the driver is simpler than for most RTX 30 cards: each model has its own entry in NVIDIA's driver search, both entries return the same desktop package, and the GeForce RTX 30 Series (Notebooks) menu contains no RTX 3090 at all.",
+    "This guide lists the exact search settings, shows how far back each card's driver history goes, explains what NVIDIA says about Game Ready and Studio Drivers for a card it pitches at both gamers and creators, and covers the NVIDIA App, Windows support, SLI, clean installs and rollback. For GeForce drivers in general see our [NVIDIA drivers](/nvidia-drivers/) guide; the [RTX 3080 drivers](/rtx-3080-drivers/) page covers the card one step down, and [RTX 4090 drivers](/rtx-4090-drivers/) covers its Ada Lovelace successor."
+  ],
+  "stepsHeading": "How to Download and Install RTX 3090 Drivers From NVIDIA",
+  "steps": [
+    {
+      "h": "Know whether you have the 3090 or the 3090 Ti",
+      "body": [
+        "The two cards have separate entries in NVIDIA's search, so pick the one that matches your card's box, invoice or the card maker's product page. At the time of writing both entries returned the same desktop download, but the history of older drivers differs between them (see below). Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists ways to confirm the model in Windows."
+      ]
+    },
+    {
+      "h": "Select GeForce RTX 30 Series",
+      "body": [
+        "On NVIDIA's Drivers page, use Manual Driver Search. Set Product Type to GeForce and Product Series to GeForce RTX 30 Series, the desktop list. Then set Product to GeForce RTX 3090 or GeForce RTX 3090 Ti. The search lists one entry per model and no per-brand choice."
+      ]
+    },
+    {
+      "h": "Choose Windows, DCH and Game Ready or Studio",
+      "body": [
+        "Set Operating System to Windows 11 or Windows 10 64-bit and pick your language. Keep Windows Driver Type on DCH, which is where current releases appear. Under Download Type, choose Game Ready Driver for a gaming PC or Studio Driver for a workstation-style build, or All to list both, then select Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the package",
+      "body": [
+        "The newest release is listed first. At the time of writing, NVIDIA's search returned version 621.47, dated 1 December 2026, as the newest Game Ready Driver and the newest Studio Driver for both the RTX 3090 and RTX 3090 Ti, a 1.04 GB download. NVIDIA's release notes ask for free disk space of roughly 1.5 times the download for extracted and temporary files. Run the file, accept or change the extraction folder, choose Agree and Continue at the NVIDIA Installer's license page and follow the remaining instructions."
+      ]
+    },
+    {
+      "h": "Finish the install and keep it current",
+      "body": [
+        "Complete any restart the installer asks for. For future releases, either let the NVIDIA App check for updates or repeat the manual search; our [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) guide compares the two routes."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "NVIDIA Driver Search Settings for the RTX 3090 and 3090 Ti",
+      "body": [
+        "The desktop GeForce RTX 30 Series menu lists GeForce RTX 3090 Ti and GeForce RTX 3090 at the top of the series. At the time of writing, both returned an identical desktop file: 621.47-desktop-win10-win11-64bit-international-dch-whql.exe for Game Ready, and the same name with nsd added for the Studio version. If a file you are about to run has notebook in its name, the wrong Product Series was selected.",
+        "Combinations NVIDIA has no driver for, such as Windows 7 with DCH selected, end in a No Drivers Found message that asks for a different combination."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for the GeForce RTX 3090 family",
+        "head": [
+          "Your GPU",
+          "Product Type",
+          "Product Series",
+          "Product"
+        ],
+        "rows": [
+          [
+            "RTX 3090 (desktop)",
+            "GeForce",
+            "GeForce RTX 30 Series",
+            "GeForce RTX 3090"
+          ],
+          [
+            "RTX 3090 Ti (desktop)",
+            "GeForce",
+            "GeForce RTX 30 Series",
+            "GeForce RTX 3090 Ti"
+          ],
+          [
+            "RTX 3090 Laptop GPU",
+            "No entry",
+            "Not in GeForce RTX 30 Series (Notebooks)",
+            "None listed"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Is There an RTX 3090 Laptop Driver?",
+      "body": [
+        "No. NVIDIA's GeForce RTX 30 Series (Notebooks) menu tops out at the GeForce RTX 3080 Ti Laptop GPU, followed by the RTX 3080, 3070 Ti, 3070, 3060, 3050 Ti and 3050 Laptop GPUs. The supported notebook table in the Release 620 release notes likewise has no RTX 3090 Laptop GPU, while its desktop table lists both the RTX 3090 and RTX 3090 Ti.",
+        "So every RTX 3090 driver download is the desktop package. If you own an RTX 30 Series gaming laptop, our [RTX 3080 drivers](/rtx-3080-drivers/) guide covers the notebook menu and the laptop maker's certified drivers."
+      ]
+    },
+    {
+      "h": "Do the RTX 3090 and RTX 3090 Ti Share a Driver?",
+      "body": [
+        "Yes. Both are Ampere desktop cards on the current supported list, and at the time of writing their two search entries returned the same Game Ready and Studio releases. NVIDIA's spec table for the family marks Game Ready Drivers and NVIDIA Studio Drivers as supported on both.",
+        "The difference shows up in driver history. At the time of writing, the oldest Windows 10 DCH Game Ready Driver the search offered for the RTX 3090 was 456.38 from 17 September 2020, while for the RTX 3090 Ti it was 512.16 from 29 March 2022. Anyone rolling a 3090 Ti back to a much older driver will find nothing earlier than that in NVIDIA's list. NVIDIA's specs below are for its Founders Edition design, and NVIDIA notes partner cards may differ."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 3090 family, from NVIDIA's specs",
+        "head": [
+          "",
+          "RTX 3090",
+          "RTX 3090 Ti"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "10496",
+            "10752"
+          ],
+          [
+            "Boost / base clock",
+            "1.70 / 1.40 GHz",
+            "1.86 / 1.56 GHz"
+          ],
+          [
+            "Memory",
+            "24 GB GDDR6X, 384-bit",
+            "24 GB GDDR6X, 384-bit"
+          ],
+          [
+            "Graphics card power",
+            "350 W",
+            "450 W"
+          ],
+          [
+            "Required system power",
+            "750 W",
+            "850 W"
+          ],
+          [
+            "Multi monitor",
+            "4",
+            "4"
+          ],
+          [
+            "NVLink (SLI-Ready)",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Game Ready and Studio Drivers",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Oldest Game Ready Driver in search (Windows 10, DCH)",
+            "456.38",
+            "512.16"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 3090?",
+      "body": [
+        "NVIDIA's product page describes the RTX 3090 and 3090 Ti as having 24 GB of G6X memory for gamers and creators, so both driver tracks are realistic choices. On its Drivers page, NVIDIA says Game Ready Drivers provide the best possible gaming experience for all major games and Studio Drivers provide the best possible experience for key creative applications, and that both are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
+        "The Studio release notes add that Studio Drivers undergo extensive testing against multi-app creator workflows and multiple revisions of top creative applications. At the time of writing, the December Studio Driver, 621.47, listed support for apps including Autodesk Maya 2027.3, Autodesk 3ds Max 2027.3, Topaz Photo 1.8.2, llama.cpp v1.0.0, Adobe Premiere Pro and FFmpeg 9.1, and fixed an OctaneRender OptiX error seen with 621.14 plus performance regressions in Arnold Standalone and V-Ray 7. The Game Ready notes for the same version focus on Path of Exile 2, Rayman Legends Retold and Assetto Corsa EVO.",
+        "Studio releases are less frequent. At the time of writing, the Studio list for the RTX 3090 went 621.47, 621.40, 621.14, 617.42, while the Game Ready list also had 621.01 in that span. To change tracks later, pick the other Download Type or switch driver type in the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Which Windows Versions Do RTX 3090 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. At the time of writing, the 621.47 package was listed for both, and the Release 620 release notes name the same two operating systems. The notes add that products based on the NVIDIA Ampere architecture, which includes both RTX 3090 models, require Windows 10 April 2018 Update (version 1803) or later.",
+        "The Operating System menu for the desktop RTX 30 Series also offers Windows 7 64-bit, Linux 64-bit, Linux aarch64 and FreeBSD x64. With Windows 7 and DCH there are no results; with Windows 7 and Standard, at the time of writing the newest result for both the RTX 3090 and RTX 3090 Ti was GeForce Security Update Driver 475.14 from 9 July 2024. For Linux, NVIDIA's Drivers page notes that many distributions package their own NVIDIA driver, which may integrate better than NVIDIA's official package."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 3090?",
+      "body": [
+        "Yes. The NVIDIA App system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, Windows 10 or Windows 11, 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's FAQ says the app keeps a PC updated with Game Ready and Studio drivers and that NVIDIA recommends it for downloading drivers. Signing in is optional; the FAQ says an NVIDIA account lets you redeem GPU bundles and rewards.",
+        "The same FAQ mentions short what's new and what's fixed summaries for each driver and the ability to roll back to previously installed drivers. Setup is covered in our [NVIDIA App guide](/nvidia-app/)."
+      ]
+    },
+    {
+      "h": "RTX 3090 NVLink and SLI: What the Driver Notes Say",
+      "body": [
+        "NVIDIA's spec table lists NVIDIA NVLink (SLI-Ready) for both the RTX 3090 and RTX 3090 Ti. The current release notes, however, state that implicit SLI, where the driver uses application profiles to scale across GPUs, is disabled on NVIDIA Ampere GPUs. Explicit SLI is still supported, where the application itself knows the SLI state and uses extensions such as DirectX 12 linked nodes, Vulkan device groups or OpenGL multicast to send work to each GPU."
+      ]
+    },
+    {
+      "h": "Will Windows Update Install an RTX 3090 Driver?",
+      "body": [
+        "It can. Microsoft says driver updates for most hardware, video cards included, are downloaded and installed automatically through Windows Update, and that drivers updated this way are normally recent. To be sure you have NVIDIA's newest Game Ready or Studio release, check NVIDIA's search or the NVIDIA App.",
+        "When downloading manually, Microsoft advises avoiding drivers from any website other than the manufacturer's official site, and NVIDIA's release notes say to download or run programs only from trusted third parties. For an RTX 3090 that means NVIDIA itself or the maker of your prebuilt PC."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 3090 Driver?",
+      "body": [
+        "Installing over the existing driver is the normal route. If the driver misbehaves or will not install, remove it first. NVIDIA's release notes say uninstalling its driver through Windows Device Manager may not remove associated files or applications, and recommend Add and Remove Programs instead."
+      ],
+      "list": [
+        "Download the correct RTX 3090 or RTX 3090 Ti driver first, using the settings above.",
+        "Remove the NVIDIA graphics driver through Add and Remove Programs, not Device Manager.",
+        "Restart Windows.",
+        "Run the downloaded package and complete any restart the installer asks for.",
+        "Display Driver Uninstaller is a third-party tool that NVIDIA's release notes do not mention; our [how to use DDU](/how-to-use-ddu/) guide explains it if you decide to go further."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 3090 Driver?",
+      "body": [
+        "Windows has a Roll Back Driver button: Microsoft's steps are to sign in with administrator permissions, right-click the device in Device Manager, choose Properties, open the Driver tab and select Roll Back Driver. NVIDIA's release notes advise against it for graphics drivers, saying the Windows rollback feature will not reliably restore all the previous driver files.",
+        "NVIDIA's method is to remove the current driver with Add and Remove Programs and then install the older version with its setup program. Older RTX 3090 releases are further down the same search results, back to the oldest versions listed above, and the NVIDIA App can roll back to a driver you installed before. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each option step by step."
+      ]
+    },
+    {
+      "h": "RTX 3090 Driver Issues Documented by NVIDIA",
+      "body": [
+        "These come from NVIDIA's current release notes and can look like a broken RTX 3090 driver:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 3090: NVIDIA says a corrupt Windows WMI service can cause this, and the WMI service must be repaired before the driver will install.",
+        "Only two displays light up: NVIDIA says an RTX 30 Series GPU may be limited to two HDMI or DisplayPort displays at once when driving a DSC-capable display, or a YCbCr 4:2:0 HDMI display, wider than 5120 pixels or needing high clock bandwidth, such as 3840x2160 at 160 Hz. NVIDIA's specs otherwise list 4 monitors for both RTX 3090 models.",
+        "A second RTX 3090 not adding performance in an application: implicit SLI is disabled on Ampere GPUs, so only applications with explicit multi-GPU support use both cards, as described above.",
+        "Installer stops for lack of space: NVIDIA asks for roughly 1.5 times the download size free.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Looking for an RTX 3090 Laptop GPU entry",
+      "NVIDIA's RTX 30 Series notebook menu has none; every RTX 3090 and 3090 Ti uses the desktop GeForce RTX 30 Series list."
+    ],
+    [
+      "Expecting a different driver for the 3090 Ti",
+      "The 3090 Ti has its own search entry, but at the time of writing it returned the same desktop download as the RTX 3090."
+    ],
+    [
+      "Searching for old 3090 Ti drivers before 2022",
+      "At the time of writing, the 3090 Ti's Game Ready list started at 512.16 from March 2022, so earlier versions are not offered for it."
+    ],
+    [
+      "Expecting SLI to work in every game",
+      "NVIDIA's release notes say implicit SLI is disabled on Ampere GPUs; only applications that use explicit multi-GPU support benefit."
+    ],
+    [
+      "Uninstalling or rolling back in Device Manager",
+      "NVIDIA says Device Manager may leave files and applications behind and that Windows rollback will not reliably restore all previous driver files. Use Add and Remove Programs and the older installer, or the NVIDIA App."
+    ],
+    [
+      "Downloading from driver sites",
+      "Microsoft says to use the manufacturer's official site and NVIDIA says to stick to trusted sources: NVIDIA, the NVIDIA App or your PC maker."
+    ]
+  ],
+  "bottomLine": "For both the RTX 3090 and RTX 3090 Ti, choose GeForce, then GeForce RTX 30 Series, then the matching product in NVIDIA's driver search; both return the same desktop package, and there is no laptop version to worry about. Use Windows 11 or 64-bit Windows 10, pick Game Ready for gaming or Studio for creative apps, or let the NVIDIA App handle updates. When something goes wrong, uninstall through Add and Remove Programs and reinstall or roll back the way NVIDIA recommends rather than through Device Manager.",
+  "faqs": [
+    {
+      "q": "Where do I download RTX 3090 drivers?",
+      "a": "From NVIDIA's Manual Driver Search or the NVIDIA App. In the search, choose GeForce, GeForce RTX 30 Series and then GeForce RTX 3090 or GeForce RTX 3090 Ti, followed by your Windows version and Game Ready or Studio."
+    },
+    {
+      "q": "Do the RTX 3090 and RTX 3090 Ti use the same driver?",
+      "a": "Yes. They are separate entries in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads."
+    },
+    {
+      "q": "Is there an RTX 3090 laptop driver?",
+      "a": "No. NVIDIA's GeForce RTX 30 Series (Notebooks) menu and the notebook table in its current release notes contain no RTX 3090 Laptop GPU, so all RTX 3090 drivers are desktop packages."
+    },
+    {
+      "q": "Should I use the Studio Driver on an RTX 3090?",
+      "a": "If the card is mainly for creative applications, yes. NVIDIA says Studio Drivers provide the best possible experience for key creative applications, while Game Ready Drivers target games, and both are WHQL-certified. You can switch between them at any time."
+    },
+    {
+      "q": "Do RTX 3090 drivers support Windows 10?",
+      "a": "Yes, 64-bit Windows 10 as well as Windows 11. NVIDIA's release notes say Ampere GPUs such as the RTX 3090 need Windows 10 version 1803 or later."
+    },
+    {
+      "q": "Can I use an RTX 3090 on Windows 7?",
+      "a": "Only with an old driver. At the time of writing, the newest Windows 7 result for both RTX 3090 models was GeForce Security Update Driver 475.14 from July 2024, available only with the Standard driver type."
+    },
+    {
+      "q": "Does SLI work with two RTX 3090 cards?",
+      "a": "Only in software that supports explicit multi-GPU. NVIDIA's release notes say implicit SLI is disabled on Ampere GPUs, while explicit SLI through DirectX 12 linked nodes, Vulkan device groups or OpenGL multicast is still supported."
+    },
+    {
+      "q": "How do I go back to an older RTX 3090 driver?",
+      "a": "NVIDIA recommends uninstalling the current driver in Add and Remove Programs and then running the older driver's installer, rather than using Windows rollback. The NVIDIA App can also roll back to a previously installed driver."
+    }
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Windows Driver Type and Download Type options, Game Ready and Studio descriptions, WHQL note, No Drivers Found message, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 30 Series and GeForce RTX 30 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 3090 and GeForce RTX 3090 Ti (Game Ready and Studio Drivers on Windows 10 and Windows 11, file names and size, full release history, Windows 7 DCH and Standard results)",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (supported desktop and notebook products, supported OS, Ampere Windows requirement, implicit SLI on Ampere, driver security, installation, disk space, WMI, rollback and uninstall guidance, RTX 30 Series display limit)",
+    "NVIDIA: Release 620 Studio Driver for Windows, Version 621.47 release notes (Studio Driver description, supported applications, fixed issues, supported products)",
+    "NVIDIA: GeForce RTX 3090 family product page and full specs (RTX 3090 and RTX 3090 Ti)",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": [
+    "nvidia-drivers",
+    "how-to-update-nvidia-drivers",
+    "how-to-roll-back-nvidia-drivers",
+    "nvidia-app",
+    "rtx-3080-drivers",
+    "rtx-4090-drivers",
+    "how-to-use-ddu"
+  ]
+}

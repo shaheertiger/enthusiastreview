@@ -1,0 +1,222 @@
+{
+  "slug": "radeon-680m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-29",
+  "title": "Radeon 680M GPU Equivalent: GTX 1050 Ti Class, 12 RDNA 2 CUs",
+  "h1": "Radeon 680M GPU Equivalent",
+  "query": "radeon 680m",
+  "description": "The Radeon 680M's 12 RDNA 2 CUs play games about level with a desktop GTX 1050 Ti, a step below the 780M and well above Iris Xe. See which chips have it.",
+  "dek": "The closest NVIDIA and AMD graphics cards to the Radeon 680M in Ryzen 6000 and Ryzen 7035 laptops, how it compares with the Radeon 660M and 780M and Intel's Iris Xe and Arc 140V, and which processors have it.",
+  "quickAnswer": "The Radeon 680M, AMD's 12-compute-unit RDNA 2 integrated GPU in Ryzen 7 and Ryzen 9 chips of the Ryzen 6000 (Rembrandt) and Ryzen 7035 laptop series, plays games roughly like a desktop GTX 1050 Ti. ComputerBase's review found it mostly level with a GTX 1050 Ti and at about three quarters of a desktop GTX 1650 on average. It is a step below the Radeon 780M, a step above the 6-unit Radeon 660M, and clearly faster than Intel Iris Xe.",
+  "intro": [
+    "The Radeon 680M is the integrated graphics in AMD's 8-core Ryzen 7 and Ryzen 9 laptop chips of the Ryzen 6000 series, launched in 2022, and in the Ryzen 7035 refresh that followed in 2023. AMD called the Ryzen 6000 series the first mobile processors with RDNA 2 graphics built in, the same architecture as its Radeon RX 6000 cards. This page matches the 680M to the desktop and laptop graphics that play games most like it, lists processors that have it, and compares it with the Radeon 660M and 780M and Intel's Iris Xe and Arc 140V.",
+    "Every match here is approximate. It follows the site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/) and ComputerBase's independent Radeon 680M review, rounded to the nearest card. We have not bench-tested these chips, and the same 680M can land higher or lower depending on the laptop's power limit and memory."
+  ],
+  "sections": [
+    {
+      "h": "Radeon 680M GPU Equivalent: Desktop, Laptop and Integrated",
+      "body": [
+        "The short version: a desktop GTX 1050 Ti is the closest graphics card to the Radeon 680M. That is where the site's integrated graphics chart places it, and it matches ComputerBase's review, which ran the 680M in an Asus ROG Zephyrus G14 with a Ryzen 9 6900HS and DDR5-4800. ComputerBase found the iGPU mostly level with a GeForce GTX 1050 Ti, below a desktop GTX 1650, and roughly double the Vega 8 graphics of Ryzen 5000H chips in most cases.",
+        "The table gives the approximate matches. For laptops with a dedicated GPU, read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Radeon 680M approximate equivalents, from the site's chart and ComputerBase's review",
+        "head": ["Compared with", "Closest match to the Radeon 680M", "Basis"],
+        "rows": [
+          ["Desktop NVIDIA card", "GTX 1050 Ti (roughly)", "Site chart; ComputerBase review"],
+          ["Desktop GTX 1650", "Faster than the 680M; ComputerBase put the 680M at about three quarters of it", "ComputerBase review"],
+          ["AMD integrated", "A step below the Radeon 780M; above the Radeon 660M", "Site chart"],
+          ["Intel integrated", "Clearly ahead of Iris Xe; behind the Arc 140V", "Site chart; ComputerBase review"],
+          ["Handheld PCs", "Above the Steam Deck; similar class to the Ryzen Z2 Go", "Site's Steam Deck and ROG Ally pages"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 680M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the Radeon 680M plays games roughly like a desktop GeForce GTX 1050 Ti. ComputerBase's conclusion was that the iGPU \"mostly\" sits level with the GTX 1050 Ti across its game tests, with Cyberpunk 2077 at low settings as its best case.",
+        "It is not a GTX 1650 or an RTX 3050. ComputerBase measured the 680M at roughly three quarters of a desktop GTX 1650 on average. A laptop RTX 3050 runs from about GTX 1650 level upward, depending on its power limit, and adds DLSS; see the [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page. Laptop RTX 4050 and newer GPUs are a different class altogether."
+      ]
+    },
+    {
+      "h": "What Is the Radeon 680M Equivalent in AMD?",
+      "body": [
+        "Among AMD graphics, the Radeon 680M is the RDNA 2 predecessor of the Radeon 780M. Both have 12 compute units, but the 780M moves to RDNA 3 and higher clocks and is a clear step faster, landing between a GTX 1050 Ti and a GTX 1650 on the site's chart. The [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page covers that chip in detail.",
+        "Against older AMD iGPUs, ComputerBase found the 680M roughly double the Vega 8 in Ryzen 5000H chips in most games. ComputerBase also lined it up against small desktop Radeon cards, putting it at about two thirds of an RX 570 and ahead of an RX 460. The [AMD vs NVIDIA GPU equivalents](/amd-vs-nvidia-gpu-equivalents/) chart shows how those desktop cards line up with NVIDIA's."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 680M Graphics?",
+      "body": [
+        "The Radeon 680M appears in 8-core Ryzen 7 and Ryzen 9 laptop chips of the Ryzen 6000 and Ryzen 7035 series. The 6-core Ryzen 5 versions use the Radeon 660M instead. AMD's launch press releases give the cores and power ratings; the graphics model for each chip below comes from Lenovo's official PSREF spec sheets for laptops that use it."
+      ],
+      "table": {
+        "caption": "Processors with Radeon 680M, from AMD's press releases and Lenovo PSREF spec sheets",
+        "head": ["Processor", "Cores / threads", "Boost clock (up to)", "AMD TDP"],
+        "rows": [
+          ["Ryzen 9 6900HX", "8 / 16", "4.9 GHz", "45 W+"],
+          ["Ryzen 9 6900HS", "8 / 16", "4.9 GHz", "35 W"],
+          ["Ryzen 7 6800H", "8 / 16", "4.7 GHz", "45 W"],
+          ["Ryzen 7 6800HS", "8 / 16", "4.7 GHz", "35 W"],
+          ["Ryzen 7 6800U", "8 / 16", "4.7 GHz", "15 to 28 W"],
+          ["Ryzen 7 PRO 6850U", "8 / 16", "4.7 GHz", "Not in AMD's launch table"],
+          ["Ryzen 7 PRO 6860Z", "8 / 16", "4.75 GHz", "Not in AMD's launch table"],
+          ["Ryzen 7 7735HS (Ryzen 7035)", "8 / 16", "4.75 GHz", "35 W"]
+        ]
+      },
+      "list": [
+        "Lenovo's PSREF sheets list the Radeon 680M with the Ryzen 7 6800U (Yoga 7 14ARB7), Ryzen 7 PRO 6850U (ThinkPad T14 and T14s Gen 3 AMD), Ryzen 7 PRO 6860Z (ThinkPad Z13 Gen 1), Ryzen 7 6800HS and Ryzen 9 6900HS (Yoga Slim 7 Pro 14ARH7), Ryzen 7 6800H and Ryzen 9 6900HX (Legion 5 Pro 16ARH7H) and Ryzen 7 7735HS (IdeaPad Pro 5 14ARP8).",
+        "The same sheets list the Radeon 660M with the Ryzen 5 6600U, Ryzen 5 PRO 6650U, Ryzen 5 6600H and Ryzen 5 6600HS.",
+        "AMD's January 2023 press release describes the Ryzen 7035 series as 6 nm \"Zen 3+\" chips, the same design as Ryzen 6000, with models including the Ryzen 7 7735HS and 7735U. Not every Ryzen 7000-numbered laptop chip has a 680M: Lenovo lists the Ryzen 7030 chips, such as the Ryzen 7 7730U, with plain AMD Radeon Graphics. Check the laptop's spec sheet for the graphics name.",
+        "The CPU clocks in the table are AMD's boost clocks for the processor cores, not the graphics clock. ComputerBase's review gives the Radeon 680M up to 2.4 GHz in the Ryzen 9 6900HS."
+      ]
+    },
+    {
+      "h": "Radeon 680M Specs: RDNA 2, 12 Compute Units",
+      "body": [
+        "The Radeon 680M has 12 RDNA 2 compute units. ComputerBase's review lists its clock at up to 2.4 GHz in the Ryzen 9 6900HS, against 2.1 GHz for the older Vega 8, and notes the 6-unit version of the same design is the Radeon 660M. Lenovo's spec sheets list both as integrated graphics with shared memory and DirectX 12 support.",
+        "AMD's Ryzen 6000 launch release states the series is built on 6 nm with \"Zen 3+\" CPU cores and RDNA 2 graphics, and claims graphics performance up to twice that of the previous generation.",
+        "ComputerBase also points out that the 680M has no Infinity Cache, the on-die cache AMD's RDNA 2 graphics cards use to make up for narrower memory buses."
+      ],
+      "table": {
+        "caption": "Radeon 680M and its AMD neighbors",
+        "head": ["iGPU", "Architecture", "Compute units", "Found in"],
+        "rows": [
+          ["Radeon 780M", "RDNA 3", "12", "Ryzen 7 and 9 in Ryzen 7040 and 8040, Ryzen 7 8700G"],
+          ["Radeon 680M", "RDNA 2", "12", "Ryzen 7 and 9 in Ryzen 6000 and Ryzen 7035"],
+          ["Radeon 660M", "RDNA 2", "6", "Ryzen 5 in Ryzen 6000 and Ryzen 7035"]
+        ]
+      }
+    },
+    {
+      "h": "Does Memory Matter for the Radeon 680M?",
+      "body": [
+        "Yes. The 680M has no memory of its own and uses system RAM. ComputerBase's conclusion names memory bandwidth as the APU's main limit.",
+        "Ryzen 6000 laptops come with LPDDR5 or DDR5. Lenovo's spec sheets show both: the ThinkPad T14s Gen 3 AMD, Yoga 7 14ARB7 and Yoga Slim 7 Pro 14ARH7 use soldered, dual-channel LPDDR5-6400, while the Legion 5 Pro 16ARH7H uses DDR5-4800 in two SO-DIMM slots that Lenovo describes as dual-channel capable. AMD's own Ryzen 7 6800U test system in its launch release used 4x4GB LPDDR5-6400.",
+        "For how Windows reports the memory an integrated GPU borrows, see the [shared GPU memory](/shared-gpu-memory/) guide."
+      ]
+    },
+    {
+      "h": "Radeon 680M vs Radeon 660M and 780M",
+      "body": [
+        "The Radeon 660M in Ryzen 5 6000 and 7035 chips has half the compute units of the 680M, 6 instead of 12. The site's chart places it around an MX450 to GTX 1050, a clear step below the 680M. The Steam Deck's 8-unit RDNA 2 GPU sits between the two, as the [Steam Deck GPU equivalent](/steam-deck-gpu-equivalent/) page explains.",
+        "The Radeon 780M in Ryzen 7040, 8040 and the desktop Ryzen 7 8700G keeps 12 compute units but moves to RDNA 3. The site's chart puts it between a GTX 1050 Ti and a GTX 1650, a step above the 680M. A 780M in a low-power thin laptop still lands above the 680M on the site's chart, though a 780M with a single stick of RAM can fall back to about 680M level."
+      ],
+      "table": {
+        "caption": "Radeon 680M against other AMD integrated graphics, approximate, from the site's chart",
+        "head": ["iGPU", "Compute units", "Closest desktop card", "Versus Radeon 680M"],
+        "rows": [
+          ["Radeon 780M", "12 (RDNA 3)", "Between GTX 1050 Ti and GTX 1650", "A step faster"],
+          ["Radeon 680M", "12 (RDNA 2)", "GTX 1050 Ti (roughly)", "Baseline"],
+          ["Radeon 660M", "6 (RDNA 2)", "MX450 to GTX 1050 (roughly)", "A clear step slower"],
+          ["Vega 8 (Ryzen 5000H)", "8 (Vega)", "GT 1030 (roughly)", "About half, per ComputerBase"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 680M vs Intel Iris Xe and Arc 140V",
+      "body": [
+        "Against Intel Iris Xe, the 680M is clearly faster. ComputerBase measured it clearly ahead of Intel's 96-EU Iris Xe, by a margin that varied widely from game to game. The site's chart puts 96-EU Iris Xe around a GT 1030; the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page breaks it down by chip.",
+        "Against Intel's newer graphics, the 680M falls behind. The site's chart places the 8-core Meteor Lake Arc between a GTX 1050 Ti and a GTX 1650, and the Arc 140V in Core Ultra 200V laptops at roughly GTX 1650 level, so both are ahead of the 680M. See the [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page for that chip."
+      ],
+      "table": {
+        "caption": "Radeon 680M against Intel integrated graphics, approximate, from the site's chart",
+        "head": ["Integrated GPU", "Closest desktop card", "Versus Radeon 680M"],
+        "rows": [
+          ["Intel Arc 140V (Core Ultra 200V)", "GTX 1650 (roughly)", "Faster"],
+          ["Intel Arc (Meteor Lake, 8 Xe cores)", "Between GTX 1050 Ti and GTX 1650", "A step faster"],
+          ["Intel Iris Xe (96 EU)", "GT 1030 (roughly)", "Clearly slower"]
+        ]
+      }
+    },
+    {
+      "h": "What Beats the Radeon 680M?",
+      "body": [
+        "The reverse lookup, from the site's charts. Any current entry desktop graphics card, such as an [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/), is a different class of performance, and so is any laptop with an RTX 4050 or newer dedicated GPU. Among integrated graphics, the Radeon 780M, 880M and 890M and Intel's Arc 140V are the step up."
+      ],
+      "table": {
+        "caption": "Where the Radeon 680M sits, approximate",
+        "head": ["Option", "Versus Radeon 680M"],
+        "rows": [
+          ["Intel Iris Xe, Radeon 660M, Vega 8", "Slower"],
+          ["Desktop GTX 1050 Ti", "About level"],
+          ["Radeon 780M, Meteor Lake Arc", "A step faster"],
+          ["Desktop GTX 1650, Arc 140V", "Faster"],
+          ["Laptop RTX 4050 or newer; desktop RX 6600, RTX 5060, Arc B580", "Far faster"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every Ryzen 7000 laptop has a 680M",
+      "Only the Ryzen 7035 chips, such as the Ryzen 7 7735HS, use the Rembrandt design with the 680M. Ryzen 7030 chips such as the Ryzen 7 7730U use older Radeon graphics, and Ryzen 7040 chips use the faster 780M. Check the graphics name on the spec sheet."
+    ],
+    [
+      "Confusing the 680M and 660M",
+      "The Radeon 660M in Ryzen 5 6000 and 7035 chips has 6 compute units, half the 680M's 12, and lands a clear step lower. A Ryzen 5 laptop does not have the 680M."
+    ],
+    [
+      "Treating AMD's launch claim as a benchmark",
+      "AMD's \"up to twice as fast\" graphics claim compares with its own previous generation in AMD's own test systems. Independent reviews such as ComputerBase's are a better guide to where the 680M lands."
+    ],
+    [
+      "Expecting GTX 1650 performance",
+      "ComputerBase measured the 680M at roughly three quarters of a desktop GTX 1650 on average. For GTX 1650-class integrated graphics, look at the Radeon 780M at higher power or the Arc 140V."
+    ]
+  ],
+  "bottomLine": "The Radeon 680M, with 12 RDNA 2 compute units in Ryzen 7 and Ryzen 9 chips of the Ryzen 6000 and Ryzen 7035 laptop series, plays games roughly like a desktop GTX 1050 Ti. ComputerBase found it mostly level with that card and at about three quarters of a GTX 1650. It is a step below the Radeon 780M, a clear step above the 6-unit Radeon 660M, clearly faster than Intel Iris Xe and behind the Arc 140V. Memory bandwidth is its main limit.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 680M equivalent to?",
+      "a": "Roughly a desktop GeForce GTX 1050 Ti. ComputerBase's review found the 680M mostly level with a GTX 1050 Ti in its game tests, and the site's integrated graphics chart places it there too. It is slower than a desktop GTX 1650."
+    },
+    {
+      "q": "Is the Radeon 680M better than a GTX 1650?",
+      "a": "No. ComputerBase measured the 680M at about three quarters of a desktop GTX 1650 on average. Cyberpunk 2077 at low settings was its best case in that review."
+    },
+    {
+      "q": "How many compute units does the Radeon 680M have?",
+      "a": "Twelve RDNA 2 compute units. ComputerBase lists its graphics clock at up to 2.4 GHz in the Ryzen 9 6900HS. The Radeon 660M is the 6-unit version."
+    },
+    {
+      "q": "Is the Radeon 780M better than the 680M?",
+      "a": "Yes. Both have 12 compute units, but the 780M uses the newer RDNA 3 design and lands between a GTX 1050 Ti and a GTX 1650 on the site's chart, a step above the 680M's GTX 1050 Ti level."
+    },
+    {
+      "q": "Is the Radeon 680M better than Intel Iris Xe?",
+      "a": "Yes, clearly. ComputerBase measured the 680M clearly ahead of Intel's 96-EU Iris Xe, by a margin that varied widely from game to game. Intel's newer Arc 140V is faster than the 680M."
+    },
+    {
+      "q": "Which processors have Radeon 680M graphics?",
+      "a": "8-core Ryzen 7 and Ryzen 9 laptop chips of the Ryzen 6000 and Ryzen 7035 series, including the Ryzen 7 6800U, 6800H and 6800HS, Ryzen 7 PRO 6850U and 6860Z, Ryzen 9 6900HS and 6900HX, and Ryzen 7 7735HS. Ryzen 5 versions use the Radeon 660M."
+    },
+    {
+      "q": "Is the Radeon 680M RDNA 2?",
+      "a": "Yes. AMD describes the Ryzen 6000 series as the first mobile processors with RDNA 2 graphics built in, the architecture of its Radeon RX 6000 cards. The Radeon 780M that followed uses RDNA 3."
+    },
+    {
+      "q": "Does RAM speed matter for the Radeon 680M?",
+      "a": "Memory is its main limit. ComputerBase names memory bandwidth as the APU's main limit. The 680M uses system RAM rather than memory of its own."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Unveils New Ryzen Mobile Processors Uniting Zen 3+ core with AMD RDNA 2 Graphics (Jan 2022, ir.amd.com)",
+    "AMD press release: AMD Presents Latest High-Performance Computing Technologies in 2022 Product Premiere Livestream (Jan 2022, ir.amd.com)",
+    "AMD press release: AMD Extends its Leadership with the Introduction of its Broadest Portfolio of High-Performance PC Products (Jan 2023, ir.amd.com)",
+    "Lenovo PSREF spec sheets: ThinkPad Z13 Gen 1, ThinkPad T14 Gen 3 AMD, ThinkPad T14s Gen 3 AMD, ThinkPad E14 Gen 5 AMD, Yoga 7 14ARB7, Yoga Slim 7 Pro 14ARH7, IdeaPad 5 Pro 16ARH7, IdeaPad Pro 5 14ARP8, Legion 5 Pro 16ARH7H",
+    "ComputerBase: AMD Radeon 680M im Test, Ryzen 6000 iGPU with RDNA 2 (Feb 2022, updated Mar 2022)"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "radeon-780m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "laptop-gpu-equivalents",
+    "intel-arc-140v-gpu-equivalent",
+    "steam-deck-gpu-equivalent",
+    "rog-ally-gpu-equivalent"
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "slug": "rtx-4080-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-29",
+  "title": "RTX 4080 Laptop GPU Equivalent: Desktop RTX 4070 at 150 W",
+  "h1": "RTX 4080 Laptop GPU Equivalent",
+  "query": "rtx 4080 laptop",
+  "description": "The RTX 4080 Laptop roughly matches a desktop RTX 4070 at 150 W, dropping toward an RTX 4060 Ti at low power. NVIDIA specs, power tiers and rival GPUs.",
+  "dek": "The desktop graphics card the RTX 4080 Laptop performs most like at high and low power, NVIDIA's official specs next to the desktop RTX 4070, 4070 Ti and 4080, and where it sits against the RTX 4090, RTX 4070 and RTX 5080 Laptop.",
+  "quickAnswer": "At high wattage (NVIDIA's ceiling for this chip is 150 W of GPU subsystem power), the RTX 4080 Laptop performs roughly like a desktop RTX 4070, near an RTX 3080 in raster games and about an RX 7800 XT on the AMD side, according to our laptop GPU chart. In low-power laptops under about 100 W it drops toward a card between a desktop RTX 4060 Ti and RTX 4070. It is far from a desktop RTX 4080, which has 9,728 CUDA cores, 16 GB and 320 W to the laptop chip's 7,424 cores, 12 GB and 60 to 150 W.",
+  "intro": [
+    "The GeForce RTX 4080 Laptop GPU was the second-fastest laptop chip of NVIDIA's RTX 40 generation, below only the RTX 4090 Laptop. Its name points to the desktop RTX 4080. Its performance does not. This page sets NVIDIA's official laptop specs against the desktop RTX 4070, RTX 4070 Ti and RTX 4080, gives the approximate desktop match at high and low power, and compares it with the RTX 4090 Laptop, RTX 4070 Laptop and newer RTX 5080 Laptop.",
+    "Every desktop match here is approximate. Matches come from our [laptop GPU equivalents chart](/laptop-gpu-equivalents/), which rounds each laptop chip to the nearest desktop card; the specs come from NVIDIA's own laptop and desktop pages. We have not bench-tested these laptops. Two laptops with the same GPU can land a desktop tier apart, mostly because of the power limit each laptop maker sets."
+  ],
+  "sections": [
+    {
+      "h": "RTX 4080 Laptop Specs vs Desktop RTX 4070, 4070 Ti and 4080",
+      "body": [
+        "NVIDIA lists the RTX 4080 Laptop GPU with 7,424 CUDA cores, a boost clock range of 1,350 to 2,280 MHz, 12 GB of GDDR6 on a 192-bit bus and a GPU subsystem power range of 60 to 150 W. It is an Ada Lovelace chip with third-generation RT cores, fourth-generation Tensor cores, 542 AI TOPS and DLSS 3 with Super Resolution and Frame Generation.",
+        "On paper the core count looks close to a desktop RTX 4070 Ti. NVIDIA's desktop pages list the RTX 4070 Ti with 7,680 CUDA cores and the RTX 4070 with 5,888, so the laptop chip has 1,536 more cores than the desktop RTX 4070. The difference is power and clocks. The desktop RTX 4070 has a 200 W total graphics power and a 2.48 GHz boost clock; the RTX 4070 Ti has 285 W and 2.61 GHz. The laptop chip tops out at 150 W and 2,280 MHz, and many laptops set it lower. That is why the chart places it near the smaller desktop card rather than the one its core count suggests.",
+        "Memory is the other gap. The laptop chip uses GDDR6 on a 192-bit bus. NVIDIA lists the desktop RTX 4070 Ti with GDDR6X and the desktop RTX 4070 with either GDDR6 or GDDR6X, both on 192-bit buses with 12 GB. The desktop RTX 4080 steps up to 16 GB of GDDR6X on a 256-bit bus."
+      ],
+      "table": {
+        "caption": "RTX 4080 Laptop against desktop RTX 40 cards, NVIDIA published specs",
+        "head": [
+          "Spec",
+          "RTX 4080 Laptop",
+          "Desktop RTX 4070",
+          "Desktop RTX 4070 Ti",
+          "Desktop RTX 4080"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "7,424",
+            "5,888",
+            "7,680",
+            "9,728"
+          ],
+          [
+            "Boost clock",
+            "1,350 to 2,280 MHz",
+            "2.48 GHz",
+            "2.61 GHz",
+            "2.51 GHz"
+          ],
+          [
+            "VRAM",
+            "12 GB GDDR6",
+            "12 GB GDDR6 or GDDR6X",
+            "12 GB GDDR6X",
+            "16 GB GDDR6X"
+          ],
+          [
+            "Memory bus",
+            "192-bit",
+            "192-bit",
+            "192-bit",
+            "256-bit"
+          ],
+          [
+            "Power",
+            "60 to 150 W (GPU subsystem, set by laptop maker)",
+            "200 W",
+            "285 W",
+            "320 W"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 4080 Laptop Desktop Equivalent by Power Level",
+      "body": [
+        "Laptop makers choose where in NVIDIA's 60 to 150 W range the RTX 4080 Laptop runs, so the same GPU name covers very different laptops. Find the maximum graphics power in the laptop's spec sheet or a review of that exact model, then read across. NVIDIA also lists Dynamic Boost, which it describes as shifting power between the GPU, GPU memory and CPU to raise performance; whether a laptop has it and how much it adds is up to the maker.",
+        "The rows below are the matches our charts already give the RTX 4080 Laptop, rounded to the nearest desktop card and stated for raster games. To convert any NVIDIA card here to its Radeon equivalent, use the [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/). Between the two rows, expect the laptop to land somewhere between the two matches."
+      ],
+      "table": {
+        "caption": "RTX 4080 Laptop to desktop graphics cards by power level, raster, approximate",
+        "head": [
+          "RTX 4080 Laptop power",
+          "Closest desktop NVIDIA",
+          "Closest desktop AMD",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "High, at or near 150 W",
+            "RTX 4070 (roughly), near RTX 3080",
+            "RX 7800 XT (roughly)",
+            "Our laptop GPU chart"
+          ],
+          [
+            "Low, under about 100 W",
+            "Between RTX 4060 Ti and RTX 4070",
+            "RX 7700 XT (roughly)",
+            "Our laptop GPU chart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the RTX 4080 Laptop Desktop Equivalent?",
+      "body": [
+        "At high wattage, the RTX 4080 Laptop's desktop equivalent is roughly a [desktop RTX 4070](/gear/rtx-4070/). Our chart notes it lands near a desktop RTX 3080 in raster games, and on the AMD side about an RX 7800 XT. Treat these as approximate: the chart rounds to the nearest desktop card, and the power limit and cooling of the individual laptop move the result.",
+        "The match fits the spec sheets. The laptop chip has more CUDA cores than the desktop RTX 4070 and the same 12 GB on a 192-bit bus, but it runs at a lower peak clock and at no more than 150 W against the desktop card's 200 W. More cores at less power and lower clocks lands it about level with the desktop RTX 4070 rather than the RTX 4070 Ti, which has a similar core count but 285 W to work with.",
+        "Its 12 GB of VRAM matches the desktop RTX 4070 and RTX 4070 Ti. NVIDIA also lists two eighth-generation NVENC encoders on the RTX 4080 Laptop, the same as the RTX 4090 Laptop and one more than the RTX 4070 Laptop, which matters for video export and streaming rather than gaming."
+      ]
+    },
+    {
+      "h": "What Is the RTX 4080 Laptop Equivalent at Low Power?",
+      "body": [
+        "In a laptop that runs it under about 100 W, our chart puts the RTX 4080 Laptop between a desktop RTX 4060 Ti and an RTX 4070, about an RX 7700 XT on the AMD side. That is roughly a tier below the same GPU at full power.",
+        "NVIDIA's own range runs as low as 60 W for this chip, so a listing that just says RTX 4080 Laptop does not tell you which row you are buying. Check the maximum graphics power on the maker's spec sheet or in a review of that exact model. NVIDIA notes on its laptop pages that support for specific technologies varies by laptop and should be checked with the manufacturer.",
+        "Sustained power matters as much as the rated figure. Reviews that log GPU power or clocks over a long session show which row of the chart a given laptop lands in."
+      ]
+    },
+    {
+      "h": "Is the RTX 4080 Laptop the Same as a Desktop RTX 4080?",
+      "body": [
+        "No. NVIDIA lists the desktop RTX 4080 with 9,728 CUDA cores, a 2.51 GHz boost clock, 16 GB of GDDR6X on a 256-bit bus and a 320 W total graphics power. The RTX 4080 Laptop has 7,424 cores, 12 GB of GDDR6 on a 192-bit bus and 60 to 150 W. It has fewer cores, less and slower-type memory on a narrower bus, and well under half the desktop card's power at its maximum.",
+        "The desktop RTX 4080's core count is the same as the RTX 4090 Laptop's, which shows how NVIDIA names laptop chips: by their place in the laptop lineup, not by the desktop card they perform like. Our chart puts the RTX 4090 Laptop near a desktop RTX 4070 Ti and the RTX 4080 Laptop near an RTX 4070, so no RTX 40 laptop chip reaches a desktop RTX 4080 in that chart."
+      ]
+    },
+    {
+      "h": "RTX 4080 Laptop vs RTX 4090 Laptop",
+      "body": [
+        "The RTX 4090 Laptop is the step above. NVIDIA lists it with 9,728 CUDA cores, 16 GB of GDDR6 on a 256-bit bus and 80 to 150 W, against the RTX 4080 Laptop's 7,424 cores, 12 GB on a 192-bit bus and 60 to 150 W. Both top out at 150 W of GPU subsystem power.",
+        "In our charts that works out to about one desktop tier at the same high wattage: the [RTX 4090 Laptop GPU equivalent](/rtx-4090-laptop-gpu-equivalent/) page puts it roughly at a desktop RTX 4070 Ti, against roughly an RTX 4070 for the RTX 4080 Laptop. The extra 4 GB of VRAM and wider bus are the clearest spec differences. A low-power RTX 4090 Laptop drops toward a desktop RTX 4070 in our chart, which is about where a full-power RTX 4080 Laptop sits, so a high-wattage RTX 4080 laptop can land close to a thin RTX 4090 one."
+      ],
+      "table": {
+        "caption": "RTX 4080 Laptop vs RTX 4090 Laptop, NVIDIA specs and approximate desktop match",
+        "head": [
+          "Spec",
+          "RTX 4080 Laptop",
+          "RTX 4090 Laptop"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "7,424",
+            "9,728"
+          ],
+          [
+            "Boost clock",
+            "1,350 to 2,280 MHz",
+            "1,455 to 2,040 MHz"
+          ],
+          [
+            "VRAM",
+            "12 GB GDDR6",
+            "16 GB GDDR6"
+          ],
+          [
+            "Memory bus",
+            "192-bit",
+            "256-bit"
+          ],
+          [
+            "GPU subsystem power",
+            "60 to 150 W",
+            "80 to 150 W"
+          ],
+          [
+            "AI TOPS",
+            "542",
+            "686"
+          ],
+          [
+            "Closest desktop card at high power (our chart)",
+            "RTX 4070 (roughly)",
+            "RTX 4070 Ti (roughly)"
+          ],
+          [
+            "Closest desktop card at low power (our chart)",
+            "Between RTX 4060 Ti and RTX 4070",
+            "RTX 4070 to RTX 4070 Super"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 4080 Laptop vs RTX 4070 Laptop",
+      "body": [
+        "The gap down to the RTX 4070 Laptop is bigger than the names suggest. NVIDIA lists the RTX 4070 Laptop with 4,608 CUDA cores, 8 GB of GDDR6 on a 128-bit bus and 35 to 115 W, against 7,424 cores, 12 GB on a 192-bit bus and 60 to 150 W for the RTX 4080 Laptop.",
+        "Our [RTX 4070 Laptop GPU equivalent](/rtx-4070-laptop-gpu-equivalent/) page puts that chip roughly at a desktop RTX 4060 at full power, against roughly an RTX 4070 for the RTX 4080 Laptop. That makes the RTX 4080 Laptop the real step up in the RTX 40 laptop range, with 4 GB more VRAM as well. If you already own an RTX 4070 Laptop, driver downloads and setup are covered on the [RTX 4070 drivers](/rtx-4070-drivers/) page."
+      ]
+    },
+    {
+      "h": "RTX 4080 Laptop vs RTX 5080 Laptop",
+      "body": [
+        "The RTX 5080 Laptop is the newer chip in the same slot. NVIDIA lists it with 7,680 CUDA cores, 16 GB of GDDR7 on a 256-bit bus and 80 to 150 W of GPU subsystem power, on the Blackwell architecture with fifth-generation Tensor cores and 1,334 AI TOPS. The RTX 4080 Laptop has 7,424 cores, 12 GB of GDDR6 on a 192-bit bus, Ada Lovelace, fourth-generation Tensor cores and 542 AI TOPS.",
+        "Our [RTX 5080 Laptop GPU equivalent](/rtx-5080-laptop-gpu-equivalent/) page puts it roughly at a desktop RTX 4070 Super at high wattage, about one desktop tier above the RTX 4080 Laptop's RTX 4070, dropping toward a desktop RTX 4070 at low wattage. So a low-power RTX 5080 Laptop lands about where a full-power RTX 4080 Laptop does in our charts.",
+        "Features differ too. NVIDIA's laptop compare page lists DLSS 3 (Super Resolution and Frame Generation) for the RTX 40 laptop chips and DLSS 5 for the RTX 50 laptop chips, and PCI Express Gen 4 support for the RTX 40 laptop GPUs. One step down, our [RTX 5070 Ti Laptop GPU equivalent](/rtx-5070-ti-laptop-gpu-equivalent/) page places that chip close to, usually a little behind, the RTX 4080 Laptop, with the same 12 GB."
+      ],
+      "table": {
+        "caption": "RTX 4080 Laptop and neighbouring laptop GPUs, NVIDIA specs and approximate desktop match at high power",
+        "head": [
+          "Laptop GPU",
+          "CUDA cores",
+          "VRAM and bus",
+          "Power range",
+          "Closest desktop card (our charts)"
+        ],
+        "rows": [
+          [
+            "RTX 4090 Laptop",
+            "9,728",
+            "16 GB GDDR6, 256-bit",
+            "80 to 150 W",
+            "RTX 4070 Ti (roughly)"
+          ],
+          [
+            "RTX 5080 Laptop",
+            "7,680",
+            "16 GB GDDR7, 256-bit",
+            "80 to 150 W",
+            "RTX 4070 Super (roughly)"
+          ],
+          [
+            "RTX 4080 Laptop",
+            "7,424",
+            "12 GB GDDR6, 192-bit",
+            "60 to 150 W",
+            "RTX 4070 (roughly)"
+          ],
+          [
+            "RTX 5070 Ti Laptop",
+            "5,888",
+            "12 GB GDDR7, 192-bit",
+            "60 to 115 W",
+            "Between RTX 4060 Ti and RTX 4070"
+          ],
+          [
+            "RTX 4070 Laptop",
+            "4,608",
+            "8 GB GDDR6, 128-bit",
+            "35 to 115 W",
+            "RTX 4060 (roughly)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What to Check on an RTX 4080 Laptop Listing",
+      "body": [
+        "Because the RTX 4080 Laptop spans 60 to 150 W, the GPU name alone does not tell you which row of the chart a laptop sits in. These checks come from NVIDIA's published specs and the power ranges above."
+      ],
+      "list": [
+        "GPU power: look for the maximum graphics power in the maker's spec sheet or a review. At or near 150 W matches the RTX 4070 row; under about 100 W drops it toward the RTX 4060 Ti.",
+        "VRAM: NVIDIA lists the RTX 4080 Laptop with 12 GB of GDDR6. A listing with 16 GB is an RTX 4090 Laptop or RTX 5080 Laptop, and one with 8 GB is a smaller chip.",
+        "Generation: the RTX 5080 Laptop has 16 GB of GDDR7 and DLSS 5 support in NVIDIA's lists. Confirm the GPU line says RTX 4080 Laptop or RTX 5080 Laptop before comparing prices.",
+        "Features: NVIDIA lists Dynamic Boost and Advanced Optimus among its laptop technologies but says support depends on the laptop model, so check the maker's page.",
+        "Encoding: if you export video or stream, the RTX 4080 Laptop's two NVENC encoders are a real step over the RTX 4070 Laptop's one."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Which Laptop GPU Is Near Your Card?",
+      "body": [
+        "The reverse lookup, using the high-power matches our charts give each laptop chip. Low-power versions land about a row lower. For every other RTX and Radeon laptop chip, see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to the nearest laptop GPU at high power, raster, approximate",
+        "head": [
+          "Desktop card",
+          "Laptop GPU near it"
+        ],
+        "rows": [
+          [
+            "RTX 4080, RTX 4090",
+            "No RTX 40 laptop GPU"
+          ],
+          [
+            "RTX 4070 Ti, RTX 3090",
+            "RTX 4090 Laptop (at full power)"
+          ],
+          [
+            "RTX 4070 Super",
+            "RTX 5080 Laptop (at full power)"
+          ],
+          [
+            "RTX 4070, RTX 3080, RX 7800 XT",
+            "RTX 4080 Laptop (at full power); low-power RTX 4090 Laptop or RTX 5080 Laptop"
+          ],
+          [
+            "RTX 4060 Ti to RTX 4070, RX 7700 XT",
+            "Low-power RTX 4080 Laptop; RTX 5070 Ti Laptop at full power"
+          ],
+          [
+            "RTX 4060",
+            "RTX 4070 Laptop (at full power)"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming it matches a desktop RTX 4080",
+      "NVIDIA lists the desktop RTX 4080 with 9,728 CUDA cores, 16 GB of GDDR6X and 320 W. The laptop chip has 7,424 cores, 12 GB of GDDR6 and 60 to 150 W, and our chart puts it near a desktop RTX 4070."
+    ],
+    [
+      "Reading the core count as a desktop RTX 4070 Ti",
+      "The laptop chip's 7,424 cores are close to the desktop RTX 4070 Ti's 7,680, but the desktop card has 285 W and a higher boost clock. At 150 W the laptop lands nearer a desktop RTX 4070."
+    ],
+    [
+      "Ignoring the power limit",
+      "NVIDIA's range runs from 60 to 150 W. Under about 100 W our chart drops it toward a card between the RTX 4060 Ti and RTX 4070. Check the maximum graphics power for that exact model."
+    ],
+    [
+      "Treating it as a small step over the RTX 4070 Laptop",
+      "NVIDIA lists 7,424 cores and 12 GB against 4,608 cores and 8 GB, and our charts put the two about a desktop RTX 4070 and RTX 4060 apart at full power."
+    ]
+  ],
+  "bottomLine": "The RTX 4080 Laptop's desktop equivalent is roughly a desktop RTX 4070 at high wattage, near an RTX 3080 and about an RX 7800 XT, dropping toward a card between the RTX 4060 Ti and RTX 4070 under about 100 W, according to our laptop GPU chart. NVIDIA lists it with 7,424 CUDA cores, 12 GB of GDDR6 on a 192-bit bus and 60 to 150 W. It sits about a tier below the RTX 4090 Laptop and the RTX 5080 Laptop, and well above the RTX 4070 Laptop. Check the power limit first.",
+  "faqs": [
+    {
+      "q": "What desktop GPU is the RTX 4080 Laptop equivalent to?",
+      "a": "At high wattage, roughly a desktop RTX 4070, near an RTX 3080 in raster and about an RX 7800 XT on the AMD side, according to our laptop GPU chart. Under about 100 W it drops toward a card between the RTX 4060 Ti and RTX 4070. Treat these as approximate."
+    },
+    {
+      "q": "Is the RTX 4080 Laptop as fast as a desktop RTX 4080?",
+      "a": "No. NVIDIA lists the desktop RTX 4080 with 9,728 CUDA cores, 16 GB of GDDR6X and 320 W. The laptop chip has 7,424 cores, 12 GB of GDDR6 and 60 to 150 W, and our chart places it near a desktop RTX 4070."
+    },
+    {
+      "q": "How many CUDA cores does the RTX 4080 Laptop have?",
+      "a": "NVIDIA lists 7,424 CUDA cores, a 1,350 to 2,280 MHz boost clock range, 12 GB of GDDR6 on a 192-bit bus and 542 AI TOPS."
+    },
+    {
+      "q": "What is the RTX 4080 Laptop's TGP range?",
+      "a": "NVIDIA lists a GPU subsystem power range of 60 to 150 W. The laptop maker picks the value, so check the maximum graphics power in the spec sheet or a review of that exact model."
+    },
+    {
+      "q": "Is the RTX 4080 Laptop better than the RTX 4070 Laptop?",
+      "a": "Yes, by a wide margin on paper: 7,424 CUDA cores and 12 GB on a 192-bit bus against 4,608 cores and 8 GB on a 128-bit bus. Our charts put them near a desktop RTX 4070 and RTX 4060 respectively at full power."
+    },
+    {
+      "q": "How much faster is the RTX 4090 Laptop than the RTX 4080 Laptop?",
+      "a": "About one desktop tier at the same high wattage in our charts: roughly an RTX 4070 Ti against an RTX 4070. The RTX 4090 Laptop also has 16 GB on a 256-bit bus against 12 GB on 192-bit."
+    },
+    {
+      "q": "Is the RTX 5080 Laptop better than the RTX 4080 Laptop?",
+      "a": "Yes. Our charts put the RTX 5080 Laptop roughly at a desktop RTX 4070 Super at high wattage, about a tier above the RTX 4080 Laptop. NVIDIA lists it with 16 GB of GDDR7 on a 256-bit bus and DLSS 5 support."
+    },
+    {
+      "q": "How much VRAM does the RTX 4080 Laptop have?",
+      "a": "12 GB of GDDR6 on a 192-bit bus, per NVIDIA. That is the same amount as a desktop RTX 4070 or RTX 4070 Ti, and 4 GB less than the RTX 4090 Laptop and RTX 5080 Laptop."
+    }
+  ],
+  "sources": [
+    "NVIDIA GeForce RTX 40 Series Laptops page (laptop GPU specs: CUDA cores, boost clock, memory)",
+    "NVIDIA GeForce laptop GPU compare page (RTX 40 and RTX 50 laptop specs: GPU subsystem power, memory interface, DLSS, encoders)",
+    "NVIDIA GeForce RTX 4070 Family desktop specifications",
+    "NVIDIA GeForce RTX 4080 Family desktop specifications",
+    "EnthusiastReview laptop GPU equivalents chart (approximate desktop matches)"
+  ],
+  "products": [
+    "rtx-4070",
+    "rtx-4060"
+  ],
+  "related": [
+    "laptop-gpu-equivalents",
+    "rtx-4090-laptop-gpu-equivalent",
+    "rtx-4070-laptop-gpu-equivalent",
+    "rtx-5080-laptop-gpu-equivalent",
+    "rtx-5070-ti-laptop-gpu-equivalent",
+    "amd-vs-nvidia-gpu-equivalents",
+    "rtx-4070-drivers"
+  ]
+}
