@@ -18,7 +18,7 @@
     {
       "h": "Radeon 680M GPU Equivalent: Desktop, Laptop and Integrated",
       "body": [
-        "The short version: a desktop GTX 1050 Ti is the closest graphics card to the Radeon 680M. That is where the site's integrated graphics chart places it, and it matches ComputerBase's review, which ran the 680M in an Asus ROG Zephyrus G14 with a Ryzen 9 6900HS and DDR5-4800. ComputerBase found the iGPU mostly level with a GeForce GTX 1050 Ti, at about three quarters of a desktop GTX 1650 on average, and roughly double the Vega 8 graphics of Ryzen 5000H chips in most cases.",
+        "The short version: a desktop GTX 1050 Ti is the closest graphics card to the Radeon 680M. That is where the site's integrated graphics chart places it, and it matches ComputerBase's review, which ran the 680M in an Asus ROG Zephyrus G14 with a Ryzen 9 6900HS and DDR5-4800. ComputerBase found the iGPU mostly level with a GeForce GTX 1050 Ti, below a desktop GTX 1650, and roughly double the Vega 8 graphics of Ryzen 5000H chips in most cases.",
         "The table gives the approximate matches. For laptops with a dedicated GPU, read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
       ],
       "table": {
@@ -77,7 +77,7 @@
       "h": "Radeon 680M Specs: RDNA 2, 12 Compute Units",
       "body": [
         "The Radeon 680M has 12 RDNA 2 compute units. ComputerBase's review lists its clock at up to 2.4 GHz in the Ryzen 9 6900HS, against 2.1 GHz for the older Vega 8, and notes the 6-unit version of the same design is the Radeon 660M. Lenovo's spec sheets list both as integrated graphics with shared memory and DirectX 12 support.",
-        "AMD's Ryzen 6000 launch release states the series is built on 6 nm with \"Zen 3+\" CPU cores and RDNA 2 graphics, and claims graphics performance up to twice that of the previous generation. AMD's footnote describes that claim as up to 45 fps average in the majority of 11 tested games at 1080p low; that is AMD's own figure from its own test system, not an independent result.",
+        "AMD's Ryzen 6000 launch release states the series is built on 6 nm with \"Zen 3+\" CPU cores and RDNA 2 graphics, and claims graphics performance up to twice that of the previous generation.",
         "ComputerBase also points out that the 680M has no Infinity Cache, the on-die cache AMD's RDNA 2 graphics cards use to make up for narrower memory buses."
       ],
       "table": {
@@ -93,7 +93,7 @@
     {
       "h": "Does Memory Matter for the Radeon 680M?",
       "body": [
-        "Yes. The 680M has no memory of its own and uses system RAM. ComputerBase's conclusion names memory bandwidth as the APU's bottleneck, still a limit even with DDR5-4800, and says LPDDR5-6400 would not remove it. The flip side, ComputerBase notes, is that because the iGPU draws on system RAM, it is not held back in games that need more than the 4 GB of memory found on many small dedicated laptop GPUs.",
+        "Yes. The 680M has no memory of its own and uses system RAM. ComputerBase's conclusion names memory bandwidth as the APU's main limit.",
         "Ryzen 6000 laptops come with LPDDR5 or DDR5. Lenovo's spec sheets show both: the ThinkPad T14s Gen 3 AMD, Yoga 7 14ARB7 and Yoga Slim 7 Pro 14ARH7 use soldered, dual-channel LPDDR5-6400, while the Legion 5 Pro 16ARH7H uses DDR5-4800 in two SO-DIMM slots that Lenovo describes as dual-channel capable. AMD's own Ryzen 7 6800U test system in its launch release used 4x4GB LPDDR5-6400.",
         "For how Windows reports the memory an integrated GPU borrows, see the [shared GPU memory](/shared-gpu-memory/) guide."
       ]
@@ -118,7 +118,7 @@
     {
       "h": "Radeon 680M vs Intel Iris Xe and Arc 140V",
       "body": [
-        "Against Intel Iris Xe, the 680M is clearly faster. ComputerBase measured it 35 to 113 percent ahead of Intel's 96-EU Iris Xe depending on the game. The site's chart puts 96-EU Iris Xe around a GT 1030; the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page breaks it down by chip.",
+        "Against Intel Iris Xe, the 680M is clearly faster. ComputerBase measured it clearly ahead of Intel's 96-EU Iris Xe, by a margin that varied widely from game to game. The site's chart puts 96-EU Iris Xe around a GT 1030; the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page breaks it down by chip.",
         "Against Intel's newer graphics, the 680M falls behind. The site's chart places the 8-core Meteor Lake Arc between a GTX 1050 Ti and a GTX 1650, and the Arc 140V in Core Ultra 200V laptops at roughly GTX 1650 level, so both are ahead of the 680M. See the [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page for that chip."
       ],
       "table": {
@@ -187,7 +187,7 @@
     },
     {
       "q": "Is the Radeon 680M better than Intel Iris Xe?",
-      "a": "Yes, clearly. ComputerBase measured the 680M 35 to 113 percent ahead of Intel's 96-EU Iris Xe depending on the game. Intel's newer Arc 140V is faster than the 680M."
+      "a": "Yes, clearly. ComputerBase measured the 680M clearly ahead of Intel's 96-EU Iris Xe, by a margin that varied widely from game to game. Intel's newer Arc 140V is faster than the 680M."
     },
     {
       "q": "Which processors have Radeon 680M graphics?",
@@ -199,7 +199,7 @@
     },
     {
       "q": "Does RAM speed matter for the Radeon 680M?",
-      "a": "Memory is its main limit. ComputerBase calls memory bandwidth the APU's bottleneck, even with DDR5-4800, and says LPDDR5-6400 would not remove it. The 680M uses system RAM rather than memory of its own."
+      "a": "Memory is its main limit. ComputerBase names memory bandwidth as the APU's main limit. The 680M uses system RAM rather than memory of its own."
     }
   ],
   "sources": [
