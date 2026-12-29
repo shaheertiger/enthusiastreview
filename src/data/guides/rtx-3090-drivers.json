@@ -19,7 +19,7 @@
     {
       "h": "Know whether you have the 3090 or the 3090 Ti",
       "body": [
-        "The two cards have separate entries in NVIDIA's search, so pick the one that matches your card's box, invoice or the card maker's product page. Choosing the wrong one of the two does no harm, since both return the same desktop download, but matching it keeps the results accurate. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists ways to confirm the model in Windows."
+        "The two cards have separate entries in NVIDIA's search, so pick the one that matches your card's box, invoice or the card maker's product page. At the time of writing both entries returned the same desktop download, but the history of older drivers differs between them (see below). Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide lists ways to confirm the model in Windows."
       ]
     },
     {
@@ -158,7 +158,7 @@
       "body": [
         "NVIDIA's product page describes the RTX 3090 and 3090 Ti as having 24 GB of G6X memory for gamers and creators, so both driver tracks are realistic choices. On its Drivers page, NVIDIA says Game Ready Drivers provide the best possible gaming experience for all major games and Studio Drivers provide the best possible experience for key creative applications, and that both are certified by Microsoft's Windows Hardware Quality Labs (WHQL).",
         "The Studio release notes add that Studio Drivers undergo extensive testing against multi-app creator workflows and multiple revisions of top creative applications. At the time of writing, the December Studio Driver, 621.47, listed support for apps including Autodesk Maya 2027.3, Autodesk 3ds Max 2027.3, Topaz Photo 1.8.2, llama.cpp v1.0.0, Adobe Premiere Pro and FFmpeg 9.1, and fixed an OctaneRender OptiX error seen with 621.14 plus performance regressions in Arnold Standalone and V-Ray 7. The Game Ready notes for the same version focus on Path of Exile 2, Rayman Legends Retold and Assetto Corsa EVO.",
-        "Studio releases are less frequent. At the time of writing, the Studio list for the RTX 3090 went 621.47, 621.40, 621.14, 617.42, while the Game Ready list also had 621.01 and 617.14 in that span. To change tracks later, pick the other Download Type or switch driver type in the NVIDIA App."
+        "Studio releases are less frequent. At the time of writing, the Studio list for the RTX 3090 went 621.47, 621.40, 621.14, 617.42, while the Game Ready list also had 621.01 in that span. To change tracks later, pick the other Download Type or switch driver type in the NVIDIA App."
       ]
     },
     {
@@ -178,8 +178,7 @@
     {
       "h": "RTX 3090 NVLink and SLI: What the Driver Notes Say",
       "body": [
-        "NVIDIA's spec table lists NVIDIA NVLink (SLI-Ready) for both the RTX 3090 and RTX 3090 Ti. The current release notes, however, state that implicit SLI, where the driver uses application profiles to scale across GPUs, is disabled on NVIDIA Ampere GPUs. Explicit SLI is still supported, where the application itself knows the SLI state and uses extensions such as DirectX 12 linked nodes, Vulkan device groups or OpenGL multicast to send work to each GPU.",
-        "In practice that means a second RTX 3090 only helps in software written to drive multiple GPUs itself; no driver setting turns it on for other applications."
+        "NVIDIA's spec table lists NVIDIA NVLink (SLI-Ready) for both the RTX 3090 and RTX 3090 Ti. The current release notes, however, state that implicit SLI, where the driver uses application profiles to scale across GPUs, is disabled on NVIDIA Ampere GPUs. Explicit SLI is still supported, where the application itself knows the SLI state and uses extensions such as DirectX 12 linked nodes, Vulkan device groups or OpenGL multicast to send work to each GPU."
       ]
     },
     {
@@ -217,7 +216,7 @@
       "list": [
         "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 3090: NVIDIA says a corrupt Windows WMI service can cause this, and the WMI service must be repaired before the driver will install.",
         "Only two displays light up: NVIDIA says an RTX 30 Series GPU may be limited to two HDMI or DisplayPort displays at once when driving a DSC-capable display, or a YCbCr 4:2:0 HDMI display, wider than 5120 pixels or needing high clock bandwidth, such as 3840x2160 at 160 Hz. NVIDIA's specs otherwise list 4 monitors for both RTX 3090 models.",
-        "A second RTX 3090 not scaling in games: implicit SLI is disabled on Ampere GPUs, as described above.",
+        "A second RTX 3090 not adding performance in an application: implicit SLI is disabled on Ampere GPUs, so only applications with explicit multi-GPU support use both cards, as described above.",
         "Installer stops for lack of space: NVIDIA asks for roughly 1.5 times the download size free.",
         "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation."
       ]
