@@ -1,0 +1,227 @@
+{
+  "slug": "radeon-660m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-30",
+  "title": "Radeon 660M GPU Equivalent: MX450 to GTX 1050, 6 RDNA 2 CUs",
+  "h1": "Radeon 660M GPU Equivalent",
+  "query": "radeon 660m",
+  "description": "The Radeon 660M's 6 RDNA 2 CUs land roughly between an MX450 and a GTX 1050, a little ahead of Iris Xe and well below the 680M. See which chips have it.",
+  "dek": "The closest NVIDIA and AMD graphics to the Radeon 660M in Ryzen 5 6000 and Ryzen 7035 laptops, how it compares with the Radeon 680M, 760M and 780M, Vega 7 and 8, Intel Iris Xe and the MX450, and which processors have it.",
+  "quickAnswer": "The Radeon 660M, AMD's 6-compute-unit RDNA 2 integrated GPU in Ryzen 5 chips of the Ryzen 6000 (Rembrandt) and Ryzen 7035 laptop series, plays games roughly like a laptop GeForce MX450 to a desktop GTX 1050, which is where the site's integrated graphics chart places it. Notebookcheck found it slightly faster than most laptops with 96-EU Intel Iris Xe and clearly ahead of the older Vega graphics in Ryzen 5000 chips. With half the compute units of the Radeon 680M, it is a clear step below that chip.",
+  "intro": [
+    "The Radeon 660M is the integrated graphics in AMD's 6-core Ryzen 5 laptop chips of the Ryzen 6000 series, launched in 2022, such as the Ryzen 5 6600U, 6600H and 6600HS, and in Ryzen 5 chips of the Ryzen 7035 refresh that followed in 2023. It is the smaller sibling of the 12-unit Radeon 680M, built on the same RDNA 2 design that AMD says made Ryzen 6000 the first mobile processors with RDNA 2 graphics built in. This page matches the 660M to the graphics that play games most like it, lists processors that have it, and compares it with the Radeon 680M, 760M and 780M, Vega 7 and 8, Intel Iris Xe and the MX450.",
+    "Every match here is approximate. It follows the site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/) and Notebookcheck's independent testing of the Radeon 660M, rounded to the nearest card. We have not bench-tested these chips, and the same 660M can land higher or lower depending on the laptop's power limit, cooling and memory."
+  ],
+  "sections": [
+    {
+      "h": "Radeon 660M GPU Equivalent: Desktop, Laptop and Integrated",
+      "body": [
+        "The short version: the Radeon 660M sits roughly between a laptop GeForce MX450 and a desktop GTX 1050. That is where the site's integrated graphics chart places it, one step below the Radeon 680M's GTX 1050 Ti level and one step above the GT 1030 to MX350 level of Vega 8 and 96-EU Iris Xe.",
+        "Notebookcheck's testing backs up the ordering against other integrated graphics: in its Ryzen 5 6600H analysis it found the 660M \"slightly faster than most laptops running on the Iris Xe 96 EUs\" and said it \"readily outperforms\" the Radeon RX Vega graphics of the older Zen 3 Ryzen 5000 chips. For laptops with a dedicated GPU, read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Radeon 660M approximate equivalents, from the site's chart and Notebookcheck",
+        "head": ["Compared with", "Closest match to the Radeon 660M", "Basis"],
+        "rows": [
+          ["NVIDIA laptop and desktop cards", "MX450 to GTX 1050 (roughly)", "Site chart"],
+          ["AMD integrated, newer", "Below the Radeon 680M, 760M and 780M", "Site chart; Notebookcheck"],
+          ["AMD integrated, older", "Ahead of Vega 7 and Vega 8", "Site chart; Notebookcheck"],
+          ["Intel integrated", "Slightly ahead of most 96-EU Iris Xe laptops", "Site chart; Notebookcheck"],
+          ["Handheld PCs", "Below the Steam Deck", "Site's Steam Deck page"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 660M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the site's chart puts the Radeon 660M in the range of a laptop GeForce MX450 to a desktop GeForce GTX 1050. Treat that as a band rather than a single card: the same 660M ships in chips AMD rates from 15 to 28 W up to 45 W, and in laptops with different memory.",
+        "It is not a GTX 1050 Ti or GTX 1650. The site's chart places the GTX 1050 Ti level at the Radeon 680M, which has twice the 660M's compute units, and a laptop RTX 3050 is a different class again; see the [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page. Lenovo's Legion 5 15ARH7H spec sheet, for example, lists the Ryzen 5 6600H with RTX 3060, 3070 and 3070 Ti Laptop GPU options."
+      ]
+    },
+    {
+      "h": "What Is the Radeon 660M Equivalent in AMD?",
+      "body": [
+        "Among AMD graphics, the Radeon 660M is the 6-unit version of the Radeon 680M. Notebookcheck describes it as having 6 of the 680M design's 12 compute units, 384 shaders, at up to 1,900 MHz depending on the CPU, and says that because of the halved unit count and lower clock it is \"clearly slower\" than the 680M. The [Radeon 680M GPU equivalent](/radeon-680m-gpu-equivalent/) page covers that chip.",
+        "Against the older Vega graphics in Ryzen 5000 laptops, the 660M is a step up. The site's chart puts Vega 7 around a GT 1030 and Vega 8 at GT 1030 to MX350 level, and Notebookcheck's 6600H analysis found the 660M \"readily outperforms\" the Radeon RX Vega of the previous Zen 3 chips. The Radeon 760M and 780M in Ryzen 7040 and 8040 chips are both ahead of it on the site's chart."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 660M Graphics?",
+      "body": [
+        "The Radeon 660M appears in 6-core Ryzen 5 laptop chips of the Ryzen 6000 and Ryzen 7035 series. The 8-core Ryzen 7 and Ryzen 9 versions use the Radeon 680M instead. AMD's launch press releases give the cores, boost clocks and power ratings; the graphics model for each chip below comes from Lenovo's official PSREF spec sheets for laptops that use it."
+      ],
+      "table": {
+        "caption": "Processors with Radeon 660M, from AMD's press releases and Lenovo PSREF spec sheets",
+        "head": ["Processor", "Cores / threads", "Boost clock (up to)", "AMD TDP"],
+        "rows": [
+          ["Ryzen 5 6600U", "6 / 12", "4.5 GHz", "15 to 28 W"],
+          ["Ryzen 5 PRO 6650U", "6 / 12", "4.5 GHz", "Not in AMD's launch table"],
+          ["Ryzen 5 6600H", "6 / 12", "4.5 GHz", "45 W"],
+          ["Ryzen 5 6600HS", "6 / 12", "4.5 GHz", "35 W"],
+          ["Ryzen 5 7535HS (Ryzen 7035)", "6 / 12", "4.55 GHz", "35 W"],
+          ["Ryzen 5 PRO 7535U (Ryzen 7035)", "6 / 12", "4.55 GHz", "15 to 28 W (non-PRO 7535U)"],
+          ["Ryzen 5 7533HS", "6 / 12", "4.4 GHz", "Not in AMD's launch table"],
+          ["Ryzen 3 PRO 7335U", "4 / 8", "4.3 GHz", "15 to 28 W (non-PRO 7335U)"]
+        ]
+      },
+      "list": [
+        "Lenovo's PSREF sheets list the Radeon 660M with the Ryzen 5 6600U (Yoga 7 14ARB7), Ryzen 5 PRO 6650U (ThinkPad T14s Gen 3 AMD), Ryzen 5 6600HS (Yoga Slim 7 Pro 14ARH7), Ryzen 5 6600H (Legion 5 15ARH7H), Ryzen 5 7533HS and 7535HS (IdeaPad Slim 5 14ARP10), and Ryzen 5 PRO 7535U and Ryzen 3 PRO 7335U (ThinkPad L14 Gen 5 AMD).",
+        "The same sheets list the Radeon 680M with the Ryzen 7 6800U, PRO 6850U, 6800HS, 6800H, 7735HS and PRO 7735U, so the graphics name follows the core count within each series.",
+        "AMD's January 2023 press release lists the consumer Ryzen 5 7535U and Ryzen 3 7335U with the same cores and boost clocks as the PRO versions Lenovo lists, and describes the Ryzen 7035 series as 6 nm \"Zen 3+\" chips. The spec sheets read for this page list the 660M with the PRO versions; check the laptop's own spec sheet for a non-PRO model.",
+        "Not every Ryzen 5 7000-numbered laptop chip has a 660M. AMD's same release describes the Ryzen 7030 series, such as the Ryzen 5 7530U, as \"Zen 3\" chips with \"built-in Radeon graphics\", a different, older design.",
+        "The clocks in the table are AMD's or Lenovo's boost clocks for the processor cores, not the graphics clock."
+      ]
+    },
+    {
+      "h": "Radeon 660M Specs: RDNA 2, 6 Compute Units",
+      "body": [
+        "The Radeon 660M has 6 RDNA 2 compute units, 384 shaders, clocked at up to 1,900 MHz depending on the CPU model, according to Notebookcheck's specification page, which also lists it as a 6 nm part announced on January 4, 2022. Lenovo's spec sheets list it as integrated graphics with shared memory and DirectX 12 support.",
+        "Notebookcheck notes that the 660M and 680M were the first integrated graphics with hardware ray tracing support, but adds that the performance is too slow to use it in current games.",
+        "AMD's Ryzen 6000 launch release claims graphics performance up to twice that of the previous generation. That is AMD's own claim from its own test systems, not an independent measurement of the 660M."
+      ],
+      "table": {
+        "caption": "Radeon 660M and its AMD neighbors",
+        "head": ["iGPU", "Architecture", "Compute units", "Found in"],
+        "rows": [
+          ["Radeon 680M", "RDNA 2", "12", "Ryzen 7 and 9 in Ryzen 6000 and Ryzen 7035"],
+          ["Radeon 660M", "RDNA 2", "6", "Ryzen 5 (and Ryzen 3 PRO 7335U) in Ryzen 6000 and Ryzen 7035"],
+          ["Vega 7 and Vega 8", "Vega", "7 or 8", "Ryzen 5 and 7 in Ryzen 4000 and 5000"]
+        ]
+      }
+    },
+    {
+      "h": "Does Memory Matter for the Radeon 660M?",
+      "body": [
+        "The 660M has no memory of its own; Lenovo's spec sheets list it as integrated graphics using shared system memory. So the RAM the laptop ships with is also the graphics memory.",
+        "Ryzen 6000 and 7035 laptops come with LPDDR5 or DDR5. Lenovo's spec sheets show both: the Yoga 7 14ARB7, Yoga Slim 7 Pro 14ARH7 and ThinkPad T14s Gen 3 AMD use soldered, dual-channel LPDDR5-6400, while the Legion 5 15ARH7H, IdeaPad Slim 5 14ARP10 and ThinkPad L14 Gen 5 AMD use DDR5-4800 in two SO-DIMM slots that Lenovo describes as dual-channel capable. For the 780M, the site's chart notes that slower memory pulls an integrated GPU's results down.",
+        "For how Windows reports the memory an integrated GPU borrows, see the [shared GPU memory](/shared-gpu-memory/) guide."
+      ]
+    },
+    {
+      "h": "Radeon 660M vs Radeon 680M, 760M and 780M",
+      "body": [
+        "The Radeon 680M in Ryzen 7 and Ryzen 9 6000 and 7035 chips has twice the compute units of the 660M, 12 instead of 6, and Notebookcheck calls the 660M clearly slower. The site's chart places the 680M at roughly GTX 1050 Ti level, a clear step above the 660M. The Steam Deck's 8-unit RDNA 2 GPU sits between the two, as the [Steam Deck GPU equivalent](/steam-deck-gpu-equivalent/) page explains.",
+        "The Radeon 760M in Ryzen 5 7640U, 8640U and the desktop Ryzen 5 8600G is the Ryzen 5 successor on RDNA 3, and the site's chart puts it at GTX 1050 to GTX 1050 Ti level, a step above the 660M. The Radeon 780M in Ryzen 7 and Ryzen 9 7040 and 8040 chips lands between a GTX 1050 Ti and a GTX 1650 on the site's chart, well ahead; the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page covers it."
+      ],
+      "table": {
+        "caption": "Radeon 660M against other AMD integrated graphics, approximate, from the site's chart",
+        "head": ["iGPU", "Found in", "Closest desktop card", "Versus Radeon 660M"],
+        "rows": [
+          ["Radeon 780M", "Ryzen 7 7840U/HS, 8840U/HS, Ryzen 7 8700G", "Between GTX 1050 Ti and GTX 1650", "Far faster"],
+          ["Radeon 680M", "Ryzen 7 6800U/H, Ryzen 7 7735U/HS", "GTX 1050 Ti (roughly)", "A clear step faster"],
+          ["Radeon 760M", "Ryzen 5 7640U/HS, 8640U/HS, Ryzen 5 8600G", "GTX 1050 to GTX 1050 Ti", "A step faster"],
+          ["Radeon 660M", "Ryzen 5 6600U/H, Ryzen 5 7535U/HS", "MX450 to GTX 1050 (roughly)", "Baseline"],
+          ["Vega 8", "Ryzen 5 3500U, 4500U, 5500U; Ryzen 7 5700G", "GT 1030 to MX350 (roughly)", "Slower"],
+          ["Vega 7", "Ryzen 5 4600H, 5600H, 5600U; Ryzen 5 5600G", "GT 1030 (roughly)", "Slower"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 660M vs Intel Iris Xe and MX450",
+      "body": [
+        "Against Intel Iris Xe, the 660M is a little ahead. Notebookcheck's 6600H analysis found it \"slightly faster than most laptops running on the Iris Xe 96 EUs\", and the site's chart puts 96-EU Iris Xe around a GT 1030 to MX350, one step below the 660M's MX450 to GTX 1050 range. The 80-EU Iris Xe in Core i5 chips sits lower still; the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page breaks it down by chip.",
+        "Against the GeForce MX450, the site's chart puts the 660M at about the same level, with the MX450 as the lower end of the 660M's range. The site's Iris Xe page also groups the MX450 with the 660M, one step above Iris Xe."
+      ],
+      "table": {
+        "caption": "Radeon 660M against Intel integrated graphics and the MX450, approximate, from the site's chart and Notebookcheck",
+        "head": ["GPU", "Closest desktop card", "Versus Radeon 660M"],
+        "rows": [
+          ["GeForce MX450 (laptop)", "Lower end of the 660M's range", "About the same to slightly slower"],
+          ["Intel Iris Xe (96 EU)", "GT 1030 to MX350 (roughly)", "Slightly slower, per Notebookcheck"],
+          ["Intel Iris Xe (80 EU)", "Below the 96-EU version", "Slower"]
+        ]
+      }
+    },
+    {
+      "h": "What Beats the Radeon 660M?",
+      "body": [
+        "The reverse lookup, from the site's charts. Any current entry desktop graphics card, such as an [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/), is a different class of performance, and so is a laptop with an RTX 3050 or newer dedicated GPU. Among integrated graphics, the Radeon 760M, 680M and 780M are the steps up."
+      ],
+      "table": {
+        "caption": "Where the Radeon 660M sits, approximate",
+        "head": ["Option", "Versus Radeon 660M"],
+        "rows": [
+          ["Vega 7, Vega 8, Intel Iris Xe", "Slower"],
+          ["Laptop MX450", "About level to slightly slower"],
+          ["Desktop GTX 1050", "Upper end of the 660M's range"],
+          ["Radeon 760M, Steam Deck", "A step faster"],
+          ["Radeon 680M, desktop GTX 1050 Ti", "A clear step faster"],
+          ["Radeon 780M", "Far faster"],
+          ["Laptop RTX 3050 or newer; desktop RX 6600, RTX 5060, Arc B580", "Far faster"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming a Ryzen 5 6000 laptop has the 680M",
+      "Ryzen 5 chips of the Ryzen 6000 and 7035 series, such as the 6600U, 6600H and 7535HS, use the 6-unit Radeon 660M. The 12-unit 680M is in the Ryzen 7 and Ryzen 9 versions. Check the graphics name on the spec sheet."
+    ],
+    [
+      "Assuming every Ryzen 5 7000 laptop has a 660M",
+      "Only Ryzen 7035 chips, such as the Ryzen 5 7535U and 7535HS, use the Rembrandt design with the 660M. AMD describes Ryzen 7030 chips such as the Ryzen 5 7530U as older \"Zen 3\" parts with Radeon graphics, and Ryzen 5 7040 chips use the faster 760M."
+    ],
+    [
+      "Treating AMD's launch claim as a benchmark",
+      "AMD's \"up to twice as fast\" graphics claim compares the Ryzen 6000 series with its previous generation in AMD's own test systems. Independent testing such as Notebookcheck's is a better guide to where the 660M lands."
+    ],
+    [
+      "Counting the 660M as the gaming GPU in a gaming laptop",
+      "Gaming laptops with a Ryzen 5 6600H, such as Lenovo's Legion 5 15ARH7H, also have a dedicated NVIDIA GPU, which is the one to look at for games. Look up that GPU on the laptop GPU equivalents chart."
+    ]
+  ],
+  "bottomLine": "The Radeon 660M, with 6 RDNA 2 compute units in Ryzen 5 chips of the Ryzen 6000 and Ryzen 7035 laptop series, plays games roughly like a laptop MX450 to a desktop GTX 1050 on the site's chart. Notebookcheck found it slightly faster than most 96-EU Iris Xe laptops and ahead of the older Vega graphics, but clearly slower than the 12-unit Radeon 680M. The Radeon 760M and 780M are steps up.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 660M equivalent to?",
+      "a": "Roughly a laptop GeForce MX450 to a desktop GTX 1050, on the site's integrated graphics chart. It is slower than a GTX 1050 Ti, which is the Radeon 680M's level."
+    },
+    {
+      "q": "Is the Radeon 660M better than Intel Iris Xe?",
+      "a": "Slightly. Notebookcheck found the 660M slightly faster than most laptops with 96-EU Iris Xe, and the site's chart puts it one step above Iris Xe."
+    },
+    {
+      "q": "Is the Radeon 660M better than Vega 8?",
+      "a": "Yes. Notebookcheck found the 660M readily outperforms the Radeon RX Vega graphics in Zen 3 Ryzen 5000 chips, and the site's chart puts Vega 7 and Vega 8 around GT 1030 level, below the 660M."
+    },
+    {
+      "q": "How many compute units does the Radeon 660M have?",
+      "a": "Six RDNA 2 compute units, 384 shaders, at up to 1,900 MHz depending on the CPU, per Notebookcheck. The Radeon 680M has 12."
+    },
+    {
+      "q": "Is the Radeon 680M better than the 660M?",
+      "a": "Yes, clearly. The 680M has twice the compute units, and Notebookcheck calls the 660M clearly slower. The site's chart puts the 680M at roughly GTX 1050 Ti level."
+    },
+    {
+      "q": "Is the Radeon 760M better than the 660M?",
+      "a": "Yes. The site's chart puts the RDNA 3 Radeon 760M in Ryzen 5 7640U and 8640U chips at GTX 1050 to GTX 1050 Ti level, a step above the 660M."
+    },
+    {
+      "q": "Which processors have Radeon 660M graphics?",
+      "a": "Ryzen 5 laptop chips of the Ryzen 6000 and Ryzen 7035 series, including the Ryzen 5 6600U, PRO 6650U, 6600H, 6600HS, 7533HS, 7535HS and PRO 7535U, according to Lenovo's spec sheets. Lenovo also lists it with the 4-core Ryzen 3 PRO 7335U."
+    },
+    {
+      "q": "Is the Radeon 660M RDNA 2?",
+      "a": "Yes. It uses the same RDNA 2 design as the Radeon 680M with half the compute units. AMD describes Ryzen 6000 as the first mobile processors with RDNA 2 graphics built in."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Unveils New Ryzen Mobile Processors Uniting Zen 3+ core with AMD RDNA 2 Graphics in Powerhouse Design (Jan 2022, ir.amd.com)",
+    "AMD press release: AMD Extends its Leadership with the Introduction of its Broadest Portfolio of High-Performance PC Products for Mobile and Desktop (Jan 2023, ir.amd.com)",
+    "Lenovo PSREF spec sheets: Yoga 7 14ARB7, ThinkPad T14s Gen 3 AMD, Yoga Slim 7 Pro 14ARH7, Legion 5 15ARH7H, IdeaPad Slim 5 14ARP10, ThinkPad L14 Gen 5 AMD",
+    "Notebookcheck: AMD Radeon 660M GPU benchmarks and specs page",
+    "Notebookcheck: Ryzen 5 6600H is only 5 percent faster than the Ryzen 5 5600H to feel like a rebrand in many aspects (Allen Ngo, Sep 2022)"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "radeon-680m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "radeon-780m-gpu-equivalent",
+    "steam-deck-gpu-equivalent",
+    "laptop-gpu-equivalents",
+    "shared-gpu-memory"
+  ]
+}
