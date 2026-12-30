@@ -1,0 +1,420 @@
+{
+  "slug": "rtx-3060-laptop-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-30",
+  "title": "RTX 3060 Laptop GPU Equivalent: About a Desktop RTX 2060 Super",
+  "h1": "RTX 3060 Laptop GPU Equivalent",
+  "query": "rtx 3060 laptop",
+  "description": "The RTX 3060 Laptop roughly matches a desktop RTX 2060 Super at 100 W or more, nearer an RTX 2060 at 60 to 80 W. NVIDIA specs, power tiers and rival GPUs.",
+  "dek": "The desktop graphics card the RTX 3060 Laptop GPU performs most like at high and low power, NVIDIA's official specs next to the desktop RTX 3060, RTX 2060 Super, RTX 2060 and RTX 3050, and where it sits against the RTX 4060, RTX 3070 and RTX 3050 Ti Laptop.",
+  "quickAnswer": "At 100 W or more (NVIDIA's range for this chip is 60 to 115 W of GPU subsystem power), the RTX 3060 Laptop performs roughly like a desktop RTX 2060 Super, a little below a desktop RTX 3060 12GB, according to our laptop GPU chart. At 60 to 80 W it drops closer to a desktop RTX 2060. On the AMD side that is roughly an RX 5700 at high power and an RX 5600 XT at low power. NVIDIA lists it with 3,840 CUDA cores and 6 GB of GDDR6 on a 192-bit bus, against 12 GB on the desktop RTX 3060.",
+  "intro": [
+    "The GeForce RTX 3060 Laptop GPU was the mid-range chip of NVIDIA's RTX 30 laptop generation, below the RTX 3070 and RTX 3080 Laptop and above the RTX 3050 Ti and RTX 3050 Laptop. Its name points to the desktop RTX 3060. Its performance lands a step lower. This page sets NVIDIA's official laptop specs against the desktop RTX 3060, RTX 2060 Super, RTX 2060 and RTX 3050, gives the approximate desktop match at high and low power, and compares it with the newer RTX 4060 Laptop and its RTX 30 neighbours, the RTX 3070 Laptop and RTX 3050 Ti Laptop.",
+    "Every desktop match here is approximate. Matches come from our [laptop GPU equivalents chart](/laptop-gpu-equivalents/), which rounds each laptop chip to the nearest desktop card, and AMD matches from our [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/). The specs come from NVIDIA's own laptop and desktop pages. We have not bench-tested these laptops. Two laptops with the same GPU can land a desktop tier apart, mostly because of the power limit each laptop maker sets."
+  ],
+  "sections": [
+    {
+      "h": "RTX 3060 Laptop Specs vs Desktop RTX 3060, RTX 2060 Super and RTX 2060",
+      "body": [
+        "NVIDIA lists the RTX 3060 Laptop GPU with 3,840 CUDA cores, a boost clock range of 1,283 to 1,703 MHz, 6 GB of GDDR6 on a 192-bit bus and a GPU subsystem power range of 60 to 115 W. It is an Ampere chip with second-generation RT cores, third-generation Tensor cores, a seventh-generation NVENC encoder and PCI Express Gen 4 support.",
+        "On paper the core count is higher than the desktop RTX 3060's. NVIDIA's desktop page lists the RTX 3060 with 3,584 CUDA cores, a 1.78 GHz boost clock and a 170 W graphics card power, so the laptop chip has 256 more cores. The difference is power and clocks. The laptop chip tops out at 115 W and 1,703 MHz, and many laptops set it lower. That is why our chart places it a little below the desktop RTX 3060 rather than level with it.",
+        "Memory is the clearest gap. The desktop RTX 3060 has 12 GB of GDDR6 on a 192-bit bus (NVIDIA also lists an 8 GB version on a 128-bit bus). The laptop chip has the same 192-bit width but half the memory of the 12 GB card. The older desktop RTX 2060 Super, the card our chart matches it to at high power, has 2,176 CUDA cores, 8 GB of GDDR6 on a 256-bit bus and 175 W, per NVIDIA's RTX 20 Series specs. The 6 GB desktop RTX 2060 has 1,920 cores and 6 GB on a 192-bit bus at 160 W, the same memory amount and width as the laptop chip."
+      ],
+      "table": {
+        "caption": "RTX 3060 Laptop against desktop cards, NVIDIA published specs",
+        "head": [
+          "Spec",
+          "RTX 3060 Laptop",
+          "Desktop RTX 3060 12GB",
+          "Desktop RTX 2060 Super",
+          "Desktop RTX 2060 (6 GB)"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "3,840",
+            "3,584",
+            "2,176",
+            "1,920"
+          ],
+          [
+            "Boost clock",
+            "1,283 to 1,703 MHz",
+            "1.78 GHz",
+            "1.65 GHz",
+            "1.68 GHz"
+          ],
+          [
+            "VRAM",
+            "6 GB GDDR6",
+            "12 GB GDDR6",
+            "8 GB GDDR6",
+            "6 GB GDDR6"
+          ],
+          [
+            "Memory bus",
+            "192-bit",
+            "192-bit",
+            "256-bit",
+            "192-bit"
+          ],
+          [
+            "Power",
+            "60 to 115 W (GPU subsystem, set by laptop maker)",
+            "170 W",
+            "175 W",
+            "160 W"
+          ],
+          [
+            "Architecture",
+            "Ampere",
+            "Ampere",
+            "Turing",
+            "Turing"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3060 Laptop Desktop Equivalent by Power Level",
+      "body": [
+        "Laptop makers choose where in NVIDIA's 60 to 115 W range the RTX 3060 Laptop runs, so the same GPU name covers very different laptops. Our chart lists 85 to 115 W as the typical range in gaming laptops. Find the maximum graphics power in the laptop's spec sheet or a review of that exact model, then read across. NVIDIA also lists Dynamic Boost for RTX 30 laptops, which it describes as using AI to deliver the optimal power between the GPU, GPU memory and CPU; whether a laptop has it is up to the maker.",
+        "The rows below are the matches our chart gives the RTX 3060 Laptop, rounded to the nearest desktop card and stated for raster games. The AMD column converts each NVIDIA match with our [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/). Between 80 and 100 W, expect the laptop to land somewhere between the high and low rows."
+      ],
+      "table": {
+        "caption": "RTX 3060 Laptop to desktop graphics cards by power level, raster, approximate",
+        "head": [
+          "RTX 3060 Laptop power",
+          "Closest desktop NVIDIA",
+          "Closest desktop AMD",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "High, 100 W or more",
+            "RTX 2060 Super (roughly), a little below RTX 3060 12GB",
+            "RX 5700 (roughly)",
+            "Our laptop GPU chart"
+          ],
+          [
+            "Middle, 80 to 100 W",
+            "Between RTX 2060 and RTX 2060 Super",
+            "Between RX 5600 XT and RX 5700",
+            "Between our chart's two rows"
+          ],
+          [
+            "Low, 60 to 80 W",
+            "Closer to RTX 2060",
+            "RX 5600 XT (roughly)",
+            "Our laptop GPU chart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What Is the RTX 3060 Laptop Desktop Equivalent?",
+      "body": [
+        "At 100 W or more, the RTX 3060 Laptop's desktop equivalent is roughly a desktop RTX 2060 Super, a little below a desktop RTX 3060 12GB. On the AMD side, our AMD vs NVIDIA chart puts an RTX 2060 Super at roughly an RX 5700. Treat these as approximate: the chart rounds to the nearest desktop card, and the power limit and cooling of the individual laptop move the result.",
+        "The match fits the spec sheets. The laptop chip has more CUDA cores than the desktop RTX 3060 and the same 192-bit bus, but runs at a lower peak clock and at no more than 115 W against the desktop card's 170 W. More cores at less power and lower clocks leaves it just short of the desktop RTX 3060.",
+        "Its 6 GB of VRAM is the main difference from the desktop RTX 3060 12GB, and our chart notes it matters more each year. It is the same amount as the desktop RTX 2060 6GB and 2 GB less than the RTX 2060 Super."
+      ]
+    },
+    {
+      "h": "What Is the RTX 3060 Laptop Equivalent at Low Power?",
+      "body": [
+        "In a laptop that runs it at 60 to 80 W, our chart puts the RTX 3060 Laptop closer to a desktop RTX 2060, which our AMD vs NVIDIA chart matches to roughly an RX 5600 XT. That is about a step below the same GPU at 100 W or more.",
+        "NVIDIA's own range runs as low as 60 W for this chip, so a listing that just says RTX 3060 Laptop does not tell you which row you are buying. Check the maximum graphics power on the maker's spec sheet or in a review of that exact model. NVIDIA notes on its RTX 30 laptop pages that support for specific technologies varies and should be checked with the laptop manufacturer."
+      ]
+    },
+    {
+      "h": "Is the RTX 3060 Laptop the Same as a Desktop RTX 3060?",
+      "body": [
+        "No. NVIDIA lists the desktop RTX 3060 with 3,584 CUDA cores, a 1.78 GHz boost clock, 12 GB of GDDR6 on a 192-bit bus and a 170 W graphics card power. The RTX 3060 Laptop has 3,840 cores, 6 GB of GDDR6 on a 192-bit bus, a 1,283 to 1,703 MHz boost range and 60 to 115 W.",
+        "So it has slightly more cores but half the memory of the 12 GB card and less power, and our chart places it a little below the desktop RTX 3060 even at its best. NVIDIA also lists an 8 GB desktop RTX 3060 on a 128-bit bus; the laptop chip keeps the wider 192-bit bus but has 2 GB less memory than that card.",
+        "Drivers are separate too. In NVIDIA's driver search the laptop chip sits under GeForce RTX 30 Series (Notebooks), not the desktop series. Our [RTX 3060 drivers](/rtx-3060-drivers/) page gives the exact menu choices for the laptop and desktop versions."
+      ]
+    },
+    {
+      "h": "Is the RTX 3060 Laptop Faster Than a Desktop RTX 3050?",
+      "body": [
+        "NVIDIA lists the desktop RTX 3050 8GB with 2,560 CUDA cores, a 1.78 GHz boost clock, 8 GB of GDDR6 on a 128-bit bus and a 130 W graphics card power. The RTX 3060 Laptop has 3,840 cores and a wider 192-bit bus, but 2 GB less memory.",
+        "Our chart does not match the RTX 3060 Laptop to a desktop RTX 3050 directly. It places the RTX 4050 Laptop a little above a desktop RTX 3050 8GB and close to the RTX 3060 Laptop, and puts a high-power RTX 3060 Laptop near an RTX 2060 Super. Read together, a high-power RTX 3060 Laptop sits above a desktop RTX 3050 8GB in our charts. The [RTX 4050 Laptop GPU equivalent](/rtx-4050-laptop-gpu-equivalent/) page covers that comparison in more detail."
+      ],
+      "table": {
+        "caption": "RTX 3060 Laptop vs desktop RTX 3050 8GB, NVIDIA published specs",
+        "head": [
+          "Spec",
+          "RTX 3060 Laptop",
+          "Desktop RTX 3050 8GB"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "3,840",
+            "2,560"
+          ],
+          [
+            "Boost clock",
+            "1,283 to 1,703 MHz",
+            "1.78 GHz"
+          ],
+          [
+            "VRAM",
+            "6 GB GDDR6",
+            "8 GB GDDR6"
+          ],
+          [
+            "Memory bus",
+            "192-bit",
+            "128-bit"
+          ],
+          [
+            "Power",
+            "60 to 115 W",
+            "130 W"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3060 Laptop vs RTX 4060 Laptop",
+      "body": [
+        "The RTX 4060 Laptop is the newer chip in the same slot. NVIDIA lists it with 3,072 CUDA cores, a 1,470 to 2,370 MHz boost range, 8 GB of GDDR6 on a 128-bit bus and 35 to 115 W, on the Ada Lovelace architecture. The RTX 3060 Laptop has more cores (3,840) and a wider 192-bit bus but 2 GB less memory, a lower clock range and a 60 to 115 W range.",
+        "Our [RTX 4060 Laptop GPU equivalent](/rtx-4060-laptop-gpu-equivalent/) page puts that chip roughly at a desktop RTX 3060 12GB at around 100 to 115 W and nearer an RTX 2060 Super in mid-power laptops. So a full-power RTX 3060 Laptop lands about where a mid-power RTX 4060 Laptop does, and a full-power RTX 4060 Laptop sits about a step higher.",
+        "Features differ more than raster speed. NVIDIA's laptop compare page lists DLSS 3 with Frame Generation for RTX 40 laptop GPUs and DLSS 2 without Frame Generation for RTX 30 laptop GPUs; both generations get DLSS Super Resolution and Ray Reconstruction. The same page lists AV1 encoding for RTX 40 laptops but not RTX 30, and an eighth-generation NVENC on the RTX 4060 Laptop against the seventh generation on RTX 30 laptop chips."
+      ],
+      "table": {
+        "caption": "RTX 3060 Laptop vs RTX 4060 Laptop, NVIDIA specs and approximate desktop match",
+        "head": [
+          "Spec",
+          "RTX 3060 Laptop",
+          "RTX 4060 Laptop"
+        ],
+        "rows": [
+          [
+            "CUDA cores",
+            "3,840",
+            "3,072"
+          ],
+          [
+            "Boost clock",
+            "1,283 to 1,703 MHz",
+            "1,470 to 2,370 MHz"
+          ],
+          [
+            "VRAM",
+            "6 GB GDDR6",
+            "8 GB GDDR6"
+          ],
+          [
+            "Memory bus",
+            "192-bit",
+            "128-bit"
+          ],
+          [
+            "GPU subsystem power",
+            "60 to 115 W",
+            "35 to 115 W"
+          ],
+          [
+            "Architecture",
+            "Ampere",
+            "Ada Lovelace"
+          ],
+          [
+            "DLSS (NVIDIA compare page)",
+            "DLSS 2, no Frame Generation",
+            "DLSS 3 with Frame Generation"
+          ],
+          [
+            "Closest desktop card at high power (our charts)",
+            "RTX 2060 Super (roughly)",
+            "RTX 3060 12GB (roughly)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "RTX 3060 Laptop vs RTX 3070 Laptop and RTX 3050 Ti Laptop",
+      "body": [
+        "One step up, NVIDIA lists the RTX 3070 Laptop with 5,120 CUDA cores, a 1,290 to 1,620 MHz boost range, 8 GB of GDDR6 on a 256-bit bus and 80 to 125 W. Our chart puts it roughly at a desktop RTX 3060 12GB, a little faster at high power, against roughly an RTX 2060 Super for the RTX 3060 Laptop. That is about one desktop step, plus 2 GB more VRAM on a wider bus. In our charts a full-power RTX 3070 Laptop and a full-power RTX 4060 Laptop land close to each other.",
+        "One step down, NVIDIA lists the RTX 3050 Ti Laptop with 2,560 CUDA cores, 4 GB of GDDR6 on a 128-bit bus and 35 to 80 W. Our [RTX 3050 Ti Laptop GPU equivalent](/rtx-3050-ti-laptop-gpu-equivalent/) page puts it roughly at a desktop GTX 1650 Super, well below the RTX 3060 Laptop. NVIDIA's RTX 30 laptop compare page also marks the RTX 3060 Laptop as VR Ready and the RTX 3050 Ti Laptop as not, and its generational compare lists RTX Remix support for RTX 30 laptops from the RTX 3060 Laptop GPU up. For the plain RTX 3050 Laptop, see the [RTX 3050 Laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page."
+      ],
+      "table": {
+        "caption": "RTX 3060 Laptop and neighbouring laptop GPUs, NVIDIA specs and approximate desktop match at high power",
+        "head": [
+          "Laptop GPU",
+          "CUDA cores",
+          "VRAM and bus",
+          "Power range",
+          "Closest desktop card (our charts)"
+        ],
+        "rows": [
+          [
+            "RTX 3070 Laptop",
+            "5,120",
+            "8 GB GDDR6, 256-bit",
+            "80 to 125 W",
+            "RTX 3060 12GB (a little faster at high power)"
+          ],
+          [
+            "RTX 4060 Laptop",
+            "3,072",
+            "8 GB GDDR6, 128-bit",
+            "35 to 115 W",
+            "RTX 3060 12GB (roughly)"
+          ],
+          [
+            "RTX 3060 Laptop",
+            "3,840",
+            "6 GB GDDR6, 192-bit",
+            "60 to 115 W",
+            "RTX 2060 Super (roughly)"
+          ],
+          [
+            "RTX 4050 Laptop",
+            "2,560",
+            "6 GB GDDR6, 96-bit",
+            "35 to 115 W",
+            "A little above RTX 3050 8GB, close to RTX 3060 Laptop"
+          ],
+          [
+            "RTX 3050 Ti Laptop",
+            "2,560",
+            "4 GB GDDR6, 128-bit",
+            "35 to 80 W",
+            "GTX 1650 Super (roughly)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What to Check on an RTX 3060 Laptop Listing",
+      "body": [
+        "Because the RTX 3060 Laptop spans 60 to 115 W, the GPU name alone does not tell you which row of the chart a laptop sits in. These checks come from NVIDIA's published specs and the power ranges above."
+      ],
+      "list": [
+        "GPU power: look for the maximum graphics power in the maker's spec sheet or a review. At 100 W or more matches the RTX 2060 Super row; 60 to 80 W drops it closer to an RTX 2060.",
+        "VRAM: NVIDIA lists the RTX 3060 Laptop with 6 GB of GDDR6. A listing with 8 GB is a different chip, such as an RTX 3070 Laptop or RTX 4060 Laptop, and one with 4 GB is an RTX 3050-class chip.",
+        "Generation: the RTX 4060 Laptop has 8 GB and DLSS Frame Generation support in NVIDIA's lists, while the RTX 3060 Laptop has neither. Confirm the GPU line says RTX 3060 Laptop or RTX 4060 Laptop before comparing.",
+        "Features: NVIDIA lists Dynamic Boost and Advanced Optimus among its RTX 30 laptop technologies but says to check support with the laptop manufacturer.",
+        "Drivers: the RTX 3060 Laptop GPU uses NVIDIA's notebook driver series. See the [RTX 3060 drivers](/rtx-3060-drivers/) page for the exact choices."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Which Laptop GPU Is Near Your Card?",
+      "body": [
+        "The reverse lookup, using the high-power matches our charts give each laptop chip. Low-power versions land about a row lower. For every other RTX and Radeon laptop chip, see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to the nearest laptop GPU at high power, raster, approximate",
+        "head": [
+          "Desktop card",
+          "Laptop GPU near it"
+        ],
+        "rows": [
+          [
+            "RTX 3060 12GB",
+            "RTX 4060 Laptop at around 100 to 115 W; RTX 3070 Laptop (a little faster at high power)"
+          ],
+          [
+            "RTX 2060 Super, RX 5700",
+            "RTX 3060 Laptop at 100 W or more; mid-power RTX 4060 Laptop"
+          ],
+          [
+            "RTX 2060, RX 5600 XT",
+            "RTX 3060 Laptop at 60 to 80 W"
+          ],
+          [
+            "RTX 3050 8GB",
+            "RTX 4050 Laptop (a little faster)"
+          ],
+          [
+            "GTX 1650 Super",
+            "RTX 3050 Ti Laptop"
+          ]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming it matches a desktop RTX 3060",
+      "NVIDIA lists the desktop RTX 3060 with 12 GB of GDDR6 and 170 W. The laptop chip has 6 GB and 60 to 115 W, and our chart puts it a little below the desktop card, roughly at an RTX 2060 Super."
+    ],
+    [
+      "Reading the core count as faster than the desktop card",
+      "The laptop chip's 3,840 cores are more than the desktop RTX 3060's 3,584, but the desktop card has more power, a higher boost clock and twice the memory."
+    ],
+    [
+      "Ignoring the power limit",
+      "NVIDIA's range runs from 60 to 115 W. At 60 to 80 W our chart drops it closer to a desktop RTX 2060. Check the maximum graphics power for that exact model."
+    ],
+    [
+      "Treating it as equal to an RTX 4060 Laptop",
+      "NVIDIA lists 8 GB and DLSS 3 Frame Generation for the RTX 4060 Laptop, and our charts put a full-power RTX 4060 Laptop about a step above a full-power RTX 3060 Laptop."
+    ],
+    [
+      "Downloading the desktop driver",
+      "The RTX 3060 Laptop GPU sits under GeForce RTX 30 Series (Notebooks) in NVIDIA's driver search. The desktop series gives you the desktop package."
+    ]
+  ],
+  "bottomLine": "The RTX 3060 Laptop's desktop equivalent is roughly a desktop RTX 2060 Super at 100 W or more, a little below a desktop RTX 3060 12GB and about an RX 5700, dropping closer to a desktop RTX 2060 at 60 to 80 W, according to our laptop GPU chart. NVIDIA lists it with 3,840 CUDA cores, 6 GB of GDDR6 on a 192-bit bus and 60 to 115 W. It sits about a step below the RTX 3070 Laptop and a full-power RTX 4060 Laptop, and well above the RTX 3050 Ti Laptop. Check the power limit first.",
+  "faqs": [
+    {
+      "q": "What desktop GPU is the RTX 3060 Laptop equivalent to?",
+      "a": "At 100 W or more, roughly a desktop RTX 2060 Super, a little below a desktop RTX 3060 12GB, according to our laptop GPU chart. At 60 to 80 W it drops closer to a desktop RTX 2060. Treat these as approximate."
+    },
+    {
+      "q": "Is the RTX 3060 Laptop as fast as a desktop RTX 3060?",
+      "a": "No. NVIDIA lists the desktop RTX 3060 with 12 GB of GDDR6 and 170 W. The laptop chip has 3,840 CUDA cores but 6 GB and 60 to 115 W, and our chart places it a little below the desktop card."
+    },
+    {
+      "q": "How many CUDA cores does the RTX 3060 Laptop have?",
+      "a": "NVIDIA lists 3,840 CUDA cores, a 1,283 to 1,703 MHz boost clock range and 6 GB of GDDR6 on a 192-bit bus."
+    },
+    {
+      "q": "What is the RTX 3060 Laptop's TGP range?",
+      "a": "NVIDIA lists a GPU subsystem power range of 60 to 115 W. The laptop maker picks the value, so check the maximum graphics power in the spec sheet or a review of that exact model."
+    },
+    {
+      "q": "How much VRAM does the RTX 3060 Laptop have?",
+      "a": "6 GB of GDDR6 on a 192-bit bus, per NVIDIA. That is half the desktop RTX 3060 12GB's memory and 2 GB less than the RTX 3070 Laptop and RTX 4060 Laptop."
+    },
+    {
+      "q": "Is the RTX 4060 Laptop better than the RTX 3060 Laptop?",
+      "a": "Yes. Our charts put a full-power RTX 4060 Laptop roughly at a desktop RTX 3060 12GB, about a step above a full-power RTX 3060 Laptop. NVIDIA also lists 8 GB and DLSS 3 Frame Generation for it."
+    },
+    {
+      "q": "Is the RTX 3070 Laptop much faster than the RTX 3060 Laptop?",
+      "a": "About one desktop step in our charts: roughly an RTX 3060 12GB against roughly an RTX 2060 Super. NVIDIA lists the RTX 3070 Laptop with 5,120 cores and 8 GB on a 256-bit bus."
+    },
+    {
+      "q": "What AMD GPU is the RTX 3060 Laptop equivalent to?",
+      "a": "Roughly an RX 5700 at 100 W or more and an RX 5600 XT at 60 to 80 W, converting our laptop chart's RTX 2060 Super and RTX 2060 matches with our AMD vs NVIDIA chart."
+    }
+  ],
+  "sources": [
+    "NVIDIA GeForce RTX 30 Series Laptops page (laptop GPU specs: CUDA cores, boost clock, memory; Max-Q technologies including Dynamic Boost)",
+    "NVIDIA Compare GeForce RTX 30 Series Laptops page (GPU subsystem power, memory interface width, encoder, VR Ready)",
+    "NVIDIA GeForce laptop GPU compare page (RTX 40 laptop specs; DLSS, AV1 and RTX Remix support by laptop generation)",
+    "NVIDIA GeForce RTX 3060 Family desktop specifications",
+    "NVIDIA GeForce RTX 3050 desktop specifications",
+    "NVIDIA GeForce graphics card compare page (RTX 20 Series desktop specs for the RTX 2060 Super and RTX 2060)",
+    "EnthusiastReview laptop GPU equivalents chart and AMD vs NVIDIA GPU equivalents chart (approximate desktop matches)"
+  ],
+  "products": [
+    "rtx-4060"
+  ],
+  "related": [
+    "laptop-gpu-equivalents",
+    "rtx-4060-laptop-gpu-equivalent",
+    "rtx-3050-ti-laptop-gpu-equivalent",
+    "rtx-3050-laptop-gpu-equivalent",
+    "rtx-4050-laptop-gpu-equivalent",
+    "amd-vs-nvidia-gpu-equivalents",
+    "rtx-3060-drivers"
+  ]
+}
