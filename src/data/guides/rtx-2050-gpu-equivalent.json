@@ -1,0 +1,168 @@
+{
+  "slug": "rtx-2050-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-30",
+  "title": "RTX 2050 GPU Equivalent: GTX 1650 Class, Not an RTX 3050",
+  "h1": "NVIDIA GeForce RTX 2050 GPU Equivalent",
+  "query": "rtx 2050",
+  "description": "The RTX 2050 laptop GPU plays roughly like a desktop GTX 1050 Ti to GTX 1650. It trails the RTX 3050 Laptop but beats the MX550, MX450 and Iris Xe.",
+  "dek": "What NVIDIA says about the laptop-only GeForce RTX 2050, the desktop graphics card it roughly performs like, and how it compares with the RTX 3050 Laptop, GTX 1650 Laptop, MX550, MX450, Intel Iris Xe and Arc 140V.",
+  "quickAnswer": "The GeForce RTX 2050 is a laptop-only GPU, and in games it lands roughly at a desktop GTX 1050 Ti to GTX 1650, the range our charts give it. Notebookcheck's first benchmarks put a fast version slightly above a GTX 1650 and level with the MX570. It is clearly behind the RTX 3050 Laptop, a step ahead of the MX550 and MX450, and well ahead of Intel Iris Xe, while Intel's Arc 140V lands in about the same class. NVIDIA says it supports ray tracing and DLSS, but not DLSS Frame Generation.",
+  "intro": [
+    "The GeForce RTX 2050 turns up in a lot of budget laptops, and its name causes confusion. It sounds like an older, smaller RTX 2060, and it is easy to assume it sits just under the RTX 3050. Neither is quite right. There is no desktop RTX 2050 at all, so the useful question is which desktop card it plays like. This page answers that, lists what NVIDIA itself says about the chip, and compares it with the laptop GPUs and integrated graphics it is usually priced against.",
+    "Every desktop match here is approximate. It comes from the matches on our existing charts and from Notebookcheck's RTX 2050 spec and benchmark page, both listed in the sources. We have not bench-tested RTX 2050 laptops, and we give no frame rates. The same GPU can also land in a different place from one laptop to the next, which is why the matches below are given as a range."
+  ],
+  "sections": [
+    {
+      "h": "What Is the RTX 2050 Equivalent To?",
+      "body": [
+        "In games, the RTX 2050's desktop equivalent is roughly a GTX 1050 Ti to GTX 1650. That is the range our [Switch 2 GPU equivalent](/switch-2-gpu-equivalent/) page uses when it calls the laptop RTX 2050 the closest PC match for the docked Switch 2, and it agrees with our [Radeon 890M equivalent](/radeon-890m-gpu-equivalent/) page, where Notebookcheck's data puts the 890M close to a GTX 1650 Laptop on average and up to about RTX 2050 level in some games.",
+        "Notebookcheck's own RTX 2050 page says first benchmarks position a fast version slightly above a GeForce GTX 1650 and on the same level as a GeForce MX570. Its launch coverage reported 3DMark Time Spy results just over a GTX 1650 Ti laptop GPU and a Radeon RX 5300M, with the GTX 1660 Ti and RTX 3050 well ahead. Those are the independent results this match rests on.",
+        "So a reasonable reading is: a fast RTX 2050 laptop lands around a desktop GTX 1650, and slower versions land lower, toward a GTX 1050 Ti. Treat both ends as approximate. Notebookcheck's wording refers to a fast version, and it lists the chip in several versions, so a review of the exact laptop is the best guide to where a given model sits."
+      ],
+      "table": {
+        "caption": "GeForce RTX 2050 against nearby laptop GPUs and integrated graphics, approximate desktop match",
+        "head": ["GPU", "Closest desktop card (raster, approximate)", "Where the match comes from"],
+        "rows": [
+          ["RTX 3050 Laptop at 60 to 80 W", "GTX 1650 to GTX 1650 Super", "Our laptop GPU equivalents chart"],
+          ["RTX 2050 (fast version)", "GTX 1650, slightly above per Notebookcheck", "Notebookcheck RTX 2050 page; our charts"],
+          ["RTX 2050 (slower versions)", "Toward GTX 1050 Ti", "Our charts (GTX 1050 Ti to GTX 1650 range)"],
+          ["Intel Arc 140V (integrated)", "GTX 1650 (roughly)", "Our Arc 140V and integrated graphics charts"],
+          ["GTX 1650 Laptop", "A little above a GTX 1050 Ti", "Notebookcheck GTX 1650 Laptop page"],
+          ["MX550", "GTX 1050 Ti (similar, per Notebookcheck)", "Notebookcheck MX550 page"],
+          ["MX450", "MX450 to GTX 1050 row on our chart", "Our integrated graphics chart; Notebookcheck MX450 page"],
+          ["Intel Iris Xe 96 EU (integrated)", "GT 1030 or MX350 (roughly)", "Our Iris Xe chart"]
+        ]
+      }
+    },
+    {
+      "h": "What NVIDIA Says About the RTX 2050",
+      "body": [
+        "NVIDIA announced the GeForce RTX 2050 on 17 December 2021, alongside the MX570 and MX550, with laptops due from its partners starting in spring 2022. Its announcement says the RTX 2050 joins the lineup of GeForce RTX 20 series laptops and that these laptops feature RT Cores, Tensor Cores and the NVIDIA Encoder, enabling ray tracing, NVIDIA DLSS, Reflex and Broadcast, among other features. It also says the RTX 2050 works with NVIDIA Optimus technology to balance long battery life and performance.",
+        "That announcement is NVIDIA's own description of the chip, and it gives no core count, clock speed, memory size or power range. NVIDIA's current laptop compare pages list full specs for RTX 30, RTX 40 and RTX 50 laptop GPUs, but they carry no RTX 20 series laptop table, and none of the RTX 20 series laptop spec addresses we tried on nvidia.com is still live. So we do not quote NVIDIA spec figures for the RTX 2050 here.",
+        "The detail that explains its performance comes from Notebookcheck. Its RTX 2050 page lists the chip as based on the Ampere GA107 chip, like the RTX 3050, but with a greatly reduced memory bus, and says gaming performance should be clearly lower than the RTX 2060 for that reason. In other words, the 20 in the name does not mean Turing, the architecture of the other RTX 20 laptop GPUs."
+      ],
+      "table": {
+        "caption": "What NVIDIA states for the RTX 2050 and RTX 3050 Laptop, from NVIDIA's announcement, laptop compare page and DLSS page",
+        "head": ["Feature", "GeForce RTX 2050", "GeForce RTX 3050 Laptop"],
+        "rows": [
+          ["NVIDIA series", "RTX 20 series laptops", "RTX 30 series laptops"],
+          ["RT Cores and Tensor Cores", "Yes", "Yes (2nd gen RT, 3rd gen Tensor)"],
+          ["Ray tracing and DLSS", "Yes", "Yes"],
+          ["DLSS Super Resolution, DLAA, Ray Reconstruction", "Yes", "Yes"],
+          ["DLSS Frame Generation", "No (RTX 40 and RTX 50 only)", "No (RTX 40 and RTX 50 only)"],
+          ["Published CUDA cores", "Not on NVIDIA's current site", "2,048 to 2,560"],
+          ["Published memory", "Not on NVIDIA's current site", "4 GB or 6 GB GDDR6, 64 to 128-bit"],
+          ["Published power range", "Not on NVIDIA's current site", "35 to 80 W"]
+        ]
+      }
+    },
+    {
+      "h": "Why Is It Called RTX 2050 If It Is Not Turing?",
+      "body": [
+        "NVIDIA placed it in the RTX 20 series laptop lineup in its announcement, but Notebookcheck's launch article reported that NVIDIA confirmed to AnandTech and other outlets that the RTX 2050 is an Ampere part using a GA107 GPU, the same chip family as the RTX 3050. Notebookcheck called it NVIDIA's most confusing graphics card for that reason.",
+        "The practical effect for buyers is simple. The name suggests a place between the GTX 16 series and the RTX 2060, and the RTX branding suggests ray tracing performance worth using. Neither expectation holds up well. Its gaming speed lands around GTX 1650 level, and Notebookcheck's launch coverage was skeptical about ray tracing even on the faster RTX 3050.",
+        "The name also makes it easy to mistake for a desktop card. NVIDIA's desktop RTX 20 series never had an RTX 2050, as our [RTX 2060 drivers](/rtx-2060-drivers/) page notes from NVIDIA's own driver menus, where the RTX 2050 appears only under GeForce RTX 20 Series (Notebooks)."
+      ]
+    },
+    {
+      "h": "RTX 2050 vs RTX 3050 Laptop",
+      "body": [
+        "The RTX 3050 Laptop is clearly faster. NVIDIA lists it with 2,048 to 2,560 CUDA cores, a 990 to 1,740 MHz boost clock, 4 GB or 6 GB of GDDR6 on a 64 to 128-bit bus and a 35 to 80 W power range, depending on version. Our [RTX 3050 Laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page puts it at roughly a desktop GTX 1650 to GTX 1650 Super at 60 to 80 W, and Notebookcheck's launch coverage reported the RTX 3050 well ahead of the RTX 2050 in 3DMark Time Spy.",
+        "Both chips come from the same GA107 family, according to Notebookcheck, and both get the same DLSS features from NVIDIA. Notebookcheck attributes the RTX 2050's lower gaming performance mainly to its greatly reduced memory bus, which is why a shared chip and a shared feature list do not mean similar speed.",
+        "Because NVIDIA lists more than one RTX 3050 Laptop configuration, check the exact version before comparing prices. The [RTX 3050 Ti Laptop GPU equivalent](/rtx-3050-ti-laptop-gpu-equivalent/) page covers the faster Ti version, which lands near a desktop GTX 1650 Super at full power."
+      ]
+    },
+    {
+      "h": "RTX 2050 vs GTX 1650 Laptop",
+      "body": [
+        "These two are the closest match in this list. Notebookcheck's RTX 2050 page puts a fast RTX 2050 slightly above a GTX 1650, and its launch coverage reported Time Spy results just over a GTX 1650 Ti laptop GPU. Notebookcheck's GTX 1650 Laptop page says that chip should be slightly faster than the old GTX 1050 Ti. So in raw speed, a fast RTX 2050 and a GTX 1650 Laptop are roughly level, with the RTX 2050 a little ahead in those early results.",
+        "The bigger difference is features. Notebookcheck notes that the GTX 1650 for laptops has no ray tracing or Tensor cores, so it cannot use DLSS at all. The RTX 2050 can, and Notebookcheck says games that support DLSS can offer clear performance advantages on it thanks to the Tensor cores.",
+        "If you already own a GTX 1650 laptop, our [GTX 1650 drivers](/gtx-1650-drivers/) page covers how to find the notebook driver on NVIDIA's site."
+      ]
+    },
+    {
+      "h": "RTX 2050 vs MX550 and MX450",
+      "body": [
+        "The RTX 2050 is clearly faster than both. Notebookcheck says the MX570 is noticeably faster than the MX550 and puts the RTX 2050 on the same level as the MX570, so the RTX 2050 sits above the MX550 as well. Notebookcheck's MX550 page describes it as an entry-level chip based on the older Turing TU117 chip with gaming performance similar to a GTX 1050 Ti.",
+        "NVIDIA's own announcement describes the MX550 as an upgrade to the MX450 with more CUDA Cores and faster memory, aimed at photo and video editing and better gaming than integrated graphics, and recommends stepping up to GeForce RTX for gaming. Notebookcheck's MX450 page says the 25 W GDDR6 version should be somewhat faster than a GTX 1050 but below a GTX 1650 Max-Q, and that its low-power version is significantly slower.",
+        "So the order, slowest to fastest, is MX450, then MX550, then the RTX 2050. The MX chips also lack the RTX 2050's DLSS support: Notebookcheck notes that even the faster MX570 offers no ray tracing or DLSS, where the RTX 2050 does."
+      ]
+    },
+    {
+      "h": "RTX 2050 vs Intel Iris Xe and Arc 140V",
+      "body": [
+        "Against Intel Iris Xe, the RTX 2050 is far ahead. Our [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page puts the 96 EU Iris Xe at roughly a desktop GT 1030 or laptop MX350, with the MX450 already a step faster. The RTX 2050 sits above the MX450 and MX550, so a laptop with an RTX 2050 is a large step up from one with Iris Xe alone.",
+        "Intel's newer Arc 140V is a different story. Our [Arc 140V equivalent](/intel-arc-140v-gpu-equivalent/) page puts it at roughly a GTX 1650, which is about where a fast RTX 2050 lands by Notebookcheck's account. That makes the two roughly the same class in games, approximately, with the RTX 2050 still adding NVIDIA DLSS in games that support it.",
+        "The fastest AMD integrated graphics land in the same zone. Our [integrated graphics equivalents chart](/integrated-graphics-equivalents/) places the Radeon 890M, Radeon 780M and Arc 140V between a GTX 1050 Ti and a GTX 1650 with fast dual-channel memory, which overlaps the RTX 2050's range."
+      ]
+    },
+    {
+      "h": "Does the RTX 2050 Support Ray Tracing and DLSS?",
+      "body": [
+        "Yes, according to NVIDIA. Its announcement says the RTX 2050 has RT Cores and Tensor Cores and supports ray tracing and NVIDIA DLSS, along with Reflex and Broadcast. On NVIDIA's DLSS page, RTX 20 and RTX 30 Series GPUs are both listed with DLSS Super Resolution, DLAA and Ray Reconstruction, so the RTX 2050 gets those three features whichever column you place it in.",
+        "It does not get DLSS Frame Generation. NVIDIA's DLSS page lists Frame Generation for RTX 40 and RTX 50 Series GPUs only, and Multi Frame Generation for RTX 50 Series only.",
+        "Supporting ray tracing is not the same as running it well. The RTX 2050 lands around a GTX 1650 in raster games by the matches above, and Notebookcheck's launch article was pessimistic about ray tracing even on the faster RTX 3050. DLSS Super Resolution is the more useful feature on this chip: it renders the game at a lower resolution and upscales it, which Notebookcheck says can give clear performance gains in games that support it. Our [DLSS](/glossary/dlss/) and [ray tracing](/glossary/ray-tracing/) glossary entries explain both."
+      ]
+    },
+    {
+      "h": "What to Check on an RTX 2050 Laptop Listing",
+      "body": [
+        "The names RTX 2050, RTX 3050 and MX550 do not make the differences between these chips obvious. Check these before buying."
+      ],
+      "list": [
+        "Which GPU it really is: confirm the listing says RTX 2050 and not RTX 3050 or MX550. Once you have the laptop, Task Manager's Performance tab shows the exact GPU name; our guide on [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/) covers other ways.",
+        "Which version: Notebookcheck lists the RTX 2050 in several versions and bases its GTX 1650 comparison on a fast one. A review of the exact laptop model is the most reliable way to see where it lands.",
+        "The alternatives at the same price: an RTX 3050 Laptop is clearly faster, and a laptop with Intel Arc 140V or AMD Radeon 890M graphics lands in roughly the same class without a separate NVIDIA GPU.",
+        "Drivers: NVIDIA lists the RTX 2050 under GeForce RTX 20 Series (Notebooks) in its driver search, as our [RTX 2060 drivers](/rtx-2060-drivers/) page explains, and our [NVIDIA driver update guide](/how-to-update-nvidia-drivers/) covers the steps."
+      ]
+    },
+    {
+      "h": "Desktop Card to Laptop: Where the RTX 2050 Fits",
+      "body": [
+        "The reverse lookup: find the desktop card you know, and see which entry-level laptop GPUs land near it. Every row is approximate and based on the sources named above. For every other RTX and Radeon laptop chip, see the full [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to nearby entry-level laptop GPUs, raster, approximate",
+        "head": ["Desktop card", "Laptop GPUs near it"],
+        "rows": [
+          ["GTX 1650 Super", "RTX 3050 Ti Laptop or RTX 3050 Laptop at 60 to 80 W; no RTX 2050 reaches it"],
+          ["GTX 1650", "Fast RTX 2050 (slightly above, per Notebookcheck); Intel Arc 140V; RTX 3050 Laptop at its low end"],
+          ["GTX 1050 Ti", "Slower RTX 2050 versions; GTX 1650 Laptop (a little above); MX550 (similar, per Notebookcheck)"],
+          ["GTX 1050", "MX450 (25 W version, a little above per Notebookcheck)"],
+          ["GT 1030", "Intel Iris Xe 96 EU, MX350"]
+        ]
+      }
+    }
+  ],
+  "mistakes": [
+    ["Assuming it is a slower RTX 2060", "Notebookcheck lists the RTX 2050 on the Ampere GA107 chip, like the RTX 3050, with a greatly reduced memory bus. In games it lands around a desktop GTX 1650, far below an RTX 2060."],
+    ["Looking for a desktop RTX 2050", "There is none. NVIDIA lists the RTX 2050 only under its RTX 20 series laptops and notebook driver menu. The closest desktop match is roughly a GTX 1050 Ti to GTX 1650."],
+    ["Treating it as close to an RTX 3050 Laptop", "The RTX 3050 Laptop lands around a GTX 1650 to GTX 1650 Super at 60 to 80 W on our chart, and Notebookcheck reported it well ahead of the RTX 2050. They are about a tier apart."],
+    ["Expecting useful ray tracing or Frame Generation", "NVIDIA lists ray tracing and DLSS Super Resolution for the RTX 2050, but DLSS Frame Generation is RTX 40 and RTX 50 only. At GTX 1650-class speed, DLSS upscaling is the feature worth using."]
+  ],
+  "bottomLine": "The GeForce RTX 2050 is a laptop-only GPU whose desktop equivalent is roughly a GTX 1050 Ti to GTX 1650, with a fast version slightly above a GTX 1650 by Notebookcheck's account. Despite the name it uses an Ampere chip like the RTX 3050, but it lands about a tier below the RTX 3050 Laptop. It is a step ahead of the MX550 and MX450, far ahead of Intel Iris Xe, and roughly level with Intel's Arc 140V. NVIDIA lists ray tracing and DLSS support, but not DLSS Frame Generation.",
+  "faqs": [
+    {"q": "What desktop GPU is the RTX 2050 equivalent to?", "a": "Roughly a desktop GTX 1050 Ti to GTX 1650. Notebookcheck's first benchmarks put a fast version slightly above a GTX 1650 and level with the MX570, and slower versions land lower. These are approximate matches, not benchmark results of our own."},
+    {"q": "Is there a desktop RTX 2050?", "a": "No. NVIDIA lists the RTX 2050 only as part of its RTX 20 series laptop lineup, and its driver search lists it under GeForce RTX 20 Series (Notebooks). Desktop RTX 20 cards start at the RTX 2060."},
+    {"q": "Is the RTX 2050 better than the RTX 3050 Laptop?", "a": "No. The RTX 3050 Laptop is clearly faster, roughly a desktop GTX 1650 to GTX 1650 Super at 60 to 80 W on our chart, and Notebookcheck reported it well ahead of the RTX 2050 in 3DMark Time Spy. Both get the same DLSS features."},
+    {"q": "Is the RTX 2050 better than a GTX 1650 laptop?", "a": "About level in raw speed, a little ahead in Notebookcheck's early results. The RTX 2050 has RT and Tensor cores and supports DLSS, while Notebookcheck notes the GTX 1650 for laptops has no ray tracing or Tensor cores."},
+    {"q": "Is the RTX 2050 better than the MX550 or MX450?", "a": "Yes. Notebookcheck puts the RTX 2050 level with the MX570, which it says is noticeably faster than the MX550, and the MX550 is a step above the MX450. The MX chips also have no DLSS support."},
+    {"q": "Is the RTX 2050 better than Intel Iris Xe or Arc 140V?", "a": "It is far ahead of Iris Xe, which our chart puts at roughly a GT 1030 or MX350. Intel's Arc 140V lands at roughly a GTX 1650 on our chart, about where a fast RTX 2050 sits, so those two are roughly the same class."},
+    {"q": "Does the RTX 2050 support DLSS and ray tracing?", "a": "Yes. NVIDIA says it has RT Cores and Tensor Cores and supports ray tracing, DLSS, Reflex and Broadcast. NVIDIA's DLSS page lists Super Resolution, DLAA and Ray Reconstruction for RTX 20 and 30 Series, but Frame Generation only for RTX 40 and 50."},
+    {"q": "Is the RTX 2050 Turing or Ampere?", "a": "Ampere, despite the name. Notebookcheck lists it on the GA107 chip used by the RTX 3050 and reported that NVIDIA confirmed it is an Ampere part, even though NVIDIA markets it in the RTX 20 series laptop lineup."}
+  ],
+  "sources": [
+    "NVIDIA GeForce News: More GeForce Laptop Choices For Gamers and Creators, RTX 2050, MX570 and MX550 announcement, 17 December 2021 (nvidia.com/en-us/geforce/news/geforce-rtx-laptop-new-options/)",
+    "NVIDIA GeForce RTX 30 Series laptop full specs (nvidia.com/en-us/geforce/laptops/compare/30-series/)",
+    "NVIDIA GeForce laptop GPU compare page, RTX 40 and RTX 50 Series (nvidia.com/en-us/geforce/laptops/compare/)",
+    "NVIDIA DLSS supported features by GPU series (nvidia.com/en-us/geforce/technologies/dlss/)",
+    "Notebookcheck: NVIDIA GeForce RTX 2050 Mobile GPU benchmarks and specs",
+    "Notebookcheck: The GeForce RTX 2050 is Nvidia's most confusing graphics card till date (launch coverage, December 2021)",
+    "Notebookcheck: NVIDIA GeForce MX550, GeForce MX450 and GeForce GTX 1650 Laptop GPU benchmark and spec pages"
+  ],
+  "products": ["rtx-4060", "rtx-5060", "rx-6600"],
+  "related": ["laptop-gpu-equivalents", "rtx-3050-laptop-gpu-equivalent", "rtx-3050-ti-laptop-gpu-equivalent", "intel-iris-xe-gpu-equivalent", "intel-arc-140v-gpu-equivalent", "integrated-graphics-equivalents", "gtx-1650-drivers"]
+}
