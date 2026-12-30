@@ -1,0 +1,318 @@
+{
+  "slug": "mx450-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-30",
+  "title": "MX450 GPU Equivalent: Desktop Match for 12 W and 25 W Versions",
+  "h1": "NVIDIA GeForce MX450 GPU Equivalent",
+  "query": "mx450",
+  "description": "The 25 W MX450 plays games roughly like a desktop GTX 1050, and the 12 W version far slower. How it compares with the MX550, Iris Xe, 680M and RTX 3050.",
+  "dek": "The desktop graphics card the GeForce MX450 laptop GPU performs most like, what NVIDIA actually publishes about it, and where it lands against the MX550, MX350, Intel Iris Xe, Radeon 680M, RTX 2050 and RTX 3050 Laptop.",
+  "quickAnswer": "The GeForce MX450 in its usual 25 W versions plays games roughly like a desktop GTX 1050, approximately. That is the site's chart placement, and Notebookcheck expects the 25 W GDDR6 version to land up to 20 percent above a GTX 1050 but below a GTX 1650. The 12 W low-power version is significantly slower. The MX450 is a step above Intel Iris Xe, while the MX550, Radeon 680M, RTX 2050 and RTX 3050 Laptop are all faster.",
+  "intro": [
+    "The NVIDIA GeForce MX450 is an entry-level dedicated laptop GPU from 2020. Notebookcheck describes it as mostly intended as an additional graphics card for Intel Tiger Lake-U laptops, the same 11th gen Core machines that carry Intel Iris Xe graphics. This page matches it to the desktop card it performs most like and compares it with the laptop GPUs and integrated graphics it is usually shopped against.",
+    "Matches are approximate. They come from the site's [laptop GPU equivalents chart](/laptop-gpu-equivalents/) and [integrated graphics equivalents chart](/integrated-graphics-equivalents/), and from Notebookcheck's spec and benchmark pages, which are listed in the sources. We have not tested these laptops. The MX450 comes in versions with very different power limits, so read the first section before comparing two machines."
+  ],
+  "sections": [
+    {
+      "h": "NVIDIA GeForce MX450 Specs: What NVIDIA Publishes",
+      "body": [
+        "NVIDIA's MX450 product page is short. It lists support for GDDR5 and GDDR6 memory, PCI Express 4.0, DirectX 12 at feature level 12_1, Vulkan 1.2, OpenGL 4.6 and OpenCL 1.2, plus NVIDIA Optimus, GPU Boost, Game Ready drivers and CUDA. It lists Windows 7, 8 and 10. It does not list a CUDA core count, clock speeds or a power figure, and its feature list does not include ray tracing or DLSS.",
+        "NVIDIA's one performance figure is a GeForce performance score of up to 2.5x, which its footnote says is relative gaming performance against the Xe-LP graphics in a Core i7-1165G7 (Tiger Lake) counted as 1.0x, and that performance varies with system design. That is a best-case manufacturer figure, not a typical result; the site's own chart puts the MX450 a step above 96 EU Iris Xe rather than a whole tier above it.",
+        "The core and clock figures below come from Notebookcheck's MX450 page, not from NVIDIA. Notebookcheck says the MX450 uses the same Turing TU117 chip as the GeForce GTX 1650 but with a 64-bit memory bus, built on TSMC's 12 nm process, with a power limit (TGP) between 12 and 28.5 W, and that it was the first mobile GPU with PCIe 4.0 x4 support."
+      ],
+      "table": {
+        "caption": "GeForce MX450 versions, as listed by Notebookcheck (NVIDIA does not publish these figures)",
+        "head": [
+          "Version",
+          "Memory",
+          "Boost clock range",
+          "Power (TGP)"
+        ],
+        "rows": [
+          [
+            "N18S-G5-B",
+            "GDDR6",
+            "1,395 to 1,575 MHz",
+            "28.5 W"
+          ],
+          [
+            "N18S-G5 (GDDR6)",
+            "GDDR6",
+            "1,395 to 1,575 MHz",
+            "25 W"
+          ],
+          [
+            "N18S-G5 (GDDR5)",
+            "GDDR5",
+            "1,395 to 1,575 MHz",
+            "25 W"
+          ],
+          [
+            "N18S-LP (low power)",
+            "GDDR6",
+            "720 to 930 MHz",
+            "12 W"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Why Two MX450 Laptops Can Differ",
+      "body": [
+        "Notebookcheck lists four MX450 versions with different specifications and performance, and says the low-power N18S-LP version is significantly slower than the typical 25 W version. Its listed clock range, 720 to 930 MHz, is well under the 1,395 to 1,575 MHz of the 25 W versions. The 25 W GDDR5 version also has a lower listed memory clock than the GDDR6 versions.",
+        "The version code is not part of the MX450 name, so a review of the exact laptop model, which states its GPU power and memory, is the way to tell them apart. The matches below assume a 25 W or 28.5 W version unless they say otherwise."
+      ]
+    },
+    {
+      "h": "What Is the MX450 Desktop Equivalent?",
+      "body": [
+        "In its 25 W versions, the MX450 plays games roughly like a desktop GeForce GTX 1050, approximately. The site's chart places the MX450 just under or around a GTX 1050: it rates the Radeon 660M as 'MX450 to GTX 1050'. Notebookcheck expects the 25 W GDDR6 version to be up to 20 percent faster than a GeForce GTX 1050, but below a GTX 1650 and GTX 1650 Max-Q. Taken together, GTX 1050 class is the fair single-card answer.",
+        "Notebookcheck's expectation for games follows from that: it says demanding games such as Horizon Zero Dawn should run at the lowest settings, while less demanding games such as F1 2020 can be played at medium to high settings in full HD.",
+        "The 12 W low-power version sits below that match. Notebookcheck calls it significantly slower than the 25 W version, so do not expect GTX 1050 class results from a thin laptop that uses it."
+      ],
+      "table": {
+        "caption": "GeForce MX450 to desktop graphics, gaming, approximate",
+        "head": [
+          "MX450 version",
+          "Closest desktop card",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "25 W or 28.5 W, GDDR6",
+            "GTX 1050 (roughly), below GTX 1650",
+            "Site chart; Notebookcheck MX450 page"
+          ],
+          [
+            "25 W, GDDR5",
+            "Not measured in the sources read; lower listed memory clock than the GDDR6 versions",
+            "Notebookcheck MX450 page"
+          ],
+          [
+            "12 W low power (N18S-LP)",
+            "Below GTX 1050",
+            "Notebookcheck: significantly slower than 25 W"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "MX450 vs MX550 and MX350",
+      "body": [
+        "The MX550 is the direct successor. NVIDIA's MX550 page says it is based on the Turing architecture with more CUDA cores and faster memory, lists GDDR6 memory, OpenCL 3.0 and Windows 10 and 11, and quotes up to 2x the performance of newer integrated graphics. Notebookcheck says the MX550 uses the same TU117 chip as the MX450, likely with 1,024 shaders instead of 896, a 64-bit GDDR6 bus and a 25 W TGP, and that first benchmarks showed it about 17 percent faster than the MX450, with gaming performance similar to a GTX 1050 Ti. So the MX550 is a modest step up, not a new class.",
+        "The MX350 is the generation before. NVIDIA's MX350 page lists GDDR5 memory and PCI Express 3.0. Notebookcheck says it uses the older Pascal GP107 chip with 640 shaders, the same chip as the laptop GTX 1050, with the memory bus cut to 64-bit GDDR5 and a 25 W TGP, and that first benchmarks showed it a bit slower than a laptop GTX 1050. The site's chart puts the MX350 at about GT 1030 level and the MX450 a step above it."
+      ],
+      "table": {
+        "caption": "GeForce MX450 against MX550 and MX350, from NVIDIA and Notebookcheck",
+        "head": [
+          "Spec",
+          "MX350",
+          "MX450",
+          "MX550"
+        ],
+        "rows": [
+          [
+            "Architecture (Notebookcheck)",
+            "Pascal (GP107)",
+            "Turing (TU117)",
+            "Turing (TU117)"
+          ],
+          [
+            "Shaders (Notebookcheck)",
+            "640",
+            "896",
+            "1,024 (likely)"
+          ],
+          [
+            "Memory (NVIDIA)",
+            "GDDR5",
+            "GDDR5 or GDDR6",
+            "GDDR6"
+          ],
+          [
+            "Memory bus (Notebookcheck)",
+            "64-bit",
+            "64-bit",
+            "64-bit"
+          ],
+          [
+            "PCI Express (NVIDIA)",
+            "3.0",
+            "4.0",
+            "4.0"
+          ],
+          [
+            "Gaming tier, approximate",
+            "About GT 1030 (site chart)",
+            "About GTX 1050 (site chart, Notebookcheck)",
+            "Similar to GTX 1050 Ti (Notebookcheck)"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "MX450 vs Intel Iris Xe",
+      "body": [
+        "The MX450 is a step faster than Intel Iris Xe, approximately. The site's [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page places the 96 EU Iris Xe in Core i7 laptops at roughly a GT 1030 or MX350, and the 80 EU version in Core i5 laptops around an MX250, with the MX450 a step above both, by a clearer margin in its higher-power versions.",
+        "That matters because Notebookcheck describes the MX450 as mostly an additional GPU for Tiger Lake-U laptops, which carry Iris Xe. NVIDIA's page says the MX450 works with Optimus technology to balance battery life and performance. A 12 W MX450 paired with a well-configured 96 EU Iris Xe laptop is a much smaller step than a 25 W MX450, given Notebookcheck's note that the low-power version is significantly slower."
+      ]
+    },
+    {
+      "h": "MX450 vs Radeon 680M",
+      "body": [
+        "The Radeon 680M is faster than the MX450, approximately. The site's chart, and the [Radeon 680M GPU equivalent](/radeon-680m-gpu-equivalent/) page, place the 680M in Ryzen 6000 laptops around a GTX 1050 Ti, above the GTX 1050 class of a 25 W MX450. The same chart places the smaller Radeon 660M at 'MX450 to GTX 1050', so the 660M is the AMD integrated GPU closest to an MX450.",
+        "In other words, a laptop with a Radeon 680M does not need an MX450 for games: its integrated graphics already land a tier above it by the site's chart. For every integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ]
+    },
+    {
+      "h": "MX450 vs RTX 2050 and RTX 3050 Laptop",
+      "body": [
+        "Both RTX chips are clearly faster. Notebookcheck describes the RTX 2050 as an Ampere GA107 chip with 2,048 shaders, a 64-bit bus, up to 4 GB of GDDR6 and a 30 to 45 W TGP, and says first benchmarks put a fast version slightly above a GeForce GTX 1650. It also supports ray tracing and DLSS, which NVIDIA's MX450 feature list does not include.",
+        "The RTX 3050 Laptop GPU is larger again. NVIDIA's RTX 30 series laptop page lists it with 2,048 to 2,560 CUDA cores, boost clocks of 990 to 1,740 MHz, and 4 GB or 6 GB of GDDR6. The site's [RTX 3050 Laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page places it at roughly a desktop GTX 1650 to GTX 1650 Super at its usual 60 to 80 W, well above the MX450's GTX 1050 class."
+      ],
+      "table": {
+        "caption": "Where the GeForce MX450 (25 W) lands against nearby graphics, games, approximate",
+        "head": [
+          "GPU",
+          "Approximate desktop match",
+          "Versus MX450 (25 W)",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "RTX 3050 Laptop (60 to 80 W)",
+            "GTX 1650 to GTX 1650 Super",
+            "Much faster",
+            "Site chart"
+          ],
+          [
+            "RTX 2050 (fast version)",
+            "Slightly above GTX 1650",
+            "Much faster",
+            "Notebookcheck"
+          ],
+          [
+            "Radeon 680M",
+            "GTX 1050 Ti (roughly)",
+            "Faster",
+            "Site chart"
+          ],
+          [
+            "MX550",
+            "Similar to GTX 1050 Ti",
+            "A modest step faster",
+            "Notebookcheck"
+          ],
+          [
+            "MX450 (25 W)",
+            "GTX 1050 (roughly)",
+            "Baseline",
+            "Site chart, Notebookcheck"
+          ],
+          [
+            "Radeon 660M",
+            "MX450 to GTX 1050",
+            "About level",
+            "Site chart"
+          ],
+          [
+            "Intel Iris Xe 96 EU",
+            "GT 1030 or MX350 (roughly)",
+            "A step slower",
+            "Site chart"
+          ],
+          [
+            "MX350",
+            "About GT 1030",
+            "A step slower",
+            "Site chart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "MX450 Drivers",
+      "body": [
+        "NVIDIA's MX450 page lists support for NVIDIA Game Ready drivers and, as an older page, names Windows 7, 8 and 10. For where to download NVIDIA drivers, whether to use NVIDIA's driver or the laptop maker's, and how Game Ready and Studio drivers differ, see the [NVIDIA drivers](/nvidia-drivers/) guide."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every MX450 is the same",
+      "Notebookcheck lists four versions, from a 12 W low-power chip to a 28.5 W one, and says the 12 W version is significantly slower than the typical 25 W version. Check a review of the exact laptop for its power limit."
+    ],
+    [
+      "Taking NVIDIA's 2.5x figure as typical",
+      "NVIDIA's up to 2.5x score is a best-case figure against Core i7-1165G7 graphics, and NVIDIA notes performance varies with system design. The site's chart puts the MX450 a step above 96 EU Iris Xe, not far beyond it."
+    ],
+    [
+      "Confusing the MX450 with a GTX 1650",
+      "Notebookcheck says the MX450 shares the GTX 1650's TU117 chip but with a 64-bit memory bus, and expects it to land below a GTX 1650. The shared chip does not mean shared performance."
+    ],
+    [
+      "Paying extra for an MX450 next to a Radeon 680M",
+      "By the site's chart, the Radeon 680M lands around a GTX 1050 Ti, above a 25 W MX450, so a 680M laptop already has faster graphics without a separate MX GPU."
+    ]
+  ],
+  "bottomLine": "The GeForce MX450 in its 25 W and 28.5 W versions plays games roughly like a desktop GTX 1050, approximately, by the site's chart and Notebookcheck, and below a GTX 1650. The 12 W version is significantly slower. It is a step above Intel Iris Xe and the MX350, a modest step below the MX550, and clearly behind the Radeon 680M, RTX 2050 and RTX 3050 Laptop. NVIDIA publishes its memory options and features but not its core count or clocks.",
+  "faqs": [
+    {
+      "q": "What desktop GPU is the MX450 equivalent to?",
+      "a": "Roughly a desktop GTX 1050 in its 25 W versions, approximately. The site's chart places it around a GTX 1050, and Notebookcheck expects the 25 W GDDR6 version to land up to 20 percent above a GTX 1050 but below a GTX 1650. The 12 W version is significantly slower."
+    },
+    {
+      "q": "Is the MX450 equivalent to a GTX 1650?",
+      "a": "No. Notebookcheck says it uses the same TU117 chip as the GTX 1650 but with a 64-bit memory bus, and expects it to land below a GTX 1650. GTX 1050 class is the closer match."
+    },
+    {
+      "q": "How many CUDA cores does the MX450 have?",
+      "a": "NVIDIA's MX450 page does not list a CUDA core count. Notebookcheck lists 896 shaders, and says the MX550 likely has 1,024."
+    },
+    {
+      "q": "Is the MX450 better than Intel Iris Xe?",
+      "a": "Yes, a step better, approximately. The site's chart puts 96 EU Iris Xe at roughly a GT 1030 or MX350 and the MX450 a step above it. NVIDIA quotes up to 2.5x against Core i7-1165G7 graphics, but that is a best-case manufacturer figure."
+    },
+    {
+      "q": "Is the MX550 better than the MX450?",
+      "a": "Yes, modestly. Notebookcheck says first benchmarks showed the MX550 about 17 percent faster than the MX450, on the same TU117 chip with likely more shaders, with gaming performance similar to a GTX 1050 Ti."
+    },
+    {
+      "q": "Is the Radeon 680M better than the MX450?",
+      "a": "Yes. The site's chart places the Radeon 680M around a GTX 1050 Ti, above the GTX 1050 class of a 25 W MX450. The smaller Radeon 660M is the closer AMD match, rated 'MX450 to GTX 1050'."
+    },
+    {
+      "q": "Is the RTX 2050 much faster than the MX450?",
+      "a": "Yes. Notebookcheck says first benchmarks put a fast RTX 2050 slightly above a GTX 1650, and it adds ray tracing and DLSS, which NVIDIA's MX450 feature list does not include."
+    },
+    {
+      "q": "Does the MX450 use GDDR5 or GDDR6?",
+      "a": "Either. NVIDIA's page lists support for both GDDR5 and GDDR6. Notebookcheck lists one 25 W GDDR5 version and three GDDR6 versions, with a lower memory clock on the GDDR5 one."
+    }
+  ],
+  "sources": [
+    "NVIDIA: GeForce MX450 laptop GPU product and spec page (nvidia.cn)",
+    "NVIDIA: GeForce MX550 laptop GPU product and spec page (nvidia.cn)",
+    "NVIDIA: GeForce MX350 laptop GPU product and spec page (nvidia.cn)",
+    "NVIDIA: GeForce RTX 30 series laptops spec comparison (nvidia.com)",
+    "Notebookcheck: NVIDIA GeForce MX450 (N18S-G5) benchmarks and specs",
+    "Notebookcheck: NVIDIA GeForce MX550 benchmarks and specs",
+    "Notebookcheck: NVIDIA GeForce MX350 laptop graphics card",
+    "Notebookcheck: NVIDIA GeForce RTX 2050 Mobile benchmarks and specs"
+  ],
+  "products": [
+    "rx-6600",
+    "rtx-5060",
+    "arc-b580"
+  ],
+  "related": [
+    "laptop-gpu-equivalents",
+    "integrated-graphics-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "radeon-680m-gpu-equivalent",
+    "rtx-3050-laptop-gpu-equivalent",
+    "nvidia-drivers"
+  ]
+}
