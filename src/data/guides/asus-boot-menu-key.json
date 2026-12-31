@@ -1,0 +1,150 @@
+{
+  "slug": "asus-boot-menu-key",
+  "published": "2026-12-31",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "ASUS Boot Menu Key: Esc on Laptops, F8 on Desktops (2 Keys)",
+  "h1": "ASUS Boot Menu Key",
+  "query": "asus boot menu key",
+  "description": "The ASUS boot menu key is Esc on ASUS laptops (hold it, then press power) and F8 on ASUS motherboards and desktops. How to boot USB, plus fixes if it fails.",
+  "dek": "Which key opens the one-time boot menu on ASUS laptops, ASUS motherboards and ASUS desktops, how to boot a USB drive with it, and what to do when the key does nothing.",
+  "quickAnswer": "On an ASUS laptop, shut it down fully, hold Esc, press the power button, and let go of Esc when the boot menu appears. On an ASUS motherboard or ASUS desktop, press F8 when the ASUS logo appears, or press F8 inside the UEFI. Pick the USB drive and press Enter. If neither works, use the Boot Menu or Boot Override list in the BIOS, or Use a device in Windows Advanced startup.",
+  "intro": [
+    "This page covers the ASUS boot menu key for each kind of ASUS PC: Esc on ASUS laptops, including VivoBook, ZenBook, ROG and TUF models, and F8 on ASUS motherboards and ASUS desktops. ASUS gives the two routines in its own support FAQ and motherboard manuals, and both are described here step by step.",
+    "It also covers the BIOS Boot Menu and Boot Override lists, the Windows route that works when the key does not, and the Fast Boot, Fast Startup and Secure Boot settings that ASUS names when a USB drive will not appear. For every other brand, see the [boot menu key table](/boot-menu-key/)."
+  ],
+  "stepsHeading": "How to Boot From USB on an ASUS Laptop With Esc, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Prepare a FAT32 USB drive and plug it in",
+      "body": [
+        "ASUS says the USB flash drive must be formatted as FAT32 for the PC to boot from it. Plug the drive into a USB port on the laptop before you start, so it is there when the firmware builds its list of boot devices."
+      ]
+    },
+    {
+      "h": "Step 2: Shut the laptop down completely",
+      "body": [
+        "ASUS's steps start with the device fully powered off. Shut down from the Start menu and wait until the power light is off. If Windows Fast Startup is on, which ASUS notes is the default, a shutdown works a little like hibernation rather than a full power-off. If the next step does not work, turn Fast Startup off first, as shown further down."
+      ]
+    },
+    {
+      "h": "Step 3: Hold Esc, then press the power button",
+      "body": [
+        "Press and hold the Esc key, then press the power button while you keep holding Esc. This is the order ASUS gives: Esc first, power second. Hold Esc rather than tapping it."
+      ]
+    },
+    {
+      "h": "Step 4: Release Esc when the boot menu appears",
+      "body": [
+        "Let go of Esc as soon as the boot menu appears. It lists the drives the laptop can start from: the internal SSD, usually shown as Windows Boot Manager, plus the USB drive. If the menu does not appear and Windows starts instead, ASUS says to use the BIOS method instead, covered below."
+      ]
+    },
+    {
+      "h": "Step 5: Select the USB drive and press Enter",
+      "body": [
+        "Move to the USB drive with the arrow keys and press Enter. The laptop boots from it this one time. The saved boot order does not change, so the next restart goes back to Windows on the internal drive."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the ASUS Boot Menu Key? Laptops vs Motherboards",
+      "body": [
+        "It depends on the kind of ASUS PC. ASUS laptops and all-in-ones use Esc: hold it, then press power. ASUS motherboards use F8: the ASUS motherboard manuals say to press F8 when the ASUS logo appears to select the boot device during start-up. ASUS desktop PCs follow the motherboard pattern: ASUS's support FAQ says to press F8 for the Boot Menu in the BIOS.",
+        "The BIOS key differs too. ASUS laptops open the BIOS when you hold F2 and press power. ASUS motherboards open it with Delete or F2 during the start-up self test. Those keys open the full setup screen, not the one-time list, so use Esc or F8 when you only want to pick a drive. The [ASUS BIOS guide](/how-to-enter-asus-bios/) covers the setup screen in full."
+      ],
+      "table": {
+        "caption": "ASUS boot menu and BIOS keys by device type",
+        "head": ["ASUS device", "Boot menu key", "BIOS key", "How to press it"],
+        "rows": [
+          ["Laptops (VivoBook, ZenBook, ROG, TUF)", "Esc", "F2", "From power-off, hold the key, then press power"],
+          ["All-in-one PCs", "Esc", "Check the model manual", "From power-off, hold Esc, then press power"],
+          ["Motherboards (Prime, TUF Gaming, ROG Strix, ProArt)", "F8", "Delete or F2", "Press when the ASUS logo appears"],
+          ["Desktop PCs", "F8", "Delete or F2", "Press F8 for Boot Menu in the BIOS"],
+          ["Inside the UEFI (EZ Mode)", "F8 (Boot Menu)", "n/a", "Click the drive to reboot from it at once"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Open the Boot Menu on an ASUS Motherboard?",
+      "body": [
+        "Restart the PC and press F8 when the ASUS or ROG logo appears. The boot menu lists every bootable drive; pick the USB drive with the arrow keys and press Enter. ASUS motherboard manuals give this F8 shortcut under the Boot menu section, next to the note that F8 after POST is the old Windows Safe Mode key, which Windows 8 and later do not support.",
+        "If you miss the logo, enter the UEFI with Delete or F2 and press F8 there. In ASUS's EZ Mode, the hotkey list shows F8 as Boot Menu, and ASUS describes it this way: click a storage device to reboot immediately and boot from it. On a board where you are already in Advanced Mode, the Boot tab ends with a Boot Override list that does the same job: click a device to start from it.",
+        "Use a wired keyboard in a rear USB port on the motherboard while you press F8. With a graphics card installed, plug the monitor into the card, or the logo and the menu never show up."
+      ]
+    },
+    {
+      "h": "What If Esc Does Not Work on an ASUS Laptop? Use the BIOS Boot Menu",
+      "body": [
+        "ASUS's own fallback is the BIOS. With the laptop off, hold F2, press the power button, and release F2 when the BIOS screen appears. What you do next depends on which BIOS screen your model has. ASUS notes that screens and menu names vary by model, so skip any setting your screen does not show."
+      ],
+      "list": [
+        "UEFI mode BIOS: press F8 or click Boot Menu, choose the USB drive, and press Enter.",
+        "Legacy mode BIOS: open the Save & Exit screen, select the USB drive under Boot Override, and press Enter.",
+        "MyASUS in UEFI BIOS (newer laptops): press F7 for Advanced Settings, open the Boot page and set Boot Option #1 to the USB drive, then press F10 and confirm. This changes the saved order, so set the internal drive back to first afterwards."
+      ]
+    },
+    {
+      "h": "Why Is My USB Drive Not in the ASUS Boot Menu?",
+      "body": [
+        "ASUS lists the same checks in its boot-from-USB FAQ. First, the drive must be FAT32. A drive formatted NTFS, or an installer copied onto a drive by hand, may be missing from the list.",
+        "Second, Fast Boot. In ASUS's steps for laptops, press F7 for Advanced Mode, open Boot, and set Fast Boot to Disabled. On ASUS desktops, the setting is under Boot, then Boot Configuration. Our [Fast Boot guide](/fast-boot/) explains what the setting skips.",
+        "Third, Secure Boot. ASUS's laptop steps set Secure Boot Control to Disabled under Security, Secure Boot; on desktops the equivalent is setting OS Type to Other OS under Boot, Secure Boot. Save with F10, restart and try again. If you turn Secure Boot off for an older tool, ASUS's Secure Boot troubleshooting FAQ has you turn it back on once you are done, and so should you. See [how to disable Secure Boot](/how-to-disable-secure-boot/) for what that changes.",
+        "ASUS's steps for a legacy mode BIOS also set Launch CSM to Enabled, which lets the firmware boot drives made the old BIOS way. For a Windows 11 install, remake the drive for UEFI instead. [What is CSM](/what-is-csm/) explains the trade-off."
+      ]
+    },
+    {
+      "h": "How Do You Boot From USB on an ASUS Using Windows?",
+      "body": [
+        "If Windows still starts, it can boot the USB drive for you, with no key timing at all. In Windows 11, open Settings, System, Recovery, and click Restart now next to Advanced startup. Or, from the sign-in screen, click the power icon and hold Shift while you click Restart. Microsoft documents both entry points.",
+        "On the blue Choose an option screen, select Use a device and pick the USB drive. Microsoft lists boot from a device as a UEFI-only option, so it is missing on a PC installed in legacy mode. The same menu has Troubleshoot, Advanced options, UEFI Firmware Settings, which restarts straight into the ASUS BIOS, where the Boot Menu and Boot Override lists are. [UEFI Firmware Settings](/uefi-firmware-settings/) covers that route and the shutdown /r /fw command.",
+        "This route works on ASUS laptops and ASUS desktop boards alike, and it is the one to use when Fast Boot stops the keyboard from working during start-up."
+      ]
+    },
+    {
+      "h": "Does Windows Fast Startup Stop the ASUS Boot Menu Key?",
+      "body": [
+        "It can get in the way. ASUS explains that Fast Startup, on by default in Windows, saves some system data to disk at shutdown and uses it to resume instead of starting fully, which it compares to hibernation. ASUS's Esc method starts from a fully powered-off laptop, so if Esc never brings up the menu, turn Fast Startup off and try again.",
+        "ASUS's steps for Windows 11: search for Choose a power plan and open it, click Choose what the power button does, click Change settings that are currently unavailable if the option is greyed out, clear Turn on fast startup, and click Save changes. In Windows 10, search for Power and sleep settings, open Additional power settings, then follow the same steps."
+      ]
+    },
+    {
+      "h": "What Else Uses a USB Drive at ASUS Start-Up?",
+      "body": [
+        "Reinstalling Windows is the most common reason to boot from USB on an ASUS. ASUS's Windows reinstall FAQ starts with exactly this step: power on and select the USB flash drive as the boot option. For the full process on any brand, including making the drive, see [how to boot from USB](/how-to-boot-from-usb/).",
+        "BIOS updates do not need the boot menu. On ASUS motherboards, EZ Flash 3 in the UEFI Tool menu reads the BIOS file from a USB drive directly; see [how to update ASUS BIOS](/how-to-update-asus-bios/). On ASUS laptops, [MyASUS](/myasus/) handles BIOS and driver updates from Windows, and newer models have MyASUS in UEFI BIOS for boot priority and other settings."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Tapping Esc after pressing power", "ASUS's laptop steps are to hold Esc first and then press the power button, keeping Esc held until the boot menu appears. Pressing power first and then tapping Esc is not the routine ASUS describes."],
+    ["Pressing F8 on an ASUS laptop or Esc on an ASUS board", "The keys are swapped between device types. ASUS laptops and all-in-ones use Esc at power-on. ASUS motherboards use F8 at the ASUS logo. Check which kind of ASUS PC you have before you start."],
+    ["Using an NTFS USB drive", "ASUS says the USB drive must be FAT32 to boot. A drive formatted NTFS, or an installer copied onto a drive by hand, may not show up in the boot menu at all. Remake it on a FAT32 drive, as ASUS requires."],
+    ["Leaving Secure Boot off", "If you turn off Secure Boot so an older tool will start, turn it back on afterwards. ASUS's own Secure Boot troubleshooting steps end by turning it back on. Windows 11 and some games with anti-cheat expect it."],
+    ["Leaving the USB drive first in the boot order", "Setting Boot Option #1 to the USB drive in the BIOS is permanent until you change it back. A Windows install can restart into the installer again. Use the one-time Esc or F8 menu, or move the internal drive back first."]
+  ],
+  "bottomLine": "The ASUS boot menu key is Esc on ASUS laptops and all-in-ones: with the PC off, hold Esc, press power, and release Esc when the menu appears. On ASUS motherboards and desktops it is F8, pressed at the ASUS logo or inside the UEFI. Use a FAT32 USB drive. If the key does nothing, enter the BIOS and use Boot Menu or Boot Override, turn off Fast Boot and Windows Fast Startup, or choose Use a device in Windows Advanced startup.",
+  "faqs": [
+    {"q": "What is the boot menu key for ASUS laptops?", "a": "Esc. With the laptop fully shut down, press and hold Esc, then press the power button, and release Esc when the boot menu appears. Select the USB drive and press Enter. This is the method ASUS gives for its notebooks."},
+    {"q": "What is the boot menu key on an ASUS motherboard?", "a": "F8. ASUS motherboard manuals say to press F8 when the ASUS logo appears to select the boot device. Inside the UEFI, F8 also opens the Boot Menu in EZ Mode, and clicking a drive there reboots the PC from it."},
+    {"q": "Is the ASUS boot menu key F8 or F12?", "a": "F8 on ASUS motherboards and desktops, and Esc on ASUS laptops. Those are the two keys ASUS gives in its support FAQ and motherboard manuals. F12 is the boot menu key on Dell, Lenovo, Acer and Gigabyte; the boot menu key table covers other brands."},
+    {"q": "How do I boot from USB on an ASUS VivoBook or ZenBook?", "a": "Plug in a FAT32 USB drive, shut the laptop down, hold Esc and press power, then pick the drive from the boot menu. If the menu does not appear, hold F2 and press power to enter the BIOS, then use Boot Menu (F8) or Boot Override."},
+    {"q": "Why does Esc not open the boot menu on my ASUS laptop?", "a": "Windows Fast Startup may mean the laptop was not fully off, or Esc was pressed after power instead of held first. Turn off Fast Startup and try again, or use the BIOS Boot Menu, or Use a device in Windows Advanced startup."},
+    {"q": "What is Boot Override in the ASUS BIOS?", "a": "It is a list of bootable devices in the BIOS. Selecting one starts the PC from that device once, without changing the saved boot order. ASUS laptops in legacy mode show it on the Save & Exit screen; ASUS motherboards show it at the bottom of the Boot tab."},
+    {"q": "Why is my USB drive not showing in the ASUS boot menu?", "a": "ASUS lists three checks: the drive must be FAT32, Fast Boot should be Disabled, and Secure Boot may need to be turned off for unsigned boot media. Save with F10, restart and look again. Turn Secure Boot back on when you are done."},
+    {"q": "Can I boot from USB on an ASUS without the boot menu key?", "a": "Yes. In Windows 11, open Settings, System, Recovery, and click Restart now next to Advanced startup, then choose Use a device and pick the USB drive. Holding Shift while clicking Restart from the sign-in screen opens the same menu."}
+  ],
+  "sources": [
+    "ASUS support FAQ 1013017: How to Boot from a USB Flash Drive/CD-ROM (Changing Boot Options)",
+    "ASUS support FAQ 1044236: [MotherBoard] UEFI BIOS EZ MODE GUI Introduction",
+    "ASUS ROG STRIX B365-F GAMING user manual (E15319): BIOS Setup chapter, Boot menu and Boot Override",
+    "ASUS PRIME B760M-A AX6 user manual (E22972): Entering BIOS at startup",
+    "ASUS support FAQ 1042711: [Notebook] Troubleshooting - Secure Boot Violation Error at Startup",
+    "ASUS support FAQ 1047740: [Notebook] MyASUS in UEFI BIOS - Introduction",
+    "ASUS support FAQ 1045548: [Windows 11/10] How to disable Fast Startup in Windows",
+    "ASUS support FAQ 1039507: [Windows 11/10] How to Create and Use a USB Flash Drive Installation Media to Reinstall Windows",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE), entry points and Advanced startup menu"
+  ],
+  "related": ["boot-menu-key", "how-to-enter-asus-bios", "how-to-boot-from-usb", "how-to-update-asus-bios", "myasus", "fast-boot", "uefi-firmware-settings", "what-is-csm"]
+}
