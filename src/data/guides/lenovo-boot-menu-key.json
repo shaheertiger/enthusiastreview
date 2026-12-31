@@ -1,0 +1,172 @@
+{
+  "slug": "lenovo-boot-menu-key",
+  "published": "2026-12-31",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Lenovo Boot Menu Key: F12, Fn+F12 or the Novo Button (3 Ways)",
+  "h1": "Lenovo Boot Menu Key",
+  "query": "lenovo boot menu key",
+  "description": "The Lenovo boot menu key is F12, or Fn+F12 when the top row is set to media keys. IdeaPad, Yoga and ThinkBook have a Novo button too. USB steps and fixes.",
+  "dek": "The one-time boot menu key for every Lenovo line, how the Novo button and the ThinkPad Enter prompt work, how to boot a USB drive, and what to do when F12 is ignored.",
+  "quickAnswer": "Restart the Lenovo and press F12 repeatedly when the Lenovo logo appears, or Fn+F12 if the top row is set to media keys. Pick the drive and press Enter. On IdeaPad, Yoga and ThinkBook laptops you can also turn the PC off, press the Novo button and choose the boot device menu. If F12 does nothing, hold Shift, click Restart in Windows and choose Use a device.",
+  "intro": [
+    "This page covers the Lenovo boot menu key on ThinkPad, ThinkCentre, ThinkStation, IdeaPad, Yoga, Legion and ThinkBook models, taken from Lenovo's own user guides and support pages. It is for anyone who needs to start a Lenovo from a USB drive once: to install Windows or Linux, run a recovery drive, or use a firmware tool.",
+    "It also explains the Novo button, the ThinkPad Enter prompt, how to turn the boot menu back on if it was disabled in the BIOS, and the Windows route that works when the key timing is impossible to hit. For every other brand, see the all-brand [boot menu key](/boot-menu-key/) table."
+  ],
+  "stepsHeading": "How to Open the Lenovo Boot Menu and Boot From USB, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Connect the USB drive first",
+      "body": [
+        "Plug in the bootable USB drive before you restart. Lenovo's ThinkCentre and ThinkStation guides list connecting an external storage device as the first step before selecting a temporary boot device, so the drive is there when the firmware builds its list."
+      ]
+    },
+    {
+      "h": "Step 2: Restart the PC",
+      "body": [
+        "Choose Restart from the Windows Start menu instead of Shut down. With Windows Fast Startup on, a shutdown is a partial hibernate, and Microsoft notes that the fast start-up it enables leaves little time for the old routine of pressing keys during boot. Restart gives the firmware a normal start."
+      ]
+    },
+    {
+      "h": "Step 3: Press F12 repeatedly at the Lenovo logo",
+      "body": [
+        "As soon as the screen lights up, press F12 over and over until the boot menu appears. Lenovo's ThinkCentre, ThinkStation and ThinkPad guides say to press F12 when the logo screen is displayed; the ThinkCentre and ThinkStation guides add Fn+F12 as the alternative. On a laptop whose top row is set to brightness and volume, hold Fn and press F12.",
+        "On some ThinkPads the logo screen shows To interrupt normal startup, press Enter. Pressing Enter there interrupts normal start-up, as the message says."
+      ]
+    },
+    {
+      "h": "Step 4: Select the USB drive and press Enter",
+      "body": [
+        "Use the arrow keys to highlight the USB drive and press Enter. Lenovo's guides describe the list as the boot device menu: every drive the firmware can start from, including the internal one."
+      ]
+    },
+    {
+      "h": "Step 5: Let it boot once",
+      "body": [
+        "The PC starts from the USB drive this one time. Lenovo calls this a temporary change to the startup sequence: the saved boot order in the BIOS does not change, so the next restart goes back to the internal drive. If you want the change to stick, see the section on the permanent boot order below."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Boot Menu Key on a Lenovo? Keys by Product Line",
+      "body": [
+        "F12 is the Lenovo boot menu key on every current product line. What changes between lines is whether you need Fn, whether a Novo button gives you a second way in, and which key opens the full BIOS setup instead. The table below follows Lenovo's user guides for each line.",
+        "If a laptop ignores F12 alone, try Fn+F12 before anything else. If that also fails, the Novo button (IdeaPad, Yoga and ThinkBook) or the Windows route at the end of this page will get you there."
+      ],
+      "table": {
+        "caption": "Lenovo boot menu and BIOS keys by product line",
+        "head": ["Lenovo line", "Boot menu key", "BIOS setup key", "Other way in"],
+        "rows": [
+          ["ThinkPad", "F12", "F1", "Enter at the logo, then F12, on models that show the prompt"],
+          ["ThinkCentre desktops", "F12 or Fn+F12", "F1 or Fn+F1", "Enter Setup from the Startup Device Menu"],
+          ["ThinkStation workstations", "F12 or Fn+F12", "F1 or Fn+F1", "Enter Setup from the Startup Device Menu"],
+          ["IdeaPad laptops", "F12 (Fn+F12 in hotkey mode)", "F2 (Fn+F2 in hotkey mode)", "Novo button, then the boot device menu"],
+          ["Yoga laptops", "F12 (Fn+F12 in hotkey mode)", "F2 (Fn+F2 in hotkey mode)", "Novo button, or Fn+power with the PC off"],
+          ["Legion laptops", "F12", "F2, then More Settings", "Check your model's user guide"],
+          ["ThinkBook laptops", "F12", "F2", "Novo button, or Fn+power with the PC off"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Use the Novo Button on an IdeaPad, Yoga or ThinkBook?",
+      "body": [
+        "The Novo button is Lenovo's way to reach the boot menu without timing a key press. Lenovo describes the Novo Button menu as something that can be displayed before the operating system starts, and it offers the BIOS/UEFI setup utility, the boot device selection menu, and the Windows startup options screen. Some models add UEFI Diagnostics to the list.",
+        "To use it, turn the computer off, open the lid and press the Novo button. When the Novo Button menu appears, choose the boot device selection entry, then pick the USB drive. The user guide for your model shows where.",
+        "Newer Yoga and ThinkBook guides give a second way in: with the computer off, press Fn and the power button together to open the same Novo Button menu. That is useful on slim models that have no separate Novo button.",
+        "The Windows startup options entry in the Novo menu leads to a recovery drive, Reset this PC, and the advanced options screen, so the Novo button also helps when Windows will not start at all. Older IdeaPad models such as the B50-50 used the button to start Lenovo OneKey Recovery, the BIOS setup utility, or the boot menu."
+      ]
+    },
+    {
+      "h": "Why Does a ThinkPad Need Enter Before F12?",
+      "body": [
+        "Some ThinkPads show To interrupt normal startup, press Enter at the bottom of the logo screen. Pressing Enter interrupts normal start-up, as the message says. Lenovo's ThinkPad BIOS has a setting called Option Key Display under Startup; if it is disabled, that message is no longer shown during start-up, but the keys still work.",
+        "The other ThinkPad trap is the Fn lock. ThinkPad keyboards give the top row two jobs. On the T480 the BIOS setting F1–F12 as Primary Function decides which job is the default, and Fn+Esc switches between them, with the FnLock indicator lit when the standard F-keys are active. On newer models such as the X1 Carbon Gen 12, an indicator on the Esc key shows which mode is on. If F12 opens nothing, try Fn+F12 or flip the Fn lock first.",
+        "On current ThinkPads the F12 menu is more than a drive list. Lenovo's E14 Gen 5 and X1 Carbon Gen 12 guides use F12 at power-on to reach an App Menu with tools such as ThinkShield Passwordless Power-On Device Manager, and the E14 Gen 5 guide also uses it for Reinstall Windows from Cloud. The bootable drives are listed alongside those tools."
+      ]
+    },
+    {
+      "h": "How Do You Boot From USB on a Lenovo?",
+      "body": [
+        "Make the USB drive on another PC, connect it to the Lenovo, restart and press F12 (or Fn+F12) at the logo, then pick the USB drive. On an IdeaPad, Yoga or ThinkBook you can use the Novo button instead. That covers a Windows installer made with Microsoft's Media Creation Tool, a Linux live drive, or a Lenovo recovery drive. Our general guide on [how to boot from USB](/how-to-boot-from-usb/) covers making the drive itself.",
+        "If the USB drive is missing from the list on a ThinkPad, check the BIOS. The ThinkPad setting USB UEFI BIOS Support, under Config, enables or disables boot support for USB storage devices. If it is disabled, the drive will not show up in the F12 menu. Lenovo also notes that a boot device disabled in the BIOS cannot be selected from the boot menu.",
+        "If the drive is listed but refuses to start, Secure Boot may be blocking it. Lenovo's ThinkPad BIOS describes Secure Boot as preventing unauthorized operating systems from loading at power-on. For an older or unsigned tool, turn Secure Boot off in the Security section for that one job, then turn it back on."
+      ]
+    },
+    {
+      "h": "How Do You Enable the Boot Menu if It Is Disabled in the BIOS?",
+      "body": [
+        "On ThinkPads, the F12 boot menu can be switched off in the BIOS. Lenovo's T480 user guide lists a Startup setting called Boot Device List F12 Option: when it is enabled, you can open the Boot Menu window by pressing F12 repeatedly at power-on. If someone has disabled it, F12 does nothing however fast you press it."
+      ],
+      "list": [
+        "Restart and press F1 at the Lenovo logo to open the ThinkPad BIOS setup.",
+        "Open the Startup tab with the arrow keys.",
+        "Find Boot Device List F12 Option and set it to Enabled.",
+        "Press F10 to save and exit, then restart and press F12 again.",
+        "If the boot menu now asks for a password, Password at Boot Device List is enabled under Security: it requires the supervisor password to enter the Boot Menu. On a work laptop, ask your IT team.",
+        "If you cannot change the order inside setup, check Boot Order Lock under Startup, which locks the boot device priority order."
+      ]
+    },
+    {
+      "h": "How Do You Change the Boot Order Permanently on a Lenovo?",
+      "body": [
+        "Use the F12 menu for one-off boots. If you really want a USB drive or another SSD to start first every time, change the order in the BIOS. On a ThinkPad, press F1 at the logo, select Startup, then Boot, and press Enter to see the device order list. Set the order and press F10 to save.",
+        "On ThinkCentre and ThinkStation desktops, press F1 or Fn+F1, select Startup and follow the on-screen instructions. The neo 30a Gen 3 guide adds a First Boot Device option under Startup, which the PC tries before the rest of the boot priority order. You can also reach setup from the F12 list itself by choosing Enter Setup on the Startup Device Menu.",
+        "On IdeaPad, Yoga and Legion laptops, press F2 (or Fn+F2) at the logo; on Legion, choose More Settings on the welcome screen. Open the Boot menu, select the device you want in the EFI section, move it to the top of the list, then save changes and exit. For the setup screens themselves, see [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    },
+    {
+      "h": "What If the Lenovo Boot Menu Key Does Nothing?",
+      "body": [
+        "Work through these in order. The last one works on any Lenovo that still starts Windows."
+      ],
+      "list": [
+        "Restart instead of shutting down. Fast Startup turns a shutdown into a partial hibernate. To turn it off, open Control Panel, Power Options, Choose what the power buttons do, click Change settings that are currently unavailable, and clear Turn on fast startup. Our [Fast Startup guide](/fast-startup/) has the details.",
+        "Press F12 repeatedly from the moment the screen lights up, not once. Lenovo's guides say to press the key when the logo screen is displayed.",
+        "Hold Fn with F12, or switch the Fn lock. On IdeaPad, Yoga and Legion models, Hotkey Mode under Configuration in the BIOS (also on ThinkBook) decides whether the top row sends F-keys or media functions.",
+        "On a ThinkPad that shows the Enter prompt, press Enter first, then F12.",
+        "Check that Boot Device List F12 Option is enabled under Startup in the ThinkPad BIOS.",
+        "Use the Novo button, or Fn+power with the PC off on models that support it, and choose the boot device menu.",
+        "Use Windows: hold Shift and click Restart, or open Settings, System, Recovery and click Restart now next to Advanced startup. On the blue screen, choose Use a device and pick the USB drive."
+      ]
+    },
+    {
+      "h": "How Do You Boot a Lenovo From USB Through Windows Advanced Startup?",
+      "body": [
+        "Windows can do the job of the boot menu for you, with no key timing at all. Microsoft lists two ways in from Windows 11: hold Shift while you select Power, then Restart, or open Settings, System, Recovery and select Restart now next to Advanced startup. On Windows 10 the same option is under Update and Security, then Recovery. You can also hold Shift and select Restart from the power icon on the sign-in screen.",
+        "The PC restarts to a blue screen with Continue, Use a device, Troubleshoot and Turn off your PC. Use a device boots from another drive such as a USB stick, once. Microsoft notes that booting from a device and opening the firmware menu work only on UEFI systems. If Use a device does not list the drive, choose Troubleshoot, Advanced options, UEFI Firmware Settings to restart straight into the Lenovo BIOS and set the order there.",
+        "Our [Advanced startup guide](/advanced-startup/) explains every option on that screen. If you are going into the BIOS to flash firmware rather than to boot a USB drive, Lenovo's tools do that from Windows; see [how to update Lenovo BIOS](/how-to-update-lenovo-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing F1 or F2 instead of F12", "F1 on ThinkPad, ThinkCentre and ThinkStation, and F2 on IdeaPad, Yoga and Legion, open the full BIOS setup, not the one-time list. You can still change the boot order there, but it stays changed. Use F12 for a single boot from a USB drive."],
+    ["Shutting down instead of restarting", "With Fast Startup on, a shutdown is a partial hibernate, and Microsoft notes that fast start-up makes interrupting boot with key presses impractical. Restart, or use the Windows Shift+Restart route and choose Use a device, which needs no key timing at all."],
+    ["Pressing F12 without Fn on a media-key laptop", "If the top row is set to brightness and volume, F12 alone sends a media function. Hold Fn, press Fn+Esc on ThinkPads that use it, or change Hotkey Mode in the BIOS on IdeaPad, Yoga and Legion models."],
+    ["Leaving Secure Boot off after a one-off tool", "If you disabled Secure Boot in the Lenovo BIOS to start an older or unsigned tool from USB, turn it back on afterwards. Lenovo describes it as the setting that stops unauthorized operating systems from loading."]
+  ],
+  "bottomLine": "The Lenovo boot menu key is F12 on ThinkPad, ThinkCentre, ThinkStation, IdeaPad, Yoga, Legion and ThinkBook models. Hold Fn as well if the top row is set to media keys, and on ThinkPads that show the prompt, press Enter first. IdeaPad, Yoga and ThinkBook laptops also have the Novo button, which opens a boot device menu with the PC off. If F12 is ignored, enable Boot Device List F12 Option in the ThinkPad BIOS, restart instead of shutting down, or hold Shift, click Restart and choose Use a device.",
+  "faqs": [
+    {"q": "What is the boot menu key for Lenovo?", "a": "F12. Press it repeatedly when the Lenovo logo appears to open the boot device list, then pick the drive and press Enter. On laptops where the top row is set to media keys, use Fn+F12. The choice applies to that one boot only."},
+    {"q": "What is the ThinkPad boot menu key?", "a": "F12 at the ThinkPad logo. If the logo screen shows To interrupt normal startup, press Enter, you can press Enter first and then F12. If nothing happens, try Fn+F12, toggle Fn lock with Fn+Esc on models that use it, and check Boot Device List F12 Option under Startup in the BIOS."},
+    {"q": "What is the IdeaPad boot menu key?", "a": "F12, or Fn+F12 when Hotkey Mode is on. The more reliable way on an IdeaPad is the Novo button: turn the laptop off, press the Novo button, and choose the boot device menu from the Novo Button menu. F2 or Fn+F2 opens the BIOS setup instead."},
+    {"q": "What is the Legion boot menu key?", "a": "F12 at the Lenovo logo. F2 opens the BIOS setup; on Legion models choose More Settings on the welcome screen to reach the Boot menu."},
+    {"q": "Why is F12 not working on my Lenovo?", "a": "The usual reasons are Fast Startup, the Fn lock, or the boot menu being disabled. Restart instead of shutting down, hold Fn with F12, and on ThinkPads check Boot Device List F12 Option under Startup in the BIOS. If it still fails, use the Novo button or Shift+Restart and Use a device."},
+    {"q": "How do I boot my Lenovo from a USB drive without F12?", "a": "Hold Shift and click Restart in Windows, or open Settings, System, Recovery and click Restart now under Advanced startup. On the blue screen choose Use a device and pick the USB drive. On IdeaPad, Yoga and ThinkBook laptops, the Novo button opens a boot device menu too."},
+    {"q": "What is the Lenovo BIOS key?", "a": "F1 on ThinkPad, ThinkCentre and ThinkStation (Fn+F1 on some desktops), and F2 or Fn+F2 on IdeaPad, Yoga and Legion. The Novo Button menu also has a BIOS/UEFI setup entry, and Windows can restart into it through Advanced startup and UEFI Firmware Settings."},
+    {"q": "Does choosing a drive in the Lenovo boot menu change the boot order?", "a": "No. Lenovo describes the F12 menu as a temporary change to the startup sequence. The PC boots the selected drive once and goes back to the saved order on the next restart. To change it for good, set the order in the BIOS Startup or Boot menu and save with F10."}
+  ],
+  "sources": [
+    "Lenovo user guide: ThinkPad T480 (Change the startup sequence, Boot Device List F12 Option, Option Key Display, Boot Order Lock, Password at Boot Device List, USB UEFI BIOS Support, F1–F12 as Primary Function, Secure Boot)",
+    "Lenovo user guides: ThinkPad X1 Carbon Gen 12 and ThinkPad E14 Gen 5 / E16 Gen 1 (Change the startup sequence, F12 App Menu, FnLock, Disable Fast Startup)",
+    "Lenovo user guides: ThinkCentre M60e and ThinkCentre neo 30a Gen 3 (Select a temporary startup device, F12 or Fn+F12, Enter Setup, First Boot Device)",
+    "Lenovo user guide: ThinkStation P3 Tower (Select a temporary boot device, F12 or Fn+F12)",
+    "Lenovo user guides: Yoga Slim 7 Pro X, Legion 7 (16, 7th Gen) and IdeaPad 5 Pro (Select boot devices, F12, Boot menu EFI section, Hotkey Mode)",
+    "Lenovo user guides: The Novo Button menu (Yoga Slim 7 Pro X and ThinkBook Plus Gen 3), IdeaPad Slim 5 (Open the UEFI/BIOS setup utility) and B50-50 (Novo button)",
+    "Microsoft support: Windows recovery environment (Advanced startup in Settings, Shift+Restart, UEFI Firmware Settings)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE) technical reference (entry points, Use a device, boot from a device and firmware menu UEFI only)",
+    "Microsoft Learn: Delivering a great startup and shutdown experience (fast startup, boot key presses)"
+  ],
+  "related": ["boot-menu-key", "how-to-update-lenovo-bios", "how-to-boot-from-usb", "how-to-enter-bios", "fast-startup", "advanced-startup", "lenovo-vantage"]
+}
