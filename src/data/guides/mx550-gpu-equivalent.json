@@ -1,0 +1,198 @@
+{
+  "slug": "mx550-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-31",
+  "title": "MX550 GPU Equivalent: Roughly a GTX 1050 Ti, With 2 GB VRAM",
+  "h1": "NVIDIA GeForce MX550 GPU Equivalent",
+  "query": "mx550",
+  "description": "The MX550 plays games roughly like a desktop GTX 1050 Ti, a step up on the MX450. How it compares with the MX570, RTX 2050, Iris Xe, 680M and 660M.",
+  "dek": "The desktop graphics card the GeForce MX550 laptop GPU performs most like, what NVIDIA actually publishes about it, and where it lands against the MX450, MX570, RTX 2050, Intel Iris Xe and the Radeon 680M and 660M.",
+  "quickAnswer": "The GeForce MX550 plays games roughly like a desktop GTX 1050 Ti, approximately. Notebookcheck says its gaming performance should be similar to a GTX 1050 Ti and that first benchmarks showed it about 17 percent faster than the MX450. It is a modest step above the MX450, below the MX570 and RTX 2050, well ahead of Intel Iris Xe, and in about the same class as the Radeon 680M.",
+  "intro": [
+    "The NVIDIA GeForce MX550 is an entry-level dedicated laptop GPU that NVIDIA announced in December 2021 as an upgrade to the GeForce MX450. It turns up in thin laptops next to Intel or AMD integrated graphics. This page matches it to the desktop card it performs most like, lists what NVIDIA itself publishes about it, and compares it with the laptop GPUs and integrated graphics it is usually shopped against.",
+    "Matches are approximate. They come from the site's [laptop GPU equivalents chart](/laptop-gpu-equivalents/) and [integrated graphics equivalents chart](/integrated-graphics-equivalents/), and from Notebookcheck's MX550 spec page and its MX550 review, which are listed in the sources. We have not tested these laptops, and we give no frame rates. The MX550 runs at different power limits from one laptop to the next, so the same chip can land in a different place."
+  ],
+  "sections": [
+    {
+      "h": "What Is the MX550 Desktop Equivalent?",
+      "body": [
+        "In games, the MX550 plays roughly like a desktop GeForce GTX 1050 Ti, approximately. Notebookcheck's MX550 page says its gaming performance should be similar to the older GTX 1050 Ti, and that demanding games will only run fluently at low settings. That is the same placement the site's [RTX 2050 GPU equivalent](/rtx-2050-gpu-equivalent/) and [MX450 GPU equivalent](/mx450-gpu-equivalent/) pages give it.",
+        "It is not a GTX 1650. Notebookcheck's review of the MX550 against Intel's Arc A350M says neither chip can keep up with the old GeForce GTX 1650 or the new GeForce RTX 2050, and that review used a 35 W MX550, which Notebookcheck expected to be one of the fastest implementations.",
+        "The same review says the MX550 can handle many titles at 1080p and high details when they are not too demanding. Its weak point is memory: Notebookcheck calls the small 2 GB of GDDR6 a disadvantage, and says the MX550 sometimes suffers from it at very high details."
+      ],
+      "table": {
+        "caption": "GeForce MX550 to desktop graphics, gaming, approximate",
+        "head": ["Question", "Answer", "Basis"],
+        "rows": [
+          ["Closest desktop card", "GTX 1050 Ti (roughly)", "Notebookcheck MX550 page; site charts"],
+          ["Reaches a GTX 1650?", "No", "Notebookcheck MX550 review"],
+          ["Versus MX450", "About 17 percent faster in Notebookcheck's first benchmarks", "Notebookcheck MX550 page"],
+          ["Demanding games", "Low settings only", "Notebookcheck MX550 page"],
+          ["Lighter games", "Many run at 1080p and high details", "Notebookcheck MX550 review"]
+        ]
+      }
+    },
+    {
+      "h": "NVIDIA GeForce MX550 Specs: What NVIDIA Publishes",
+      "body": [
+        "NVIDIA's en-US MX550 page now redirects, but its nvidia.cn MX550 page is still live. It says the MX550 is based on the NVIDIA Turing architecture with more CUDA cores and faster memory, and that it gives up to 2x the performance of newer integrated graphics in photo editing, video editing and games. It lists GDDR6 memory, PCI Express 4.0, DirectX 12, Vulkan 1.2, OpenGL 4.6 and OpenCL 3.0, plus NVIDIA Optimus, GPU Boost, Game Ready drivers and CUDA, and support for Windows 10 and 11.",
+        "The 2x figure is a best-case manufacturer number. The page's footnote says the GeForce performance score is relative gaming performance against the Iris Xe graphics in a 12th gen mobile Core i7 (Alder Lake H/P), counted as 1.0x, and that performance varies with system design and configuration.",
+        "NVIDIA's December 2021 announcement describes the MX550 as an upgrade to the GeForce MX450, with more CUDA cores and faster memory, aimed at photo and video editing in apps such as Lightroom and Premiere Pro and at better gaming than integrated graphics. It adds that for gaming and creative performance, NVIDIA recommends stepping up to GeForce RTX. Neither the announcement nor the nvidia.cn page lists a CUDA core count, clock speeds, memory size or power figure, and the feature list does not include ray tracing or DLSS."
+      ]
+    },
+    {
+      "h": "MX550 Specs From Notebookcheck",
+      "body": [
+        "The figures below come from Notebookcheck's MX550 page, not from NVIDIA. Notebookcheck says the MX550 is based on the older Turing TU117 chip with a 64-bit memory bus and GDDR6, the same chip as the MX450, built on TSMC's 12 nm process, and that it should be rated at 25 W TGP like the MX450. Its spec table lists a power range of 15 to 25 W TGP.",
+        "Notebookcheck's prose is hedged about the core count: it says the 17 percent gain over the MX450 could indicate more shaders, 1,024 instead of 896. Its spec table lists 1,024. Real laptops can run outside the listed range: the MX550 in Notebookcheck's review ran at a 35 W TGP in a Lenovo IdeaCentre all-in-one."
+      ],
+      "table": {
+        "caption": "GeForce MX550 specs as listed by Notebookcheck (NVIDIA does not publish these figures)",
+        "head": ["Spec", "Notebookcheck listing"],
+        "rows": [
+          ["Chip and architecture", "TU117, Turing"],
+          ["Shaders", "1,024"],
+          ["Clock speed", "1,065 to 1,320 MHz (boost)"],
+          ["Memory", "2 GB GDDR6, 64-bit"],
+          ["Memory speed", "12,000 MHz effective"],
+          ["Power", "25 W (15 to 25 W TGP)"],
+          ["Process", "12 nm (TSMC)"],
+          ["Announced", "17 December 2021"]
+        ]
+      }
+    },
+    {
+      "h": "MX550 vs MX450",
+      "body": [
+        "The MX550 is a modest step up, not a new class. Notebookcheck says first benchmarks showed it about 17 percent faster than the MX450, on the same TU117 chip with likely more shaders. The site's MX450 page places the 25 W MX450 around a desktop GTX 1050, one step below the MX550's GTX 1050 Ti class.",
+        "There are two other practical differences. NVIDIA lists only GDDR6 for the MX550, while its MX450 page lists GDDR5 or GDDR6. And Notebookcheck lists a 12 W low-power MX450 that it calls significantly slower than the 25 W version, so the gap between a 12 W MX450 laptop and an MX550 laptop is larger than 17 percent. The [MX450 GPU equivalent](/mx450-gpu-equivalent/) page covers its versions."
+      ],
+      "table": {
+        "caption": "GeForce MX550 against MX450 and MX570, from NVIDIA and Notebookcheck",
+        "head": ["Spec", "MX450", "MX550", "MX570"],
+        "rows": [
+          ["Architecture (NVIDIA)", "Turing", "Turing", "Ampere"],
+          ["Chip (Notebookcheck)", "TU117", "TU117", "GA107"],
+          ["Shaders (Notebookcheck)", "896", "1,024", "2,048"],
+          ["Memory (NVIDIA)", "GDDR5 or GDDR6", "GDDR6", "GDDR6"],
+          ["Memory bus (Notebookcheck)", "64-bit", "64-bit", "64-bit"],
+          ["Listed power (Notebookcheck)", "12 to 28.5 W", "15 to 25 W", "30 W"],
+          ["Gaming tier, approximate", "About GTX 1050 (25 W)", "Similar to GTX 1050 Ti", "Faster (Notebookcheck: around 30 percent)"]
+        ]
+      }
+    },
+    {
+      "h": "MX550 vs MX570",
+      "body": [
+        "The MX570 is the faster sibling announced the same day. NVIDIA's announcement calls it the fastest of its MX GPUs, and its nvidia.cn MX570 page says it is based on the Ampere architecture and quotes up to 3x the performance of 12th gen Core i7 Iris Xe graphics, against the MX550's up to 2x on the same baseline.",
+        "Notebookcheck's MX550 page says the MX570 is around 30 percent faster and uses the Ampere GA107 chip. Notebookcheck's MX570 page lists 2,048 shaders, a 64-bit bus and 2 GB of GDDR6. The site's RTX 2050 page places the RTX 2050 level with the MX570 by Notebookcheck's account, so the MX570 sits a step above the MX550."
+      ]
+    },
+    {
+      "h": "MX550 vs RTX 2050",
+      "body": [
+        "The RTX 2050 is clearly faster. Notebookcheck's MX550 review says the MX550 cannot keep up with the RTX 2050, and Notebookcheck puts a fast RTX 2050 slightly above a desktop GTX 1650. The site's [RTX 2050 GPU equivalent](/rtx-2050-gpu-equivalent/) page gives it a GTX 1050 Ti to GTX 1650 range, with the MX550 at the bottom of that range.",
+        "Features differ too. NVIDIA's announcement says RTX 2050 laptops have RT Cores and Tensor Cores and support ray tracing and DLSS, which NVIDIA's MX550 feature list does not include. In games that support DLSS, that is a real advantage for the RTX 2050 on top of its higher raw speed."
+      ]
+    },
+    {
+      "h": "MX550 vs Intel Iris Xe",
+      "body": [
+        "The MX550 is well ahead of Intel Iris Xe, approximately. The site's [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page places the 96 EU Iris Xe in Core i7 laptops at roughly a GT 1030 or MX350, and the 80 EU version in Core i5 laptops around an MX250. The MX550's GTX 1050 Ti class is two steps above the 96 EU version on the site's chart, with the MX450 in between.",
+        "NVIDIA's own claim points the same way: up to 2x the performance of the Iris Xe graphics in a 12th gen mobile Core i7. Treat that as a best case, since NVIDIA notes that performance varies with system design. Notebookcheck's MX550 review also ranks Intel's GPUs, including Iris Xe, at the bottom of its efficiency comparison."
+      ]
+    },
+    {
+      "h": "MX550 vs Radeon 680M and 660M",
+      "body": [
+        "The Radeon 680M is in about the same class as the MX550. The site's chart, and the [Radeon 680M GPU equivalent](/radeon-680m-gpu-equivalent/) page, place the 680M in Ryzen 6000 laptops around a desktop GTX 1050 Ti, the same desktop match Notebookcheck gives the MX550.",
+        "Notebookcheck's head-to-head data leans slightly toward the MX550 for speed and toward the 680M for efficiency. In its MX550 review, the 35 W MX550 offered more gaming performance than the Radeon 680M in a Ryzen 7 6800U laptop, but in the efficiency comparison, run in The Witcher 3, the MX550 was still beaten by the 680M. Keep in mind that the review's MX550 ran at a higher power limit than the listed 15 to 25 W.",
+        "The smaller Radeon 660M is a step below. The site's [Radeon 660M GPU equivalent](/radeon-660m-gpu-equivalent/) page places it between an MX450 and a GTX 1050, under the MX550's GTX 1050 Ti class. For every integrated GPU, see the [integrated graphics equivalents chart](/integrated-graphics-equivalents/)."
+      ],
+      "table": {
+        "caption": "Where the GeForce MX550 lands against nearby graphics, games, approximate",
+        "head": ["GPU", "Approximate desktop match", "Versus MX550", "Basis"],
+        "rows": [
+          ["RTX 2050 (fast version)", "Slightly above GTX 1650", "Clearly faster", "Notebookcheck; site chart"],
+          ["MX570", "A step above MX550", "Faster (Notebookcheck: around 30 percent)", "Notebookcheck"],
+          ["MX550", "GTX 1050 Ti (roughly)", "Baseline", "Notebookcheck; site chart"],
+          ["Radeon 680M", "GTX 1050 Ti (roughly)", "About the same class", "Site chart; Notebookcheck review"],
+          ["MX450 (25 W)", "GTX 1050 (roughly)", "Slower (Notebookcheck: about 17 percent)", "Site chart; Notebookcheck"],
+          ["Radeon 660M", "MX450 to GTX 1050", "A step slower", "Site chart"],
+          ["Intel Iris Xe 96 EU", "GT 1030 or MX350 (roughly)", "Two steps slower", "Site chart"]
+        ]
+      }
+    },
+    {
+      "h": "Desktop Card to Laptop: Where the MX550 Fits",
+      "body": [
+        "The reverse lookup: find the desktop card you know, and see which entry-level laptop graphics land near it. Every row is approximate and based on the sources above. For RTX and Radeon laptop chips, see the full [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Desktop graphics cards to nearby entry-level laptop graphics, approximate",
+        "head": ["Desktop card", "Laptop graphics near it"],
+        "rows": [
+          ["GTX 1650", "Fast RTX 2050 (slightly above, per Notebookcheck); no MX550 reaches it"],
+          ["GTX 1050 Ti", "MX550 (similar, per Notebookcheck); Radeon 680M"],
+          ["GTX 1050", "MX450 (25 W); top of the Radeon 660M range"],
+          ["GT 1030", "Intel Iris Xe 96 EU, MX350"]
+        ]
+      }
+    },
+    {
+      "h": "What to Check on an MX550 Laptop Listing",
+      "body": [
+        "The MX550 name does not tell you the power limit, and the names MX550, MX570 and RTX 2050 do not make the gaps between them obvious. Check these before buying."
+      ],
+      "list": [
+        "Which GPU it really is: confirm the listing says MX550 and not MX450 or MX570. Once you have the laptop, our guide on [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/) shows how to see the exact name.",
+        "The power limit: Notebookcheck lists 15 to 25 W, and its review laptop ran at 35 W. A review of the exact model is the best guide to where it lands.",
+        "The integrated graphics next to it: a laptop with a Radeon 680M already has graphics in about the same class, so an MX550 adds little there. Next to Intel Iris Xe, it is a clear step up.",
+        "The memory: Notebookcheck lists 2 GB of GDDR6 and calls the small amount a disadvantage at very high details."
+      ]
+    },
+    {
+      "h": "MX550 Drivers",
+      "body": [
+        "NVIDIA's MX550 page lists support for NVIDIA Game Ready drivers and Windows 10 and 11. For where to download NVIDIA drivers, whether to use NVIDIA's driver or the laptop maker's, and how Game Ready and Studio drivers differ, see the [NVIDIA drivers](/nvidia-drivers/) guide."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Expecting GTX 1650 speed", "Notebookcheck's review says the MX550 cannot keep up with the old GTX 1650 or the RTX 2050, even in a 35 W version. Its closest desktop match is roughly a GTX 1050 Ti, approximately."],
+    ["Taking NVIDIA's 2x figure as typical", "NVIDIA's up to 2x score is a best-case figure against 12th gen Core i7 Iris Xe graphics, and NVIDIA notes performance varies with system design. Use independent reviews of the exact laptop for real-world placement."],
+    ["Paying extra for an MX550 next to a Radeon 680M", "The site's chart places the 680M around a GTX 1050 Ti, the same class as the MX550, and Notebookcheck found the 680M more efficient. The dedicated chip adds little in that pairing."],
+    ["Ignoring the 2 GB of memory", "Notebookcheck lists the MX550 with 2 GB of GDDR6 and calls that a disadvantage, noting it sometimes suffers at very high details. Plan on lower texture settings in newer games."]
+  ],
+  "bottomLine": "The GeForce MX550 plays games roughly like a desktop GTX 1050 Ti, approximately, by Notebookcheck's account and the site's charts. It is about 17 percent faster than the MX450 in Notebookcheck's first benchmarks, about 30 percent behind the MX570, clearly behind the RTX 2050, and well ahead of Intel Iris Xe. The Radeon 680M lands in about the same class. NVIDIA publishes its features and GDDR6 memory, but not its core count, clocks or power.",
+  "faqs": [
+    {"q": "What desktop GPU is the MX550 equivalent to?", "a": "Roughly a desktop GTX 1050 Ti, approximately. Notebookcheck says the MX550's gaming performance should be similar to a GTX 1050 Ti, and that demanding games will only run fluently at low settings. Its review says the MX550 cannot keep up with a GTX 1650."},
+    {"q": "Is the MX550 better than the MX450?", "a": "Yes, modestly. Notebookcheck says first benchmarks showed the MX550 about 17 percent faster than the MX450, on the same TU117 chip with likely more shaders. NVIDIA calls it an upgrade to the MX450 with more CUDA cores and faster memory."},
+    {"q": "How many CUDA cores does the MX550 have?", "a": "NVIDIA does not list a CUDA core count on its MX550 page or in its announcement. Notebookcheck lists 1,024 shaders, against 896 for the MX450, though its text hedges, saying the benchmark gain could indicate more shaders."},
+    {"q": "How much VRAM does the MX550 have?", "a": "Notebookcheck lists 2 GB of GDDR6 on a 64-bit bus. NVIDIA's page confirms GDDR6 but gives no size. Notebookcheck's review calls the small amount of memory a disadvantage at very high details."},
+    {"q": "Is the MX550 better than Intel Iris Xe?", "a": "Yes, clearly. The site's chart places 96 EU Iris Xe at roughly a GT 1030 or MX350, two steps below the MX550's GTX 1050 Ti class. NVIDIA quotes up to 2x against 12th gen Core i7 Iris Xe, but that is a best-case figure."},
+    {"q": "Is the MX550 better than the Radeon 680M?", "a": "They are in about the same class. The site's chart places the 680M around a GTX 1050 Ti too. In Notebookcheck's review, a 35 W MX550 offered more gaming performance than the 680M in a Ryzen 7 6800U laptop, but the 680M was more efficient."},
+    {"q": "Is the MX570 or RTX 2050 better than the MX550?", "a": "Yes, both. Notebookcheck says the MX570 is around 30 percent faster than the MX550, and its review says the MX550 cannot keep up with the RTX 2050. The RTX 2050 also supports ray tracing and DLSS, which NVIDIA's MX550 feature list does not include."},
+    {"q": "Does the MX550 support DLSS or ray tracing?", "a": "Not according to NVIDIA's feature list. NVIDIA's MX550 page lists Optimus, GPU Boost, Game Ready drivers, CUDA, PCI Express 4.0 and DirectX 12, but no ray tracing or DLSS. For those, NVIDIA recommends stepping up to GeForce RTX."}
+  ],
+  "sources": [
+    "NVIDIA: GeForce MX550 laptop GPU product and spec page (nvidia.cn/geforce/gaming-laptops/mx-550/)",
+    "NVIDIA: GeForce MX570 laptop GPU product and spec page (nvidia.cn/geforce/gaming-laptops/mx-570/)",
+    "NVIDIA GeForce News: More GeForce Laptop Choices For Gamers and Creators, RTX 2050, MX570 and MX550 announcement, 17 December 2021 (nvidia.com/en-us/geforce/news/geforce-rtx-laptop-new-options/)",
+    "Notebookcheck: NVIDIA GeForce MX550 GPU benchmarks and specs",
+    "Notebookcheck: Battle of the entry-level GPUs, Nvidia GeForce MX550 and Intel Arc A350M review",
+    "Notebookcheck: NVIDIA GeForce MX570 GPU benchmarks and specs"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "mx450-gpu-equivalent",
+    "rtx-2050-gpu-equivalent",
+    "laptop-gpu-equivalents",
+    "intel-iris-xe-gpu-equivalent",
+    "radeon-680m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "nvidia-drivers"
+  ]
+}

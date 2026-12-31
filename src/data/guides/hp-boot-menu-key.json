@@ -1,0 +1,178 @@
+{
+  "slug": "hp-boot-menu-key",
+  "published": "2026-12-31",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "HP Boot Menu Key: Esc Then F9, and 3 Ways to Boot From USB",
+  "h1": "HP Boot Menu Key for Laptops, Desktops and All-in-Ones",
+  "query": "hp boot menu key",
+  "description": "The HP boot menu key is F9: tap Esc at power-on for the Startup Menu, then F9 for Boot Device Options, or press F9 at the HP logo. Fixes if neither works.",
+  "dek": "The HP boot menu key, the Esc Startup Menu route that works across HP's lines, how to boot a USB drive on an HP, and what to check when F9 does nothing or the drive is missing.",
+  "quickAnswer": "The HP boot menu key is F9. Turn on or restart the computer and quickly press Esc to open the Startup Menu, then press F9 for Boot Device Options. On many HP business laptops and desktops you can also press F9 alone as the HP logo appears, or when the desktop power light turns white. Pick the USB drive with the arrow keys and press Enter. The choice applies to that one start-up only.",
+  "intro": [
+    "This page is for anyone who needs to start an HP laptop, desktop or all-in-one from a USB drive once: to install Windows, run HP Recovery media, or try Linux. It gives the HP boot menu key, the two ways HP's own guides tell you to reach it, and how business and consumer HP models differ.",
+    "It also covers what to do when the key does nothing, why a USB drive can be missing from the list, what HP says about Secure Boot, and how to change the boot order for good. For the BIOS itself, see [how to enter HP BIOS](/how-to-enter-hp-bios/); for other brands, see the [boot menu key](/boot-menu-key/) table."
+  ],
+  "stepsHeading": "How to Open the HP Boot Menu and Boot From USB, Step by Step",
+  "steps": [
+    {
+      "h": "Plug in the USB drive first",
+      "body": [
+        "Insert the bootable USB drive before you turn the computer on. HP's recovery instructions start the same way: insert the HP Recovery USB flash drive, then open the Startup menu. On a tablet with a detachable keyboard, HP says to connect the tablet to the keyboard base before you begin."
+      ]
+    },
+    {
+      "h": "Restart the computer",
+      "body": [
+        "Choose Restart from the Windows Start menu, or turn the computer on from off. Restart is the safer choice when Windows Fast Startup is on, because a shutdown and power-on can make the start-up window shorter. HP's own tip for PCs that boot too quickly is to disable Fast Startup in Windows Power Options; our [Fast Startup guide](/fast-startup/) shows how."
+      ]
+    },
+    {
+      "h": "Quickly press Esc to open the Startup Menu",
+      "body": [
+        "Start tapping Esc as soon as the computer powers on. Many HP computers show the message Press the ESC key for Startup Menu at the bottom of the screen during start-up. The Startup Menu waits for your choice and lists the keys available at that moment, so you no longer need to time anything."
+      ]
+    },
+    {
+      "h": "Press F9 for Boot Device Options",
+      "body": [
+        "In the Startup Menu, press F9. HP calls this screen Boot Device Options on its notebook guides and the Boot Menu on its business desktop guide. If you already know the timing on your model, you can skip Esc and press F9 alone when the HP logo appears (laptops) or when the power button light turns white (business desktops)."
+      ]
+    },
+    {
+      "h": "Select the USB drive and press Enter",
+      "body": [
+        "Highlight the USB drive with the arrow keys and press Enter, then follow the on-screen instructions. HP describes this as choosing a boot device for the current startup sequence only. The saved boot order does not change, so the next normal restart goes back to Windows on the internal drive."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the HP Boot Menu Key?",
+      "body": [
+        "F9. It opens Boot Device Options, a one-time list of the drives the computer can start from. HP's current guides give two routes to it: press Esc at power-on to open the Startup Menu and then press F9, or press F9 directly at start-up. The Esc route is the one HP prints in its recovery instructions for computers and tablets with keyboards attached, across the business and consumer guides we read.",
+        "The table lists the start-up keys HP documents in the guides we read. Not every model has every key, so if a key does nothing, check the user guide for your exact model under Setup and User Guides on HP's support site. [How to find your HP serial number](/hp-serial-number-lookup/) shows where the model name is printed."
+      ],
+      "table": {
+        "caption": "HP start-up keys, as listed in HP user, service and BIOS guides",
+        "head": ["Key", "What it opens", "Where HP lists it"],
+        "rows": [
+          ["Esc", "Startup Menu, a list of the other start-up keys", "Laptops, desktops and tablets with keyboards"],
+          ["F9 (or Esc, then F9)", "Boot Device Options (the boot menu), for one start-up", "Laptops and desktops"],
+          ["F10 (or Esc, then F10)", "Computer Setup or Setup Utility (the BIOS)", "Laptops and desktops"],
+          ["Esc, then F2", "HP PC Hardware Diagnostics UEFI", "Laptops and desktops"],
+          ["F11", "System Recovery", "Business models (HP BIOS administration guide)"],
+          ["F12", "Network boot, not the boot menu", "Business BIOS guide and a consumer laptop BIOS simulator"],
+          ["Volume up or volume down", "Startup Menu on tablets without keyboards, then select F9", "Tablets"]
+        ]
+      }
+    },
+    {
+      "h": "Should You Press Esc Then F9, or F9 Alone?",
+      "body": [
+        "Use Esc then F9 if you are not sure. Esc opens a menu that stays on screen, so you only have to catch one key press, and it is the method HP gives in its recovery steps for laptops, desktops and tablets with keyboards. It is also the only route the HP OmniBook 5 consumer laptop service guide we read lists for boot options.",
+        "F9 alone is quicker when it works. HP's 2026 business laptop service guides (EliteBook, ProBook and ZBook models) say to turn on or restart the computer and press F9 when the HP logo appears. HP's business desktop guide says to press Esc and then F9, or only F9, skipping the Startup menu, when the power button light turns white. If F9 alone keeps missing, go back to Esc first."
+      ]
+    },
+    {
+      "h": "Are the Keys Different on HP Business and Consumer Models?",
+      "body": [
+        "The key is the same: F9 for the boot menu and Esc for the Startup Menu on both. What differs is the wording in the guides and the BIOS around them.",
+        "HP business laptops and desktops (EliteBook, ProBook, ZBook, EliteDesk and ProDesk) call the BIOS Computer Setup. Their guides document F9 at the HP logo as well as Esc then F9, and HP's commercial BIOS administration guide adds settings that can affect the boot menu: an option that requires the BIOS administrator password to open the F9 Boot Menu, a USB Storage Boot setting, and Fast Boot.",
+        "HP consumer laptops such as the OmniBook 5 call the BIOS Setup Utility. The consumer service guide we read gives Esc then F9 for boot options and F10, or Esc then F10, for Setup Utility. HP's BIOS simulator for a consumer HP 17-inch laptop shows a Boot Options tab with USB Boot, Secure Boot, a UEFI Boot Order list and a Post Hotkey Delay setting."
+      ]
+    },
+    {
+      "h": "Do HP Laptops, Desktops, All-in-Ones and Tablets Use the Same Key?",
+      "body": [
+        "Laptops and desktops use the same keys; the cue to watch for differs. HP's notebook guides tie F9 to the HP logo appearing. HP's business desktop guide ties it to the power button light turning white. On both, Esc first gives you a menu that waits.",
+        "HP's recovery instructions are written for computers and tablets with keyboards attached, without separate steps for all-in-ones, so an HP all-in-one with a keyboard uses the same Esc then F9 route. We did not read a current all-in-one guide, so check yours if the Startup Menu does not appear.",
+        "Tablets without a keyboard have no F9 key. HP's guides say to turn on or restart the tablet and quickly press and hold volume up or volume down until the Startup menu appears, then select F9 on screen. One HP user guide from September 2026 gives the power button pressed together with the volume down button to open the Startup menu. On a convertible, HP says Setup Utility must be started in notebook mode with the attached keyboard."
+      ]
+    },
+    {
+      "h": "What Are the 3 Ways to Boot From USB on an HP?",
+      "body": [
+        "HP and Microsoft document three ways to start an HP from a USB drive. The first two use the HP boot menu and apply to one start-up only; the third changes the saved order."
+      ],
+      "list": [
+        "The HP boot menu. Press Esc at power-on, then F9, or F9 alone at the HP logo, and select the USB drive. This is the method HP uses for its own Recovery USB flash drive and the fastest method in HP's Tech Takes guide to booting from USB.",
+        "Windows Advanced startup. Microsoft's steps, written for Surface, are: insert the USB drive, open Settings, System, Recovery, select Restart now next to Advanced startup, then choose Use a device, USB Storage. If Use a device is not on the Choose an option screen, choose Troubleshoot, Advanced options, UEFI Firmware Settings to restart into the HP BIOS instead.",
+        "The UEFI boot order in the BIOS. Press F10 (or Esc, then F10), find the boot order, move the USB drive to the top, then save and exit. HP's Tech Takes guide gives this as the fix when the USB drive does not appear in the boot menu. See the boot order section below for where the setting is."
+      ]
+    },
+    {
+      "h": "Why Doesn't F9 or Esc Work on My HP?",
+      "body": [
+        "Usually it is timing. Start pressing right away and keep tapping until a menu appears; if the Windows logo shows, restart and start earlier. HP's Tech Takes guide notes that some PCs boot too quickly to hit the key in time. Work through these checks in order:"
+      ],
+      "list": [
+        "Turn off Windows Fast Startup. HP's fix list for keys that do not register includes disabling Fast Startup in Windows Power Options. See [Fast Startup](/fast-startup/) for the steps.",
+        "Use Esc instead of F9. The Startup Menu waits, so you only need to catch one key press.",
+        "On a business desktop with Fast Boot on, HP says the F10 prompt can show too briefly. HP's fix is to press and hold F10 before turning the computer on and keep holding it until Computer Setup appears, or to restart into setup from Windows. In Computer Setup you can then clear Fast Boot under Advanced, Boot Options, or pick the USB drive from the boot order.",
+        "Add a start-up delay. HP's business BIOS has a Startup Delay (sec.) setting from 0 to 60 seconds that HP says gives more time to press a start-up key, and the consumer BIOS simulator shows a Post Hotkey Delay (sec) setting.",
+        "Skip the key entirely. In Windows, open Settings, System, Recovery, select Restart now next to Advanced startup, then use Use a device or Troubleshoot, Advanced options, UEFI Firmware Settings. Holding Shift while you select Restart opens the same screen, and Microsoft says Windows opens its recovery environment on its own after it fails to start several times. See [UEFI Firmware Settings](/uefi-firmware-settings/).",
+        "Enter the BIOS administrator password if asked. HP's business BIOS has a setting, off by default, that requires the administrator password to open the F9 Boot Menu. On a work laptop, IT may have turned it on.",
+        "Use the attached or a wired keyboard. On a convertible, HP says to use notebook mode with the attached keyboard for setup; on a tablet without keys, use the volume buttons."
+      ]
+    },
+    {
+      "h": "Why Is the USB Drive Missing From the HP Boot Menu?",
+      "body": [
+        "First check that USB booting is allowed. HP's business BIOS has a USB Storage Boot setting, on by default, that allows the computer to boot from USB devices. HP's consumer BIOS simulator shows a USB Boot setting under Boot Options that enables or disables USB boot. If someone has turned it off, the drive will not be offered. HP also notes that its Ready BIOS for Device Guard Use option, when applied, disables removable boot devices such as USB.",
+        "Then check the drive and the port. HP's Tech Takes guide lists three other causes: the drive is not showing, so try a different port, preferably a USB 2.0 port, reinsert it and restart; the drive is not bootable, so recreate it with an official tool such as the Windows Media Creation Tool; or the boot priority is wrong, so set USB first in the BIOS and save before exiting. Our [how to boot from USB](/how-to-boot-from-usb/) guide covers making the drive and choosing the UEFI entry.",
+        "Secure Boot can also stop a listed drive from starting. HP's consumer BIOS help text says that when Secure Boot is enabled, the BIOS performs a cryptographic check during boot-up for the integrity of the software image, which prevents unauthorized or maliciously modified software from running. HP's business BIOS guide lists Secure Boot as checked by default on Windows systems. HP's Tech Takes guide suggests disabling Secure Boot in the BIOS, and enabling Legacy Support if available, when Secure Boot blocks a USB drive. Only change it for media that will not start, and turn it back on afterward. See [how to disable Secure Boot](/how-to-disable-secure-boot/) and [how to enable Secure Boot](/how-to-enable-secure-boot/)."
+      ]
+    },
+    {
+      "h": "How Do You Change the Boot Order Permanently on an HP?",
+      "body": [
+        "Use the BIOS, not the boot menu. On business models, press F10 at the HP logo (or Esc, then F10), select Advanced, then Boot Options, and open UEFI Boot Order. HP's desktop guide says to use the up and down arrows to highlight and move an entry, press F5 to enable or disable it, and press Esc to exit. Then select Main, Save Changes and Exit, and Yes. On consumer laptops, the UEFI Boot Order list is on the Boot Options tab, and Save Changes and Exit is on the Exit tab.",
+        "HP's business BIOS guide lists the default UEFI order by device type as USB, SATA DVD (desktops only), SATA hard drives, M.2 devices, then network boot. The same guide lists Fast Boot, on by default, as bypassing boot to USB, CD-ROM and PXE to shorten start-up, and notes that Fast Boot is ignored when the boot order has been changed. For a one-off USB boot, F9 is still the simpler choice: there is nothing to put back afterward.",
+        "Before you change other firmware settings, check that the BIOS is current. See [how to update HP BIOS](/how-to-update-hp-bios/), and [HP Support Assistant](/hp-support-assistant/), which HP's guides list as one way to see the BIOS version."
+      ]
+    },
+    {
+      "h": "What Does F12 Do on an HP?",
+      "body": [
+        "Not the boot menu. On Dell and Lenovo computers F12 opens the one-time boot menu, which is why many people try it on an HP. HP's business BIOS guide lists F12 as Network Boot, with its own option to require an administrator password, and HP's consumer laptop BIOS simulator says network boot allows boot to the network via F12 or the boot order. HP's Tech Takes guide to booting from USB lists Esc, F9 and F12 as boot menu keys, with F12 varying by model, but every current HP guide we read uses F9 for Boot Device Options.",
+        "F11 on HP business models is System Recovery, and F10 is the BIOS. If you press the wrong key, restart and press Esc: the Startup Menu shows which key does what on your computer."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing F12 like on a Dell or Lenovo", "On HP computers, F12 is listed as network boot, not the boot menu. Use Esc, then F9, or F9 alone at the HP logo. If you are unsure, Esc opens the Startup Menu, which lists the keys for your model."],
+    ["Pressing F9 after Windows starts loading", "The boot menu key only works during start-up. Once the Windows logo appears, the window has closed. Restart and start tapping Esc or F9 as soon as the computer powers on."],
+    ["Shutting down with Fast Startup on", "A shutdown and power-on with Windows Fast Startup on can make the start-up window shorter. Use Restart, turn Fast Startup off, or open Advanced startup from Windows, which needs no key press."],
+    ["Changing the saved boot order for a one-time boot", "For a one-off installer or recovery drive, use F9. Moving USB to the top of the boot order and forgetting it can make the computer start the installer again on the next restart."],
+    ["Leaving Secure Boot off after booting unsigned media", "If you turned off Secure Boot to start an older tool, turn it back on when you are done. HP ships Secure Boot on for Windows systems, and it checks the integrity of the software that starts."]
+  ],
+  "bottomLine": "The HP boot menu key is F9. Restart the computer, quickly press Esc to open the Startup Menu, then press F9 for Boot Device Options and pick the USB drive. On HP business laptops you can press F9 alone at the HP logo, and on business desktops when the power light turns white. If the key misses, turn off Fast Startup or use Windows Advanced startup. If the drive is missing, check that USB boot is enabled in the BIOS and remake the drive. F12 on an HP is network boot, not the boot menu.",
+  "faqs": [
+    {"q": "What is the HP boot menu key?", "a": "F9. Press Esc right after power-on to open the Startup Menu, then F9 for Boot Device Options. On many HP business models you can also press F9 alone when the HP logo appears."},
+    {"q": "What is the HP laptop boot menu key?", "a": "F9 on HP laptops too, either after Esc or alone at the HP logo. HP's consumer laptop guide we read gives Esc then F9; its 2026 EliteBook, ProBook and ZBook guides also give F9 at the HP logo."},
+    {"q": "What does Esc do when an HP starts?", "a": "It opens the HP Startup Menu, which lists the other start-up keys: F9 for Boot Device Options, F10 for the BIOS and F2 for HP PC Hardware Diagnostics UEFI, with more on some models."},
+    {"q": "Is F12 the boot menu key on HP?", "a": "No. HP's business BIOS guide lists F12 as network boot, and HP's consumer laptop BIOS help says network boot is reached via F12. The HP boot menu is F9, or Esc then F9."},
+    {"q": "How do I boot an HP from USB without the boot menu key?", "a": "In Windows, open Settings, System, Recovery and select Restart now next to Advanced startup. Choose Use a device and the USB drive, or Troubleshoot, Advanced options, UEFI Firmware Settings to open the BIOS."},
+    {"q": "Why does my HP not show the USB drive in the boot menu?", "a": "USB boot may be turned off in the BIOS (USB Storage Boot on business models, USB Boot on consumer models), or the drive was made incorrectly. Plug it in before power-on and remake it if needed."},
+    {"q": "How do I boot an HP tablet without a keyboard from USB?", "a": "Turn on or restart the tablet and quickly press and hold volume up or volume down until the Startup menu appears, then select F9 on screen and choose the USB drive."},
+    {"q": "Does the HP boot menu change the boot order?", "a": "No. HP describes F9 as choosing a boot device for the current startup only. To change the order for good, use UEFI Boot Order in the BIOS, opened with F10."}
+  ],
+  "sources": [
+    "HP PC Commercial BIOS (UEFI) Setup Administration Guide for Commercial Platforms 2022 to 2026, document 919946-011, July 2026, on HP's kaas.hpcloud.hp.com document server (Prompt for Admin authentication on F9 (Boot Menu), F11 System Recovery and F12 Network Boot, Startup Delay, Fast Boot, USB Storage Boot, UEFI Boot Order default precedence, Secure Boot default, Ready BIOS for Device Guard Use, Esc Startup Menu)",
+    "HP EliteBook 6 G2i 16 inch Notebook AI PC Maintenance and Service Guide, document part number Q21902-001, first edition June 2026, on HP's kaas.hpcloud.hp.com document server (F9 at the HP logo for Boot Device Options, Esc then F9 for recovery boot, tablet volume buttons, F10 Computer Setup, Esc then F2 diagnostics, Press the ESC key for Startup Menu message)",
+    "HP ProBook 4 G2i 13 inch and ProBook 4 Flip G2i 13 inch Notebook AI PC Maintenance and Service Guides, document part numbers Q23368-001 and Q29569-001, July 2026, on HP's kaas.hpcloud.hp.com document server (Changing the boot order using the f9 prompt)",
+    "HP ZBook 8 G2i 14 inch Mobile Workstation PC Maintenance and Service Guide, document part number Q10103-001, March 2026, on HP's kaas.hpcloud.hp.com document server (f9 prompt section)",
+    "HP EliteDesk 8 SFF G1i Desktop AI PC Maintenance and Service Guide, document part number P35778-002, second edition August 2026, on HP's kaas.hpcloud.hp.com document server (Esc then F9 or only F9 when the power button light turns white, Fast Boot F10 troubleshooting, Startup Delay, Boot Options defaults, UEFI Boot Order and F5 keys)",
+    "HP OmniBook 5 14 inch Laptop Next Gen AI PC Maintenance and Service Guide, document part number P39933-002, second edition May 2026, on HP's kaas.hpcloud.hp.com document server (Esc then F9 for boot options, Setup Utility (BIOS) with F10 or Esc then F10, convertibles in notebook mode, HP Support Assistant for BIOS version)",
+    "HP User Guide, document part number Q23137-001, first edition September 2026, on HP's kaas.hpcloud.hp.com document server (Esc then F9 for boot options, tablet power and volume-down Startup menu, F10 Computer Setup)",
+    "HP Interactive BIOS simulator, HP 17-cn0xxx Laptop, on HP's h10032.www1.hp.com manual server (consumer Boot Options tab: Post Hotkey Delay, USB Boot, network boot via F12, Secure Boot help text, UEFI Boot Order, Exit menu)",
+    "HP MultiBoot User Guide, first edition April 2009, on HP's h10032.www1.hp.com manual server (Esc while the Startup Menu message is displayed, then F9 for boot devices)",
+    "HP Tech Takes: How to Boot from a USB Drive on Windows, 23 June 2026 (Esc then F9 on most HP systems, Esc, F9 or F12 varying by model, Boot Device Options, causes of a USB drive not booting: port, unbootable drive, Secure Boot, boot priority)",
+    "HP Tech Takes: How to Enter BIOS Setup on Windows PCs, 28 May 2024 (HP keys Esc or F10, PCs that boot too quickly, disable Fast Startup in Windows Power Options, Advanced startup and UEFI Firmware Settings)",
+    "Microsoft support: Windows recovery environment (Settings, System, Recovery, Advanced startup, Shift and Restart, automatic entry after failed starts, UEFI Firmware Settings)",
+    "Microsoft support: Boot Surface from a USB device (Advanced startup, Choose an option, Use a device, USB Storage)"
+  ],
+  "related": ["boot-menu-key", "how-to-enter-hp-bios", "how-to-boot-from-usb", "how-to-update-hp-bios", "hp-support-assistant", "fast-startup", "uefi-firmware-settings", "how-to-disable-secure-boot"]
+}
