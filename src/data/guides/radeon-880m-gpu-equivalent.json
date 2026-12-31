@@ -1,0 +1,214 @@
+{
+  "slug": "radeon-880m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2026-12-31",
+  "title": "Radeon 880M GPU Equivalent: GTX 1050 Ti to 1650, 12 CUs",
+  "h1": "Radeon 880M GPU Equivalent",
+  "query": "radeon 880m",
+  "description": "The Radeon 880M's 12 RDNA 3.5 CUs play games between a GTX 1050 Ti and a GTX 1650, close to the 780M. See which Ryzen AI chips have it and how it compares.",
+  "dek": "The closest NVIDIA, AMD and Intel graphics to the Radeon 880M in Ryzen AI 9 365, Ryzen AI 7 PRO 360 and Ryzen AI 9 465 laptops, with AMD's chip list and how it compares with the 890M, 780M, Arc 140V, RTX 2050 and RTX 3050 Laptop.",
+  "quickAnswer": "The Radeon 880M, AMD's integrated GPU with 12 RDNA 3.5 compute units in the Ryzen AI 9 365, Ryzen AI 7 PRO 360 and Ryzen AI 9 465, plays games roughly between a desktop GTX 1050 Ti and a GTX 1650, which is where the site's integrated graphics chart places it. That is close to the older Radeon 780M, about the same band as a laptop RTX 2050, and a step below the 16-unit Radeon 890M and Intel's Arc 140V on the chart. A laptop RTX 3050 is clearly faster.",
+  "intro": [
+    "The Radeon 880M is the integrated graphics in AMD's 10-core Ryzen AI 9 365 and Ryzen AI 9 465 laptop chips and the 8-core Ryzen AI 7 PRO 360. It is the 12-unit sibling of the 16-unit Radeon 890M, and both use the RDNA 3.5 design AMD introduced with the Ryzen AI 300 series in June 2024. This page matches the 880M to the graphics that play games most like it, lists the chips AMD and Lenovo pair it with, and compares it with the Radeon 890M and 780M, Intel's Arc 140V, and the RTX 2050 and RTX 3050 Laptop.",
+    "Chip lists and compute unit counts come from AMD's launch press releases and Lenovo's PSREF spec sheets; shader and clock figures are from Notebookcheck. Every match is approximate. It follows the site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/) and the Notebookcheck pages listed in the sources, rounded to the nearest card. We have not bench-tested these laptops, and the same 880M can land higher or lower depending on the laptop's power limit and memory."
+  ],
+  "sections": [
+    {
+      "h": "Radeon 880M GPU Equivalent: Desktop, Laptop and Integrated",
+      "body": [
+        "The short version: the Radeon 880M sits roughly between a desktop GTX 1050 Ti and a GTX 1650. The site's integrated graphics chart puts it in the same band as the Radeon 780M, one step below the Radeon 890M and Intel Arc 140V, which the chart places at roughly GTX 1650 level.",
+        "Notebookcheck describes the 880M as a direct successor to the Radeon 780M with only a few differences under the hood, such as faster caches, which fits the chart placing the two side by side. For laptops with a dedicated GPU, read across to the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ],
+      "table": {
+        "caption": "Radeon 880M approximate equivalents, from the site's charts and Notebookcheck",
+        "head": ["Compared with", "Closest match to the Radeon 880M", "Basis"],
+        "rows": [
+          ["NVIDIA desktop cards", "Between GTX 1050 Ti and GTX 1650 (roughly)", "Site chart"],
+          ["NVIDIA laptop GPUs", "About the RTX 2050's band; below the RTX 3050 Laptop", "Site's RTX 2050 and RTX 3050 Laptop pages"],
+          ["AMD integrated, previous generation", "Close to the Radeon 780M", "Site chart; Notebookcheck"],
+          ["AMD integrated, same generation", "A step below the Radeon 890M", "Site chart"],
+          ["Intel integrated", "A step below the Arc 140V", "Site chart"]
+        ]
+      }
+    },
+    {
+      "h": "How Power and Memory Move the 880M",
+      "body": [
+        "The 880M shares the processor's power budget with the CPU cores, and AMD lists a configurable TDP of 15 to 54 W for every 880M chip. Laptop makers choose where in that range their machine runs, so two 880M laptops can differ noticeably.",
+        "Memory is the other factor. The 880M has no memory of its own; Lenovo's spec sheets list it as integrated graphics with shared memory. The Yoga Pro 7 14ASP9 and ThinkPad T14s Gen 6 AMD both use soldered, dual-channel LPDDR5X-7500, according to Lenovo.",
+        "The high end of the range shows up in Notebookcheck's review of the Yoga Pro 7 14 G9 with a Ryzen AI 9 365. Notebookcheck reported that the chip ran at up to about 54 W in its stress test and that, with the fast RAM, the 880M's results were almost identical to an Asus Vivobook S 14 with the Radeon 890M, and ahead of it in some gaming benchmarks, which Notebookcheck said may be down to different driver versions. Treat that as one well-cooled, high-power laptop, not the typical case."
+      ]
+    },
+    {
+      "h": "What Is the Radeon 880M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, the site's chart places the Radeon 880M between a desktop GTX 1050 Ti and a GTX 1650. Treat it as a band: a thin laptop held at low power lands nearer the GTX 1050 Ti end, and a laptop that lets the chip run near 54 W with fast memory lands nearer the GTX 1650.",
+        "Among laptop GPUs, the site's [RTX 2050 GPU equivalent](/rtx-2050-gpu-equivalent/) page gives the RTX 2050 the same GTX 1050 Ti to GTX 1650 range, so the two are in about the same class. It is not an RTX 3050 Laptop: the site's [RTX 3050 laptop GPU equivalent](/rtx-3050-laptop-gpu-equivalent/) page puts that GPU at a desktop GTX 1650 to GTX 1650 Super at its usual 60 to 80 W, a step above the 880M."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 880M Graphics?",
+      "body": [
+        "AMD's announcements pair the Radeon 880M with its 10-core Ryzen AI 9 non-HX chips and one 8-core Ryzen AI 7 PRO chip. The 12-core Ryzen AI 9 HX chips use the Radeon 890M instead. AMD's launch press releases list the following."
+      ],
+      "table": {
+        "caption": "Processors with Radeon 880M, from AMD's launch press releases",
+        "head": ["Processor", "Series", "Cores / threads", "Max boost", "cTDP", "NPU TOPS"],
+        "rows": [
+          ["Ryzen AI 9 365", "Ryzen AI 300 (June 2024)", "10 / 20", "5.0 GHz", "15 to 54 W", "50"],
+          ["Ryzen AI 7 PRO 360", "Ryzen AI PRO 300 (Oct 2024)", "8 / 16", "5.0 GHz", "15 to 54 W", "Up to 50"],
+          ["Ryzen AI 9 465", "Ryzen AI 400 (Jan 2026)", "10 / 20", "5.0 GHz", "15 to 54 W", "50"],
+          ["Ryzen AI 9 PRO 465", "Ryzen AI PRO 400 (Jan 2026)", "10 / 20", "5.0 GHz", "15 to 54 W", "50"]
+        ]
+      },
+      "list": [
+        "AMD's Ryzen AI 400 table lists 12 graphics compute units for the 880M in the Ryzen AI 9 465 and PRO 465, against 16 for the 890M in the HX 470 and HX 475.",
+        "Lenovo's PSREF sheets confirm the pairing in shipping laptops: the Yoga Pro 7 14ASP9 lists the Ryzen AI 9 365 with Radeon 880M, and the ThinkPad T14s Gen 6 AMD lists the Ryzen AI 7 PRO 360 with Radeon 880M.",
+        "Not every Ryzen AI 7 has the 880M. The same ThinkPad T14s Gen 6 AMD sheet lists the Ryzen AI 7 PRO 350 with the Radeon 860M, and AMD's Ryzen AI 400 table lists the Ryzen AI 7 450 with the 8-unit Radeon 860M.",
+        "Notebookcheck's Yoga Pro 7 14 G9 review describes the Ryzen AI 9 365's 10 cores as 4 Zen 5 and 6 Zen 5c cores, two Zen 5c cores fewer than the Ryzen AI 9 HX 370.",
+        "The clocks in the table are AMD's boost clocks for the CPU cores, not the graphics clock."
+      ]
+    },
+    {
+      "h": "Radeon 880M Specs: RDNA 3.5, 12 Compute Units",
+      "body": [
+        "AMD introduced the Radeon 800M graphics with the Ryzen AI 300 series on June 2, 2024, describing them as using the new RDNA 3.5 architecture. The 880M has 12 compute units, per AMD's Ryzen AI 400 table.",
+        "Notebookcheck's spec page lists 768 shaders at up to 2,900 MHz, DirectX 12_2, hardware ray tracing, AVC, HEVC, VP9 and AV1 encoding and decoding, and support for up to four displays. It describes the Strix Point chips as a single-die design built on TSMC's N4P process. Lenovo's Yoga Pro 7 14ASP9 sheet lists support for up to four independent displays.",
+        "AMD's launch release calls the Radeon 800M series the world's best graphics for gaming. That is AMD's own claim, not an independent measurement of the 880M."
+      ],
+      "table": {
+        "caption": "Radeon 880M and its AMD neighbors, from AMD's announcements and Notebookcheck",
+        "head": ["iGPU", "Example chip", "Architecture", "Compute units", "Shaders"],
+        "rows": [
+          ["Radeon 890M", "Ryzen AI 9 HX 370, HX 470", "RDNA 3.5", "16", "1,024"],
+          ["Radeon 880M", "Ryzen AI 9 365, AI 9 465, AI 7 PRO 360", "RDNA 3.5", "12", "768"],
+          ["Radeon 860M", "Ryzen AI 7 PRO 350, AI 7 450", "RDNA 3.5", "8", "512"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 880M vs Radeon 890M and 780M",
+      "body": [
+        "The Radeon 890M uses the same RDNA 3.5 design with 16 compute units instead of 12, in the 12-core Ryzen AI 9 HX chips. The site's chart puts the 890M at roughly GTX 1650 level, one step above the 880M, and the [Radeon 890M GPU equivalent](/radeon-890m-gpu-equivalent/) page covers it in full. The gap can shrink in a laptop that runs the 880M at high power with fast memory, as Notebookcheck's Yoga Pro 7 14 G9 review found.",
+        "The Radeon 780M in Ryzen 7 and Ryzen 9 7040 and 8040 chips also has 12 compute units, on the older RDNA 3 design. Notebookcheck calls the 880M its direct successor with only a few differences, and the site's chart places both between a GTX 1050 Ti and a GTX 1650. So an 880M laptop is not a meaningful gaming upgrade over a 780M laptop; see the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page."
+      ],
+      "table": {
+        "caption": "Radeon 880M against other AMD integrated graphics, approximate, from the site's chart",
+        "head": ["iGPU", "Found in", "Closest desktop card", "Versus Radeon 880M"],
+        "rows": [
+          ["Radeon 8060S", "Ryzen AI Max+ 395", "RTX 4060 class at high power (estimate)", "Far faster"],
+          ["Radeon 890M", "Ryzen AI 9 HX 370, HX 470", "GTX 1650 (roughly)", "A step faster"],
+          ["Radeon 880M", "Ryzen AI 9 365, AI 9 465, AI 7 PRO 360", "Between GTX 1050 Ti and GTX 1650", "Baseline"],
+          ["Radeon 780M", "Ryzen 7 7840U/HS, 8840U/HS, Ryzen 7 8700G", "Between GTX 1050 Ti and GTX 1650", "About level"],
+          ["Radeon 680M", "Ryzen 7 6800U/H, Ryzen 7 7735U/HS", "GTX 1050 Ti (roughly)", "A step slower"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 880M vs Intel Arc 140V",
+      "body": [
+        "The site's chart puts Intel's Arc 140V in Core Ultra 200V (Lunar Lake) laptops at roughly GTX 1650 level, a step above the 880M and about level with the Radeon 890M. The [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page covers Intel's side in detail.",
+        "Against Intel's older 8-core Meteor Lake Arc graphics, Notebookcheck's Yoga Pro 7 14 G9 review found the Arc ahead in synthetic tests depending on power limits, but the 880M clearly ahead in its gaming benchmarks."
+      ]
+    },
+    {
+      "h": "What Beats the Radeon 880M?",
+      "body": [
+        "The reverse lookup, from the site's charts. Any current entry desktop graphics card, such as an [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/), is a different class of performance, and so is a laptop with an RTX 3050 or newer dedicated GPU."
+      ],
+      "table": {
+        "caption": "Where the Radeon 880M sits, approximate",
+        "head": ["Option", "Versus Radeon 880M"],
+        "rows": [
+          ["Radeon 680M, Intel Iris Xe", "Slower"],
+          ["Radeon 780M, laptop RTX 2050, desktop GTX 1050 Ti to GTX 1650", "About the same band"],
+          ["Radeon 890M, Intel Arc 140V, desktop GTX 1650", "A step faster"],
+          ["Laptop RTX 3050", "Faster"],
+          ["Radeon 8060S at high power; laptop RTX 4050 or newer", "Far faster"],
+          ["Desktop RX 6600, RTX 5060, Arc B580", "Several times faster"]
+        ]
+      }
+    },
+    {
+      "h": "Is the Radeon 880M Good for Gaming?",
+      "body": [
+        "For an integrated GPU, yes. Notebookcheck's Yoga Pro 7 14 G9 review called its gaming performance very good for an iGPU. Plug the laptop in, use its performance mode and turn on FSR upscaling where a game offers it.",
+        "Keep the graphics driver current through [AMD Adrenalin](/amd-adrenalin/). For how Windows reports the memory the 880M borrows, see the [shared GPU memory](/shared-gpu-memory/) guide.",
+        "If you are buying a laptop mainly for new games, a dedicated RTX 3050 Laptop or newer is still faster than any of these integrated GPUs."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every Ryzen AI 9 has the 890M",
+      "AMD lists the 12-unit Radeon 880M in the 10-core Ryzen AI 9 365 and 465. Only the 12-core Ryzen AI 9 HX chips have the 16-unit 890M."
+    ],
+    [
+      "Assuming every Ryzen AI 7 has the 880M",
+      "Only the Ryzen AI 7 PRO 360 does in AMD's lists. Lenovo lists the Ryzen AI 7 PRO 350 with the Radeon 860M, and AMD lists the Ryzen AI 7 450 with the 8-unit 860M."
+    ],
+    [
+      "Paying more to upgrade from a 780M laptop for games",
+      "Notebookcheck calls the 880M a direct successor to the 780M with only a few differences, and the site's chart puts both in the same band. A dedicated GPU is the real step up."
+    ],
+    [
+      "Judging an 880M laptop by its chip name alone",
+      "AMD allows 15 to 54 W, and laptop makers pick the setting. A laptop running near 54 W with LPDDR5X-7500 can come close to an 890M; a thin, quiet one at low power lands lower."
+    ]
+  ],
+  "bottomLine": "The Radeon 880M, with 12 RDNA 3.5 compute units in the Ryzen AI 9 365, Ryzen AI 7 PRO 360 and Ryzen AI 9 465 families, plays games roughly between a desktop GTX 1050 Ti and a GTX 1650 on the site's chart. That is close to the Radeon 780M and in about the same band as a laptop RTX 2050, a step below the Radeon 890M and Arc 140V, and below an RTX 3050 Laptop. A high power limit and fast memory move it toward the top of that range.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 880M equivalent to?",
+      "a": "Roughly between a desktop GTX 1050 Ti and a GTX 1650 in games, on the site's integrated graphics chart. A laptop that runs it at high power with fast memory lands nearer the GTX 1650."
+    },
+    {
+      "q": "Which processors have Radeon 880M graphics?",
+      "a": "AMD lists it in the Ryzen AI 9 365 and Ryzen AI 7 PRO 360 (Ryzen AI 300 series) and the Ryzen AI 9 465 and Ryzen AI 9 PRO 465 (Ryzen AI 400 series). All have a 15 to 54 W configurable TDP."
+    },
+    {
+      "q": "How many compute units does the Radeon 880M have?",
+      "a": "Twelve RDNA 3.5 compute units, per AMD. Notebookcheck lists 768 shaders at up to 2,900 MHz. The Radeon 890M has 16 compute units."
+    },
+    {
+      "q": "Is the Radeon 880M better than the Radeon 780M?",
+      "a": "Only slightly, if at all, in games. Both have 12 compute units, Notebookcheck calls the 880M a direct successor with only a few differences, and the site's chart puts them in the same band."
+    },
+    {
+      "q": "Is the Radeon 890M better than the 880M?",
+      "a": "Usually, by a step. The 890M has 16 compute units against 12 and sits at roughly GTX 1650 level on the site's chart. In one high-power Lenovo Yoga Pro 7 14 G9, Notebookcheck found the 880M almost level with an 890M laptop."
+    },
+    {
+      "q": "Is the Radeon 880M better than the Intel Arc 140V?",
+      "a": "No. The site's chart puts the Arc 140V at roughly GTX 1650 level, a step above the 880M."
+    },
+    {
+      "q": "Is the Radeon 880M as good as an RTX 2050 or RTX 3050?",
+      "a": "It is in about the same band as a laptop RTX 2050, which the site's chart places at a GTX 1050 Ti to GTX 1650. A laptop RTX 3050 at its usual 60 to 80 W is faster, around a GTX 1650 to GTX 1650 Super."
+    },
+    {
+      "q": "Is the Radeon 880M RDNA 3.5?",
+      "a": "Yes. AMD describes the Radeon 800M series in Ryzen AI 300 chips as using the RDNA 3.5 architecture."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Unveils Next-Gen Zen 5 Ryzen Processors to Power Advanced AI Experiences (June 2, 2024), Ryzen AI 300 spec table (ir.amd.com)",
+    "AMD press release: AMD Launches New Ryzen AI PRO 300 Series Processors to Power Next Generation of Commercial PCs (October 10, 2024) (ir.amd.com)",
+    "AMD press release: AMD Expands AI Leadership Across Client, Graphics and Software with New Ryzen, Ryzen AI and AMD ROCm Announcements at CES 2026 (January 5, 2026), Ryzen AI 400 spec table (ir.amd.com)",
+    "Lenovo PSREF spec sheets: Yoga Pro 7 14ASP9, ThinkPad T14s Gen 6 AMD",
+    "Notebookcheck: AMD Radeon 880M iGPU benchmarks and specs",
+    "Notebookcheck: Lenovo Yoga Pro 7 14 G9 review, the powerful multimedia laptop with AMD Zen 5 and 120 Hz OLED"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "radeon-890m-gpu-equivalent",
+    "radeon-780m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "intel-arc-140v-gpu-equivalent",
+    "rtx-2050-gpu-equivalent",
+    "rtx-3050-laptop-gpu-equivalent",
+    "laptop-gpu-equivalents"
+  ]
+}
