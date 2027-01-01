@@ -1,0 +1,155 @@
+{
+  "slug": "acer-boot-menu-key",
+  "published": "2027-01-01",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Acer Boot Menu Key: F12, but Turn It On in the F2 BIOS First",
+  "h1": "Acer Boot Menu Key",
+  "query": "acer boot menu key",
+  "description": "The Acer boot menu key is F12, but on some Acer laptops it is off until you press F2 for the BIOS and enable F12 Boot Menu on the Main tab. Steps and fixes.",
+  "dek": "Which key opens the one-time boot menu on an Acer, how to switch the F12 Boot Menu on in the BIOS, how to boot a USB drive with it, and what to do when F12 or F2 does nothing.",
+  "quickAnswer": "The Acer boot menu key is F12. On some Acer laptops it does nothing until you turn it on: press F2 at power-on to open the BIOS, go to the Main tab, set F12 Boot Menu to Enabled, and save with F10. After that, press F12 repeatedly as the PC powers on, pick the USB drive and press Enter. If the key still fails, use Use a device in Windows Advanced startup.",
+  "intro": [
+    "This page covers the Acer boot menu key, F12, and the step that catches most Acer owners out: on many models the F12 Boot Menu is switched off in the BIOS, so pressing F12 does nothing until you enable it. Acer's own service guides say to enable F12 Boot Menu in BIOS Setup first, save, and only then press F12 at power-on. Acer's recent Aspire guide lists its default as Disabled.",
+    "It also covers the Acer BIOS key, F2, how to boot from USB on an Acer laptop or all-in-one, how to change the boot order for good on the Boot tab, and the Windows route that works when no key does. For every other brand, see the [boot menu key table](/boot-menu-key/)."
+  ],
+  "stepsHeading": "How to Enable the F12 Boot Menu and Boot From USB on an Acer, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Plug in the USB drive and turn the Acer off",
+      "body": [
+        "Plug the bootable USB drive into the laptop first, so it is there when the firmware builds its list of boot devices. Then turn the PC off. Acer's service guides describe pressing F2 and F12 as the computer is powered on with the power button, so start from off, or use Restart in Windows."
+      ]
+    },
+    {
+      "h": "Step 2: Press F2 to open the BIOS",
+      "body": [
+        "Press the power button and press F2 repeatedly. Acer's user manuals say to press F2 while the computer logo is displayed; the service guide for the Aspire A16-51GM says to press F2 continuously once you have pressed the power button. The BIOS opens on a screen with tabs across the top or down the side: Information, Main, Advanced, Security, Boot and Exit."
+      ]
+    },
+    {
+      "h": "Step 3: On the Main tab, set F12 Boot Menu to Enabled",
+      "body": [
+        "Open the Main tab with the arrow keys. Move down to F12 Boot Menu and change it from Disabled to Enabled. On the Aspire A14-61M BIOS shown in Acer's service guide, F5 and F6 change a value. Acer describes the setting as the option that lets you press F12 during POST to quickly select a boot device.",
+        "If there is no F12 Boot Menu line on the Main tab, skip to Step 5 and press F12 anyway, or use the Boot tab or Windows methods further down."
+      ]
+    },
+    {
+      "h": "Step 4: Save with F10 and restart",
+      "body": [
+        "Press F10, or open the Exit tab and choose Exit Saving Changes, and confirm. Acer's service guide stresses this part: enable F12 Boot Menu and remember to save the configuration. If you leave with Exit Discarding Changes, the setting goes back to Disabled."
+      ]
+    },
+    {
+      "h": "Step 5: Press F12 at power-on and pick the USB drive",
+      "body": [
+        "As the PC restarts, press F12 repeatedly. Acer's guides call the list that opens the boot menu or multi-boot menu. Select the USB drive with the arrow keys and press Enter. The PC starts from the drive this one time. The saved boot order on the Boot tab does not change, so the next start goes back to Windows Boot Manager on the internal drive."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Acer Boot Menu Key? F12 for Boot Menu, F2 for BIOS",
+      "body": [
+        "The Acer boot menu key is F12, and the Acer BIOS key is F2. F12 opens a one-time list of drives to start from. F2 opens the full BIOS utility, where you can change settings such as the boot order, Secure Boot and the F12 Boot Menu switch itself.",
+        "The catch is that F12 only works when F12 Boot Menu is Enabled on the Main tab of the BIOS. Acer's service guide for the 2025 Aspire A14-61M and A14-A71M says the default is Disabled. So on a new Acer laptop, the usual order is F2 first, once, to switch F12 on, then F12 every time you want to pick a drive."
+      ],
+      "table": {
+        "caption": "Acer boot menu and BIOS keys, from Acer user manuals and service guides",
+        "head": ["Key", "What it does on an Acer", "When to press it"],
+        "rows": [
+          ["F12", "Opens the boot menu (multi-boot menu) to pick a drive once", "Repeatedly at power-on, after F12 Boot Menu is Enabled"],
+          ["F2", "Opens the BIOS utility", "While the Acer logo is displayed, or repeatedly after pressing power"],
+          ["F10", "Saves changes and exits the BIOS", "Inside the BIOS"],
+          ["F9", "Loads setup defaults", "Inside the BIOS"],
+          ["F5 / F6", "Change the selected value or move a device in the boot order", "Inside the BIOS"]
+        ]
+      }
+    },
+    {
+      "h": "Why Doesn't F12 Work on My Acer Laptop?",
+      "body": [
+        "The most common reason is that the F12 Boot Menu is turned off in the BIOS. Acer's service guides put it plainly: to change the boot device without entering BIOS Setup, enable F12 Boot Menu in BIOS Setup first and save the configuration, then press F12 at power-on. Acer's A14-61M guide lists the factory default as Disabled. Turn it on as shown in the steps above.",
+        "If F12 Boot Menu is already Enabled and F12 still does nothing, work through these checks in order."
+      ],
+      "list": [
+        "Press F12 repeatedly from the moment you press power. Acer's service guide says to press the key continuously when powering on the unit, not once after the logo has gone.",
+        "Turn off Windows Fast Startup, as shown below, and try again.",
+        "Check the Fast Boot line on the Main tab. Acer's service guides list a Fast Boot setting there. Our [Fast Boot guide](/fast-boot/) explains what the setting skips.",
+        "Skip the key. Use the Boot tab to move the USB drive to the top of the boot order, or use Use a device in Windows Advanced startup, both covered below."
+      ]
+    },
+    {
+      "h": "How Do You Enter the BIOS on an Acer? Press F2",
+      "body": [
+        "Press F2 while the Acer logo is displayed. That is the key in every current Acer user manual checked for this page, including the Nitro 5, Swift Edge, Aspire 16 AI and Aspire all-in-one manuals. Acer's service guides add that you can press F2 continuously once you have pressed the power button, and that the A14-61M shows an F2 prompt at the bottom of the screen during POST.",
+        "Inside the BIOS, Acer's user manuals say to select Boot to set the boot sequence and Security to set a Supervisor Password, and to select F10 to save and exit when you are done. The Main tab is where you find F12 Boot Menu, Function key behavior, D2D Recovery and Fast Boot. If F2 is missed, Windows can restart you straight into the BIOS, covered further down. For every brand's BIOS key, see [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    },
+    {
+      "h": "How Do You Boot From USB on an Acer Without the F12 Menu?",
+      "body": [
+        "Change the boot order on the Boot tab instead. Press F2 at power-on, open Boot, and look at Boot priority order. On a fresh Acer it lists Windows Boot Manager first. Acer's A14-61M guide says to use the up and down arrow keys to select a device and press F5 or F6 to move it. Move the USB drive to position 1, press F10 to save, and the PC starts from the drive.",
+        "Unlike the F12 menu, this change stays. Once you have finished with the USB drive, go back to the Boot tab and put Windows Boot Manager back on top, or a Windows install can start again from the USB drive at the next restart. For the full process on any brand, including making the drive, see [how to boot from USB](/how-to-boot-from-usb/)."
+      ]
+    },
+    {
+      "h": "What Else Is on the Acer Boot Tab? Boot Mode and Secure Boot",
+      "body": [
+        "Acer's service guides list three items on the Boot tab: Boot Mode, which sets the system boot mode; Secure Boot, which enables or disables the secure boot check; and Boot priority order. On the A14-61M BIOS the Boot Mode shown is UEFI.",
+        "If you need to turn Secure Boot off for an older boot tool, this is the switch; turn it back on when you are done. See [how to disable Secure Boot](/how-to-disable-secure-boot/) for what that changes, and [BIOS mode](/bios-mode/) for the difference between UEFI and legacy boot."
+      ]
+    },
+    {
+      "h": "How Do You Boot From USB on an Acer Using Windows?",
+      "body": [
+        "If Windows still starts, it can boot the USB drive for you, with no key timing and no F12 setting. Microsoft lists two ways into the Advanced startup menu: open Settings, System, Recovery and select Restart now next to Advanced startup, or hold Shift while you select Power, Restart.",
+        "On the blue Choose an option screen, select Use a device and pick the USB drive. Microsoft lists boot from a device as a UEFI-only option, so it is missing on a PC installed in legacy mode. The same menu has Troubleshoot, Advanced options, UEFI Firmware Settings, which restarts straight into the Acer BIOS, where the F12 Boot Menu switch and the Boot tab are. [UEFI Firmware Settings](/uefi-firmware-settings/) covers that route in full."
+      ]
+    },
+    {
+      "h": "Does Windows Fast Startup Stop the Acer Boot Menu Key?",
+      "body": [
+        "It can get in the way. Acer's manuals note that the computer uses Fast startup to start quickly, and Acer's key instructions assume the PC is being powered on. If F12 or F2 never seems to register, turn Fast Startup off and try again. Our [Fast Startup guide](/fast-startup/) explains what the setting does at shutdown.",
+        "Acer's steps for Windows 11: press the Windows key and search for Choose a power plan, select Choose what the power buttons do, select Change settings that are currently unavailable, scroll down and clear Turn on fast startup, then select Save changes. Acer notes that with Fast startup off the computer takes longer to start from Sleep and will not start from a Wake on LAN signal."
+      ]
+    },
+    {
+      "h": "Does F12 Work on Acer All-in-Ones and Desktops?",
+      "body": [
+        "Acer's Aspire all-in-one user manuals give the same BIOS key as its laptops: press F2 while the computer logo is displayed, select Boot to set the boot sequence, and press F10 to save and exit. Look on the Main tab for an F12 Boot Menu line and enable it the same way.",
+        "The Acer sources for this page do not cover Acer desktop towers or Veriton business PCs, so check the user manual for your model. Acer's manuals say to find it on the Acer support site under Drivers and Manuals by searching for your model. If no key works, the Windows Use a device route above works on any Acer that starts Windows in UEFI mode."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing F12 before enabling it", "On some Acer laptops F12 Boot Menu is Disabled in the BIOS, so F12 at power-on does nothing. Acer's service guides say to enable it in BIOS Setup first. Press F2 once, set F12 Boot Menu to Enabled on the Main tab, save with F10, then use F12."],
+    ["Leaving the BIOS without saving", "Acer's guide reminds you to save the configuration after enabling F12 Boot Menu. Choosing Exit Discarding Changes, or turning the PC off inside the BIOS, throws the change away. Press F10 or choose Exit Saving Changes and confirm."],
+    ["Pressing F12 once, too late", "Acer's service guide says to press F12 continuously as the unit powers on. A single press after the Acer logo has gone is often too late. Start tapping F12 as soon as you press the power button, and keep going until the menu appears."],
+    ["Leaving the USB drive first in the boot order", "Moving the USB drive to the top of Boot priority order on the Boot tab is permanent until you change it back. A Windows install can restart into the installer again. Use the one-time F12 menu, or move Windows Boot Manager back to first when you are done."],
+    ["Leaving Secure Boot off", "If you turn off Secure Boot on the Boot tab so an older tool will start, turn it back on afterwards. The Acer BIOS keeps the change until you undo it, so put a reminder on the USB drive or finish the job in one sitting."]
+  ],
+  "bottomLine": "The Acer boot menu key is F12, and the Acer BIOS key is F2. On some Acer laptops F12 does nothing at first: press F2 at power-on, set F12 Boot Menu to Enabled on the Main tab, and save with F10. Then press F12 repeatedly as the PC starts, pick the USB drive and press Enter. If that fails, move the USB drive up the Boot tab's boot priority order, restart rather than shut down, or use Use a device in Windows Advanced startup.",
+  "faqs": [
+    {"q": "What is the boot menu key for Acer laptops?", "a": "F12. Press it repeatedly as the laptop powers on to open the boot menu, then pick a drive and press Enter. On some Acer laptops you must first enable F12 Boot Menu on the Main tab of the BIOS, which you open with F2, and save with F10."},
+    {"q": "What is the Acer BIOS key?", "a": "F2. Acer's user manuals say to press F2 while the computer logo is displayed. Its service guides add that you can press F2 continuously after pressing the power button. Inside, the Main, Security, Boot and Exit tabs hold the settings, and F10 saves and exits."},
+    {"q": "How do I enable the F12 Boot Menu on an Acer?", "a": "Press F2 at power-on to open the BIOS, go to the Main tab, select F12 Boot Menu and change it to Enabled. On recent Acer BIOS screens F5 and F6 change the value. Press F10 to save and exit, then press F12 at the next start."},
+    {"q": "Why is F12 Boot Menu disabled on my Acer?", "a": "Acer ships it that way on many models. Acer's service guide for the 2025 Aspire A14-61M says the default value of F12 Boot Menu is Disabled. Enable it once in the BIOS and it stays on until you change it or load setup defaults."},
+    {"q": "How do I boot from USB on an Acer Aspire, Swift or Nitro?", "a": "Plug in the USB drive, enable F12 Boot Menu on the BIOS Main tab with F2, save with F10, then press F12 at power-on and pick the drive. Or move the drive to the top of Boot priority order on the Boot tab, or use Use a device in Windows."},
+    {"q": "What if there is no F12 Boot Menu option in my Acer BIOS?", "a": "Set the boot order instead. Open the Boot tab, move the USB drive to the top of Boot priority order, and press F10 to save. Move Windows Boot Manager back to first afterwards. Windows Advanced startup, Use a device, also works without any key."},
+    {"q": "Can I boot from USB on an Acer without pressing F12?", "a": "Yes. In Windows, open Settings, System, Recovery and select Restart now next to Advanced startup, or hold Shift while you select Restart. Then choose Use a device and pick the USB drive. Microsoft lists this option for UEFI PCs only."},
+    {"q": "Is the Acer boot menu key F12 or Esc?", "a": "F12. Acer's guides name F12 for the boot menu and F2 for the BIOS. Esc is the boot menu key on ASUS laptops and the first key on HP PCs; the boot menu key table covers other brands."}
+  ],
+  "sources": [
+    "Acer Aspire A16-51GM Lifecycle Extension Guide, on Acer's global-download.acer.com server (BIOS Setup Utilities: press F2 continuously at power-on, enable F12 Boot Menu in BIOS Setup first and save, then press F12 continuously at power-on; Main tab F12 Boot Menu, D2D Recovery and Fast Boot; Boot tab Boot Mode, Secure Boot, Boot priority order; Exit tab)",
+    "Acer Aspire A14-61M, A14-61MT, A14-A71M, A14-A71MT Lifecycle Extension Guide, December 2025, on Acer's global-download.acer.com server (F2 during POST, F12 Boot Menu default Disabled, F12 during POST for the multi-boot menu, F5 and F6 to change values and boot order, F9 setup defaults, F10 exit, Boot tab and Exit tab)",
+    "Acer Aspire 16 AI user's manual (A16-52M, A16-52MT, A16-61M, A16-61MT), 2025, on Acer's global-download.acer.com server (BIOS utility: F2 while the logo is displayed, Boot sequence, F10 to save and exit; Disable Fast startup)",
+    "Acer Nitro 5 user's manual (AN515-44, AN515-55, AN517-52), January 2022, on Acer's global-download.acer.com server (BIOS utility, Boot sequence, passwords, D2D Recovery in Main, Disable Fast startup steps)",
+    "Acer Swift Edge user's manual (SFA16-41), July 2022, on Acer's global-download.acer.com server (F2 while the logo is displayed, Main menu Function key behavior, Boot sequence)",
+    "Acer Aspire All-in-one Computer user's manual (non-touch), October 2021, on Acer's global-download.acer.com server (BIOS utility: F2 while the logo is displayed, Boot sequence, F10)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE), entry points and Advanced startup menu (Use a device, boot from a device and firmware menu UEFI only)",
+    "Microsoft support: Windows Recovery Environment (Settings, System, Recovery, Advanced startup; Shift and Restart; UEFI Firmware Settings)"
+  ],
+  "related": ["boot-menu-key", "how-to-enter-bios", "how-to-boot-from-usb", "fast-startup", "uefi-firmware-settings", "fast-boot", "how-to-disable-secure-boot", "bios-mode"]
+}

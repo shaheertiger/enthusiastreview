@@ -1,0 +1,197 @@
+{
+  "slug": "how-to-enter-lenovo-bios",
+  "published": "2027-01-01",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Lenovo BIOS Key: F1 on ThinkPad, F2 on IdeaPad, Yoga, Legion",
+  "h1": "How to Enter the BIOS on a Lenovo Laptop or Desktop",
+  "query": "lenovo bios key",
+  "description": "The Lenovo BIOS key is F1 on ThinkPad and ThinkCentre, and F2 or Fn+F2 on IdeaPad, Yoga, Legion and ThinkBook. Novo button and Windows routes work too.",
+  "dek": "The BIOS key for every Lenovo line, the Novo button, the Windows route that needs no key, and what to do when F1 or F2 does nothing, from Lenovo's own user guides.",
+  "quickAnswer": "Restart the Lenovo and press the BIOS key repeatedly when the Lenovo logo appears: F1 on ThinkPad, ThinkCentre and ThinkStation (Fn+F1 on some desktop keyboards), F2 on IdeaPad, Yoga, Legion and ThinkBook (Fn+F2 when hotkey mode is on). On IdeaPad, Yoga and ThinkBook you can also turn the PC off, press the Novo button and pick BIOS Setup. From Windows, use Advanced startup and UEFI Firmware Settings.",
+  "intro": [
+    "This page covers every way into the BIOS (Lenovo's guides call it UEFI BIOS or the UEFI/BIOS setup utility) on ThinkPad, ThinkCentre, ThinkStation, IdeaPad, Yoga, Legion and ThinkBook models. The keys and menu names come from Lenovo user guides for specific models, listed under sources, and from Microsoft's documentation for the Windows route.",
+    "It also covers why the key sometimes does nothing, the Fn lock and hotkey mode, the ThinkPad supervisor password, and how to load defaults and save. If you only need to boot a USB drive once, the [Lenovo boot menu key](/lenovo-boot-menu-key/) page is the faster route."
+  ],
+  "stepsHeading": "How to Enter the Lenovo BIOS With the Keyboard, Step by Step",
+  "steps": [
+    {
+      "h": "Restart the computer",
+      "body": [
+        "Choose Restart from the Windows Start menu, or turn the computer on from fully off. Lenovo's guides for ThinkPad, ThinkCentre and ThinkStation all start the same way: restart the computer, then press the key when the logo screen is displayed. Microsoft describes Windows fast startup as a shutdown that writes the system state to a hibernation file, and notes that with fast boot times, interrupting start-up with key presses becomes impractical. Restart is the safer choice."
+      ]
+    },
+    {
+      "h": "Find your Lenovo line",
+      "body": [
+        "The key depends on the product family, printed on the lid, the keyboard deck or the label underneath. ThinkPad, ThinkCentre and ThinkStation use F1. IdeaPad, Yoga, Legion and ThinkBook use F2. The table in the next section lists each line."
+      ]
+    },
+    {
+      "h": "Press F1 or F2 repeatedly at the Lenovo logo",
+      "body": [
+        "Start tapping as soon as the screen lights up and keep tapping until setup opens. Lenovo's IdeaPad, Yoga, Legion and ThinkBook guides say to press F2 repeatedly when the Lenovo logo appears. If the top row of a laptop is set to media keys, hold Fn with the key: Lenovo's Yoga and ThinkBook guides say to press Fn+F2 on computers with hotkey mode enabled, and its ThinkCentre and ThinkStation guides list F1 or Fn+F1. If Windows starts loading, you missed it: restart and begin earlier."
+      ]
+    },
+    {
+      "h": "On a Legion, choose More Settings",
+      "body": [
+        "Lenovo's Legion 7 (16, 7th Gen) guide adds a step: after pressing F2, select More Settings on the welcome screen to reach the full UEFI/BIOS setup utility. Other lines open the setup menus directly."
+      ]
+    },
+    {
+      "h": "Enter the password if asked, then save and exit",
+      "body": [
+        "If a supervisor password is set, a prompt appears. On ThinkPads you can press Enter to skip it, but Lenovo says you then cannot change most settings. On ThinkPad, ThinkCentre and ThinkStation, F10 (Fn+F10 on some desktop keyboards) saves and exits. On IdeaPad, Yoga, Legion and ThinkBook, Lenovo's guides save changes through Exit, then Exit Saving Changes."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Lenovo BIOS Key?",
+      "body": [
+        "F1 on ThinkPad, ThinkCentre and ThinkStation. F2 on IdeaPad, Yoga, Legion and ThinkBook. ThinkBook is the exception to the Think naming: its guides give F2, like IdeaPad and Yoga.",
+        "The table below follows the Lenovo user guides listed in the sources. Older or unusual models can differ, so if a key does nothing, check the user guide for your exact model on Lenovo's support site. Lenovo's ThinkPad guides also point to the Lenovo BIOS Simulator Center, where you can browse the setup screens for your product by name before you change anything."
+      ],
+      "table": {
+        "caption": "Lenovo BIOS keys by product line, as listed in Lenovo user guides",
+        "head": ["Lenovo line", "BIOS key", "Other way in", "Boot menu key"],
+        "rows": [
+          ["ThinkPad laptops", "F1", "Windows Advanced startup", "F12"],
+          ["ThinkCentre desktops", "F1 or Fn+F1", "Enter Setup from the F12 Startup Device Menu", "F12 or Fn+F12"],
+          ["ThinkStation workstations", "F1 or Fn+F1", "Windows Advanced startup", "F12 or Fn+F12"],
+          ["IdeaPad laptops", "F2 (Fn+F2 in hotkey mode)", "Novo button, then BIOS Setup", "F12"],
+          ["Yoga laptops", "F2 (Fn+F2 in hotkey mode)", "Novo button, or Fn+power with the PC off", "F12"],
+          ["ThinkBook laptops", "F2 (Fn+F2 in hotkey mode)", "Novo button, or Fn+power with the PC off", "F12"],
+          ["Legion laptops", "F2, then More Settings", "Windows Advanced startup", "F12"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enter the BIOS on a ThinkPad?",
+      "body": [
+        "Restart the ThinkPad and press F1 when the logo screen is displayed. That is the instruction in Lenovo's user guides for the ThinkPad T480, X1 Carbon Gen 12 and E14 Gen 5 / E16 Gen 1. The T480 guide calls the program ThinkPad Setup; newer guides call it the UEFI BIOS menu, with Main, Config, Date/Time, Security, Startup and Restart tabs.",
+        "Some ThinkPads show the message To interrupt normal startup, press Enter during start-up. Pressing Enter interrupts normal start-up, as the message says. Lenovo's T480 guide lists a Startup setting called Option Key Display: if it is disabled, that message no longer appears, so its absence does not mean the keys stopped working.",
+        "Do not press F10 at the ThinkPad logo expecting the BIOS. On the X1 Carbon Gen 12 and E14 Gen 5 guides, F10 at the logo screen opens the Lenovo diagnostics window instead. F10 is the save-and-exit key once you are inside setup, and F12 at the logo opens the one-time boot menu."
+      ]
+    },
+    {
+      "h": "How Do You Enter the BIOS on an IdeaPad, Yoga, Legion or ThinkBook?",
+      "body": [
+        "Turn on or restart the computer and press F2 repeatedly when the Lenovo logo appears. Lenovo's guides for the Yoga Slim 7 Pro X, ThinkBook Plus Gen 3, IdeaPad Slim 5 and Legion 7 (16, 7th Gen) all give F2. The Yoga and ThinkBook guides add that on computers with hotkey mode enabled, you press Fn+F2.",
+        "Hotkey mode decides what the top row does. With it enabled, F1 to F12 act as media keys (volume, brightness) and you need Fn for the F-key; with it disabled, the keys send F1 to F12 directly. Lenovo's guides change it in setup under Configuration, then Hotkey Mode, followed by Exit, then Exit Saving Changes. If you are locked out of setup, simply try both F2 and Fn+F2.",
+        "On Legion laptops, Lenovo's Legion 7 guide says to press F2 and then select More Settings on the welcome screen. That screen is the way into the full menus, including Boot and Configuration. The Legion 7 guide we read does not mention a Novo button, so on a Legion use F2 or the Windows route."
+      ]
+    },
+    {
+      "h": "How Do You Use the Novo Button to Enter the BIOS?",
+      "body": [
+        "The Novo button is a small button or pinhole on many IdeaPad, Yoga and ThinkBook laptops. It opens the Novo Button menu, which Lenovo says can be displayed before the operating system starts. From it you can open the BIOS/UEFI setup utility, open the boot device selection menu, or open the Windows startup options screen; the Yoga Slim 7 Pro X guide also lists UEFI Diagnostics.",
+        "To use it, turn the computer off, open the lid and press the Novo button. When the menu appears, choose the BIOS setup entry (the IdeaPad Slim 5 guide names it UEFI/BIOS Setup). The Yoga Slim 7 Pro X and ThinkBook Plus Gen 3 guides give a second way to open the same menu: with the computer off, press Fn and the power button together.",
+        "Older models have it too. Lenovo's guide for the B50-50 laptop describes it as a button that, when the computer is off, starts the Lenovo OneKey Recovery system, the BIOS setup utility or the boot menu, and its BIOS instructions are simply: shut down the computer, press the Novo button and select BIOS Setup. This is the route to use when F2 timing keeps missing."
+      ]
+    },
+    {
+      "h": "How Do You Enter the BIOS on a ThinkCentre or ThinkStation?",
+      "body": [
+        "Restart the computer and press F1 or Fn+F1 when the logo screen is displayed. Lenovo's guides for the ThinkCentre M60e, ThinkCentre neo 30a Gen 3 and ThinkStation P3 Tower all give the same instruction, with Fn+F1 for keyboards where the top row needs Fn.",
+        "There is a second way in on ThinkCentre desktops. Press F12 or Fn+F12 at the logo to open the Startup Device Menu, then select Enter Setup and press Enter to open the BIOS menu. The M60e guide gives this as the way to change the startup device sequence permanently.",
+        "If BIOS passwords are set, these desktops prompt for them. Lenovo's desktop guides say you can select No or press Esc to skip the prompt and still enter the BIOS menu, but you cannot change the settings the passwords protect."
+      ],
+      "table": {
+        "caption": "Keys inside the BIOS on ThinkCentre and ThinkStation, from the M60e and P3 Tower guides",
+        "head": ["Key", "What it does"],
+        "rows": [
+          ["F1 or Fn+F1", "General Help"],
+          ["Esc or Fn+Esc", "Exit the submenu"],
+          ["Arrow keys", "Locate an item, move between tabs"],
+          ["+/- or Fn++/-", "Change a value"],
+          ["F9 or Fn+F9", "Restore the default settings (Setup Defaults)"],
+          ["F10 or Fn+F10", "Save and exit"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enter the Lenovo BIOS From Windows 11 or Windows 10?",
+      "body": [
+        "Use Advanced startup, which needs no key press. In Windows 11, open Settings, then System, then Recovery, and select Restart now next to Advanced startup. In Windows 10 the same button is under Update and Security, then Recovery. You can also hold Shift while you select Power, then Restart. On the blue screen, choose Troubleshoot, then Advanced options, then UEFI Firmware Settings. Microsoft says this option restarts the device and takes you to the UEFI firmware settings screen, which on a Lenovo is the BIOS setup.",
+        "A command does the same in one step. Open Terminal or Command Prompt and run shutdown /r /fw /t 0. Microsoft documents that /fw, combined with a shutdown option, causes the next restart to go to the firmware user interface; /r restarts the computer and /t 0 sets a zero-second time-out.",
+        "Microsoft notes that the firmware menu in Advanced startup works on UEFI systems only. If UEFI Firmware Settings is missing from the list, use the F1, F2 or Novo route instead. Our [UEFI Firmware Settings guide](/uefi-firmware-settings/) covers that case in more detail."
+      ]
+    },
+    {
+      "h": "Why Doesn't F1 or F2 Work on My Lenovo?",
+      "body": [
+        "Most failures come down to timing or the Fn key. Work through these in order; the last two work on any Lenovo that still starts Windows."
+      ],
+      "list": [
+        "Check you are pressing the right key for your line. F2 does nothing useful on a ThinkPad, and F1 does not open setup on an IdeaPad, Yoga, Legion or ThinkBook.",
+        "Hold Fn with the key, or switch the Fn lock. On the ThinkPad T480, Fn+Esc switches between F1 to F12 and the special functions, and the FnLock indicator shows which is active; the X1 Carbon Gen 12 uses an indicator on the Esc key. On IdeaPad, Yoga, Legion and ThinkBook, hotkey mode decides whether you need Fn+F2.",
+        "Turn off Fast Startup. Fast startup makes a shutdown work like a partial hibernate. To turn it off, Lenovo's guides say to open Control Panel, Power Options, Choose what the power buttons do, click Change settings that are currently unavailable and clear Turn on fast startup. See our [Fast Startup guide](/fast-startup/) for the trade-offs.",
+        "Tap repeatedly from the moment the screen lights up, not once after the logo has been up for a while.",
+        "Use the Novo button, or Fn+power with the PC off on models that support it, and choose BIOS Setup.",
+        "Use Windows Advanced startup and UEFI Firmware Settings, or run shutdown /r /fw /t 0."
+      ]
+    },
+    {
+      "h": "How Do You Reset the Lenovo BIOS to Defaults and Save Changes?",
+      "body": [
+        "On ThinkPads, press F9 inside setup to restore the defaults. The T480 guide says you can press F9 to restore the default settings, and the E14 Gen 5 guide lists F9 as Setup Defaults and F10 as Save and Exit. On newer ThinkPads the menu route is Restart, then Load Factory Defaults, then Yes; the X1 Carbon Gen 12 guide also lets you press F9 and choose Factory Defaults. Those guides also offer Save Custom Defaults and Load Custom Defaults, so you can keep your own preferred settings as a restore point.",
+        "On ThinkCentre and ThinkStation desktops, F9 or Fn+F9 restores the default settings, and F10 or Fn+F10 saves and exits. On IdeaPad, Yoga, Legion and ThinkBook, the Lenovo guides we read save through Exit, then Exit Saving Changes; they do not list an F9 or F10 shortcut, so use the Exit menu there.",
+        "Do not confuse loading defaults with the ThinkPad option Security, then Reset System to Factory Defaults. Lenovo says that one resets all UEFI BIOS settings and internal data and is meant to wipe user data before you dispose of or reuse the computer. It asks you to deactivate the Absolute Persistence Module and remove any NVMe password first.",
+        "If setup will not open at all on a ThinkCentre, Lenovo's M60e guide describes a Clear CMOS jumper on the system board, moved to the maintenance position with the power cords unplugged. Our [how to clear CMOS](/how-to-clear-cmos/) page covers the general method and its safety steps."
+      ]
+    },
+    {
+      "h": "What About the ThinkPad Supervisor Password?",
+      "body": [
+        "ThinkPad firmware can hold a power-on password, a supervisor password, a system management password and an NVMe password. Lenovo says the supervisor password protects the system information stored in UEFI BIOS: when you enter the BIOS menu you type it at the prompt, or press Enter to skip, in which case you cannot change most settings. If both the supervisor and power-on passwords are set, the supervisor password can be used to start the computer.",
+        "Lenovo is blunt about forgetting it. Its X1 Carbon Gen 12 and E14 Gen 5 guides say that if you forget the supervisor password, there is no service procedure to remove it: a Lenovo authorized service provider has to replace the system board, for a fee. On a work laptop, ask your IT team, which usually sets these passwords. Write down any BIOS password you set and store it away from the computer."
+      ]
+    },
+    {
+      "h": "What Can You Change Once You Are in the Lenovo BIOS?",
+      "body": [
+        "On ThinkPads, Lenovo describes the Startup tab as the place for boot settings, Security for passwords, fingerprint and I/O settings, and Config for network, USB, keyboard, display, CPU and power. IdeaPad, Yoga, Legion and ThinkBook guides put hotkey mode, Always On USB and, on some models, Flip to Boot under Configuration, and the boot order under Boot. Lenovo says Flip to Boot can also be set in [Lenovo Vantage](/lenovo-vantage/) on those models, so you may not need the BIOS for it.",
+        "One warning from the T480 guide: if you use BitLocker and the computer has a TPM, do not change the startup sequence, because BitLocker locks the computer when it detects the change. Have your BitLocker recovery key ready before changing boot settings. Lenovo also warns that the default configurations are already optimized and improper changes can cause unexpected results, so change one thing at a time.",
+        "To flash new firmware rather than change settings, you do not need to enter setup at all: see [how to update Lenovo BIOS](/how-to-update-lenovo-bios/)."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced startup route is the same on every brand; the keys differ. HP uses F10, or Esc then F10: see [how to enter HP BIOS](/how-to-enter-hp-bios/). Dell uses F2: see [how to enter Dell BIOS](/how-to-enter-dell-bios/). For a full list by brand, including desktop motherboards, see [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Using the wrong key for the line", "F1 opens setup on ThinkPad, ThinkCentre and ThinkStation; F2 opens it on IdeaPad, Yoga, Legion and ThinkBook. Pressing the other key at the logo wastes the short window. Check the product name on the lid or keyboard deck before you restart."],
+    ["Pressing F10 at the ThinkPad logo", "On current ThinkPads, F10 at the logo screen opens the Lenovo diagnostics window, not the BIOS. F10 is the save-and-exit key once you are inside setup. Use F1 at the logo to enter the BIOS menu."],
+    ["Forgetting Fn on a media-key laptop", "If the top row controls volume and brightness, F2 alone sends a media function. Hold Fn with the key, toggle the Fn lock on ThinkPads, or use the Novo button, which needs no function key at all."],
+    ["Setting a supervisor password you might forget", "Lenovo says a forgotten ThinkPad supervisor password cannot be removed by a service procedure; the system board must be replaced. Only set one if you need it, and store it somewhere safe away from the laptop."],
+    ["Changing the boot order with BitLocker on", "Lenovo's T480 guide warns that BitLocker locks the computer when it detects a change to the startup sequence on TPM systems. Have the recovery key to hand, or use the F12 boot menu for one-off boots instead."]
+  ],
+  "bottomLine": "The Lenovo BIOS key is F1 on ThinkPad, ThinkCentre and ThinkStation, and F2 on IdeaPad, Yoga, Legion and ThinkBook. Restart and press it repeatedly at the Lenovo logo, holding Fn if the top row is set to media keys. On a Legion, choose More Settings after F2. IdeaPad, Yoga and ThinkBook laptops also have the Novo button, which opens a menu with BIOS Setup while the PC is off. If the key keeps missing, use Windows Advanced startup and UEFI Firmware Settings, or run shutdown /r /fw /t 0. Inside ThinkPad and ThinkCentre setup, F9 loads defaults and F10 saves.",
+  "faqs": [
+    {"q": "What is the Lenovo BIOS key?", "a": "F1 on ThinkPad, ThinkCentre and ThinkStation, and F2 on IdeaPad, Yoga, Legion and ThinkBook. Press it repeatedly when the Lenovo logo appears after a restart. Use Fn+F1 or Fn+F2 if the top row is set to media keys."},
+    {"q": "How do I enter the BIOS on a Lenovo ThinkPad?", "a": "Restart the ThinkPad and press F1 when the logo screen is displayed. If a supervisor password is set, type it at the prompt. If F1 does nothing, toggle the Fn lock (Fn+Esc on models such as the T480) or use Windows Advanced startup and UEFI Firmware Settings."},
+    {"q": "How do I enter the BIOS on a Lenovo IdeaPad?", "a": "Press F2 repeatedly at the Lenovo logo, or Fn+F2 if hotkey mode is enabled. The easier way on many IdeaPads is the Novo button: turn the laptop off, press the Novo button and choose BIOS Setup from the Novo Button menu."},
+    {"q": "What is the Legion BIOS key?", "a": "F2. Press it repeatedly when the Lenovo logo appears, then select More Settings on the welcome screen to reach the full setup menus, according to Lenovo's Legion 7 (16, 7th Gen) user guide. Windows Advanced startup also works."},
+    {"q": "How do I get into the Lenovo BIOS from Windows 11?", "a": "Open Settings, System, Recovery and select Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings and Restart. Running shutdown /r /fw /t 0 in Terminal does the same in one step."},
+    {"q": "Why is F2 not working on my Lenovo laptop?", "a": "Usually hotkey mode or timing. Try Fn+F2, restart instead of shutting down, and tap from the moment the screen lights up. Check you have the right key too: ThinkPads use F1, not F2. If it still fails, use the Novo button or Windows Advanced startup."},
+    {"q": "How do I reset the Lenovo BIOS to default settings?", "a": "On ThinkPad, ThinkCentre and ThinkStation, press F9 inside setup (Fn+F9 on some desktop keyboards) or choose Load Factory Defaults under Restart on newer ThinkPads, then save with F10. On IdeaPad, Yoga, Legion and ThinkBook, use the Exit menu."},
+    {"q": "Does F10 open the BIOS on a Lenovo?", "a": "No. On current ThinkPads such as the X1 Carbon Gen 12 and E14 Gen 5, F10 at the logo opens Lenovo diagnostics. Inside ThinkPad, ThinkCentre and ThinkStation setup, F10 saves your changes and exits."}
+  ],
+  "sources": [
+    "Lenovo user guide: ThinkPad T480, download.lenovo.com (ThinkPad Setup with F1, F9 defaults, F10 save, Option Key Display and the Enter message, F1–F12 as Primary Function and Fn+Esc, Restart menu, BitLocker warning)",
+    "Lenovo user guides: ThinkPad X1 Carbon Gen 12 and ThinkPad E14 Gen 5 / E16 Gen 1, download.lenovo.com (Enter the UEFI BIOS menu with F1, F9 Setup Defaults, F10 Save and Exit, Load Factory Defaults and custom defaults, Reset System to Factory Defaults, F10 diagnostics at the logo, supervisor password, FnLock, Disable Fast Startup)",
+    "Lenovo user guides: ThinkCentre M60e, ThinkCentre neo 30a Gen 3 and ThinkStation P3 Tower, download.lenovo.com (F1 or Fn+F1, BIOS navigation keys, F9 or Fn+F9 defaults, F10 or Fn+F10 save, Enter Setup from the Startup Device Menu, Clear CMOS jumper, fast startup)",
+    "Lenovo HTML user guides: Yoga Slim 7 Pro X, ThinkBook Plus Gen 3 and Legion 7 (16, 7th Gen), download.lenovo.com (F2 or Fn+F2 in hotkey mode, More Settings on Legion, Hotkey Mode, Exit Saving Changes, Flip to Boot and Lenovo Vantage)",
+    "Lenovo user guides: The Novo Button menu (Yoga Slim 7 Pro X and ThinkBook Plus Gen 3), IdeaPad Slim 5 (Open the UEFI/BIOS setup utility) and B50-50 (Novo button, BIOS Setup), download.lenovo.com",
+    "Microsoft support: Windows recovery environment (Advanced startup in Settings, Shift and Restart, UEFI Firmware Settings)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE) technical reference (Advanced startup entry points, firmware menu UEFI only)",
+    "Microsoft Learn: shutdown command reference (/r, /t and /fw options) and Delivering a great startup and shutdown experience (fast startup, boot key presses)"
+  ],
+  "related": ["lenovo-boot-menu-key", "how-to-update-lenovo-bios", "how-to-enter-bios", "uefi-firmware-settings", "lenovo-vantage", "fast-startup", "how-to-enter-hp-bios", "how-to-enter-dell-bios"]
+}
