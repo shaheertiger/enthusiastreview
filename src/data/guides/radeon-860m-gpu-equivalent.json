@@ -1,0 +1,235 @@
+{
+  "slug": "radeon-860m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2027-01-01",
+  "title": "Radeon 860M GPU Equivalent: Roughly a GTX 1050, 8 RDNA 3.5 CUs",
+  "h1": "Radeon 860M GPU Equivalent",
+  "query": "radeon 860m",
+  "description": "The Radeon 860M's 8 RDNA 3.5 CUs play games roughly like a GTX 1050, in the Radeon 760M's class. See which Ryzen AI 7 chips have it and how it compares.",
+  "dek": "The closest NVIDIA, AMD and Intel graphics to the Radeon 860M in Ryzen AI 7 350, Ryzen AI 7 PRO 350 and Ryzen AI 7 450 laptops, with AMD's chip list and how it compares with the 880M, 890M, 760M, 780M, Arc 140V, Iris Xe and MX550.",
+  "quickAnswer": "The Radeon 860M, AMD's integrated GPU with 8 RDNA 3.5 compute units in the Ryzen AI 7 350, Ryzen AI 7 PRO 350 and Ryzen AI 7 450, plays games roughly like a desktop GTX 1050, approximately. No chart on this site rates it yet, so this estimate follows Notebookcheck, which calls it the direct successor to the 8-unit Radeon 760M; the site's chart puts the 760M at a GTX 1050 to GTX 1050 Ti. Two laptops Notebookcheck reviewed landed below that. The 880M, 890M and Arc 140V are clearly faster.",
+  "intro": [
+    "The Radeon 860M is the integrated graphics in AMD's 8-core Ryzen AI 7 350 and Ryzen AI 7 PRO 350 (Krackan Point) and the newer Ryzen AI 7 450 and Ryzen AI 7 PRO 450. It is the 8-unit member of the RDNA 3.5 Radeon 800M family, below the 12-unit Radeon 880M and the 16-unit Radeon 890M. This page estimates which graphics play games most like it, lists the chips AMD and Lenovo pair it with, and compares it with the Radeon 880M, 890M, 760M and 780M, Intel's Arc 140V and Iris Xe, and NVIDIA's MX550.",
+    "Chip lists and compute unit counts come from AMD's CES 2025 and CES 2026 press releases and Lenovo's PSREF spec sheets; shader, clock and performance notes come from the Notebookcheck pages listed in the sources. Every match is approximate. The site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/) has no row for the 860M, so the estimate here is based on Notebookcheck's description and reviews, read against the chart's placement of the Radeon 760M. We have not bench-tested these laptops."
+  ],
+  "sections": [
+    {
+      "h": "Radeon 860M GPU Equivalent: Desktop, Laptop and Integrated",
+      "body": [
+        "The short version: the Radeon 860M lands roughly around a desktop GTX 1050, approximately, when the laptop gives it dual-channel memory and a reasonable power limit. Treat that as a best estimate, not a chart rating.",
+        "Here is how it is reached. Notebookcheck describes the 860M as a direct successor to the Radeon 760M, with 8 compute units and 512 shaders, the same count as the 760M, and mainly faster caches as the difference. The site's chart places the 760M at a GTX 1050 to GTX 1050 Ti. So the 860M's expected band is the 760M's band.",
+        "Two laptop results Notebookcheck published sit below that band, which is why this page centers on the GTX 1050 rather than the GTX 1050 Ti. In a budget Asus Vivobook 16, Notebookcheck measured the 860M roughly 25 to 30 percent behind the average Radeon 760M, and in a Lenovo ThinkPad T14 Gen 6 AMD it listed weak GPU performance as a con. Both are covered below."
+      ],
+      "table": {
+        "caption": "Radeon 860M approximate equivalents, estimated from Notebookcheck and the site's charts",
+        "head": ["Compared with", "Closest match to the Radeon 860M", "Basis"],
+        "rows": [
+          ["NVIDIA desktop cards", "Roughly a GTX 1050 (estimate)", "Notebookcheck calls it the 760M's successor; site chart rates the 760M"],
+          ["AMD integrated, previous generation", "About the Radeon 760M; below the Radeon 780M", "Notebookcheck"],
+          ["AMD integrated, same generation", "Clearly below the Radeon 880M and 890M", "AMD compute unit counts; site chart"],
+          ["Intel integrated, current", "Clearly below the Arc 140V", "Notebookcheck ThinkPad T14 Gen 6 review; site chart"],
+          ["Intel integrated, older", "Above Iris Xe (GT 1030 to MX350 on the chart)", "Site chart bands"],
+          ["NVIDIA laptop MX", "No faster than an MX550 (roughly a GTX 1050 Ti on the site's page)", "Site's MX550 page"]
+        ]
+      }
+    },
+    {
+      "h": "What Notebookcheck's 860M Laptop Results Show",
+      "body": [
+        "Notebookcheck's first 860M result came from an Asus Vivobook 16 M1606K with a Ryzen AI 7 350, which it called an inexpensive budget model. In its March 2025 report, the 860M ran roughly 25 to 30 percent slower than the average Radeon 760M and 40 to 45 percent below the average Radeon 780M. Notebookcheck said the Vivobook may have been underclocked, that there was no reason for the 860M to be slower than most 760M laptops, and that more test samples were needed.",
+        "The second is Notebookcheck's review of the Lenovo ThinkPad T14 Gen 6 AMD with a Ryzen AI 7 PRO 350. The review unit had 32 GB of DDR5-5600 running in dual channel and was benchmarked in the Best Performance mode, which Notebookcheck lists at 28 W sustained and 51 W peak. Notebookcheck called the 860M's GPU performance unremarkable, said the laptop is not a system for anything heavy on the GPU, including games, and listed weak GPU performance as a con.",
+        "In that review's 3DMark 11 rating, a 780M laptop and an Arc 140V version of the same ThinkPad were both well ahead of the 860M model. That is one business laptop, not every 860M, but it lines up with the Vivobook result: in the laptops Notebookcheck has reviewed, the 860M sits at or below 760M level, not near the 780M.",
+        "Notebookcheck's spec page sums the 860M up as good enough for 2024 games at low graphics settings."
+      ]
+    },
+    {
+      "h": "What Is the Radeon 860M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, expect roughly a desktop GTX 1050, approximately. A well-configured laptop with fast dual-channel memory and a higher power limit could edge toward the GTX 1050 Ti end of the 760M's band; the budget and business laptops Notebookcheck reviewed landed below a GTX 1050.",
+        "Among NVIDIA's laptop MX chips, the site's [MX550 GPU equivalent](/mx550-gpu-equivalent/) page places the MX550 at roughly a desktop GTX 1050 Ti, at the top of the 860M's estimated band, so do not expect an 860M laptop to beat an MX550 laptop in games. The site's [MX450 GPU equivalent](/mx450-gpu-equivalent/) page puts the 25 W MX450 at roughly a GTX 1050, about where this page estimates the 860M. Any laptop RTX 2050 or RTX 3050 is a step or more above it; see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 860M Graphics?",
+      "body": [
+        "AMD pairs the Radeon 860M with its 8-core Ryzen AI 7 chips: two Krackan Point models announced at CES 2025 and two Ryzen AI 400 models announced at CES 2026. AMD's press releases list the following."
+      ],
+      "table": {
+        "caption": "Processors with Radeon 860M, from AMD's CES 2025 and CES 2026 press releases",
+        "head": ["Processor", "Series", "Cores / threads", "Max boost", "cTDP", "NPU TOPS"],
+        "rows": [
+          ["Ryzen AI 7 350", "Ryzen AI 300 (Jan 2025)", "8 / 16", "5.0 GHz", "15 to 54 W", "50"],
+          ["Ryzen AI 7 PRO 350", "Ryzen AI PRO 300 (Jan 2025)", "8 / 16", "5.0 GHz", "15 to 54 W", "50"],
+          ["Ryzen AI 7 450", "Ryzen AI 400 (Jan 2026)", "8 / 16", "5.1 GHz", "15 to 54 W", "50"],
+          ["Ryzen AI 7 PRO 450", "Ryzen AI PRO 400 (Jan 2026)", "8 / 16", "5.1 GHz", "15 to 54 W", "50"]
+        ]
+      },
+      "list": [
+        "AMD's Ryzen AI 400 table lists 8 graphics compute units for the 860M in the Ryzen AI 7 450 and PRO 450, against 4 for the 840M, 12 for the 880M and 16 for the 890M.",
+        "AMD's CES 2025 release lists 24 MB of total cache for the Ryzen AI 7 350 and PRO 350 and said systems with the new Ryzen AI 300 chips were expected from Q1 2025.",
+        "Lenovo's PSREF sheets confirm the pairing in shipping laptops: the ThinkPad T14s Gen 6 AMD and ThinkPad T14 Gen 6 AMD both list the Ryzen AI 7 PRO 350 with Radeon 860M, and Lenovo labels the PRO 350 a Krackan Point chip.",
+        "Not every Ryzen AI 7 has the 860M. The same ThinkPad T14s Gen 6 AMD sheet lists the Ryzen AI 7 PRO 360, a Strix Point chip, with the 12-unit Radeon 880M.",
+        "The 6-core Ryzen AI 5 340 and PRO 340 use the 4-unit Radeon 840M, per AMD and Lenovo. In the Ryzen AI 400 series, AMD lists the 840M in the 6-core Ryzen AI 7 445 as well as the Ryzen AI 5 chips, so a Ryzen AI 7 badge alone does not guarantee an 860M.",
+        "The clocks in the table are AMD's boost clocks for the CPU cores, not the graphics clock."
+      ]
+    },
+    {
+      "h": "Radeon 860M Specs: RDNA 3.5, 8 Compute Units",
+      "body": [
+        "AMD's CES 2025 release describes the Ryzen AI 300 series as using the RDNA 3.5 graphics architecture, and its CES 2026 table lists 8 graphics compute units for the 860M.",
+        "Notebookcheck's spec page lists 512 unified shaders and 8 ray tracing units, a boost clock of 2,900 MHz in its table (its text says up to 3,000 MHz), DirectX 12_2, AVC, HEVC, VP9 and AV1 encoding and decoding, and support for up to four displays. It notes there is no hardware VVC decoding, unlike Intel's Lunar Lake graphics, and that the chip is a single die built on TSMC's N4P process.",
+        "Lenovo's ThinkPad T14s Gen 6 AMD and T14 Gen 6 AMD sheets list the 860M as integrated graphics with shared memory and support for up to four independent displays."
+      ],
+      "table": {
+        "caption": "Radeon 860M and its AMD neighbors, from AMD's announcements and Notebookcheck",
+        "head": ["iGPU", "Example chip", "Architecture", "Compute units", "Shaders"],
+        "rows": [
+          ["Radeon 890M", "Ryzen AI 9 HX 370, HX 470", "RDNA 3.5", "16", "1,024"],
+          ["Radeon 880M", "Ryzen AI 9 365, AI 9 465, AI 7 PRO 360", "RDNA 3.5", "12", "768"],
+          ["Radeon 860M", "Ryzen AI 7 350, AI 7 PRO 350, AI 7 450", "RDNA 3.5", "8", "512"],
+          ["Radeon 840M", "Ryzen AI 5 340, AI 5 PRO 340", "RDNA 3.5", "4", "Not listed here"]
+        ]
+      }
+    },
+    {
+      "h": "How Memory and Power Move the 860M",
+      "body": [
+        "The 860M has no memory of its own. It borrows system RAM, so the laptop's memory type and channel count matter a lot. Lenovo shows both common setups. The ThinkPad T14s Gen 6 AMD uses soldered, dual-channel LPDDR5X-7500; Lenovo notes that the memory fitted to its Krackan Point models is LPDDR5X-8533 but runs at 7500 because of a platform limit. The ThinkPad T14 Gen 6 AMD instead has two DDR5-5600 SODIMM slots, dual-channel capable.",
+        "Dual-channel capable means both slots need a stick. The site's integrated graphics chart explains that a single stick can cut integrated graphics gaming performance by roughly a third or more, so an 860M laptop with one SODIMM will land well below the estimate on this page.",
+        "Power is the other factor. AMD lists a configurable TDP of 15 to 54 W for every 860M chip, and laptop makers choose the setting. Notebookcheck's ThinkPad T14 Gen 6 AMD ran at 28 W sustained in its fastest mode. For AMD's own battery tests of the Ryzen AI 7 450, the CES 2026 release lists an Asus Zenbook S14 with 32 GB of 8533 MHz memory, a reminder that the faster memory configurations exist in thin consumer laptops too."
+      ]
+    },
+    {
+      "h": "Radeon 860M vs Radeon 880M and 890M",
+      "body": [
+        "The Radeon 880M and 890M use the same RDNA 3.5 design with 12 and 16 compute units, against 8 for the 860M. The site's chart puts the 880M between a GTX 1050 Ti and a GTX 1650 and the 890M at roughly a GTX 1650, so both are a clear step above this page's GTX 1050 estimate. In its Vivobook report, Notebookcheck pointed buyers who want better iGPU gaming to the 880M or 890M, or to Intel's Arc 140V.",
+        "Check the exact chip. The Ryzen AI 7 PRO 360 has the 880M while the Ryzen AI 7 PRO 350 has the 860M, even in the same Lenovo ThinkPad T14s Gen 6 AMD. See the [Radeon 880M GPU equivalent](/radeon-880m-gpu-equivalent/) and [Radeon 890M GPU equivalent](/radeon-890m-gpu-equivalent/) pages for those chips."
+      ],
+      "table": {
+        "caption": "Radeon 860M against other AMD integrated graphics, approximate",
+        "head": ["iGPU", "Found in", "Closest desktop card", "Versus Radeon 860M"],
+        "rows": [
+          ["Radeon 890M", "Ryzen AI 9 HX 370, HX 470", "GTX 1650 (roughly)", "Clearly faster"],
+          ["Radeon 880M", "Ryzen AI 9 365, AI 9 465, AI 7 PRO 360", "Between GTX 1050 Ti and GTX 1650", "A step faster"],
+          ["Radeon 780M", "Ryzen 7 7840U/HS, 8840U/HS, Ryzen 7 8700G", "Between GTX 1050 Ti and GTX 1650", "A step faster"],
+          ["Radeon 760M", "Ryzen 5 7640U/HS, 8640U/HS, Ryzen 5 8600G", "GTX 1050 to GTX 1050 Ti", "About level on paper"],
+          ["Radeon 860M", "Ryzen AI 7 350, AI 7 PRO 350, AI 7 450", "Roughly GTX 1050 (estimate)", "Baseline"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 860M vs Radeon 760M and 780M",
+      "body": [
+        "The Radeon 760M in Ryzen 5 7040 and 8040 chips has the same 8 compute units on the older RDNA 3 design. Notebookcheck calls the 860M its direct successor, with the same number of shaders and ray tracing units and faster caches as the main change. On paper, then, the two are about level, and the site's chart rates the 760M at a GTX 1050 to GTX 1050 Ti. In the two 860M laptops Notebookcheck reviewed, the 860M did not beat typical 760M results, so an 860M laptop is not a gaming upgrade over a 760M laptop.",
+        "The Radeon 780M has 12 compute units and sits between a GTX 1050 Ti and a GTX 1650 on the site's chart. Notebookcheck's Vivobook result put the 860M 40 to 45 percent below the average 780M, and its ThinkPad T14 Gen 6 review showed a 780M EliteBook well ahead in 3DMark 11. An older Ryzen 7 laptop with a 780M is the faster gaming choice; see the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "Radeon 860M vs Intel Arc 140V and Iris Xe",
+      "body": [
+        "The site's chart puts Intel's Arc 140V in Core Ultra 200V (Lunar Lake) laptops at roughly GTX 1650 level. In Notebookcheck's ThinkPad T14 Gen 6 AMD review, an Intel ThinkPad T14 Gen 6 with the Arc 140V scored well ahead of the 860M model in the 3DMark 11 rating. For gaming, the Arc 140V is clearly faster; see the [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page.",
+        "Against older Intel laptops, the 860M should be the faster chip. The site's chart places Iris Xe 96 EU at a GT 1030 to MX350 and the 80 EU version lower still, both below the 760M band this page uses for the 860M. The margin depends on the laptop: a low-power budget 860M model with slow memory will narrow it. See the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "What Beats the Radeon 860M?",
+      "body": [
+        "The reverse lookup, approximate, from the site's charts and the Notebookcheck results above. Any current entry desktop graphics card, such as an [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/), is a different class of performance, and so is a laptop with an RTX 3050 or newer dedicated GPU."
+      ],
+      "table": {
+        "caption": "Where the Radeon 860M sits, approximate",
+        "head": ["Option", "Versus Radeon 860M"],
+        "rows": [
+          ["Intel Iris Xe, Radeon 840M", "Slower"],
+          ["Radeon 760M, MX450 (25 W), desktop GTX 1050", "About the same band"],
+          ["MX550, desktop GTX 1050 Ti", "About level to a step faster"],
+          ["Radeon 780M, Radeon 880M", "A step faster"],
+          ["Radeon 890M, Intel Arc 140V, desktop GTX 1650", "Clearly faster"],
+          ["Laptop RTX 3050 or newer; desktop RX 6600, RTX 5060, Arc B580", "Far faster"]
+        ]
+      }
+    },
+    {
+      "h": "Is the Radeon 860M Good for Gaming?",
+      "body": [
+        "For light gaming, yes; for new games, only at low settings. Notebookcheck's spec page calls it good enough for 2024 games at low graphics settings, and its ThinkPad T14 Gen 6 AMD review said that laptop is not one for games. Plug the laptop in, use its performance mode, make sure both memory slots are filled, and turn on FSR upscaling where a game offers it.",
+        "Keep the graphics driver current through [AMD Adrenalin](/amd-adrenalin/). For how Windows reports the memory the 860M borrows, see the [shared GPU memory](/shared-gpu-memory/) guide.",
+        "If gaming matters, a laptop with the Radeon 880M or 890M, Intel's Arc 140V, or a dedicated RTX 3050 or newer is the better buy."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every Ryzen AI 7 has the 880M",
+      "AMD lists the 8-unit Radeon 860M in the Ryzen AI 7 350, PRO 350, 450 and PRO 450. The Ryzen AI 7 PRO 360 has the 12-unit 880M and the Ryzen AI 7 445 the 4-unit 840M, so check the exact model."
+    ],
+    [
+      "Expecting a big jump over a Radeon 760M",
+      "Notebookcheck calls the 860M a direct successor to the 760M with the same shader count, and its first two 860M laptops did not beat typical 760M results. A Radeon 780M laptop is faster for games."
+    ],
+    [
+      "Buying an 860M laptop with one memory stick",
+      "Lenovo's ThinkPad T14 Gen 6 AMD uses two DDR5-5600 SODIMM slots. With only one filled, the 860M loses dual-channel bandwidth, which the site's chart says can cut iGPU gaming performance by roughly a third or more."
+    ],
+    [
+      "Judging an 860M laptop by its chip name alone",
+      "AMD allows 15 to 54 W and laptop makers pick the setting. Notebookcheck suspected its budget Vivobook 16 was underclocked, and it landed well below the average Radeon 760M."
+    ]
+  ],
+  "bottomLine": "The Radeon 860M, with 8 RDNA 3.5 compute units in the Ryzen AI 7 350, PRO 350, 450 and PRO 450, plays games roughly like a desktop GTX 1050, approximately. That estimate follows Notebookcheck calling it the Radeon 760M's direct successor, and two laptops Notebookcheck reviewed landed below it. It is about level with a 760M, no faster than an MX550 and above Iris Xe, but clearly below the Radeon 780M, 880M, 890M and Intel's Arc 140V. Dual-channel memory and a higher power limit help most.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 860M equivalent to?",
+      "a": "Roughly a desktop GTX 1050, approximately. No chart on this site rates the 860M yet; the estimate follows Notebookcheck, which calls it the direct successor to the Radeon 760M, rated at a GTX 1050 to GTX 1050 Ti on the site's chart. Two laptops Notebookcheck reviewed landed below that."
+    },
+    {
+      "q": "Which processors have Radeon 860M graphics?",
+      "a": "AMD lists it in the Ryzen AI 7 350 and Ryzen AI 7 PRO 350 (announced at CES 2025) and the Ryzen AI 7 450 and Ryzen AI 7 PRO 450 (announced at CES 2026). All are 8-core, 16-thread chips with a 15 to 54 W configurable TDP."
+    },
+    {
+      "q": "How many compute units does the Radeon 860M have?",
+      "a": "Eight RDNA 3.5 compute units, per AMD's CES 2026 spec table. Notebookcheck lists 512 shaders at up to about 2,900 to 3,000 MHz. The Radeon 880M has 12 compute units and the 890M has 16."
+    },
+    {
+      "q": "Is the Radeon 860M better than the Radeon 760M?",
+      "a": "Not meaningfully. Both have 8 compute units and 512 shaders, and Notebookcheck calls the 860M a direct successor with mainly faster caches. In its first budget laptop, Notebookcheck measured the 860M roughly 25 to 30 percent behind the average 760M, possibly because that laptop was underclocked."
+    },
+    {
+      "q": "Is the Radeon 880M better than the 860M?",
+      "a": "Yes, by a clear step. The 880M has 12 compute units against 8 and sits between a GTX 1050 Ti and a GTX 1650 on the site's chart. Check the chip: the Ryzen AI 7 PRO 360 has the 880M, the PRO 350 the 860M."
+    },
+    {
+      "q": "Is the Radeon 860M better than the Intel Arc 140V?",
+      "a": "No. The site's chart puts the Arc 140V at roughly GTX 1650 level, and in Notebookcheck's ThinkPad T14 Gen 6 review an Arc 140V model scored well ahead of the 860M model in 3DMark 11."
+    },
+    {
+      "q": "Is the Radeon 860M better than Intel Iris Xe?",
+      "a": "Yes, in a laptop with dual-channel memory and a sensible power limit. The site's chart places Iris Xe 96 EU at a GT 1030 to MX350, below the GTX 1050 class this page estimates for the 860M."
+    },
+    {
+      "q": "Is the Radeon 860M as good as an MX550?",
+      "a": "Probably not quite. The site's MX550 page puts it at roughly a desktop GTX 1050 Ti, at the top of the 860M's estimated band, and the 860M laptops Notebookcheck reviewed landed lower."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Announces Expanded Consumer and Commercial AI PC Portfolio at CES (January 6, 2025), Ryzen AI 300 and PRO 300 spec table (ir.amd.com)",
+    "AMD press release: AMD Expands AI Leadership Across Client, Graphics and Software with New Ryzen, Ryzen AI and AMD ROCm Announcements at CES 2026 (January 5, 2026), Ryzen AI 400 and PRO 400 spec tables and footnotes (ir.amd.com)",
+    "Lenovo PSREF spec sheets: ThinkPad T14s Gen 6 AMD, ThinkPad T14 Gen 6 AMD",
+    "Notebookcheck: AMD Radeon 860M benchmarks and specs",
+    "Notebookcheck: Radeon 860M performing even worse than the Radeon 760M in our first benchmark results (March 14, 2025)",
+    "Notebookcheck: AMD Ryzen AI meets classic ThinkPad, Lenovo ThinkPad T14 Gen 6 AMD laptop review"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "radeon-880m-gpu-equivalent",
+    "radeon-890m-gpu-equivalent",
+    "radeon-780m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "intel-arc-140v-gpu-equivalent",
+    "mx550-gpu-equivalent",
+    "intel-iris-xe-gpu-equivalent",
+    "laptop-gpu-equivalents"
+  ]
+}
