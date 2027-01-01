@@ -1,0 +1,180 @@
+{
+  "slug": "msi-boot-menu-key",
+  "published": "2027-01-01",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "MSI Boot Menu Key: F11, Plus 3 Fallbacks When It Fails",
+  "h1": "MSI Boot Menu Key",
+  "query": "msi boot menu key",
+  "description": "The MSI boot menu key is F11: tap it at the MSI logo on MSI motherboards, desktops and laptops. How to boot from USB, plus 3 fallbacks when F11 fails.",
+  "dek": "Which key opens the one-time boot menu on MSI motherboards, MSI desktops and MSI laptops, how to boot a USB drive with it, and three other ways in when F11 does nothing.",
+  "quickAnswer": "The MSI boot menu key is F11 on MSI motherboards, MSI desktops and MSI laptops. Plug in the USB drive, restart, and tap F11 repeatedly as soon as the MSI logo appears. Pick the USB drive in the Boot Menu and press Enter. If F11 does nothing, press Delete for the BIOS and use Boot Override, drag the drive to the front of the boot priority bar, or choose Use a device in Windows Advanced startup.",
+  "intro": [
+    "This page covers the MSI boot menu key for every kind of MSI PC. MSI's motherboard manuals and its laptop guides give the same key, F11, and both routines are laid out here step by step, with the exact wording MSI uses on the start-up screen.",
+    "It also covers three fallbacks when F11 does not work: the Boot Override list in the BIOS, the boot priority bar, and the Windows route. Then come the two settings that most often block the key, MSI Fast Boot and Windows Fast Startup. For other brands, see the [boot menu key table](/boot-menu-key/)."
+  ],
+  "stepsHeading": "How to Boot From USB on an MSI With F11, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Plug in the USB drive (and the charger on a laptop)",
+      "body": [
+        "Insert the bootable USB drive before you restart, so the firmware finds it when it builds the list of boot devices. On an MSI laptop, also connect the AC adapter. MSI's notebook guides for installing Windows, recovering the system and flashing the BIOS all start with the charger plugged in."
+      ]
+    },
+    {
+      "h": "Step 2: Restart the PC",
+      "body": [
+        "Restart from the Windows Start menu, or press the Restart button on the case. MSI's motherboard manuals use the Restart button in their Windows install steps. A restart also avoids Windows Fast Startup, which can turn a shutdown and power-on into something closer to waking from hibernation."
+      ]
+    },
+    {
+      "h": "Step 3: Tap F11 repeatedly at the MSI logo",
+      "body": [
+        "Start tapping F11 as soon as the screen lights up, and keep going until the Boot Menu appears. MSI's motherboard manuals say to press F11 during POST, the Power-On Self Test. On desktop boards the start-up screen shows the prompt Press DEL key to enter Setup Menu, F11 to enter Boot Menu. MSI's laptop guides say to press F11 repeatedly after power-on, or to keep tapping F11 once the MSI logo appears."
+      ]
+    },
+    {
+      "h": "Step 4: Select the USB drive and press Enter",
+      "body": [
+        "The Boot Menu lists every drive the PC can start from. Move to the USB drive with the arrow keys and press Enter. If the drive is listed twice, once with a UEFI prefix, choose the UEFI entry for a Windows 10 or Windows 11 installer. On a Windows installer, MSI's steps add one more: press any key if the screen shows Press any key to boot from CD or DVD."
+      ]
+    },
+    {
+      "h": "Step 5: Let the next restart go back to Windows",
+      "body": [
+        "The Boot Menu applies to this one start-up only. The saved boot order does not change, so the PC returns to Windows on the internal drive the next time it restarts. That is why F11 is the safer route for a Windows install than moving the USB drive to the top of the boot order."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the MSI Boot Menu Key? F11 on Boards and Laptops",
+      "body": [
+        "F11, on every kind of MSI PC. MSI's motherboard manuals, from the B450 TOMAHAWK MAX and MPG Z390 GAMING PLUS to the AM5 PRO B650-A WIFI, tell you to press F11 during POST to get into the Boot Menu. MSI's notebook guides give F11 too: its FreeDOS laptop guide says to turn on the notebook and press F11 repeatedly to enter the Boot Menu and select your boot device.",
+        "The BIOS key is Delete on both. Delete opens the full setup screen, where you change settings; F11 opens only the one-time list of drives. If you want to pick a drive once, F11 is all you need. The [MSI BIOS guide](/how-to-enter-msi-bios/) covers the setup screen in full."
+      ],
+      "table": {
+        "caption": "MSI boot menu and BIOS keys by device type",
+        "head": ["MSI device", "Boot menu key", "BIOS key", "How to press it"],
+        "rows": [
+          ["Motherboards (PRO, MAG, MPG, MEG)", "F11", "Delete", "Tap during POST, when the DEL / F11 prompt shows"],
+          ["Desktop PCs with an MSI board", "F11", "Delete", "Tap at the MSI logo after a restart"],
+          ["Laptops", "F11", "Delete", "Tap repeatedly from power-on, or once the MSI logo appears"],
+          ["Inside the BIOS (Advanced Mode)", "Boot Override", "n/a", "Settings, Save & Exit, then pick a drive"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Open the Boot Menu on an MSI Motherboard?",
+      "body": [
+        "Restart and tap F11 while the MSI logo and the prompt Press DEL key to enter Setup Menu, F11 to enter Boot Menu are on the screen. MSI's manuals describe the same steps for installing Windows 11: insert the installation USB, press the Restart button, press F11 during POST to get into the Boot Menu, and select the installation USB from the list.",
+        "Use a wired keyboard plugged into a USB port on the motherboard's rear panel while you press F11. With a graphics card installed, connect the monitor to the card so the logo and the menu actually appear. If the screen stays dark, MSI boards with EZ Debug LEDs light a BOOT LED when the boot device is not detected, and the [MSI BIOS guide](/how-to-enter-msi-bios/) explains the other LEDs."
+      ]
+    },
+    {
+      "h": "How Do You Open the Boot Menu on an MSI Laptop?",
+      "body": [
+        "Connect the charger, turn the laptop on, and tap F11 repeatedly until the Boot Menu appears. MSI uses this routine in its laptop guides for three jobs: installing Windows on a FreeDOS notebook, booting recovery media made with MSI Burnrecovery, and booting a DOS drive to flash the BIOS. In each one you select the USB drive in the Boot Menu and press Enter.",
+        "MSI's laptop BIOS flash guide adds a note that matters when the drive is missing: on some models, you may need to change the boot priority to show your USB device. That is the second fallback below. To reach the laptop BIOS, press Delete after power-on, as MSI's guide says.",
+        "MSI's notebook recovery guide also warns that a recovery can stall over a USB 3.0 connection, and tells you to shut down and move the USB drive to a USB 2.0 port if it gets stuck. That advice is from a 2015 guide, so it applies mainly to older MSI laptops that have both kinds of port."
+      ]
+    },
+    {
+      "h": "What Are the 3 Fallbacks When F11 Does Not Work?",
+      "body": [
+        "Each of these gets you to the USB drive without the F11 key. The first two are in the MSI BIOS, which you open with Delete at the logo. The third starts from Windows, so it works even when the keyboard is not read during start-up."
+      ],
+      "table": {
+        "caption": "Three other ways to boot from USB on an MSI",
+        "head": ["Fallback", "Where it is", "Changes the saved boot order?"],
+        "rows": [
+          ["1. Boot Override", "BIOS, Advanced Mode: Settings, Save & Exit", "No, one start-up only"],
+          ["2. Boot priority bar or Boot Option Priorities", "BIOS, top of EZ and Advanced Mode, or Settings, Boot", "Yes, until you change it back"],
+          ["3. Use a device", "Windows Advanced startup", "No, one start-up only"]
+        ]
+      }
+    },
+    {
+      "h": "Fallback 1: How Do You Use Boot Override in the MSI BIOS?",
+      "body": [
+        "Boot Override is the BIOS version of the F11 menu. Press Delete at the MSI logo to enter the BIOS, press F7 to switch from EZ Mode to Advanced Mode if needed, open Settings, then Save & Exit. MSI's manuals describe Boot Override like this: the installed bootable devices appear on this menu, and you can select one of them to be the boot device. Select the USB drive and press Enter, and the PC starts from it straight away.",
+        "Boot Override does not change the saved order, so it is the one to use for a one-time Windows or Linux install when F11 is hard to catch."
+      ]
+    },
+    {
+      "h": "Fallback 2: How Do You Change the Boot Priority on an MSI?",
+      "body": [
+        "Along the top of the MSI BIOS, in both EZ Mode and Advanced Mode, is the boot device priority bar. MSI's manuals say you can move the device icons with the mouse to change the boot priority, and that the priority runs from high to low, left to right. Drag the USB drive to the far left, press F10 to save and restart, and the PC starts from it.",
+        "The full list is under Settings, then Boot, as Boot Option Priorities (called FIXED BOOT ORDER Priorities on some boards). This change stays until you undo it, so after a Windows install, move the internal drive back to first place. If you do not, the PC can restart into the installer again. On an MSI laptop, this is the step MSI points to when the USB drive does not show up in the F11 menu."
+      ]
+    },
+    {
+      "h": "Fallback 3: How Do You Boot From USB on an MSI Using Windows?",
+      "body": [
+        "If Windows still starts, it can boot the USB drive for you. In Windows 11, open Settings, System, Recovery, and click Restart now next to Advanced startup. Or, from the sign-in screen, click the power icon and hold Shift while you click Restart. Microsoft documents both entry points to its Advanced startup menu. The [Advanced startup guide](/advanced-startup/) covers every way into that menu.",
+        "On the blue Choose an option screen, select Use a device and pick the USB drive. Microsoft lists booting from a device as UEFI only, so the option is missing if Windows was installed in legacy mode. The same menu has Troubleshoot, Advanced options, UEFI Firmware Settings, which restarts straight into the MSI BIOS where Boot Override is. [UEFI Firmware Settings](/uefi-firmware-settings/) covers that route."
+      ]
+    },
+    {
+      "h": "Why Does F11 Do Nothing? MSI Fast Boot and Fast Boot",
+      "body": [
+        "On many MSI boards, a fast boot setting is the reason. MSI's manuals for boards such as the MPG Z390 GAMING PLUS list two options under Settings, Advanced, Windows OS Configuration. MSI describes MSI Fast Boot as the fastest way to boot the system: it disables more devices to speed up boot time, beyond what the regular Fast Boot option does. When MSI Fast Boot is on, the regular Fast Boot field is fixed and cannot be changed.",
+        "MSI's manuals say that when MSI Fast Boot is enabled you can use MSI's Windows software to enter the BIOS: older manuals name the MSI FAST BOOT application, and the Z390 manual names the GO2BIOS button in [MSI Dragon Center](/msi-dragon-center/). On a current board, the Windows UEFI Firmware Settings route above works whatever MSI app you have. Once you are in the BIOS, set MSI Fast Boot to Disabled and press F10 to save.",
+        "The menu names and locations vary by board and BIOS version, as MSI's manuals note, so if you cannot find Windows OS Configuration, use the Ctrl+F search in the MSI BIOS. Our [Fast Boot guide](/fast-boot/) explains what the setting skips. If the PC will not reach Windows or the BIOS at all, clearing the CMOS resets every BIOS setting, fast boot included; see [how to clear CMOS](/how-to-clear-cmos/)."
+      ]
+    },
+    {
+      "h": "Does Windows Fast Startup Stop the MSI Boot Menu Key?",
+      "body": [
+        "It can. MSI's notebook FAQ on a Windows 10 boot problem tells you to turn off Windows fast startup, noting that some devices are not recognized well under fast boot mode. Fast Startup is a Windows setting, separate from the two fast boot options in the MSI BIOS.",
+        "MSI's steps: open Control Panel, then Hardware and Sound, then click Change what the power buttons do under Power Options. Click Change settings that are currently unavailable, clear Turn on fast startup (recommended), save the changes and restart. The [Fast Startup guide](/fast-startup/) shows the same steps for Windows 11."
+      ]
+    },
+    {
+      "h": "Why Is My USB Drive Missing From the MSI Boot Menu?",
+      "body": [
+        "First, check the boot mode. The MSI AM5 BIOS guide shows UEFI as the default mode, and a board set to UEFI only boots drives made for UEFI. The Boot Mode Select option under Settings, Boot offers UEFI or LEGACY+UEFI, and it is set automatically when the BIOS UEFI/CSM Mode is set to UEFI. For a Windows 10 or Windows 11 install, boot the drive in UEFI mode rather than turn on CSM. [What is CSM](/what-is-csm/) explains the trade-off.",
+        "Second, the drive itself. MSI's laptop guides ask for a USB drive formatted as FAT32 when making a DOS boot drive. Third, on an MSI laptop, change the boot priority as MSI suggests, because on some models the drive only appears once it is in the boot order. Fourth, turn off MSI Fast Boot, which disables devices to save time."
+      ]
+    },
+    {
+      "h": "What Else Uses a USB Drive at MSI Start-Up?",
+      "body": [
+        "Installing Windows is the most common reason to boot from USB on an MSI, and MSI's manuals use the F11 Boot Menu for exactly that. For making the drive and the full install on any brand, see [how to boot from USB](/how-to-boot-from-usb/).",
+        "BIOS updates on MSI motherboards do not need the boot menu. M-FLASH in the BIOS reads the update file from a USB drive directly, and Ctrl+F5 during POST starts it. MSI Center can also update the BIOS from Windows through its Live Update page. See [how to update MSI BIOS](/how-to-update-msi-bios/) and [MSI Center](/msi-center/) for both routes."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Pressing F12 instead of F11", "F12 is the boot menu key on Dell, Lenovo, Acer and Gigabyte, but on an MSI board F12 takes a screenshot inside the BIOS. MSI's manuals list F11 for the Boot Menu on its motherboards and laptops, and Delete for the BIOS."],
+    ["Pressing F11 once and waiting", "The window is short. MSI's laptop guides say to press F11 repeatedly, or keep tapping it once the MSI logo appears. Start tapping as soon as the screen lights up and keep going until the menu shows."],
+    ["Leaving MSI Fast Boot on", "MSI says MSI Fast Boot disables more devices to speed up start-up. If F11 and Delete stop working, reach the BIOS through Windows UEFI Firmware Settings and set MSI Fast Boot to Disabled before you try again."],
+    ["Leaving the USB drive first in the boot order", "Dragging the USB drive to the front of the boot priority bar is permanent until you change it back. A Windows install can restart into the installer again. Use F11 or Boot Override, or move the internal drive back to first when you are done."],
+    ["Choosing the non-UEFI entry", "If the USB drive appears twice in the F11 menu, pick the entry marked UEFI for Windows 10 or Windows 11."]
+  ],
+  "bottomLine": "The MSI boot menu key is F11 on MSI motherboards, MSI desktops and MSI laptops: restart, tap F11 repeatedly at the MSI logo, pick the USB drive and press Enter. Delete opens the BIOS instead. If F11 does nothing, use Boot Override under Settings, Save & Exit, drag the drive to the front of the boot priority bar, or choose Use a device in Windows Advanced startup. If the key is never read, turn off MSI Fast Boot and Windows Fast Startup.",
+  "faqs": [
+    {"q": "What is the boot menu key for MSI?", "a": "F11. MSI's motherboard manuals say to press F11 during POST to get into the Boot Menu, and its laptop guides say to press F11 repeatedly after power-on. Pick the USB drive with the arrow keys and press Enter. Delete is the key for the full BIOS setup."},
+    {"q": "What is the MSI laptop boot menu key?", "a": "F11, the same as MSI motherboards. Plug in the charger, turn the laptop on and tap F11 repeatedly until the Boot Menu appears. MSI uses this routine in its guides for installing Windows, booting recovery media and flashing the BIOS from a USB drive."},
+    {"q": "Is the MSI boot menu key F11 or F12?", "a": "F11. On MSI boards, F12 takes a screenshot inside the BIOS and saves it to a FAT or FAT32 USB drive. F12 is the boot menu key on Dell, Lenovo, Acer and Gigabyte; the boot menu key table lists other brands."},
+    {"q": "How do I boot from USB on an MSI motherboard?", "a": "Insert the USB drive, press the Restart button, tap F11 during POST, and select the USB drive in the Boot Menu. These are the steps in MSI's manuals for a Windows 11 install. If F11 is missed, press Delete and use Boot Override under Settings, Save & Exit."},
+    {"q": "Why does F11 not work on my MSI?", "a": "MSI Fast Boot is the usual cause on desktop boards, because MSI says it disables more devices to speed up start-up. Windows Fast Startup can also shorten the window. Turn off Fast Startup, or enter the BIOS from Windows and turn MSI Fast Boot off."},
+    {"q": "Where is Boot Override in the MSI BIOS?", "a": "Under Settings, then Save & Exit, in Advanced Mode. Press F7 in the BIOS to switch from EZ Mode. MSI says the installed bootable devices appear there and you can select one to be the boot device, once, without changing the saved order."},
+    {"q": "How do I change the boot order on an MSI?", "a": "Drag the drive icons in the boot device priority bar at the top of the BIOS; MSI says priority runs from high to low, left to right. Or set Boot Option Priorities under Settings, Boot. Press F10 to save and restart."},
+    {"q": "Can I boot from USB on an MSI without F11?", "a": "Yes. In Windows 11, open Settings, System, Recovery, click Restart now next to Advanced startup, then choose Use a device and pick the USB drive. Holding Shift while clicking Restart from the sign-in screen opens the same menu. Microsoft lists this option as UEFI only."}
+  ],
+  "sources": [
+    "MSI PRO B650-A WIFI user guide: Installing Windows 11 and Entering BIOS Setup",
+    "MSI AMD AM5 series BIOS user guide: EZ Mode boot device priority bar, Boot, Save & Exit and Boot Override",
+    "MSI MPG Z390 GAMING PLUS user guide (E7B51): Entering BIOS Setup, Windows OS Configuration, MSI Fast Boot and Fast Boot",
+    "MSI B450 TOMAHAWK MAX user guide (E7C02): BIOS function keys, boot device priority bar and Boot Override",
+    "MSI notebook guide: How to Use One Touch Install on the FreeDOS Platform (Install Windows OS, F11 Boot Menu)",
+    "MSI NB FAE Team: BIOS Update Instruction by DOS Tool (F11 Boot Menu, boot priority note)",
+    "MSI NB FAE Team: How to use recovery disk or USB flash drive to recover the system",
+    "MSI support: How to use MSI Burnrecovery (booting recovery media with F11)",
+    "MSI notebook FAQ 01933: I need to power ON Windows 10 twice to enter Windows (disabling fast startup)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE), entry points and Advanced startup menu"
+  ],
+  "related": ["boot-menu-key", "how-to-enter-msi-bios", "how-to-update-msi-bios", "how-to-boot-from-usb", "fast-boot", "msi-center", "advanced-startup", "fast-startup"]
+}

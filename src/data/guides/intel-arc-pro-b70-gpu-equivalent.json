@@ -1,0 +1,211 @@
+{
+  "slug": "intel-arc-pro-b70-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2027-01-01",
+  "title": "Intel Arc Pro B70 Equivalent: RTX 5060 Ti Class, 32GB Specs",
+  "h1": "Intel Arc Pro B70 GPU Equivalent",
+  "query": "intel arc pro b70",
+  "description": "The Intel Arc Pro B70 is a 32 Xe-core, 32 GB workstation card at 230 W that games roughly like an RTX 5060 Ti 16GB. Specs vs B580, B60, B50, RTX PRO 4000.",
+  "dek": "What the Intel Arc Pro B70 is, Intel's official specs, the GeForce and Radeon cards it roughly matches in games, how it lines up with the Arc B580, Arc Pro B65, B60 and B50 and NVIDIA's RTX PRO 4000, which driver it uses and who Intel builds it for.",
+  "quickAnswer": "The Intel Arc Pro B70 is the largest Battlemage (Xe2) card in Intel's lineup: 32 Xe-cores, 32 GB of GDDR6 with ECC on a 256-bit bus at 608 GB/s, PCIe 5.0 x16 and a 230 W board power on Intel's own card, launched in Q1 2026. It is a workstation card for local AI and professional apps. In games, PC Games Hardware's independent review found it roughly level with an RTX 5060 Ti 16GB and RX 9060 XT 16GB in raster, about 36 percent ahead of an Arc B580. Treat that as an approximate class.",
+  "intro": [
+    "Intel launched the Arc Pro B70 in the first quarter of 2026 as the top card in its Arc Pro B-series workstation line, above the Arc Pro B65, B60 and B50. It has 32 Xe-cores against 20 on the gaming Arc B580, and Intel sells it for AI inference, rendering and certified professional software rather than for games. There is no gaming card with the same chip, which is why people ask what the B70 is equivalent to.",
+    "This page gives Intel's specs from its product specification page and B70 datasheet, lines the card up against the rest of the Arc lineup and NVIDIA's RTX PRO 4000 on paper, and gives the closest GeForce and Radeon cards in games. The gaming match comes from PC Games Hardware's independent review, listed in the sources, and the tiers in our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/) for the other Arc cards. We have not bench-tested the B70, and every match below is approximate."
+  ],
+  "sections": [
+    {
+      "h": "Intel Arc Pro B70 Equivalents at a Glance",
+      "body": [
+        "These are the closest cards to the Arc Pro B70, as approximate classes. The gaming rows come from PC Games Hardware's May 2026 review; the Arc rows use Intel's specs and the tiers in our [Intel Arc GPU equivalents chart](/intel-arc-gpu-equivalents/). The workstation row is Intel's own projected matchup, not a benchmark."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro B70 closest equivalents, approximate",
+        "head": ["Comparison", "Closest match", "Basis"],
+        "rows": [
+          ["NVIDIA gaming, raster", "RTX 5060 Ti 16GB (roughly even)", "PC Games Hardware review, May 2026"],
+          ["AMD gaming, raster", "RX 9060 XT 16GB (B70 roughly even to a little ahead)", "PC Games Hardware review, May 2026"],
+          ["With ray tracing on", "A little below RTX 5060 Ti 16GB; ahead of RX 9060 XT 16GB in most games", "PC Games Hardware review, May 2026"],
+          ["Arc B580", "B70 about 36% faster in raster, 45% with ray tracing", "PC Games Hardware review, May 2026"],
+          ["Arc Pro B60 and B65", "Same Xe2 design with 20 Xe-cores; B70 has 12 more", "Intel specifications"],
+          ["NVIDIA workstation", "RTX PRO 4000", "Intel's own projected matchup"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Intel Arc Pro B70?",
+      "body": [
+        "Intel's specification page lists the Arc Pro B70 in the Intel Arc Pro B-Series Graphics collection, code name Battlemage, on the Xe2 microarchitecture, built on TSMC N5 and launched in Q1 2026. It has 32 Xe-cores in 8 render slices, with 32 ray tracing units, 256 XMX matrix engines and 256 Xe vector engines. Intel lists a 2280 MHz graphics clock and a 2800 MHz max dynamic clock, 22.94 TFLOPS of FP32 and 367 peak Int8 TOPS.",
+        "The memory is the headline: 32 GB of GDDR6 on a 256-bit interface with 608 GB/s of bandwidth, and Intel lists ECC memory support. The card uses a full PCI Express 5.0 x16 link, which Intel's datasheet calls Gen 5 x16 native.",
+        "Intel rates its own card at 230 W total board power and lists a 160 to 290 W range for partner designs. Its reference card is a two-slot design, 10.5 by 3.9 inches, weighing 1020 g, with one 8-pin power connector. The datasheet says outputs, connector, form factor and dimensions vary by partner, and lists support for four DisplayPort 2.1 displays; the spec page lists four displays and DP 2.1 up to UHBR 13.5."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro B70 specifications, from Intel's product specification page and B70 datasheet",
+        "head": ["Spec", "Intel Arc Pro B70"],
+        "rows": [
+          ["Architecture", "Xe2 (Battlemage), TSMC N5"],
+          ["Xe-cores", "32"],
+          ["Render slices", "8"],
+          ["Ray tracing units", "32"],
+          ["XMX engines", "256"],
+          ["Graphics clock", "2280 MHz (2800 MHz max dynamic)"],
+          ["FP32", "22.94 TFLOPS"],
+          ["GPU peak TOPS (Int8)", "367"],
+          ["Memory", "32 GB GDDR6, ECC supported"],
+          ["Memory interface and bandwidth", "256-bit, 608 GB/s"],
+          ["Total board power", "230 W Intel card; 160 to 290 W partner designs"],
+          ["PCIe", "PCI Express 5.0 x16"],
+          ["Displays", "Up to 4; DisplayPort 2.1 up to UHBR 13.5 (outputs vary by partner)"],
+          ["Media", "H.264, HEVC, AV1 and VP9 encode and decode; 2 media engines"],
+          ["APIs", "DirectX 12 Ultimate, Vulkan 1.3, OpenGL 4.6, OpenCL 3.0, oneAPI, OpenVINO"],
+          ["Intel reference card", "2 slots, 10.5 x 3.9 in, 1 x 8-pin"],
+          ["OS support", "Windows 11 and 10, Linux (Ubuntu)"],
+          ["Launch", "Q1 2026"]
+        ]
+      }
+    },
+    {
+      "h": "What GeForce Card Is the Arc Pro B70 Equivalent To?",
+      "body": [
+        "In games, the Arc Pro B70's closest GeForce card is the [RTX 5060 Ti 16GB](/gear/rtx-5060-ti-16gb/). PC Games Hardware tested the Intel reference card in more than 40 games in May 2026 and wrote that its raster performance is consistently on par with the RX 9060 XT 16GB and GeForce RTX 5060 Ti 16GB, and that it edged both on its overall raster index. In some titles, including Atomfall and Battlefield 6, the B70 was well ahead; in Anno 117 and X4 the review reported outright failures.",
+        "Ray tracing moves the match down a little. PC Games Hardware found the RTX 5060 Ti 16GB almost always stronger with ray tracing on, and its conclusion says the GeForce card holds the advantage at least in ray and path tracing. So with ray tracing, treat the B70 as a little below an RTX 5060 Ti 16GB.",
+        "The review also found the B70 almost always power-limited at 230 W except at 1080p, and less efficient than current AMD and NVIDIA cards, with about the same efficiency as the Arc B580. A single review is a narrow base, so treat RTX 5060 Ti 16GB as a class, not a precise result."
+      ]
+    },
+    {
+      "h": "What Is the Arc Pro B70 Equivalent to in AMD?",
+      "body": [
+        "On the AMD side, the closest gaming card is the [RX 9060 XT 16GB](/gear/rx-9060-xt-16gb/). PC Games Hardware's conclusion says the B70 consistently outperforms the RX 9060 XT 16GB, and with ray tracing on the Radeon card lost most of its head-to-head results against the Intel GPU. Our [AMD vs NVIDIA GPU equivalents chart](/amd-vs-nvidia-gpu-equivalents/) places the RX 9060 XT 16GB roughly even with the RTX 5060 Ti 16GB in raster, which fits the same class.",
+        "For how those two cards compare with each other, see [RTX 5060 Ti 16GB vs RX 9060 XT 16GB](/compare/rtx-5060-ti-16gb-vs-rx-9060-xt-16gb/)."
+      ]
+    },
+    {
+      "h": "Arc Pro B70 vs Arc B580: Specs Side by Side",
+      "body": [
+        "The [Arc B580](/gear/arc-b580/) is Intel's Battlemage gaming card, and the closest thing to a consumer version of the B70's design. Both use Xe2 on TSMC N5, but the B70 has 32 Xe-cores against 20, a 256-bit bus against 192-bit, 608 GB/s against 456 GB/s, 32 GB against 12 GB and a PCIe 5.0 x16 link against 4.0 x8. Intel rates the B580 at 190 W and the B70 at 230 W.",
+        "PC Games Hardware measured the B70 about 36 percent ahead of the B580 in raster and 45 percent ahead with ray tracing, and summed it up as everything a B580 can do, a B70 does significantly faster. Our chart matches the B580 to an RTX 4060 and RX 7600 XT, so the B70 sits a tier above it."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro B70 against Arc B580, Intel specifications and approximate gaming tier",
+        "head": ["", "Arc Pro B70", "Arc B580"],
+        "rows": [
+          ["Architecture", "Xe2, TSMC N5", "Xe2, TSMC N5"],
+          ["Xe-cores", "32", "20"],
+          ["Ray tracing units", "32", "20"],
+          ["XMX engines", "256", "160"],
+          ["Graphics clock", "2280 MHz", "2670 MHz"],
+          ["Memory", "32 GB GDDR6, ECC", "12 GB GDDR6"],
+          ["Bus and bandwidth", "256-bit, 608 GB/s", "192-bit, 456 GB/s"],
+          ["Peak Int8 TOPS", "367", "233"],
+          ["TBP (Intel card)", "230 W", "190 W"],
+          ["PCIe", "5.0 x16", "4.0 x8"],
+          ["Launch", "Q1 2026", "Q4 2024"],
+          ["Gaming tier, approximate", "RTX 5060 Ti 16GB, RX 9060 XT 16GB", "RTX 4060, RX 7600 XT"]
+        ]
+      }
+    },
+    {
+      "h": "Arc Pro B70 vs Arc Pro B65, B60 and B50",
+      "body": [
+        "The rest of the Arc Pro B-series uses smaller Battlemage configurations. The Arc Pro B65 and B60 have 20 Xe-cores at 2400 MHz and a 200 W TBP; the B65 keeps the B70's 32 GB on a 256-bit bus at 608 GB/s with PCIe 5.0 x16, while the B60 has 24 GB on a 192-bit bus at 456 GB/s and PCIe 5.0 x8. The Arc Pro B50 is a compact 70 W card with 16 Xe-cores and 16 GB on a 128-bit bus that needs no power connector.",
+        "Intel claims the B70 delivers up to 69 percent higher performance than the B60 across a range of workstation applications, based on SPECviewperf. That is Intel's figure, not an independent result. Our chart places the B60 in the B580 class for games and the B50 a step below the B570, with Intel comparing the B50 to NVIDIA's RTX A1000; the [RTX A1000 GPU equivalent](/rtx-a1000-gpu-equivalent/) page covers that card. Intel also added an Arc Pro B65 Super in December 2026, which its newsroom says reaches up to 91 percent of the B70's AI inference performance."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro B-series desktop cards, Intel specifications",
+        "head": ["", "Arc Pro B70", "Arc Pro B65", "Arc Pro B60", "Arc Pro B50"],
+        "rows": [
+          ["Xe-cores", "32", "20", "20", "16"],
+          ["Graphics clock", "2280 MHz", "2400 MHz", "2400 MHz", "1700 MHz"],
+          ["Memory", "32 GB GDDR6", "32 GB GDDR6", "24 GB GDDR6", "16 GB GDDR6"],
+          ["Bus and bandwidth", "256-bit, 608 GB/s", "256-bit, 608 GB/s", "192-bit, 456 GB/s", "128-bit, 224 GB/s"],
+          ["Peak Int8 TOPS", "367", "197", "197", "170"],
+          ["TBP", "230 W (160 to 290 W partner)", "200 W", "200 W (120 to 200 W)", "70 W"],
+          ["PCIe", "5.0 x16", "5.0 x16", "5.0 x8", "5.0 x8"],
+          ["Launch", "Q1 2026", "Q1 2026", "Q2 2025", "Q3 2025"]
+        ]
+      }
+    },
+    {
+      "h": "Arc Pro B70 vs NVIDIA RTX PRO 4000 (Workstation)",
+      "body": [
+        "Intel's workstation page compares the B70 with the NVIDIA RTX PRO 4000. NVIDIA lists the RTX PRO 4000 Blackwell with 24 GB of GDDR7 with ECC and 672 GB/s of bandwidth, 40 TFLOPS of peak FP32, four DisplayPort 2.1 outputs and PCIe Gen 5, in a single-slot card with a 145 W maximum power.",
+        "On paper, then, the B70 has 8 GB more memory, while the RTX PRO 4000 has more bandwidth, a much higher FP32 figure, a single-slot size and lower power. FP32 figures from different architectures are peak theoretical numbers, not benchmarks. Intel claims up to 89 percent higher token throughput than the RTX PRO 4000 for multiple users and requests on Linux with vLLM; that is Intel's own figure for one AI workload.",
+        "For gaming, NVIDIA's workstation cards are not the right yardstick; the GeForce match above is."
+      ],
+      "table": {
+        "caption": "Intel Arc Pro B70 against NVIDIA RTX PRO 4000 Blackwell, manufacturer specifications",
+        "head": ["Spec", "Intel Arc Pro B70", "NVIDIA RTX PRO 4000 Blackwell"],
+        "rows": [
+          ["Memory", "32 GB GDDR6, ECC", "24 GB GDDR7, ECC"],
+          ["Bandwidth", "608 GB/s", "672 GB/s"],
+          ["Peak FP32", "22.94 TFLOPS", "40 TFLOPS"],
+          ["Power", "230 W (Intel card)", "145 W maximum"],
+          ["Slots", "2 (Intel card)", "1"],
+          ["Display outputs", "Up to 4, DisplayPort 2.1", "4x DisplayPort 2.1"],
+          ["PCIe", "5.0 x16", "Gen 5"]
+        ]
+      }
+    },
+    {
+      "h": "Who Is the Arc Pro B70 For?",
+      "body": [
+        "Intel's datasheet headlines the B70 as for advanced AI and high-end workstations, and calls it ideal for users pushing the limits of AI, rendering and high-end creative applications. It says the card is optimized for local inferencing, scalable multi-GPU deployments and advanced software development, and that its 32 GB lets it run larger AI models at higher precision. Intel's B-series page adds that multiple cards can be combined on Linux to run models that need more than 100 GB of VRAM.",
+        "For professional software, Intel points to ISV certifications and names apps such as AutoCAD, SolidWorks, Maya, 3ds Max, Inventor, Revit, Enscape, MicroStation, Rhino, Catia, Fusion and NX across its B-series page. Intel notes that certification depends on completion by each software vendor and on the system configuration.",
+        "For gaming alone, the B70 is an expensive way to reach the RTX 5060 Ti 16GB class. Its 32 GB of [VRAM](/glossary/vram/) and ECC matter for AI models and large scenes far more than for games. Our [best graphics card under $500](/best-graphics-card-under-500/) guide covers gaming cards in that tier."
+      ]
+    },
+    {
+      "h": "Arc Pro B70 Drivers: Pro or Gaming Driver?",
+      "body": [
+        "Intel's B70 downloads page lists two Windows drivers: Intel Arc Pro Graphics, the workstation driver, and the regular Intel Arc Graphics driver. Both support Windows 10 22H2 and Windows 11. Intel's Arc Pro driver page says it installs the Intel Graphics Driver for Arc Pro Series Graphics; the latest listed at the time of writing is version 32.0.101.8976 from September 2026.",
+        "Intel's datasheet describes the split: the validated workstation pro driver is for AI, design and architectural software, and installing the consumer driver enables day-0 game drivers and gaming features such as XeSS. If you use certified CAD apps, stay on the Arc Pro driver, and check with IT if the PC is managed. For Linux, Intel lists Ubuntu support.",
+        "Our [Intel Arc drivers](/intel-arc-drivers/) page covers download and a clean install, and [Intel Graphics Software](/intel-graphics-software/) handles settings and updates. The [Arc B580 drivers](/intel-arc-b580-drivers/) page walks through the consumer driver for the gaming card, which is the package Intel lists as the gaming option for the B70."
+      ]
+    },
+    {
+      "h": "Why the Arc Pro B70 Is Not the Same as the Arc A770",
+      "body": [
+        "The Arc A770 also has 32 Xe-cores and a 256-bit bus, so the two look alike on a spec sheet. They are different generations: the A770 is first-generation Alchemist (Xe HPG) on TSMC N6 with 16 GB or 8 GB, and the B70 is Battlemage (Xe2) on TSMC N5 with 32 GB and PCIe 5.0 x16. PC Games Hardware noted that the two have the same number of FP32 ALUs, yet measured the B70 about 53 percent faster than the A770 16GB in raster, which it put down to much better utilization.",
+        "Our [Arc A770 GPU equivalent](/intel-arc-a770-gpu-equivalent/) page places the A770 16GB between an RTX 3060 and RTX 3060 Ti, well below the B70's RTX 5060 Ti 16GB class."
+      ]
+    },
+    {
+      "h": "How Do You Tell an Arc Pro B70 From a B65?",
+      "body": [
+        "Both have 32 GB of GDDR6 at 608 GB/s, so the memory size alone does not tell them apart. Check the exact name in Task Manager's Performance tab or in the Intel software; our guide on [how to check what graphics card you have](/how-to-check-what-graphics-card-i-have/) covers other ways. Intel lists device ID 0xE223 for the B70 and 0xE222 for the B65.",
+        "The B65 has 20 Xe-cores, not 32, and Intel rates it at 197 peak Int8 TOPS against 367 for the B70. Partner B70 cards can also run anywhere in Intel's 160 to 290 W range, so check the card maker's spec sheet for its power rating and connector."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Reading Intel's matchups as game results", "Intel's own comparisons for the B70 are workstation and AI figures, not game results. In games, PC Games Hardware found it at RTX 5060 Ti 16GB level."],
+    ["Treating the B70 as a 32-core A770", "Both have 32 Xe-cores, but the B70 is a newer Xe2 design with 32 GB. PC Games Hardware measured it about 53 percent faster than the A770 16GB in raster."],
+    ["Mixing up the B70 and B65", "Both carry 32 GB at 608 GB/s, but the B65 has 20 Xe-cores and 197 TOPS against 32 and 367. Check the exact model name."],
+    ["Installing the wrong driver", "The Arc Pro driver is the validated workstation driver for certified apps; Intel's consumer Arc driver adds day-0 game support. Pick the one that fits your main use."],
+    ["Quoting Intel's percentages as independent", "The 69 percent over the B60 and 89 percent over the RTX PRO 4000 are Intel's own claims for specific workloads, not independent tests."]
+  ],
+  "bottomLine": "The Intel Arc Pro B70 is a 32 Xe-core Battlemage workstation card with 32 GB of ECC GDDR6 on a 256-bit bus, PCIe 5.0 x16 and 230 W on Intel's own card. In games it lands roughly with an RTX 5060 Ti 16GB and RX 9060 XT 16GB, a little behind the RTX 5060 Ti with ray tracing, and about 36 percent ahead of an Arc B580 in raster. Intel pitches it against the RTX PRO 4000 for AI and pro apps. Use the Arc Pro driver for certified software and the Arc driver for games.",
+  "faqs": [
+    {"q": "What is the Intel Arc Pro B70 equivalent to?", "a": "In games, roughly an RTX 5060 Ti 16GB or RX 9060 XT 16GB, based on PC Games Hardware's May 2026 review. With ray tracing on, the RTX 5060 Ti is a little stronger. For workstation and AI use, Intel pitches it against NVIDIA's RTX PRO 4000."},
+    {"q": "How many Xe-cores does the Arc Pro B70 have?", "a": "32 Xe2 cores in 8 render slices, with 32 ray tracing units and 256 XMX engines, per Intel's specifications. The Arc Pro B65 and B60 have 20, the B50 has 16 and the gaming Arc B580 has 20."},
+    {"q": "How much memory does the Arc Pro B70 have?", "a": "32 GB of GDDR6 on a 256-bit bus with 608 GB/s of bandwidth, and Intel lists ECC memory support. The Arc Pro B65 has the same 32 GB, the B60 has 24 GB and the B50 has 16 GB."},
+    {"q": "How much power does the Arc Pro B70 use?", "a": "Intel rates its own B70 card at 230 W total board power, with one 8-pin connector. Partner cards can range from 160 to 290 W, so check the card maker's spec sheet for the connector and power supply advice."},
+    {"q": "Is the Arc Pro B70 faster than the Arc B580?", "a": "Yes. PC Games Hardware measured it about 36 percent faster in raster games and 45 percent faster with ray tracing. It has 32 Xe-cores against 20, a 256-bit bus against 192-bit, and 32 GB against 12 GB."},
+    {"q": "Can the Arc Pro B70 play games?", "a": "Yes. Intel's datasheet says installing the consumer Arc driver enables day-0 game drivers and XeSS. PC Games Hardware found it roughly level with an RTX 5060 Ti 16GB, though Anno 117 and X4 failed in its testing. It is a workstation card first."},
+    {"q": "Which driver does the Arc Pro B70 use?", "a": "Intel lists two Windows drivers for it: Intel Arc Pro Graphics, the validated workstation driver for certified apps, and the regular Intel Arc Graphics driver for games. Both support Windows 10 22H2 and Windows 11, and Intel lists Ubuntu Linux support."},
+    {"q": "When did the Intel Arc Pro B70 launch?", "a": "Intel's specification page lists a Q1 2026 launch for the Arc Pro B70, the same quarter as the Arc Pro B65. The Arc Pro B60 launched in Q2 2025 and the B50 in Q3 2025."}
+  ],
+  "sources": [
+    "Intel Arc Pro B70 Graphics specifications (Intel ARK, intel.com, product 245797) and downloads page",
+    "Intel Arc Pro B70 GPU datasheet, version 1.0 (intel.com PDF, datasheet-b70-gpu)",
+    "Intel Arc Pro B-Series Graphics workstation product page (intel.com)",
+    "Intel Arc Pro B65, Arc Pro B60, Arc Pro B50 and Arc B580 Graphics specifications (Intel ARK)",
+    "Intel newsroom: Intel Launches New Intel Arc Pro B65 Super Workstation Graphics (December 2026)",
+    "Intel Arc Pro Graphics Windows driver download page (intel.com, ID 741626)",
+    "NVIDIA RTX PRO 4000 Blackwell product page (nvidia.com)",
+    "PC Games Hardware: Arc Pro B70 Review with 40+ gaming benchmarks, Raffael Vötter (May 2026), pages 1 to 3 and conclusion"
+  ],
+  "products": ["arc-b580", "rtx-5060-ti-16gb", "rx-9060-xt-16gb"],
+  "related": ["intel-arc-gpu-equivalents", "intel-arc-a770-gpu-equivalent", "intel-arc-b580-drivers", "rtx-a1000-gpu-equivalent", "intel-graphics-software", "intel-arc-drivers", "amd-vs-nvidia-gpu-equivalents"]
+}
