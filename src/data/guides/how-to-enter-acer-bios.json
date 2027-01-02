@@ -1,0 +1,287 @@
+{
+  "slug": "how-to-enter-acer-bios",
+  "published": "2027-01-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Acer BIOS Key: Press F2 at the Logo, or 2 Ways From Windows",
+  "h1": "How to Enter the BIOS on an Acer Laptop or All-in-One",
+  "query": "acer bios key",
+  "description": "The Acer BIOS key is F2: press it while the Acer logo shows at power-on. Or restart into UEFI Firmware Settings from Windows. Tabs, F9, F10 and fixes.",
+  "dek": "The key Acer's own manuals give for the BIOS, the tabs you will see, how to load defaults and save, the Windows route that needs no key, and what to do when F2 does nothing.",
+  "quickAnswer": "The Acer BIOS key is F2. Turn the Acer on and press F2 while the Acer logo is displayed; Acer's service guides say you can press it continuously from the moment you press the power button. Inside, F9 loads setup defaults and F10 saves and exits. If F2 keeps missing, open Windows Advanced startup and choose UEFI Firmware Settings, or run shutdown /r /fw /t 0.",
+  "intro": [
+    "This page covers how to get into the BIOS (Acer calls it the BIOS utility or BIOS Setup Utility) on Acer laptops such as the Aspire, Swift and Nitro, and on Aspire all-in-ones. The key, the tab names and the shortcuts come from Acer's own user manuals and Lifecycle Extension Guides, listed under sources, and the Windows route comes from Microsoft's documentation.",
+    "It also covers what each BIOS tab holds, the supervisor password, how to load defaults and save, and what to try when F2 does nothing. If you only need to boot a USB drive once, the [Acer boot menu key](/acer-boot-menu-key/) page covers F12 and the setting that switches it on."
+  ],
+  "stepsHeading": "How to Enter the Acer BIOS With the F2 Key, Step by Step",
+  "steps": [
+    {
+      "h": "Step 1: Turn the Acer off",
+      "body": [
+        "Start from off. Acer's Lifecycle Extension Guide for the Aspire A16-51GM describes pressing F2 when the computer is powered on by pressing the power button, so shut the PC down from the Start menu, or hold the power button if Windows is frozen. Save your work first."
+      ]
+    },
+    {
+      "h": "Step 2: Press the power button and start tapping F2",
+      "body": [
+        "Press the power button, then press F2 repeatedly. Acer's user manuals for the Aspire 16 AI, Nitro 5, Swift Edge and Aspire all-in-ones all say to press F2 while the computer logo is displayed. The A16-51GM guide says to press F2 continuously from power-on, so there is no harm in starting before the logo appears and keeping going until the BIOS opens."
+      ]
+    },
+    {
+      "h": "Step 3: Watch for the F2 prompt at the bottom of the screen",
+      "body": [
+        "Some recent Acer laptops show a prompt. Acer's guide for the 2025 Aspire A14-61M and A14-A71M says to press F2 during POST (the power-on self-test) when prompted at the bottom of the screen. If Windows starts loading instead, you missed the window: shut down and try again, or use the Windows method further down."
+      ]
+    },
+    {
+      "h": "Step 4: Enter the supervisor password if asked",
+      "body": [
+        "If a Supervisor Password has been set, a password prompt appears when you enter the BIOS utility. Type it and press Enter. Acer's manuals say you get three tries; after that the system halts, and you hold the power button for four seconds to shut down and start again."
+      ]
+    },
+    {
+      "h": "Step 5: Find the full menus, then save with F10",
+      "body": [
+        "Most Acer BIOS screens open with the tabs already showing. On the A14-61M, Acer's guide says to press F1 to enter the Advanced Settings page, which holds the six tabs: Information, Main, Advanced, Security, Boot and Exit. Use the arrow keys to move, make your change, then press F10 to save and exit. Acer's manuals say to select F10 to properly save and exit the BIOS utility when you are done."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Acer BIOS Key?",
+      "body": [
+        "F2. Every Acer user manual and service guide read for this page gives F2 for the BIOS: the Aspire 16 AI (2025), Nitro 5 (2022), Swift Edge (2022), Aspire 3 A315-23 (2021) and the Aspire all-in-one manual (2021), plus the Lifecycle Extension Guides for the Aspire A16-51GM and Aspire A14-61M. The manuals say to press F2 while the computer logo is being displayed; the service guides say to press it continuously after pressing the power button, or when prompted during POST.",
+        "F2 is not the only key that matters on an Acer. F12 opens the one-time boot menu, but only after F12 Boot Menu is switched on in the BIOS; on the A14-61M the default is Disabled. Inside the BIOS, Acer's guides list F9 for setup defaults and F10 to save and exit."
+      ],
+      "table": {
+        "caption": "Acer BIOS keys, from Acer user manuals and Lifecycle Extension Guides",
+        "head": [
+          "Key",
+          "What it does on an Acer",
+          "When to press it"
+        ],
+        "rows": [
+          [
+            "F2",
+            "Opens the BIOS utility",
+            "While the Acer logo is displayed, or continuously from power-on"
+          ],
+          [
+            "F12",
+            "Opens the boot menu (after F12 Boot Menu is Enabled)",
+            "Continuously at power-on"
+          ],
+          [
+            "F1",
+            "Opens the Advanced Settings page on the Aspire A14-61M",
+            "Inside the BIOS"
+          ],
+          [
+            "F9",
+            "Loads setup defaults",
+            "Inside the BIOS"
+          ],
+          [
+            "F10",
+            "Saves changes and exits",
+            "Inside the BIOS"
+          ],
+          [
+            "Esc",
+            "Exits; asks whether to save first",
+            "Inside the BIOS"
+          ],
+          [
+            "F5 / F6",
+            "Change a value or move a boot device",
+            "Inside the BIOS"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enter the BIOS on an Acer Aspire, Swift or Nitro Laptop?",
+      "body": [
+        "The same way on all three: power on and press F2 at the Acer logo. Acer's Nitro 5, Swift Edge, Aspire 3 and Aspire 16 AI manuals use the same wording, and their troubleshooting tables also tell you to press F2 during POST to enter the BIOS utility when the PC reports an equipment configuration error or a memory size mismatch.",
+        "Watch the function keys. The Aspire 16 AI and Swift Edge manuals describe a Function key behavior setting on the BIOS Main menu that decides whether the top row sends F1 to F12 or media functions, and the Aspire 16 AI manual says Fn+Esc (FnLock) swaps the two. Acer's manuals simply say to press F2 at start-up and do not mention Fn there.",
+        "On the 2025 Aspire A14-61M, Acer's guide adds two details: an F2 prompt appears at the bottom of the screen during POST, and F1 opens the Advanced Settings page with the full set of tabs. The same guide describes touch navigation on touchscreen models, where you tap an option and scroll with a finger."
+      ]
+    },
+    {
+      "h": "What Is the BIOS Key on an Acer All-in-One or Desktop?",
+      "body": [
+        "On Acer Aspire all-in-ones it is F2, the same as the laptops. Acer's Aspire All-in-one Computer user's manual says to press F2 while the computer logo is being displayed, select Boot to set the boot sequence, select Security to set a Supervisor Password, and select F10 to save and exit.",
+        "None of the Acer manuals read for this page cover Acer desktop towers or Veriton business PCs, so we cannot confirm their key from an Acer source. Our [how to enter BIOS](/how-to-enter-bios/) page lists Delete for Acer desktops. On a tower, try F2 first, then Delete, and check the user manual for your exact model: Acer's manuals point you to the Acer support site, where you search for your model under Drivers and Manuals. The Windows route below works on any Acer that boots Windows in UEFI mode."
+      ]
+    },
+    {
+      "h": "What Are the Tabs in the Acer BIOS?",
+      "body": [
+        "Acer's Lifecycle Extension Guides for the Aspire A16-51GM and A14-61M list six tabs: Information, Main, Advanced, Security, Boot and Exit. Acer notes that the screens are for reference and values differ by model, so your BIOS may show fewer items than the table below. Acer's guides also warn that incorrect BIOS settings can make the PC malfunction, and that you should back up important data before changing anything."
+      ],
+      "table": {
+        "caption": "Acer BIOS tabs and what Acer's guides say they hold",
+        "head": [
+          "Tab",
+          "What it holds"
+        ],
+        "rows": [
+          [
+            "Information",
+            "CPU, BIOS version, storage, memory, serial number and product name; on the A14-61M also battery manufacture date and cycle count"
+          ],
+          [
+            "Main",
+            "System time and date, Network Boot, F12 Boot Menu, Function key behavior, D2D Recovery, Fast Boot, Display Language"
+          ],
+          [
+            "Advanced",
+            "Model-dependent: Intel VTX and VTD on the A16-51GM, Storage Device Configuration on the A14-61M"
+          ],
+          [
+            "Security",
+            "Supervisor and User passwords, Password on Boot, TPM state, Secure Boot Mode and Secure Boot keys"
+          ],
+          [
+            "Boot",
+            "Boot Mode, Secure Boot and Boot priority order"
+          ],
+          [
+            "Exit",
+            "Exit Saving Changes, Exit Discarding Changes, Save & Shutdown, Load Setup Defaults"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Enter the Acer BIOS From Windows 11 or Windows 10?",
+      "body": [
+        "Use Advanced startup, which needs no key press. Microsoft's steps for Windows 11: open Settings, select System, then Recovery, and select Restart now next to Advanced startup. In Windows 10 the same button is under Update and Security, then Recovery. You can also hold Shift while you select Power, then Restart. On the Choose an option screen, select Troubleshoot, then Advanced options, then UEFI Firmware Settings, and select Restart. Microsoft says the device then restarts and takes you to the UEFI firmware settings screen, which on an Acer is the BIOS utility.",
+        "A command does the same in one step. Open Terminal or Command Prompt and run shutdown /r /fw /t 0. Microsoft's shutdown reference says /fw, combined with a shutdown option, causes the next restart to go to the firmware user interface; /r restarts the computer and /t 0 sets the time-out to zero seconds.",
+        "Microsoft's Windows RE reference lists the firmware menu in Advanced startup as UEFI only. If UEFI Firmware Settings is missing from the list, use F2 at power-on instead. Our [UEFI Firmware Settings guide](/uefi-firmware-settings/) covers that case in more detail."
+      ]
+    },
+    {
+      "h": "Why Doesn't F2 Work on My Acer?",
+      "body": [
+        "Usually it is timing. Work through these in order; the last one works on any Acer that still starts Windows in UEFI mode."
+      ],
+      "list": [
+        "Start tapping F2 as soon as you press the power button and keep going. Acer's A16-51GM guide says to press F2 continuously from power-on, not once after the logo has been up for a while.",
+        "Turn off Fast Startup, then shut down and try again. Acer's manuals note that the computer uses Fast startup to start quickly, and Microsoft describes fast startup as loading a saved hiberfile instead of running a full boot, noting that with faster boot times, interrupting boot with key presses becomes impractical. Acer's steps are below, and our [Fast Startup guide](/fast-startup/) explains the trade-offs.",
+        "Try Fn+F2 if the top row is set to media keys, or press Fn+Esc on models with FnLock, as described in the Aspire 16 AI manual.",
+        "On an Acer desktop tower, try Delete as well as F2, since the Acer manuals read for this page do not confirm the tower key.",
+        "Skip the key. Use Windows Advanced startup and UEFI Firmware Settings, or run shutdown /r /fw /t 0, as shown above."
+      ]
+    },
+    {
+      "h": "How Do You Turn Off Fast Startup on an Acer?",
+      "body": [
+        "Acer gives the same five steps in its Nitro 5, Aspire 16 AI and all-in-one manuals. Press the Windows key or select Start and search for Choose a power plan. Select Choose what the power buttons do, then Change settings that are currently unavailable. Scroll down and clear Turn on fast startup, then select Save changes.",
+        "Acer notes two side effects: with Fast startup off, the computer takes longer to start from Sleep, and it will not start if it receives an instruction to start over a network (Wake on LAN). Acer lists Fast startup under saving power, because it uses a small amount of power to check for signals to start. Once you have made your BIOS change, you can turn it back on the same way."
+      ]
+    },
+    {
+      "h": "How Do You Reset the Acer BIOS to Defaults and Save Changes?",
+      "body": [
+        "Press F9 to load setup defaults, or open the Exit tab and choose Load Setup Defaults. Acer's A14-61M guide lists F9 for default settings and shows Setup Defaults[F9] and Exit[F10] across the top of every BIOS screen. Then press F10 and choose to save and exit.",
+        "The Exit tab gives four choices in Acer's guides: Exit Saving Changes, Exit Discarding Changes, Save & Shutdown, and Load Setup Defaults. Esc also leaves the BIOS; the A16-51GM guide says it asks whether to save your changes first. Loading defaults also resets settings you chose yourself, so check the Main tab again before you save.",
+        "One setting to check before a factory restore: Acer's manuals say that if there is a D2D Recovery setting in Main, make sure it is Enabled, then exit the BIOS and save changes before running the restore.",
+        "On desktop motherboards, a Clear CMOS jumper or button resets the firmware when setup will not open; see [how to clear CMOS](/how-to-clear-cmos/). The Acer laptop guides read for this page do not give a Clear CMOS procedure; for a CMOS battery or checksum error, the A16-51GM guide says to contact your dealer or an authorized service center."
+      ]
+    },
+    {
+      "h": "What About the Acer Supervisor Password?",
+      "body": [
+        "Acer's manuals describe three BIOS passwords. The Supervisor Password prevents unauthorized entry into the BIOS utility: once set, you must enter it to get in. The User Password and Password on Boot protect the computer itself at start-up. Acer's A14-61M guide adds that the Supervisor Password controls access to the whole setup utility and can be used to boot up when Password on Boot is enabled.",
+        "To set one, open the Security tab, choose Set Supervisor Password, type the new password twice, select SAVE, and then press F10 and choose SAVE & EXIT. The A14-61M guide says passwords are not case sensitive and can be up to 12 letters and numbers. To remove one, choose Set Supervisor Password again, enter the old password and select CLEAN.",
+        "Do not lose it. Acer's manuals say that if you forget your Supervisor Password, you should get in touch with your dealer or an authorized service center, and the A14-61M guide says resetting a BIOS password may require the computer to be returned to the dealer. If Password on Boot is enabled, the same guide says the BIOS password can only be cleared through Acer's Crisis Disk Recovery procedure. Write it down and keep it away from the laptop."
+      ]
+    },
+    {
+      "h": "How Do Other Brands Compare?",
+      "body": [
+        "The Windows Advanced startup route is the same on every brand; the key differs. Lenovo uses F1 on ThinkPad and F2 on IdeaPad, Yoga and Legion: see [how to enter Lenovo BIOS](/how-to-enter-lenovo-bios/). HP uses F10, or Esc and then F10: see [how to enter HP BIOS](/how-to-enter-hp-bios/). Dell uses F2, like Acer: see [how to enter Dell BIOS](/how-to-enter-dell-bios/). For a full list by brand, including desktop motherboards, see [how to enter BIOS](/how-to-enter-bios/)."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Pressing F12 to get into the BIOS",
+      "F12 is the Acer boot menu key, and on many models it does nothing until F12 Boot Menu is Enabled on the Main tab. F2 is the BIOS key. Use F2 to open the BIOS, and switch F12 Boot Menu on there if you want the boot menu later."
+    ],
+    [
+      "Pressing F2 once, too late",
+      "Acer's service guide says to press F2 continuously from power-on. One press after the logo has been up for a while often misses the window. Start tapping as soon as you press the power button and keep going until the BIOS opens."
+    ],
+    [
+      "Leaving without saving",
+      "Exit Discarding Changes, Esc followed by the wrong choice, or holding the power button inside the BIOS all throw your change away. Press F10 and confirm, or choose Exit Saving Changes on the Exit tab. Save & Shutdown also keeps the change if you want the PC off afterwards."
+    ],
+    [
+      "Setting a supervisor password you might forget",
+      "Acer says a forgotten Supervisor Password means contacting your dealer or an authorized service center, and resetting it may require returning the computer. Only set one if you need it, write it down, and store it somewhere safe away from the PC, not on a note stuck to the laptop."
+    ],
+    [
+      "Loading defaults without checking your own settings",
+      "F9 or Load Setup Defaults resets every setup item, including ones you changed. Check the Main tab, and Boot Mode and Secure Boot on the Boot tab, before you press F10 to save, or you may need to switch F12 back on before your next USB boot."
+    ]
+  ],
+  "bottomLine": "The Acer BIOS key is F2. Turn the Acer on and press F2 continuously from the moment you press the power button, or while the Acer logo is displayed, as Acer's manuals put it. On recent models such as the Aspire A14-61M, press F1 to reach the Advanced Settings page with all six tabs. Inside, F9 loads setup defaults and F10 saves and exits. If F2 keeps missing, turn off Fast Startup and try again, or use Windows Advanced startup and UEFI Firmware Settings, or run shutdown /r /fw /t 0.",
+  "faqs": [
+    {
+      "q": "What is the Acer BIOS key?",
+      "a": "F2. Acer's user manuals say to press F2 while the computer logo is displayed, and its service guides say you can press it continuously after pressing the power button. It is the same on Aspire, Swift and Nitro laptops and on Aspire all-in-ones."
+    },
+    {
+      "q": "How do I enter the BIOS on an Acer laptop with Windows 11?",
+      "a": "Open Settings, System, Recovery and select Restart now next to Advanced startup. Then choose Troubleshoot, Advanced options, UEFI Firmware Settings and Restart. Running shutdown /r /fw /t 0 in Terminal does the same in one step. Both need a PC that boots in UEFI mode."
+    },
+    {
+      "q": "Is the Acer BIOS key F2 or F12?",
+      "a": "F2 opens the BIOS. F12 opens the one-time boot menu, and only after you enable F12 Boot Menu on the BIOS Main tab. Acer's A14-61M guide lists F12 Boot Menu as Disabled by default."
+    },
+    {
+      "q": "Why can't I get into the BIOS on my Acer?",
+      "a": "Usually timing. Press F2 continuously from the moment you press the power button. If that fails, turn off Fast Startup and try again, or restart into UEFI Firmware Settings from Windows Advanced startup."
+    },
+    {
+      "q": "What is the Acer desktop BIOS key?",
+      "a": "Acer's all-in-one manual gives F2. The Acer manuals read for this page do not cover Acer towers or Veriton PCs, so try F2 first, then Delete, and check your model's user manual on Acer's support site. Windows Advanced startup works on any UEFI Acer."
+    },
+    {
+      "q": "How do I reset my Acer BIOS to default settings?",
+      "a": "Press F9 inside the BIOS, or open the Exit tab and choose Load Setup Defaults. Then press F10 and confirm to save and exit. Loading defaults also resets settings you changed, so check the Main tab before saving."
+    },
+    {
+      "q": "What if I forgot my Acer BIOS supervisor password?",
+      "a": "Acer says to contact your dealer or an authorized service center. Its A14-61M guide says resetting a BIOS password may require returning the computer to the dealer, and that with Password on Boot enabled it can only be cleared through Acer's Crisis Disk Recovery procedure."
+    },
+    {
+      "q": "What tabs are in the Acer BIOS?",
+      "a": "Acer's service guides list six: Information, Main, Advanced, Security, Boot and Exit. Main holds F12 Boot Menu, Function key behavior and D2D Recovery; Security holds passwords and Secure Boot keys; Boot holds Boot Mode, Secure Boot and boot priority order."
+    }
+  ],
+  "sources": [
+    "Acer Aspire A16-51GM Lifecycle Extension Guide, on Acer's global-download.acer.com server (press F2 continuously at power-on; six tabs Information, Main, Advanced, Security, Boot, Exit; Esc asks to save; F10 save and exit; Main, Advanced, Security, Boot and Exit tables; CMOS battery and checksum errors)",
+    "Acer Aspire A14-61M, A14-61MT, A14-A71M, A14-A71MT Lifecycle Extension Guide, 2025, on Acer's global-download.acer.com server (F2 during POST when prompted, F1 for the Advanced Settings page, F9 defaults, F10 save, F5 and F6, touch navigation, Information, Main, Security, Boot and Exit tabs, setting, changing and removing passwords, password reset and Crisis Disk Recovery)",
+    "Acer Aspire 16 AI user's manual (A16-52M, A16-52MT, A16-61M, A16-61MT), June 2025, on Acer's global-download.acer.com server (F2 while the logo is displayed, Boot and Security, Supervisor Password, F10, Function key behavior, Fn+Esc FnLock, Disable Fast startup, D2D Recovery)",
+    "Acer Nitro 5 user's manual (AN515-44, AN515-55, AN517-52), January 2022, on Acer's global-download.acer.com server (BIOS utility with F2, passwords and three attempts, F10, Disable Fast startup steps, F2 during POST in troubleshooting)",
+    "Acer Swift Edge user's manual (SFA16-41), July 2022, and Aspire user's manual (A115-22, A315-23), April 2021, on Acer's global-download.acer.com server (F2 while the logo is displayed, Function key behavior, Boot sequence, Supervisor Password, F10)",
+    "Acer Aspire All-in-one Computer user's manual (non-touch), October 2021, on Acer's global-download.acer.com server (F2 while the logo is displayed, Boot sequence, Supervisor Password, F10, Disable Fast startup steps)",
+    "Microsoft support: Windows Recovery Environment (Advanced startup in Settings for Windows 11 and 10, Shift and Restart, UEFI Firmware Settings) and Enable Secure Boot on Your PC (Troubleshoot, Advanced options, UEFI Firmware Settings, Restart)",
+    "Microsoft Learn: Windows Recovery Environment (Windows RE) technical reference (Advanced startup entry points, firmware menu UEFI only)",
+    "Microsoft Learn: shutdown command reference (/r, /t and /fw options) and Delivering a great startup and shutdown experience (fast startup and the hiberfile, boot key presses impractical with fast boot times)"
+  ],
+  "related": [
+    "acer-boot-menu-key",
+    "how-to-enter-bios",
+    "uefi-firmware-settings",
+    "fast-startup",
+    "how-to-clear-cmos",
+    "how-to-enter-lenovo-bios",
+    "how-to-enter-hp-bios",
+    "how-to-enter-dell-bios"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "rtx-2070-drivers",
+  "published": "2027-01-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "graphics-cards",
+  "title": "RTX 2070 Drivers: 4 NVIDIA Menus for Desktop, SUPER and Laptop",
+  "h1": "RTX 2070 Drivers: Latest NVIDIA Game Ready and Studio Downloads",
+  "query": "rtx 2070 drivers",
+  "description": "The newest RTX 2070 driver is 621.47 from 1 Dec 2026, as Game Ready and Studio, for Windows 10 and 11. Menus for desktop, SUPER and laptop, install, rollback.",
+  "dek": "The current Game Ready and Studio driver versions NVIDIA lists for the desktop RTX 2070 and RTX 2070 SUPER and for RTX 2070 laptops, the exact driver search menus for each, supported Windows versions, the NVIDIA App, laptop maker drivers, clean installs and rollback.",
+  "quickAnswer": "At the time of writing, NVIDIA's newest driver for every RTX 2070 model is version 621.47, released 1 December 2026, available as both a Game Ready Driver and a Studio Driver for Windows 11 and 64-bit Windows 10. To get it, open NVIDIA's Manual Driver Search, choose GeForce, then GeForce RTX 20 Series and GeForce RTX 2070 or GeForce RTX 2070 SUPER for a desktop card, or GeForce RTX 20 Series (Notebooks) and GeForce RTX 2070 or RTX 2070 SUPER for a laptop. Pick Game Ready or Studio, download the 1.04 GB installer and restart. The NVIDIA App supports RTX 20 Series GPUs and can install updates for you.",
+  "intro": [
+    "The GeForce RTX 2070 launched with NVIDIA's first RTX generation, and the faster RTX 2070 SUPER followed; both also appear in NVIDIA's list of laptop GPUs. All are Turing chips, and NVIDIA's current Release 620 drivers still list the desktop RTX 2070 and RTX 2070 SUPER as supported products, so these cards get the same Game Ready and Studio releases as NVIDIA's newest GPUs. The catch is that desktop and laptop RTX 20 cards sit in two different series in NVIDIA's driver search, and each leads to its own installer.",
+    "Below are the current version numbers and dates from NVIDIA's driver lookup, the menu choices for each RTX 2070 model, Windows support, Game Ready vs Studio, the NVIDIA App, the laptop maker question, and how NVIDIA says to clean install and roll back. Versions and dates were read from NVIDIA's lookup on 2 January 2027, and NVIDIA ships new drivers often. The matching pages for the neighboring cards are [RTX 2060 drivers](/rtx-2060-drivers/) and [RTX 3070 drivers](/rtx-3070-drivers/)."
+  ],
+  "stepsHeading": "How to Download and Install an RTX 2070 Driver From NVIDIA",
+  "steps": [
+    {
+      "h": "Confirm which RTX 2070 you have",
+      "body": [
+        "Right-click Start, open Device Manager and expand Display adapters. A name ending in SUPER means you have the RTX 2070 SUPER. If the PC is a laptop, you will use the notebook menu whatever the exact name says. Our [how to check what graphics card I have](/how-to-check-what-graphics-card-i-have/) guide shows other ways to read the model."
+      ]
+    },
+    {
+      "h": "Set Product Type, Series and Product",
+      "body": [
+        "Open the Drivers page on nvidia.com and scroll to Manual Driver Search. Set Product Type to GeForce. For a desktop card, set Product Series to GeForce RTX 20 Series and Product to GeForce RTX 2070 or GeForce RTX 2070 SUPER. For a laptop, set Product Series to GeForce RTX 20 Series (Notebooks) and Product to GeForce RTX 2070 or GeForce RTX 2070 SUPER."
+      ]
+    },
+    {
+      "h": "Choose Windows, driver type and download type",
+      "body": [
+        "Under Operating System choose Windows 11 or Windows 10 64-bit, then your language. Leave Windows Driver Type on DCH; the current RTX 2070 downloads are DCH packages. Download Type offers All, Game Ready Driver and Studio Driver. Pick Game Ready if the PC is mainly for games or Studio if it is mainly for creative software, then click Find Drivers."
+      ]
+    },
+    {
+      "h": "Download and run the installer",
+      "body": [
+        "Download the top result. At the time of writing, that was version 621.47 from 1 December 2026, with a listed size of 1.04 GB for both the Game Ready and Studio files. NVIDIA's release notes say to allow about 1.5 times the download size in free disk space for extracted and temporary files. Run the file, click OK to accept the default extraction folder or choose another, and the NVIDIA Installer starts on its own. Click Agree and Continue at the license agreement and follow the prompts."
+      ]
+    },
+    {
+      "h": "Restart and check the result",
+      "body": [
+        "Restart if the installer asks. Open Device Manager again and confirm the RTX 2070 is listed under Display adapters with no yellow warning icon. Later updates can come from the NVIDIA App or from repeating the manual search; our [how to update NVIDIA drivers](/how-to-update-nvidia-drivers/) guide covers every route, and [how to update your graphics driver](/how-to-update-graphics-driver/) covers Windows Update and other brands too."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What Is the Latest RTX 2070 Driver?",
+      "body": [
+        "Version 621.47, released 1 December 2026, at the time of writing. NVIDIA's lookup returned it as the newest Game Ready Driver and the newest Studio Driver for all four RTX 2070 products: GeForce RTX 2070 and RTX 2070 SUPER in the desktop series, and GeForce RTX 2070 and RTX 2070 SUPER in the notebook series. It listed the same results for Windows 11 and Windows 10 64-bit.",
+        "Game Ready releases come a little more often than Studio releases. In the lookup, 621.01, 617.14 and 616.64 were Game Ready only, while the other recent versions came in both types. NVIDIA's release notes for 621.47 say this Game Ready driver adds support for Path of Exile 2, Rayman Legends Retold and Assetto Corsa EVO, and the Studio notes list updates for creative apps including Autodesk Maya 2027.3, Autodesk 3ds Max 2027.3 and Adobe Premiere Pro."
+      ],
+      "table": {
+        "caption": "Recent RTX 2070 drivers in NVIDIA's lookup (read 2 January 2027)",
+        "head": ["Version", "Release date", "Game Ready", "Studio"],
+        "rows": [
+          ["621.47", "1 December 2026", "Yes", "Yes"],
+          ["621.40", "24 November 2026", "Yes", "Yes"],
+          ["621.14", "4 November 2026", "Yes", "Yes"],
+          ["621.01", "21 October 2026", "Yes", "No"],
+          ["617.42", "6 October 2026", "Yes", "Yes"],
+          ["617.14", "22 September 2026", "Yes", "No"],
+          ["616.92", "9 September 2026", "Yes", "Yes"],
+          ["616.64", "3 September 2026", "Yes", "No"],
+          ["616.56", "26 August 2026", "Yes", "Yes"],
+          ["610.88", "28 July 2026", "Yes", "Yes"]
+        ]
+      }
+    },
+    {
+      "h": "Which NVIDIA Driver Search Settings Match Your RTX 2070?",
+      "body": [
+        "At the time of writing, the desktop GeForce RTX 20 Series menu listed seven products, from the RTX 2080 Ti down to the RTX 2060, including GeForce RTX 2070 SUPER and GeForce RTX 2070. The GeForce RTX 20 Series (Notebooks) menu listed the RTX 2080 SUPER, RTX 2080, RTX 2070 SUPER, RTX 2070, RTX 2060 and RTX 2050. Neither menu has a separate RTX 2070 Max-Q entry, and the laptop entries carry no Laptop GPU label.",
+        "The two series lead to different installers. The desktop Game Ready file was named 621.47-desktop-win10-win11-64bit-international-dch-whql.exe and the notebook file 621.47-notebook-win10-win11-64bit-international-dch-whql.exe; the Studio files add nsd to the name. If you see desktop in the file name on a laptop, or notebook on a desktop, go back and change the Product Series. When a combination has no match, NVIDIA's page shows No Drivers Found and asks you to select a different combination."
+      ],
+      "table": {
+        "caption": "NVIDIA driver search settings for each GeForce RTX 2070 model",
+        "head": ["Your GPU", "Product Type", "Product Series", "Product"],
+        "rows": [
+          ["RTX 2070 (desktop)", "GeForce", "GeForce RTX 20 Series", "GeForce RTX 2070"],
+          ["RTX 2070 SUPER (desktop)", "GeForce", "GeForce RTX 20 Series", "GeForce RTX 2070 SUPER"],
+          ["RTX 2070 laptop", "GeForce", "GeForce RTX 20 Series (Notebooks)", "GeForce RTX 2070"],
+          ["RTX 2070 SUPER laptop", "GeForce", "GeForce RTX 20 Series (Notebooks)", "GeForce RTX 2070 SUPER"]
+        ]
+      }
+    },
+    {
+      "h": "Do the RTX 2070 and RTX 2070 SUPER Use the Same Driver?",
+      "body": [
+        "Yes, on the desktop. NVIDIA's 621.47 release notes list the GeForce RTX 2070 and RTX 2070 SUPER as separate supported desktop products, and the driver search returned the same desktop Game Ready and Studio files for both. NVIDIA's RTX 20 Series spec comparison marks Game Ready Drivers, NVIDIA Studio Drivers and the NVIDIA App as supported on both cards.",
+        "The differences are in the hardware. NVIDIA lists the RTX 2070 SUPER with 2560 CUDA cores, a 1.77 GHz boost clock, 215 W graphics card power and a 650 W minimum system power, and the RTX 2070 with 2304 CUDA cores, a 1.71 GHz boost clock, 185 W and 550 W. Both have 8 GB of GDDR6 on a 256-bit interface. Swapping one card for the other needs nothing more than the current driver. To see how these cards compare with current GPUs, see our [old NVIDIA GPU equivalents](/old-nvidia-gpu-equivalents/) chart."
+      ],
+      "table": {
+        "caption": "Desktop GeForce RTX 2070 and RTX 2070 SUPER, from NVIDIA's RTX 20 Series specs",
+        "head": ["", "RTX 2070", "RTX 2070 SUPER"],
+        "rows": [
+          ["CUDA cores", "2304", "2560"],
+          ["Boost / base clock", "1.71 / 1.41 GHz", "1.77 / 1.61 GHz"],
+          ["Memory", "8 GB GDDR6, 256-bit", "8 GB GDDR6, 256-bit"],
+          ["Graphics card power", "185 W", "215 W"],
+          ["Minimum system power", "550 W", "650 W"],
+          ["Power connectors", "1x PCIe 8-pin", "1x PCIe 6-pin + 1x PCIe 8-pin"],
+          ["Multi monitor", "4", "4"],
+          ["Game Ready and Studio Drivers", "Yes", "Yes"],
+          ["Driver search Product", "GeForce RTX 2070", "GeForce RTX 2070 SUPER"]
+        ]
+      }
+    },
+    {
+      "h": "Which Windows Versions Do RTX 2070 Drivers Support?",
+      "body": [
+        "Windows 11 and 64-bit Windows 10. NVIDIA's lookup listed Windows 10 64-bit and Windows 11 for driver 621.47, and the Release 620 release notes name Microsoft Windows 11 and Microsoft Windows 10 64-bit, with Windows 10 supported from version 1803. The notes add a Turing rule that covers every RTX 2070: drivers for Turing GPUs will not install on Windows 10 RS2 or earlier, which includes Threshold 1, Threshold 2, Redstone 1 and Redstone 2.",
+        "The desktop menu still offers Windows 7 64-bit, but the newest RTX 2070 result for it was GeForce Security Update Driver 475.14 from 9 July 2024. NVIDIA's note on that driver says Game Ready upgrades have been available only for Windows 10 and Windows 11 since October 2021, with critical security updates for Windows 7 through September 2024. The notebook menu does not offer Windows 7. Both menus also list Linux 64-bit, Linux aarch64, Solaris x86/x64 and FreeBSD x64; for Linux, NVIDIA's Drivers page notes that many distributions package the driver themselves, and that this may work better with the rest of the distribution."
+      ]
+    },
+    {
+      "h": "Game Ready or Studio Driver for an RTX 2070?",
+      "body": [
+        "NVIDIA's Drivers page says Game Ready Drivers provide the best possible gaming experience for all major games, with its driver team testing games from early access through release of each DLC. It says Studio Drivers provide the best possible experience for key creative applications, after extensive testing across the top creative applications. Both are certified by Microsoft's Windows Hardware Quality Labs (WHQL), according to the same page.",
+        "An RTX 2070 used mainly for games fits Game Ready; one used mainly for video editing, 3D rendering or streaming fits Studio. Because the two types often share a version number, as the table above shows, switching later is easy: choose the other Download Type in the manual search or change it in the NVIDIA App."
+      ]
+    },
+    {
+      "h": "Does the NVIDIA App Support the RTX 2070?",
+      "body": [
+        "Yes. NVIDIA's NVIDIA App system requirements list GeForce RTX 20, 30, 40 and 50 Series GPUs, which covers the RTX 2070 and RTX 2070 SUPER, on Windows 10 or Windows 11 with 2GB of system memory, 600 MB of disk space and GeForce driver 551.52 or later. NVIDIA's RTX 20 Series spec table also marks both desktop cards as NVIDIA App supported.",
+        "NVIDIA's FAQ says the app keeps your PC updated with the latest Game Ready and Studio drivers and that NVIDIA recommends using it to download drivers. Signing in to an NVIDIA account is optional; the FAQ says it lets you redeem GPU bundles and rewards. NVIDIA's release highlights add that the app can roll back to the previously installed driver, an option that appears after your next driver installation. Our [NVIDIA App guide](/nvidia-app/) walks through setup."
+      ]
+    },
+    {
+      "h": "RTX 2070 Laptop: NVIDIA's Driver or the Laptop Maker's?",
+      "body": [
+        "NVIDIA's notebook driver listing for 621.47 says that although Game Ready and Studio Drivers can be installed on supported notebook GPUs, the laptop maker (OEM) provides certified drivers for your specific notebook on its website, and NVIDIA recommends checking with the maker for recommended software updates. The release notes describe NVIDIA's package as a reference driver under its Notebook Driver Program and warn that laptop makers may not provide technical support for issues caused by using it.",
+        "The Game Ready release notes list GeForce RTX 2070 among supported notebook GPUs, and the Studio notes list GeForce RTX 2070 Laptop GPU. Neither notebook list names an RTX 2070 SUPER, although NVIDIA's lookup does return the 621.47 notebook driver for the GeForce RTX 2070 SUPER notebook entry. If you own an RTX 2070 SUPER laptop, the laptop maker's driver is the safer first choice.",
+        "The listing also names exceptions: notebooks with Hybrid Power technology are not supported (NVIDIA Optimus is), and Fujitsu notebooks are not included (Fujitsu Siemens notebooks are). Before installing, NVIDIA's release notes say to check that the notebook has a supported GPU and recommend backing up your system configuration. If something laptop-specific misbehaves after NVIDIA's reference driver, reinstall the one from the maker's support page. Our [laptop GPU vs desktop equivalents](/laptop-gpu-equivalents/) chart shows where laptop chips sit against desktop cards."
+      ]
+    },
+    {
+      "h": "Will Windows Update Install an RTX 2070 Driver?",
+      "body": [
+        "Usually. Microsoft says driver updates for most hardware, video cards included, are downloaded and installed automatically through Windows Update, so an RTX 2070 normally gets a working driver after a fresh Windows install. That driver is not necessarily NVIDIA's newest Game Ready or Studio release, and Windows Update does not add the NVIDIA App.",
+        "If you download a driver yourself, Microsoft says to get it from the device manufacturer's site and to avoid downloading drivers from any other website. For an RTX 2070 that means NVIDIA, the NVIDIA App, or the maker of your laptop or prebuilt PC. NVIDIA's release notes give similar advice: only download or run programs from trusted third parties."
+      ]
+    },
+    {
+      "h": "How Do You Clean Install an RTX 2070 Driver?",
+      "body": [
+        "A normal update installs over the old driver, so keep a clean reinstall for crashes, a black screen or an install that keeps failing. NVIDIA's release notes say that uninstalling its driver through Windows Device Manager may not remove associated files or applications, that Microsoft has confirmed this is by design, and that Add and Remove Programs is the recommended way to uninstall."
+      ],
+      "list": [
+        "Download the correct RTX 2070 installer first, using the table above, so you have it ready offline.",
+        "Uninstall the NVIDIA graphics driver from Add and Remove Programs, not from Device Manager.",
+        "Restart the PC.",
+        "Run the installer you downloaded and restart again when it finishes.",
+        "If problems remain, Display Driver Uninstaller is a third-party removal tool that NVIDIA does not make; our [how to use DDU](/how-to-use-ddu/) guide explains how it works and when to use it."
+      ]
+    },
+    {
+      "h": "How Do You Roll Back an RTX 2070 Driver?",
+      "body": [
+        "Microsoft's support page describes Roll Back Driver in Device Manager: signed in with administrator permissions, right-click the device, choose Properties, open the Driver tab, select Roll Back Driver, choose a reason and restart if prompted. NVIDIA's release notes advise against this for graphics drivers, saying the Windows rollback feature will not reliably restore all the previous driver files.",
+        "NVIDIA's method is to remove the current driver with Add and Remove Programs and then install the older driver with its setup program. Older RTX 2070 drivers, such as 621.40 or 617.42, appear further down the same search results, and the NVIDIA App can return to the driver you had before. Our [how to roll back NVIDIA drivers](/how-to-roll-back-nvidia-drivers/) guide covers each route."
+      ]
+    },
+    {
+      "h": "RTX 2070 Driver Problems in NVIDIA's Release Notes",
+      "body": [
+        "These items from NVIDIA's 621.47 release notes can look like a broken RTX 2070 driver:"
+      ],
+      "list": [
+        "Install failed, or Install Failed, could not find compatible graphics hardware, on a PC that has an RTX 2070: NVIDIA says a corrupt Windows WMI service can cause this, and the WMI service must be repaired before NVIDIA drivers will install.",
+        "Installer will not run on an old Windows 10 build: NVIDIA says Turing drivers will not install on Windows 10 RS2 or earlier, and support starts at version 1803.",
+        "Wrong package: desktop RTX 2070 and 2070 SUPER cards use GeForce RTX 20 Series, and laptops use GeForce RTX 20 Series (Notebooks).",
+        "Not enough disk space: NVIDIA says to allow about 1.5 times the download size, so roughly 1.6 GB for the 1.04 GB installer.",
+        "Only 2 monitors work: NVIDIA says an RTX 20 Series GPU may be limited to 2 HDMI or DisplayPort displays at once when driving a DSC-capable DisplayPort display wider than 5120 pixels or one that needs high clock bandwidth, such as 3840x2160 at 160 Hz. Otherwise NVIDIA's specs list 4 monitors for the desktop RTX 2070 and RTX 2070 SUPER.",
+        "Navigation to the webpage was cancelled during setup: NVIDIA says this appears when installing without an internet connection, can be ignored and does not affect the installation.",
+        "Laptop-only glitches after NVIDIA's reference driver: go back to the laptop maker's driver, which NVIDIA says is certified for your notebook."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Choosing GeForce RTX 20 Series on a laptop", "RTX 2070 laptops belong under GeForce RTX 20 Series (Notebooks), which returns the notebook installer. The desktop series gives you the desktop file, with desktop in its name, which is meant for desktop graphics cards."],
+    ["Picking GeForce RTX 2070 for an RTX 2070 SUPER", "The SUPER has its own entry in both series. At the time of writing both entries returned the same 621.47 driver, but choosing the exact product keeps the search accurate if NVIDIA's lists ever diverge."],
+    ["Choosing Windows 7 to get a current driver", "The Windows 7 option returns GeForce Security Update Driver 475.14 from July 2024, not a current Game Ready release. NVIDIA's current RTX 2070 drivers are for Windows 10 64-bit and Windows 11."],
+    ["Uninstalling or rolling back in Device Manager", "NVIDIA says a Device Manager uninstall may leave files and applications behind and that Windows rollback will not reliably restore previous driver files. Use Add and Remove Programs, then install the older driver, or use the NVIDIA App's rollback."],
+    ["Downloading from driver sites", "Microsoft says to avoid downloading drivers from any site other than the manufacturer's official one. For an RTX 2070 that means NVIDIA, the NVIDIA App or your laptop or PC maker."]
+  ],
+  "bottomLine": "Every RTX 2070 model, desktop or laptop, SUPER or not, was on driver 621.47 from 1 December 2026 in NVIDIA's lookup at the time of writing, as both Game Ready and Studio, for Windows 11 and 64-bit Windows 10. Desktop cards use GeForce RTX 20 Series and laptops use GeForce RTX 20 Series (Notebooks), so pick the series that matches your PC. The NVIDIA App can handle updates and rollback. Laptop owners should keep the maker's certified driver as a fallback, and anyone going back a version should uninstall through Add and Remove Programs first.",
+  "faqs": [
+    {"q": "What is the latest RTX 2070 driver?", "a": "At the time of writing, version 621.47, released 1 December 2026. NVIDIA's lookup listed it as the newest Game Ready Driver and the newest Studio Driver for the desktop and notebook RTX 2070 and RTX 2070 SUPER, on Windows 11 and Windows 10 64-bit."},
+    {"q": "Where do I download RTX 2070 drivers?", "a": "From NVIDIA's Manual Driver Search on nvidia.com or through the NVIDIA App. Choose GeForce, then GeForce RTX 20 Series and GeForce RTX 2070 or RTX 2070 SUPER for a desktop card, or GeForce RTX 20 Series (Notebooks) and the matching product for a laptop. Laptop owners can also use the laptop maker's support page."},
+    {"q": "Do the RTX 2070 and RTX 2070 SUPER use the same driver?", "a": "Yes. They are separate entries in NVIDIA's search, but at the time of writing both returned the same desktop Game Ready and Studio downloads, and both are on the 621.47 release notes' supported desktop list."},
+    {"q": "Is the RTX 2070 still getting new Game Ready drivers?", "a": "Yes. NVIDIA's 621.47 release notes list the GeForce RTX 2070 and RTX 2070 SUPER among supported desktop GPUs."},
+    {"q": "Do RTX 2070 drivers work on Windows 10?", "a": "Yes, on 64-bit Windows 10 version 1803 or later. NVIDIA's current driver lists Windows 10 64-bit and Windows 11, and its release notes say Turing drivers will not install on Windows 10 RS2 or earlier."},
+    {"q": "Can I get RTX 2070 drivers for Windows 7?", "a": "Only an older one. The desktop menu still offers Windows 7 64-bit, but at the time of writing it returned GeForce Security Update Driver 475.14 from July 2024. The notebook menu does not offer Windows 7."},
+    {"q": "Which driver does an RTX 2070 laptop need?", "a": "The notebook package. Choose GeForce RTX 20 Series (Notebooks) and GeForce RTX 2070 or GeForce RTX 2070 SUPER; there is no separate Max-Q entry. NVIDIA also says the laptop maker provides certified drivers for your specific notebook and recommends checking with the maker."},
+    {"q": "Does the NVIDIA App work with the RTX 2070?", "a": "Yes. NVIDIA's system requirements for the app list GeForce RTX 20, 30, 40 and 50 Series GPUs on Windows 10 and 11. It can install Game Ready or Studio drivers and roll back to the previously installed driver."}
+  ],
+  "sources": [
+    "NVIDIA: Drivers page on nvidia.com (Manual Driver Search fields, Download Type options, Game Ready and Studio descriptions, WHQL note, No Drivers Found message, Linux note)",
+    "NVIDIA: driver search lookup for GeForce RTX 20 Series and GeForce RTX 20 Series (Notebooks), products and operating systems listed",
+    "NVIDIA: driver lookup results for GeForce RTX 2070 and RTX 2070 SUPER (desktop and notebook) on Windows 11, Windows 10 64-bit and Windows 7 64-bit (Game Ready and Studio Drivers 621.47 back to 610.88, file names, file size, supported operating systems, notebook notes and exceptions, Security Update Driver 475.14 notes), read 2 January 2027",
+    "NVIDIA: Release 620 Driver for Windows, Version 621.47 release notes (Game Ready; supported desktop and notebook products, supported OS, Turing installation requirement, Notebook Driver Program, driver security, installation, disk space, WMI, rollback and uninstall guidance, RTX 20 Series display limit)",
+    "NVIDIA: Release 620 Studio Driver for Windows, Version 621.47 release notes (Studio application updates, supported desktop and notebook products)",
+    "NVIDIA: GeForce RTX 20 Series page",
+    "NVIDIA: GeForce graphics cards compare page, RTX 20 Series specs",
+    "NVIDIA: NVIDIA App system requirements",
+    "NVIDIA: NVIDIA App FAQ",
+    "NVIDIA: NVIDIA App release highlights (driver rollback)",
+    "Microsoft Support: Update drivers through Device Manager in Windows"
+  ],
+  "related": ["nvidia-drivers", "rtx-2060-drivers", "rtx-3070-drivers", "how-to-update-graphics-driver", "how-to-roll-back-nvidia-drivers", "how-to-use-ddu", "nvidia-app", "how-to-update-nvidia-drivers"]
+}

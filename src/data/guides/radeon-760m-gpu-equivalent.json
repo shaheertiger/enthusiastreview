@@ -1,0 +1,239 @@
+{
+  "slug": "radeon-760m-gpu-equivalent",
+  "type": "article",
+  "kind": "explainer",
+  "category": "graphics-cards",
+  "published": "2027-01-02",
+  "title": "Radeon 760M GPU Equivalent: GTX 1050 to 1050 Ti, 8 RDNA 3 CUs",
+  "h1": "Radeon 760M GPU Equivalent",
+  "query": "radeon 760m",
+  "description": "The Radeon 760M's 8 RDNA 3 CUs play games like a GTX 1050 to GTX 1050 Ti. See which Ryzen 5 7040, 8040 and 8600G chips have it and how it compares.",
+  "dek": "The closest NVIDIA, AMD and Intel graphics to the Radeon 760M in Ryzen 5 7640U, 7640HS, 8640U, 8640HS, 8645HS and Ryzen 5 8600G machines, with the chip list and how it compares with the 780M, 860M, 680M, Arc 140V, Iris Xe and MX550.",
+  "quickAnswer": "The Radeon 760M, AMD's integrated GPU with 8 RDNA 3 compute units in Ryzen 5 7040 and 8040 laptop chips and the desktop Ryzen 5 8600G, plays games like a desktop GTX 1050 to GTX 1050 Ti, approximately. It sits about 20 to 30 percent below the 12-unit Radeon 780M on the site's chart, about level with the newer Radeon 860M, and above Intel Iris Xe. The Arc 140V is clearly faster.",
+  "intro": [
+    "The Radeon 760M is the integrated graphics in AMD's 6-core Ryzen 5 chips of the Ryzen 7040 (Phoenix) and Ryzen 8040 (Hawk Point) laptop series and in the desktop Ryzen 5 8600G. It is the middle member of the RDNA 3 Radeon 700M family, between the 4-unit Radeon 740M and the 12-unit Radeon 780M. This page gives the graphics cards that play games most like it, lists the chips AMD, Lenovo and Notebookcheck pair it with, and compares it with the Radeon 780M, 860M and 680M, Intel's Arc 140V and Iris Xe, and NVIDIA's MX550.",
+    "Chip details come from AMD's press releases and Lenovo's PSREF spec sheets; shader, clock and feature notes come from Notebookcheck's spec page. The equivalent follows the site's [integrated graphics equivalents chart](/integrated-graphics-equivalents/), which rates the 760M at a GTX 1050 to GTX 1050 Ti. Every match is approximate, and we have not bench-tested these chips."
+  ],
+  "sections": [
+    {
+      "h": "Radeon 760M GPU Equivalent: Desktop, Laptop and Integrated",
+      "body": [
+        "The short version: the Radeon 760M plays games like a desktop GTX 1050 to GTX 1050 Ti, approximately. A laptop or desktop with fast dual-channel memory and a higher power limit lands toward the GTX 1050 Ti end; a low-power thin laptop lands toward the GTX 1050 end.",
+        "That range is the site chart's rating. It places the 760M about 20 to 30 percent below the Radeon 780M, which sits between a GTX 1050 Ti and a GTX 1650, and a tier above the 4-unit Radeon 740M, which sits below a GTX 1050.",
+        "The two things that move a 760M most are memory and power, because it has no memory of its own and laptop makers choose its power limit. Both are covered below."
+      ],
+      "table": {
+        "caption": "Radeon 760M approximate equivalents, from the site's charts",
+        "head": ["Compared with", "Closest match to the Radeon 760M", "Basis"],
+        "rows": [
+          ["NVIDIA desktop cards", "GTX 1050 to GTX 1050 Ti", "Site's integrated graphics chart"],
+          ["NVIDIA laptop MX", "A little below to level with an MX550", "Site's MX550 page puts the MX550 at roughly a GTX 1050 Ti"],
+          ["AMD integrated, same generation", "About 20 to 30 percent below the Radeon 780M; above the Radeon 740M", "Site's chart"],
+          ["AMD integrated, newer", "About level with the Radeon 860M", "Notebookcheck; site's 860M page"],
+          ["AMD integrated, older", "About level with, or a little below, the Radeon 680M", "Site's chart bands"],
+          ["Intel integrated, current", "Clearly below the Arc 140V", "Site's chart"],
+          ["Intel integrated, older", "Above Iris Xe (GT 1030 to MX350 on the chart)", "Site's chart"]
+        ]
+      }
+    },
+    {
+      "h": "What Is the Radeon 760M Equivalent in NVIDIA?",
+      "body": [
+        "In NVIDIA terms, expect a desktop GTX 1050 to GTX 1050 Ti, approximately. It is not in the class of a GTX 1650, which the site's chart reserves for faster integrated graphics such as the Radeon 890M and Intel's Arc 140V.",
+        "Among NVIDIA's laptop MX chips, the site's [MX550 GPU equivalent](/mx550-gpu-equivalent/) page places the MX550 at roughly a desktop GTX 1050 Ti, at the top of the 760M's range, so a well-configured 760M laptop can come close to an MX550 laptop but should not be expected to beat it. The site's [MX450 GPU equivalent](/mx450-gpu-equivalent/) page puts the 25 W MX450 at roughly a GTX 1050, at the bottom of the 760M's range.",
+        "Any laptop RTX 2050, RTX 3050 or newer dedicated GPU is a step or more above it; see the [laptop GPU equivalents chart](/laptop-gpu-equivalents/)."
+      ]
+    },
+    {
+      "h": "Which Processors Have Radeon 760M Graphics?",
+      "body": [
+        "The Radeon 760M goes with AMD's 6-core, 12-thread Ryzen 5 chips of the 7040 and 8040 laptop series and with the desktop Ryzen 5 8600G. AMD's CES 2024 release names the 760M in the 8600G, and Lenovo's spec sheets list it with the Ryzen 5 7640HS, 8645HS and PRO 8640HS. The specs below are from AMD's launch press releases."
+      ],
+      "table": {
+        "caption": "Processors with Radeon 760M, specs from AMD's press releases",
+        "head": ["Processor", "Type", "Cores / threads", "Max boost", "TDP", "Who names the 760M"],
+        "rows": [
+          ["Ryzen 5 8600G", "Desktop, socket AM5 (Jan 2024)", "6 / 12", "5.0 GHz", "65 W", "AMD, Notebookcheck"],
+          ["Ryzen 5 8645HS", "Laptop, Ryzen 8040 (Dec 2023)", "6 / 12", "5.0 GHz", "45 W", "Lenovo, Notebookcheck"],
+          ["Ryzen 5 8640HS", "Laptop, Ryzen 8040 (Dec 2023)", "6 / 12", "4.9 GHz", "28 W", "Lenovo (PRO version), Notebookcheck"],
+          ["Ryzen 5 8640U", "Laptop, Ryzen 8040 (Dec 2023)", "6 / 12", "4.9 GHz", "28 W", "Notebookcheck"],
+          ["Ryzen 5 7640HS", "Laptop, Ryzen 7040HS (Jan 2023)", "6 / 12", "5.0 GHz", "35 to 45 W", "Lenovo, Notebookcheck"],
+          ["Ryzen 5 7640U", "Laptop, Ryzen 7040U", "Not listed in the releases read", "Not listed", "Not listed", "Notebookcheck"]
+        ]
+      },
+      "list": [
+        "Notebookcheck's 760M page also lists PRO versions of these chips and several later desktop and laptop Ryzen 5 models, including the Ryzen 5 8600GE PRO and Ryzen 5 240.",
+        "AMD's CES 2024 release lists 22 MB of cache and an NPU for AMD Ryzen AI in the Ryzen 5 8600G. Its 8040 release lists an NPU in the 8645HS, 8640HS and 8640U.",
+        "Not every Ryzen 5 has the 760M. Lenovo's ThinkPad T14 Gen 5 AMD sheet lists the Ryzen 5 PRO 8540U with the 4-unit Radeon 740M, and the Yoga Slim 6 14APU8 sheet lists the Ryzen 5 7540U with the 740M.",
+        "The clocks in the table are AMD's boost clocks for the CPU cores, not the graphics clock."
+      ]
+    },
+    {
+      "h": "Radeon 760M Specs: RDNA 3, 8 Compute Units",
+      "body": [
+        "AMD's CES 2023 release introduced the Ryzen 7040HS series with integrated RDNA 3 graphics on a 4 nm process, and its 8040 release describes those chips' Radeon graphics as RDNA 3 as well.",
+        "Notebookcheck's spec page says the 760M has 8 of the chip's 12 compute units, or 512 shaders, clocked at up to 2.8 GHz depending on the CPU model. It lists 8 ray tracing units, DirectX 12_2, Vulkan 1.3, AV1, H.265 and H.264 encoding and decoding, and support for up to four displays. It adds that the 760M supports hardware ray tracing, but too slowly to use it in current games.",
+        "Lenovo's IdeaPad Pro 5 14APH8 sheet lists the 760M as integrated graphics with shared memory and DirectX 12, and the ThinkPad P14s Gen 5 AMD sheet lists support for up to four independent displays."
+      ],
+      "table": {
+        "caption": "Radeon 760M and its AMD neighbors, from Notebookcheck and the site's charts",
+        "head": ["iGPU", "Example chip", "Architecture", "Compute units", "Closest desktop card"],
+        "rows": [
+          ["Radeon 780M", "Ryzen 7 7840U, 8845HS, Ryzen 7 8700G", "RDNA 3", "12", "Between GTX 1050 Ti and GTX 1650"],
+          ["Radeon 860M", "Ryzen AI 7 350, AI 7 450", "RDNA 3.5", "8", "Roughly GTX 1050 (estimate)"],
+          ["Radeon 760M", "Ryzen 5 7640HS, 8645HS, Ryzen 5 8600G", "RDNA 3", "8", "GTX 1050 to GTX 1050 Ti"],
+          ["Radeon 680M", "Ryzen 7 6800U, 7735HS", "RDNA 2", "12", "GTX 1050 Ti (roughly)"],
+          ["Radeon 740M", "Ryzen 5 7540U, PRO 8540U", "RDNA 3", "4", "Below GTX 1050; above GT 1030"]
+        ]
+      }
+    },
+    {
+      "h": "How Memory and Power Move the 760M",
+      "body": [
+        "The 760M has no memory of its own. It borrows system RAM, so the memory type and channel count matter a lot. Lenovo's sheets show both common laptop setups. The IdeaPad Pro 5 14APH8 (Ryzen 5 7640HS) and the IdeaPad Pro 5 14AHP9 and IdeaPad Slim 5 14AHP9 (Ryzen 5 8645HS) use soldered, dual-channel LPDDR5X-6400. The ThinkPad P14s Gen 5 AMD (Ryzen 5 PRO 8640HS) has two DDR5-5600 SODIMM slots, dual-channel capable.",
+        "Dual-channel capable means both slots need a stick. The site's integrated graphics chart explains that a single stick can cut integrated graphics gaming performance by roughly a third or more, so a 760M laptop or desktop with one memory module will land below the GTX 1050 end of the range.",
+        "Power is the other factor. AMD lists 28 W for the Ryzen 5 8640U and 8640HS, 45 W for the 8645HS, 35 to 45 W for the 7640HS and 65 W for the desktop 8600G, and Notebookcheck notes the first chips can be configured between 15 and 54 W. Laptop makers choose the setting, and Lenovo's IdeaPad Slim 5 14AHP9 sheet notes that the 760M shares the CPU's TDP. AMD's CES 2024 release says the whole 8000G series supports AMD EXPO memory profiles."
+      ]
+    },
+    {
+      "h": "Radeon 760M vs Radeon 780M",
+      "body": [
+        "The Radeon 780M in Ryzen 7 and Ryzen 9 chips of the same generations uses the same RDNA 3 design with 12 compute units against 8. The site's chart puts the 780M between a GTX 1050 Ti and a GTX 1650 and the 760M about 20 to 30 percent below it. For gaming, a Ryzen 7 laptop with a 780M is the better choice, and the desktop Ryzen 7 8700G is the faster APU than the 8600G.",
+        "Check the exact chip. Lenovo's IdeaPad Pro 5 14AHP9 sheet lists the Ryzen 7 8845HS with the 780M and the Ryzen 5 8645HS with the 760M in the same laptop. See the [Radeon 780M GPU equivalent](/radeon-780m-gpu-equivalent/) page for the bigger chip."
+      ],
+      "table": {
+        "caption": "Radeon 760M against other AMD integrated graphics, approximate",
+        "head": ["iGPU", "Found in", "Closest desktop card", "Versus Radeon 760M"],
+        "rows": [
+          ["Radeon 890M", "Ryzen AI 9 HX 370, HX 470", "GTX 1650 (roughly)", "Clearly faster"],
+          ["Radeon 880M", "Ryzen AI 9 365 class", "Between GTX 1050 Ti and GTX 1650", "A step faster"],
+          ["Radeon 780M", "Ryzen 7 7840U/HS, 8840U/HS, Ryzen 7 8700G", "Between GTX 1050 Ti and GTX 1650", "About 20 to 30 percent faster"],
+          ["Radeon 680M", "Ryzen 7 6800U/H, 7735U/HS", "GTX 1050 Ti (roughly)", "About level to a little faster"],
+          ["Radeon 860M", "Ryzen AI 7 350, AI 7 PRO 350, AI 7 450", "Roughly GTX 1050 (estimate)", "About level on paper"],
+          ["Radeon 760M", "Ryzen 5 7640U/HS, 8640U/HS, 8645HS, Ryzen 5 8600G", "GTX 1050 to GTX 1050 Ti", "Baseline"],
+          ["Radeon 740M", "Ryzen 5 7540U, PRO 8540U", "Below GTX 1050; above GT 1030", "Slower"]
+        ]
+      }
+    },
+    {
+      "h": "Radeon 760M vs Radeon 860M: Is the Newer Chip Faster?",
+      "body": [
+        "Not meaningfully. The Radeon 860M in the Ryzen AI 7 350 and 450 is the 8-unit RDNA 3.5 member of the Radeon 800M family. Notebookcheck describes it as essentially a rebranded iGPU with the same number of unified pipelines and ray tracing cores as the 760M.",
+        "In Notebookcheck's first 860M result, from a budget Asus Vivobook 16 M1606K with a Ryzen AI 7 350, the 860M ran roughly 25 to 30 percent slower than the Radeon 760M and 40 to 45 percent below the average Radeon 780M. Notebookcheck said that Vivobook may have been underclocked. The site's [Radeon 860M GPU equivalent](/radeon-860m-gpu-equivalent/) page estimates the 860M at roughly a GTX 1050, at the low end of the 760M's range.",
+        "So a laptop with a Ryzen AI 7 350 is not a gaming upgrade over a Ryzen 5 7640HS or 8645HS laptop. Its gains are in CPU cores and the NPU, not the graphics."
+      ]
+    },
+    {
+      "h": "Radeon 760M vs Radeon 680M",
+      "body": [
+        "The Radeon 680M in Ryzen 6000 and Ryzen 7035 chips has 12 compute units on the older RDNA 2 design. The site's [Radeon 680M GPU equivalent](/radeon-680m-gpu-equivalent/) page puts it at roughly a desktop GTX 1050 Ti, at the top of the 760M's range. On the site's chart the two are about level, with the 680M possibly a little ahead.",
+        "For games alone, moving from a 680M laptop to a 760M laptop is not an upgrade on the site's chart; a 780M laptop is. The Ryzen 8040 chips and the 8600G do add an NPU for AMD Ryzen AI, per AMD's releases, which does not change gaming performance."
+      ]
+    },
+    {
+      "h": "Radeon 760M vs Intel Arc 140V and Iris Xe",
+      "body": [
+        "The site's chart puts Intel's Arc 140V in Core Ultra 200V (Lunar Lake) laptops at GTX 1650 class, close to the Radeon 890M. That is clearly above the 760M's GTX 1050 to GTX 1050 Ti range, so for gaming the Arc 140V is the faster chip; see the [Intel Arc 140V GPU equivalent](/intel-arc-140v-gpu-equivalent/) page.",
+        "Against older Intel laptops, the 760M is the faster chip. The site's chart places Iris Xe 96 EU at a GT 1030 to MX350 and the 80 EU version lower still. The margin depends on the laptop: a low-power 760M model with one memory stick will narrow it. See the [Intel Iris Xe GPU equivalent](/intel-iris-xe-gpu-equivalent/) page."
+      ]
+    },
+    {
+      "h": "What Beats the Radeon 760M?",
+      "body": [
+        "The reverse lookup, approximate, from the site's charts. Any current entry desktop graphics card, such as an [RX 6600](/gear/rx-6600/), [RTX 5060](/gear/rtx-5060/) or [Arc B580](/gear/arc-b580/), is a different class of performance, and that is the upgrade path for a Ryzen 5 8600G desktop. A laptop with an RTX 3050 or newer dedicated GPU is likewise far ahead."
+      ],
+      "table": {
+        "caption": "Where the Radeon 760M sits, approximate",
+        "head": ["Option", "Versus Radeon 760M"],
+        "rows": [
+          ["Intel Iris Xe, Radeon 740M", "Slower"],
+          ["Radeon 860M, MX450 (25 W), desktop GTX 1050", "About the same to a little slower"],
+          ["Radeon 680M, MX550, desktop GTX 1050 Ti", "About level to a little faster"],
+          ["Radeon 780M, Radeon 880M", "A step faster"],
+          ["Radeon 890M, Intel Arc 140V, desktop GTX 1650", "Clearly faster"],
+          ["Laptop RTX 3050 or newer; desktop RX 6600, RTX 5060, Arc B580", "Far faster"]
+        ]
+      }
+    },
+    {
+      "h": "Is the Radeon 760M Good for Gaming?",
+      "body": [
+        "For light and older games, yes; for demanding new games, only at low settings and with upscaling. It sits in the GTX 1050 to GTX 1050 Ti class on the site's chart, so expect what those cards manage rather than current-generation performance. Notebookcheck says its ray tracing is too slow to use in current games.",
+        "To get the most from it, plug the laptop in, use its performance power mode, make sure both memory slots are filled, and turn on FSR upscaling where a game offers it. Keep the graphics driver current through [AMD Adrenalin](/amd-adrenalin/). For how Windows reports the memory the 760M borrows, see the [shared GPU memory](/shared-gpu-memory/) guide.",
+        "If gaming matters, a laptop with the Radeon 780M, 880M or 890M, Intel's Arc 140V, or a dedicated RTX 3050 or newer is the better buy."
+      ]
+    }
+  ],
+  "mistakes": [
+    [
+      "Assuming every Ryzen 5 has the 760M",
+      "Lenovo lists the Ryzen 5 PRO 8540U and Ryzen 5 7540U with the 4-unit Radeon 740M, a tier slower. The 760M goes with the Ryzen 5 7640U, 7640HS, 8640U, 8640HS, 8645HS and the desktop 8600G, so check the exact model."
+    ],
+    [
+      "Expecting the Radeon 860M to be an upgrade",
+      "Notebookcheck describes the 860M as essentially a rebranded 760M with the same pipelines and ray tracing cores, and its first 860M laptop ran roughly 25 to 30 percent behind the 760M. A Radeon 780M laptop is the real step up."
+    ],
+    [
+      "Buying a 760M laptop with one memory stick",
+      "Lenovo's ThinkPad P14s Gen 5 AMD uses two DDR5-5600 SODIMM slots. With only one filled, the 760M loses dual-channel bandwidth, which the site's chart says can cut iGPU gaming performance by roughly a third or more."
+    ],
+    [
+      "Judging a 760M machine by its chip name alone",
+      "AMD lists 28 W for the Ryzen 5 8640U and 65 W for the desktop 8600G, and Notebookcheck says the first chips can be set between 15 and 54 W. The same 8 compute units run very differently at each setting."
+    ]
+  ],
+  "bottomLine": "The Radeon 760M, with 8 RDNA 3 compute units in the Ryzen 5 7640U, 7640HS, 8640U, 8640HS, 8645HS and desktop Ryzen 5 8600G, plays games like a desktop GTX 1050 to GTX 1050 Ti, approximately. It is about 20 to 30 percent below the Radeon 780M, about level with the newer Radeon 860M and the older 680M, a little below to level with an MX550, and above Intel Iris Xe. Intel's Arc 140V is clearly faster. Dual-channel memory and a higher power limit help most.",
+  "faqs": [
+    {
+      "q": "What GPU is the Radeon 760M equivalent to?",
+      "a": "A desktop GTX 1050 to GTX 1050 Ti, approximately, on the site's integrated graphics chart. With fast dual-channel memory and a higher power limit, as in a Ryzen 5 8600G desktop, it lands toward the GTX 1050 Ti end; a low-power thin laptop lands nearer the GTX 1050."
+    },
+    {
+      "q": "Which processors have Radeon 760M graphics?",
+      "a": "The 6-core Ryzen 5 7640U and 7640HS, the Ryzen 5 8640U, 8640HS and 8645HS, their PRO versions, and the desktop Ryzen 5 8600G. AMD names the 760M in the 8600G, Lenovo lists it with the 7640HS, 8645HS and PRO 8640HS, and Notebookcheck lists the rest."
+    },
+    {
+      "q": "How many compute units does the Radeon 760M have?",
+      "a": "Eight RDNA 3 compute units, with 512 shaders clocked at up to 2.8 GHz depending on the CPU, per Notebookcheck. The Radeon 780M has 12 compute units and the Radeon 740M has 4."
+    },
+    {
+      "q": "Is the Radeon 780M better than the 760M?",
+      "a": "Yes. The 780M has 12 compute units against 8 and sits between a GTX 1050 Ti and a GTX 1650 on the site's chart, with the 760M about 20 to 30 percent below it. In Lenovo's IdeaPad Pro 5 14AHP9, the Ryzen 7 8845HS has the 780M and the Ryzen 5 8645HS the 760M."
+    },
+    {
+      "q": "Is the Radeon 860M better than the Radeon 760M?",
+      "a": "Not meaningfully. Notebookcheck describes the 860M as essentially a rebranded iGPU with the same pipelines and ray tracing cores as the 760M, and in its first budget 860M laptop measured the 860M roughly 25 to 30 percent slower than the 760M, possibly because that laptop was underclocked."
+    },
+    {
+      "q": "Is the Radeon 760M better than the Radeon 680M?",
+      "a": "About the same in games. The site's chart rates the 680M at roughly a GTX 1050 Ti, the top of the 760M's GTX 1050 to GTX 1050 Ti range. Moving from a 680M laptop to a 760M laptop is not a gaming upgrade; a Radeon 780M laptop is."
+    },
+    {
+      "q": "Is the Radeon 760M better than Intel Iris Xe?",
+      "a": "Yes, in a machine with dual-channel memory and a sensible power limit. The site's chart places Iris Xe 96 EU at a GT 1030 to MX350, below the 760M's GTX 1050 to GTX 1050 Ti range. Intel's newer Arc 140V, at GTX 1650 class, is faster than the 760M."
+    },
+    {
+      "q": "Is the Radeon 760M as good as an MX550?",
+      "a": "Close, but probably not quite. The site's MX550 page puts the MX550 at roughly a desktop GTX 1050 Ti, the top of the 760M's range, so only a well-configured 760M machine comes near it."
+    }
+  ],
+  "sources": [
+    "AMD press release: AMD Extends its Leadership with the Introduction of its Broadest Portfolio of High-Performance PC Products for Mobile and Desktop (CES 2023), Ryzen 7040HS spec table (ir.amd.com)",
+    "AMD press release: AMD Extends Mobile PC Leadership with AMD Ryzen 8040 Series Processors (December 6, 2023), Ryzen 8040 spec table (ir.amd.com)",
+    "AMD press release: AMD Reveals Next-Gen Desktop Processors for Extreme PC Gaming and Creator Performance (January 8, 2024), Ryzen 8000G spec table (ir.amd.com)",
+    "Lenovo PSREF spec sheets: IdeaPad Pro 5 14APH8, IdeaPad Pro 5 14AHP9, IdeaPad Slim 5 14AHP9, ThinkPad P14s Gen 5 AMD, ThinkPad T14 Gen 5 AMD, Yoga Slim 6 14APU8",
+    "Notebookcheck: AMD Radeon 760M GPU benchmarks and specs",
+    "Notebookcheck: Radeon 860M performing even worse than the Radeon 760M in our first benchmark results (March 14, 2025)"
+  ],
+  "products": ["rx-6600", "rtx-5060", "arc-b580"],
+  "related": [
+    "radeon-780m-gpu-equivalent",
+    "radeon-860m-gpu-equivalent",
+    "radeon-680m-gpu-equivalent",
+    "integrated-graphics-equivalents",
+    "intel-arc-140v-gpu-equivalent",
+    "mx550-gpu-equivalent",
+    "intel-iris-xe-gpu-equivalent",
+    "laptop-gpu-equivalents"
+  ]
+}
