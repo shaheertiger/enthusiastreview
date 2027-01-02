@@ -1,0 +1,181 @@
+{
+  "slug": "how-to-update-acer-bios",
+  "published": "2027-01-02",
+  "type": "article",
+  "kind": "howto",
+  "category": "motherboards",
+  "title": "Acer BIOS Update: 5 Steps to Flash It Safely from Windows",
+  "h1": "How to Update Acer BIOS",
+  "query": "acer bios update",
+  "description": "An Acer BIOS update takes 5 steps: check the version, find the serial number, download the BIOS from Acer, plug in the charger and run the file in Windows.",
+  "dek": "How to find the right BIOS for your Acer laptop or desktop on Acer's support site, run the flash utility in Windows without bricking the PC, and what Acer says to do if a flash fails.",
+  "quickAnswer": "To update an Acer BIOS, go to Acer's support site (acer.com/support), enter your serial number, SNID or model name, and download the BIOS for your exact model. Unzip it, plug in the AC adapter, and double-click the extracted file in Windows. The flash runs on its own with a progress bar and restarts into Windows. Never cut power while it runs.",
+  "intro": [
+    "This guide follows Acer's own documentation: the Lifecycle Extension Guides Acer publishes for its current Aspire, Swift and Nitro laptops, and Acer user manuals. It covers how to check the BIOS version you have now, how to find your serial number and the right download, how the Windows flash utility works, what to do first, and the USB Crisis Disk recovery Acer describes for a failed flash.",
+    "If you have a self-built desktop or another brand, the general [how to update BIOS](/how-to-update-bios/) guide covers every board maker. The method is close to the [HP BIOS update](/how-to-update-hp-bios/) and [Lenovo BIOS update](/how-to-update-lenovo-bios/): download from the maker, run it in Windows, keep the power on."
+  ],
+  "stepsHeading": "How to Update an Acer BIOS in Windows, Step by Step",
+  "steps": [
+    {
+      "h": "Check your current BIOS version",
+      "body": [
+        "Press Windows key + R, type msinfo32 and press Enter to open System Information. The BIOS Version/Date line shows the version installed now, for example V1.00. Write it down so you can tell whether Acer has anything newer. You can also read it in the BIOS itself: press F2 while the Acer logo is on screen, and the Information tab lists System BIOS Version. Our guide to [how to check BIOS version](/how-to-check-bios-version/) covers more ways."
+      ]
+    },
+    {
+      "h": "Find your serial number, SNID or model name",
+      "body": [
+        "Acer's support site finds the right BIOS from the serial number, the SNID or the product model, for example Aspire A14-61M or Nitro AN515-55. Acer user manuals leave space to write down the model number and serial number, and the Acer support page offers the Acer identification utility, which detects your serial number and SNID automatically and copies them to the clipboard. The serial number is also shown in the BIOS Information tab on current models."
+      ]
+    },
+    {
+      "h": "Download the BIOS from Acer's support site",
+      "body": [
+        "Go to acer.com/support (Acer manuals also give go.acer.com/support), choose your country and language, and in Drivers and Manuals paste or type the serial number, SNID or model name, or pick your product from the suggested models. Your product page lists the available BIOS versions with drivers and documents. Download the BIOS version you want. Only use a file listed for your exact model: a BIOS for a similar model is not interchangeable."
+      ]
+    },
+    {
+      "h": "Plug in the AC adapter and prepare Windows",
+      "body": [
+        "Acer's guides say to use the AC adapter power supply when running the flash utility, and not to go ahead if the battery does not hold enough charge to finish the flash. So connect the charger firmly and leave it connected. Save your work and close other programs. If BitLocker or device encryption is on, suspend protection first (search for Manage BitLocker and choose Suspend protection): Microsoft lists a BIOS or UEFI firmware upgrade as a cause of BitLocker recovery and says suspending BitLocker avoids it for a planned firmware update."
+      ]
+    },
+    {
+      "h": "Unzip and run the update, then leave it alone",
+      "body": [
+        "Unzip the downloaded file and double-click the extracted file to start. Acer's service guides describe running the WinFlash executable as administrator in Windows 11; it shows a warning message before the upgrade, and you click OK to start. Acer says the update is fully automated, with a progress indicator and a notification when it is done. The laptop restarts into Windows when the flash completes. Do not cut the power or interrupt the process: Acer warns that this can seriously damage the BIOS. Afterward, check msinfo32 again to confirm the new version."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Which Acer BIOS Update Method Should You Use?",
+      "body": [
+        "For almost every Acer owner the answer is the same: download the BIOS from Acer's support site and run it in Windows. Acer's Lifecycle Extension Guides list only this method for owners, under System BIOS and Driver Updates. Acer does not describe a BIOS menu flash tool or a USB update for normal updates in the guides and manuals we read. The USB route Acer describes, the Crisis Disk, is for recovering a BIOS that is already corrupted.",
+        "Acer's guides point to Windows Update for drivers, not the BIOS, so do not expect the driver list there to replace the support-site download. Other PC makers add an app that checks for BIOS updates for you: HP Support Assistant on the [HP BIOS update](/how-to-update-hp-bios/) page, Lenovo Vantage on the [Lenovo BIOS update](/how-to-update-lenovo-bios/) page, and Dell's tools on the [Dell BIOS update](/how-to-update-dell-bios/) page. The Acer manuals we read describe Acer Care Center for recovery, reset and backups, not BIOS updates."
+      ],
+      "table": {
+        "caption": "Acer BIOS update and recovery options at a glance",
+        "head": ["Method", "What it is for", "Needs Windows?"],
+        "rows": [
+          ["BIOS download from acer.com/support, run in Windows", "Normal updates on any Acer model", "Yes"],
+          ["Crisis Disk recovery from a FAT32 USB drive", "Recovering a corrupted BIOS, on models whose guide lists it", "No"],
+          ["Acer Service Center or authorized Service Partner", "When the PC will not start and recovery fails", "No"]
+        ]
+      }
+    },
+    {
+      "h": "How Do You Find the Right Acer BIOS for Your Model?",
+      "body": [
+        "Acer sorts downloads by product, so the first job is to know exactly which product you have. The serial number or SNID is the safest way in, because it takes you straight to your configuration's page instead of a list of similar names. Acer user manuals tell owners to paste or type the serial number, SNID or product model under Drivers and Manuals, and say the same page offers the Acer identification utility to detect the serial number and SNID for you and copy them to the clipboard.",
+        "Model names matter because Acer builds many close variants. An Aspire A14-61M and an Aspire A14-A71M share one Lifecycle Extension Guide, and Acer's BIOS file names carry a platform code (the AL16-63P guide shows a file starting CTE_NB_AL160P1). If the model name on the download page does not match the one on your PC's label or in the BIOS Information tab (Product Name), stop and check again before you flash anything."
+      ]
+    },
+    {
+      "h": "How Do You Run the Acer BIOS Flash Utility?",
+      "body": [
+        "Acer's owner instructions are short: download the BIOS version you want, unzip it, and double-click the extracted file to start. The update is fully automated, a progress indicator shows how far it has gone, and a notification appears when it is complete.",
+        "Acer's service guides for models such as the Aspire AG15-51P, Aspire AL15-21P and Nitro NL16-71G add detail. The tool is the Insyde WinFlash utility. You run the WinFlash executable as administrator under Windows 11, a warning message appears before the BIOS upgrade, you click OK to start, and the computer reboots to Windows when the flash is done. These guides also say your BIOS settings are kept after flashing. The Aspire AL16-63P guide adds that running the file named 02_AFU_Windows keeps your current settings, so read any notes in the download for your own model.",
+        "Once you click OK, do nothing until Windows is back: no closing the lid, no power button, no unplugging. Acer's warning is blunt: during a BIOS flash, do not cut the power of the computer or suspend the process, or the BIOS will be seriously damaged."
+      ]
+    },
+    {
+      "h": "What Should You Do Before an Acer BIOS Update?",
+      "body": [
+        "A few minutes of preparation prevents most failed flashes. Acer's notes all come down to steady power and the right file, and Microsoft adds the BitLocker step for encrypted drives."
+      ],
+      "list": [
+        "Write down your current BIOS version from msinfo32 or the BIOS Information tab.",
+        "Confirm the model name and serial number match the download page.",
+        "Plug in the AC adapter and keep it connected; Acer says not to run the flash if the battery cannot finish it.",
+        "Suspend BitLocker if your drive is encrypted, and know where your recovery key is saved.",
+        "Save your work and close other programs before you double-click the file.",
+        "Read the notes that come with the download for model-specific steps, such as the AL16-63P option to keep settings."
+      ]
+    },
+    {
+      "h": "How Do You Check Your Acer BIOS Version?",
+      "body": [
+        "There are two easy places. In Windows, press Windows key + R, type msinfo32 and press Enter; Microsoft's System Information tool lists BIOS Version/Date on its summary page. In the BIOS, press F2 while the Acer logo is on screen; on current Acer laptops the first tab, Information, shows System BIOS Version along with the CPU, memory, product name and serial number.",
+        "Acer BIOS versions are short labels such as V1.00, and the Acer download page lists versions in the same style, so a quick side-by-side check tells you whether an update exists. If F2 does not open the BIOS, our [how to enter BIOS](/how-to-enter-bios/) guide covers Windows Advanced startup, which works on any UEFI PC. To pick a boot device without entering setup, see the [Acer boot menu key](/acer-boot-menu-key/) page: F12 works only after you enable it in the F2 BIOS."
+      ]
+    },
+    {
+      "h": "What If an Acer BIOS Update Fails?",
+      "body": [
+        "If the flash is interrupted and the PC will not start, Acer's service guides for several current laptops describe a Crisis Disk recovery from a USB drive. Acer says it cannot guarantee that this restores a crashed BIOS every time: if the PEI region of the BIOS is damaged, crisis recovery cannot restore it.",
+        "The steps Acer gives, for models such as the Aspire AG15-51P, Aspire AL15-21P and Nitro NL16-71G: format a USB flash drive as FAT32 and copy the model's Crisis ROM file to it (named for the platform, for example FruitDrop_ADU_Crisis.ROM on the AG15-51P). Make sure the battery is at 25% or more, power off the laptop and plug in the USB drive. Power it on and immediately hold Fn + Esc for about 4 seconds so it enters crisis recovery; the screen shows the flash progress and the USB drive's light may blink. Acer says it takes about 3 minutes and not to unplug AC power during it. When it finishes, the laptop shuts down by itself, and an Acer logo at the next power-on means recovery worked.",
+        "The Crisis ROM file is specific to each platform, and the key combination and steps can differ by model, so follow the Lifecycle Extension Guide for your exact model, found on its Acer support page. If you cannot get the right file or recovery does not work, contact Acer support. Acer also notes that BIOS upgrades or downgrades not done by an Acer Service Center or authorized Service Partner are at your own risk."
+      ]
+    },
+    {
+      "h": "Should You Update Your Acer BIOS at All?",
+      "body": [
+        "Update when there is a reason. Acer's service guides list three: new versions of system programs, new features or options, and restoring a BIOS that has become corrupted. If the release notes for a newer Acer BIOS fix a problem you have or add a feature you need, it is worth doing. If your laptop works well and the notes describe nothing that affects you, there is no rush.",
+        "Acer is also direct about the risk: upgrading the system BIOS incorrectly, or interrupting the update, could harm the product. That is why every step above is about the right file and steady power. Done that way, the update itself is a few clicks and one restart."
+      ]
+    }
+  ],
+  "mistakes": [
+    ["Running the flash on battery alone", "Acer tells owners to use the AC adapter when running the flash utility and not to go ahead if the battery cannot finish it. A laptop that shuts down mid-flash can be left with a damaged BIOS. Plug in the charger before you double-click the file and leave it connected until Windows is back."],
+    ["Downloading by a similar model name", "Acer sells many close variants with similar names. Enter the serial number or SNID on acer.com/support instead of guessing from the name on the lid, and check that the model on the download page matches the Product Name in the BIOS Information tab."],
+    ["Interrupting the update", "Acer warns not to cut the power or suspend the process during a BIOS flash, or the BIOS will be seriously damaged. The PC restarts into Windows on its own when the flash completes. Do not press the power button, close the lid or unplug anything until Windows is back."],
+    ["Forgetting BitLocker", "Microsoft lists a BIOS or UEFI firmware upgrade among the causes of BitLocker recovery. If your drive is encrypted, suspend protection first, or Windows may ask for the 48-digit recovery key at the next start. Know where the key is saved before you begin."],
+    ["Flashing with no reason", "Acer lists specific reasons to flash: new system programs, new features or options, or restoring a corrupted BIOS. Read the release notes first. If nothing in them affects your laptop, leaving a working BIOS alone avoids the one real risk of the process."]
+  ],
+  "bottomLine": "The Acer BIOS update is a Windows job. Note your BIOS version in msinfo32, look up your serial number or SNID on acer.com/support, and download the BIOS for your exact model. Plug in the AC adapter, suspend BitLocker if the drive is encrypted, unzip the file and double-click it. Click OK at the warning, then leave the laptop alone until it restarts into Windows. If a flash fails, Acer's service guides describe a Crisis Disk recovery from a FAT32 USB drive with Fn + Esc; otherwise contact Acer support.",
+  "faqs": [
+    {
+      "q": "How do I update my Acer BIOS?",
+      "a": "Download the BIOS for your exact model from acer.com/support by entering your serial number, SNID or model name, then unzip it and double-click the extracted file in Windows. Keep the AC adapter connected. The update runs on its own with a progress indicator, asks you to confirm a warning, and restarts into Windows when it is done."
+    },
+    {
+      "q": "Where do I download an Acer BIOS update?",
+      "a": "From Acer's support site, acer.com/support. Choose your country and language, then enter the serial number, SNID or model name under Drivers and Manuals, or select your product from the suggested models. The product page lists BIOS versions together with drivers and documents. Download only a BIOS listed for your exact model."
+    },
+    {
+      "q": "Does Acer Care Center update the BIOS?",
+      "a": "Not in the Acer manuals we read. They describe Acer Care Center as the place to reset your PC, refresh it or create a factory default backup, with features that vary by model. For the BIOS, Acer's guides point to the download on acer.com/support, where the Acer identification utility can also detect your serial number and SNID for you."
+    },
+    {
+      "q": "How do I check my Acer BIOS version?",
+      "a": "Press Windows key + R, type msinfo32 and press Enter, then read the BIOS Version/Date line. Or press F2 while the Acer logo is showing to open the BIOS, where the Information tab lists System BIOS Version."
+    },
+    {
+      "q": "Can I update an Acer BIOS on battery?",
+      "a": "Acer says to use the AC adapter when running the flash utility, and not to go ahead if the battery does not hold enough charge to finish the flash. Plug in the charger and leave it connected until the laptop has restarted into Windows. Losing power mid-flash can seriously damage the BIOS."
+    },
+    {
+      "q": "Will an Acer BIOS update reset my BIOS settings?",
+      "a": "Acer's service guides for several current laptops say BIOS settings are kept after flashing. Some downloads include an option for this: the Aspire AL16-63P guide says to run the file named 02_AFU_Windows to keep current settings. Read the notes in your model's download, and write down any settings you changed in case they need to be set again."
+    },
+    {
+      "q": "What do I do if my Acer BIOS update failed?",
+      "a": "If the laptop still starts, run the update again with the AC adapter connected. If it will not start, Acer's service guides for several models describe Crisis Disk recovery: copy the model's Crisis ROM file to a FAT32 USB drive, power on with at least 25% battery and hold Fn + Esc for about 4 seconds. If that fails, contact Acer support."
+    },
+    {
+      "q": "Why is my Acer asking for a BitLocker recovery key after a BIOS update?",
+      "a": "Microsoft lists a BIOS or UEFI firmware upgrade as a common cause of BitLocker recovery. Enter the 48-digit recovery key, often saved in your Microsoft account, and Windows starts normally. Next time, suspend BitLocker before the update; Microsoft says protection resumes automatically after the restart."
+    }
+  ],
+  "sources": [
+    "Acer Aspire A14-61M, A14-61MT, A14-A71M, A14-A71MT Lifecycle Extension Guide, December 2025, on Acer's global-download.acer.com server (Software Update: System BIOS and Driver Updates; acer.com/support lookup by model name or serial number; download, unzip and double-click; automated update with progress indicator and completion notice; warnings on incorrect or interrupted updates and on updates not done by an Acer Service Center; Windows Update for drivers; BIOS Information tab with System BIOS Version and Serial Number)",
+    "Acer Aspire AL16-63P Lifecycle Extension Guide, on Acer's global-download.acer.com server (BIOS Flashing Utilities: AC adapter and battery note, do not cut power; WinFlash as administrator; 02_AFU_Windows to retain settings; System BIOS and Driver Updates steps)",
+    "Acer AG15-51P service guide (Lifecycle Extension Guide), September 2024, on Acer's global-download.acer.com server (reasons for BIOS flashing, AC adapter and battery note, do not cut power or suspend; WinFlash warning and OK, reboot to Windows 11; settings kept after flashing; Information tab System BIOS Version; Crisis Disk recovery with FAT32 USB, Crisis ROM file, battery at 25% or more, Fn + Esc about 4 seconds, about 3 minutes, do not unplug AC, PEI region limit)",
+    "Acer AL15-21P and Acer Nitro NL16-71G Lifecycle Extension Guides, on Acer's global-download.acer.com server (same BIOS Flashing Utilities, WinFlash and Crisis Disk procedures)",
+    "Acer Aspire AL14-43P, AL14-44P, Swift SFL14-57M, Aspire ASP14-53N and Aspire A314-42P Lifecycle Extension Guides, on Acer's global-download.acer.com server (System BIOS and Driver Updates steps and warnings)",
+    "Acer Spin 3 (SP314-21, SP314-21N, SP314-54N) user's manual, August 2021, and Acer Aspire (A115-22, A315-23) user's manual, April 2021, on Acer's global-download.acer.com server (go.acer.com/support, Drivers and Manuals search by serial number, SNID or model, Acer identification utility; Acer Care Center recovery features; F2 while the logo is displayed opens the BIOS utility)",
+    "Microsoft Learn: BitLocker recovery overview (BIOS or UEFI firmware upgrade as a recovery trigger; suspend BitLocker for planned firmware upgrades; automatic resume after reboot)",
+    "Microsoft Learn: Suspend-BitLocker cmdlet reference (suspend for firmware upgrades, RebootCount default of 1)",
+    "Microsoft support: View your system info (open System Information with Windows key + R and msinfo32)"
+  ],
+  "related": [
+    "how-to-update-bios",
+    "acer-boot-menu-key",
+    "how-to-check-bios-version",
+    "how-to-enter-bios",
+    "how-to-update-hp-bios",
+    "how-to-update-lenovo-bios",
+    "how-to-update-dell-bios"
+  ]
+}
